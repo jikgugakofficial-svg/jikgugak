@@ -438,7 +438,7 @@
     "amazon-bose-qc-headphones": {
       "productId": "7579231557",
       "keyword": "보스 QC 헤드폰",
-      "at": "2026-11-26T22:36:40.232Z",
+      "at": "2026-11-29T03:18:01.356Z",
       "recordedKrw": 269000,
       "found": true,
       "apiPrice": 349000,
@@ -449,7 +449,7 @@
     "amazon-bose-qc-earbuds": {
       "productId": "8350898413",
       "keyword": "보스 QC 이어버드",
-      "at": "2026-11-26T22:36:44.194Z",
+      "at": "2026-11-29T03:18:04.241Z",
       "recordedKrw": 164000,
       "found": true,
       "apiPrice": 229000,
@@ -460,7 +460,7 @@
     "amazon-bose-qc-ultra-earbuds-2": {
       "productId": "8903883649",
       "keyword": "보스 QC 울트라 이어버드 2세대",
-      "at": "2026-11-26T22:36:48.294Z",
+      "at": "2026-11-29T03:18:08.199Z",
       "recordedKrw": 359000,
       "found": true,
       "apiPrice": 359000,
@@ -471,7 +471,7 @@
     "amazon-razer-deathadder-v3-pro": {
       "productId": "9444695999",
       "keyword": "레이저 데스애더 V3 프로 무선 마우스",
-      "at": "2026-11-26T22:37:12.197Z",
+      "at": "2026-11-29T03:18:32.230Z",
       "recordedKrw": 155830,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -479,10 +479,10 @@
     "amazon-lego-10359-fountain-garden": {
       "productId": "8776305217",
       "keyword": "레고 아이콘 분수 정원 10359",
-      "at": "2026-11-26T22:37:16.246Z",
+      "at": "2026-11-29T03:18:37.004Z",
       "recordedKrw": 109350,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-lego-10328-bouquet-of-roses": {
       "productId": "7792209105",
@@ -555,7 +555,7 @@
     "amazon-sony-wh-1000xm5": {
       "productId": "8879659697",
       "keyword": "소니 WH-1000XM5 노이즈캔슬링 헤드폰",
-      "at": "2026-11-26T22:37:20.254Z",
+      "at": "2026-11-29T03:18:40.477Z",
       "recordedKrw": 327720,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -563,18 +563,18 @@
     "amazon-sennheiser-momentum-4": {
       "productId": "7776776856",
       "keyword": "젠하이저 모멘텀 4 와이어리스 헤드폰",
-      "at": "2026-11-26T22:37:24.244Z",
-      "recordedKrw": 398990,
+      "at": "2026-11-29T03:18:44.317Z",
+      "recordedKrw": 304300,
       "found": true,
       "apiPrice": 304300,
       "isRocket": true,
-      "diff": -94690,
-      "result": "held"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-garmin-forerunner-265": {
       "productId": "7209583295",
       "keyword": "가민 포러너 265 러닝 스마트워치",
-      "at": "2026-11-27T04:33:18.481Z",
+      "at": "2026-11-29T03:18:49.101Z",
       "recordedKrw": 452000,
       "found": true,
       "apiPrice": 452000,
@@ -768,7 +768,7 @@
     "amazon-beats-pill-2024-matte-black": {
       "productId": "9570716552",
       "keyword": "비츠 필 블루투스 스피커 2024",
-      "at": "2026-11-26T22:36:52.208Z",
+      "at": "2026-11-29T03:18:12.218Z",
       "recordedKrw": 242620,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -776,7 +776,7 @@
     "ali-baseus-bowie-mp1": {
       "productId": "9719002042",
       "keyword": "베이스어스 보위 MP1 ANC 무선 이어폰",
-      "at": "2026-11-26T22:36:56.254Z",
+      "at": "2026-11-29T03:18:16.379Z",
       "recordedKrw": 135900,
       "found": true,
       "apiPrice": 135900,
@@ -787,26 +787,26 @@
     "ali-truthear-zero-red": {
       "productId": "9498763335",
       "keyword": "트루히어 x 크리나클 제로:레드 유선 이어폰",
-      "at": "2026-11-26T22:37:00.221Z",
+      "at": "2026-11-29T03:18:20.303Z",
       "recordedKrw": 126870,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-tangzu-waner-sg2-red-lion": {
       "productId": "9691700942",
       "keyword": "탕주 완얼 S.G II 레드 라이온 유선 이어폰",
-      "at": "2026-11-26T22:37:04.201Z",
+      "at": "2026-11-29T03:18:24.545Z",
       "recordedKrw": 58500,
       "found": false,
-      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-sonoff-minir4": {
       "productId": "9555459833",
       "keyword": "소노프 MINIR4 와이파이 스마트 스위치 모듈",
-      "at": "2026-11-26T22:37:08.562Z",
+      "at": "2026-11-29T03:18:28.193Z",
       "recordedKrw": 21870,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-shure-sm7b": {
       "productId": "8526632283",
@@ -892,15 +892,15 @@
     "ali-sharge-icemag-3": {
       "productId": "9709885359",
       "keyword": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh",
-      "at": "2026-11-26T22:36:32.271Z",
+      "at": "2026-11-29T03:17:52.491Z",
       "recordedKrw": 146000,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-soundpeats-clip1": {
       "productId": "9205300277",
       "keyword": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
-      "at": "2026-11-26T22:36:36.538Z",
+      "at": "2026-11-29T03:17:56.251Z",
       "recordedKrw": 68960,
       "found": true,
       "apiPrice": 85000,
@@ -991,5 +991,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-11-28T21:55:25.339Z"
+  "updatedAt": "2026-11-29T03:18:52.256Z"
 }

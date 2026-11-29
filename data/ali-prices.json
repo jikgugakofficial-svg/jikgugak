@@ -163,11 +163,10 @@
     },
     "ali-kz-zsn-pro-2": {
       "itemId": "1005006997565403",
-      "at": "2026-11-23T20:35:27.957Z",
-      "recordedKrw": 18009,
-      "found": true,
-      "apiPrice": 18225,
-      "result": "applied"
+      "at": "2026-11-29T03:18:54.763Z",
+      "recordedKrw": 18225,
+      "found": false,
+      "note": "not_found"
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
@@ -242,10 +241,10 @@
     },
     "ali-sonoff-zbminir2": {
       "itemId": "1005007783265126",
-      "at": "2026-11-23T20:35:27.073Z",
-      "recordedKrw": 10140,
+      "at": "2026-11-29T03:18:52.257Z",
+      "recordedKrw": 10211,
       "found": true,
-      "apiPrice": 10211,
+      "apiPrice": 10177,
       "result": "applied"
     },
     "ali-ugreen-nexode-mini-100w-12000": {
@@ -258,11 +257,11 @@
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
-      "at": "2026-11-24T05:00:49.556Z",
+      "at": "2026-11-29T03:18:55.066Z",
       "recordedKrw": 32563,
       "found": true,
-      "apiPrice": 32563,
-      "result": "same"
+      "apiPrice": 32475,
+      "result": "applied"
     },
     "ali-edifier-evobuds": {
       "itemId": "1005009928084299",
@@ -352,5 +351,5 @@
       "result": "same"
     }
   },
-  "updatedAt": "2026-11-28T21:55:28.713Z"
+  "updatedAt": "2026-11-29T03:18:55.591Z"
 }

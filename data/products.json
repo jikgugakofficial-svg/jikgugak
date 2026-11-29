@@ -7248,13 +7248,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.24 알리 자동",
+    "checkedAt": "2026.11.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 10211,
+    "priceKrw": 10177,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7294,6 +7294,13 @@
         "field": "priceKrw",
         "from": 10140,
         "to": 10211,
+        "source": "알리"
+      },
+      {
+        "at": "2026.11.29",
+        "field": "priceKrw",
+        "from": 10211,
+        "to": 10177,
         "source": "알리"
       }
     ]
@@ -7493,13 +7500,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.24 쿠팡 API 매니저",
+    "checkedAt": "2026.11.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9543665355",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008524813010.html",
     "slug": "ali-edifier-x3-pro",
     "name": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
     "category": "audio",
-    "priceKrw": 32563,
+    "priceKrw": 32475,
     "domesticKrw": 69950,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7523,7 +7530,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzr8CN3s",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LnCBpxs5ROQ5z9lAnan603YbajV0TeTtSJTTIqdrcIbdT0dhUy9zH53OZSzFtVexB2cvcDXzQdyLIQIwnKhvGQuPYAYTp1Jvtj4rlYAiXvicEso21NhVuRNaJqK775SHvlZ5VxvHNtjnQG6bsnMMYEWtwv64X0BIlGTVk6V4fRdUzGykPwNff8y6i2jGT5QJUGDr1YTfy5creQ8DvU4A6j2oOKqVtEfGDbBugiTAqQjOBb2y2spI8lGdJX8XLceaZAzJOQjmt8bR8JFnpScqi9Z7x9yDc2vsEVCEm17XD5nWsXMP8WPfqR2bXyNgGkTjoeLz5Gq6ZG12fdpWGLzTx8sju7fMNkR5oTEpOkjnC6nGxuO3OEvQzufuo9KM2NkFTGkUMCLsxhFgqhkglyzSlyxO030jLGDZXPAaLqUD9ZDOGIjRsFlXnqQEcUERFPoLcFrR8sCakyc1sbbON4K8523fEOCqprsxD4MQluJ6ovJg8Tj8fX2CVKXpJIROYWtXxnXM0bZClbMaoaBQd3CGAv3ol4ZPVT7vsKGV03AibKNUYYrkwF2i0tDnQ2x4BnQFqAMhv5H2GiSz9PwODPhaqHVN2tfpHIow9E3fdrhPRb0j9MYTuekleRI70WsPPbigqxcCmuLz2PjS9oRBMke3MM83n5hLs1ATy2BSjpwSVpAqyxAex71ZpSh0fDd4B1sergpNrKWJuG2c",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7ce0631c4b04d72945adb78754802caA.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7ce0631c4b04d72945adb78754802caA.jpg",
+    "priceLog": [
+      {
+        "at": "2026.11.29",
+        "field": "priceKrw",
+        "from": 32563,
+        "to": 32475,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
