@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-29T07:28:57.010Z",
-  "mode": "report",
+  "at": "2026-11-29T12:37:23.518Z",
+  "mode": "hourly",
   "ok": true,
-  "message": "쿠팡 실적 20261122~20261128: 클릭 1 · 주문 0건 · 수익 0원"
+  "message": "- 사진 못 찾음: amazon-beats-powerbeats-pro-2 (검색어 '비츠 파워비츠 프로 2 운동용 이어폰' 상위 10개에 같은 상품 번호 없음 → coupangKeyword 고치기)"
 }
