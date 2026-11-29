@@ -3311,10 +3311,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau662nWai",
     "sample": false,
-    "checkedAt": "2026.11.25 알리 자동",
+    "checkedAt": "2026.11.30 알리 자동",
     "slug": "ali-edifier-m90-speaker",
     "name": "에디파이어 M90 블루투스 스피커 (블랙)",
-    "priceKrw": 291099,
+    "priceKrw": 290314,
     "domesticKrw": 249000,
     "domesticSource": "쿠팡, 한국 정발 블랙, 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dqtHwHUNvoNtEzQGMfrvzRbufrwqXTbeQ1kju0nMKIMZ8VlgA1MUzhJpkE9B3OlKxCSdVypmqfxCo7GaDyl9I3dIYqB3VolglpYSMPPSNXh01oNgrs6NmHnK0DxlkvANTtQZvGuzfgrC6BoR4nnsui8CxFa5AjN2nt2Qgnc9mMkYcsst4DVWMdzCkG19uVBmkFpCFp2lD2x6sG4XNWp5lHGLk0tj0Y5nty9X67l65e7r5XMKxhjBxVSalcCG4ofW8oDQdfW4rgb1iyeuGaZZowV1hA0Au93itWziAhFu88XI0UkNj32bIN3PeudS2EYC7T7BDN1YTu3HtHvsbDqG7YSzWw7Ls6QOQZKisnQjGehbB4dZex5Nxu0IIQAGq5TlLFSH5S3EJfApYSUbTyCROZHtB9iFDaW9Fi33INvDupzSCu8tnh73jih1PZS7gjqLlBQeNPlnd0dy3jgSWuWTQbjVOSBUCyBfsqLZ89Q6iHfOpfJIs4JwMUUozlTBU1UKNJp7eVGKMK8nl2nSmq9LpobgyxCy4WotKbEqzWqU5ibQJ3bmrxPEwNYSLDzNHHve3sDBTbFv632Jw7cPSuPcNuSo1JXIgLlxkt3ItA7ZnxLSlCg1kZPXZZdaStc52PmqxZuQtEGeDWx0DhqPrQeliYeNFPLeRFPrA2qb0s6zHShJ2j9iiogzOPvCoWjIPkK5dK24xJYbSJoT",
@@ -3341,13 +3341,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "priceKrw",
-        "from": 223950,
-        "to": 221668,
-        "source": "알리"
-      },
       {
         "at": "2026.11.11",
         "field": "priceKrw",
@@ -3410,6 +3403,13 @@
         "from": 289259,
         "to": 291099,
         "source": "알리"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 291099,
+        "to": 290314,
+        "source": "알리"
       }
     ]
   },
@@ -3423,10 +3423,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2026.11.24 저녁",
+    "checkedAt": "2026.11.30 알리 자동",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
-    "priceKrw": 129450,
+    "priceKrw": 129086,
     "domesticKrw": 125900,
     "domesticSource": "쿠팡, 앤커코리아 정식 판매, 로켓 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyL4rsYxgLtV6Ru80gIl84olqj7MqbXORZdtnSCkc1fvhaVYL3WQPOuK6RPBRJpPloZT443BW2P7SVnVyA1hxaTVY0akq9NtinwUFXLh0OfyFvczv4skIoGQyS9ovGW0CLUbRBkiX1Ox100yzPvTwKTLniRvZ87HjEEp3RVOQ3iEldkPHIsJCmqyZKbuEk08kvs131sTMH6aMViXej9ASVt8Fsn7YH65HHIWrjqngwCAdQHj9TLqgHrSskXMYKvHIUmWkZ8EuQkTmUyhrCMVRokKlTg0PEdhtQuyrlpRIwdxCwsDkLp1PFNbXOGPDFl6zE07wTOVfOrgioJKEVmYFIFS4QcFRvcRuIoaAAW4AgXm8okwh7KOOt5g9zPHSXrRSQd9Z6NxRsk7qRRh6K1hOVFoa9fJ39aPlgMstrQIK7tq6xOFbe1lYrjYRbVwjJVQFiHGYlOVmnef9kVdwPiKTAiltxBUTOW7HtysWwBclftGpd1ilJlkjJXIxqslFiTivUAbzP7gwHE5kvjG3JhsIDMZeSO1LcgbPphODoBerRWTd15Lg3Tj7zkmChDZSyKJ03pXFSmsWVD4F2QosZrcpliSlB8eUlDAvdRvqUatPK0uNWpgfXOc7QFIGpaAqaLCJa4Nyd74NK2XnJCgj6br2gV1ocMTtVwvS9aR0CEz5gqdYPQClgv0YYjUyYXHMD1m2Vrr2IljPdxjZ",
@@ -3452,20 +3452,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 128238,
-        "to": 127875,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 127875,
-        "to": 128168,
-        "source": "알리"
-      },
       {
         "at": "2026.11.17",
         "field": "domesticKrw",
@@ -3528,6 +3514,13 @@
         "from": 128361,
         "to": 129450,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 129450,
+        "to": 129086,
+        "source": "알리"
       }
     ]
   },
@@ -5236,12 +5229,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.27 쿠팡 자동",
+    "checkedAt": "2026.11.30 쿠팡 자동",
     "slug": "amazon-apple-pencil-pro",
     "domesticUrl": "https://link.coupang.com/a/iAjCVhNNFk",
     "name": "애플 펜슬 프로",
     "category": "it",
-    "domesticKrw": 171680,
+    "domesticKrw": 171370,
     "domesticSource": "쿠팡 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D3J71RM7",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8106270209",
@@ -5265,13 +5258,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/xJdWIy_XfRI-_gB1xNOv3WX_zQsPt89fuPEo1w1eOwa9O130esBxbc6c43AEDMFmrpQdJ4xuTICNbYpCWHHzawZMK1QAyI4vZELIhcMLEdWH_RTlDKwAa1CicA38mLV33fN7CXgkzsmIzWAmxwvSJPpF7P2k4Wtda-hjb1dsodivsdE4SF8WtjqZLFgKg7V6GRbDFUW3BFwBJ01BhNO-s2wd5eXxJimI0Ao_Vj5vAYE1NA930XgU2SQkswAxkYyHdcfJFuh-V0wo5jcViIVerU5C0-e36q0wBzKLSZSeDUQFESNupX2VmvYiIbzAFRppjabd6FbRZ9L3aURP63M1f5ujA_W6XrRjmxBLQ1FsL3iUvgMW4v5tC83X6dXWvcJpbZS5XORHNH9zIwj8Y_GsqmY08RbFQ2R8zGyyHspxPb16ZtfxbshEe7k6cBCu2YBVlMI6fRPizAfkm7uiU2pYUpWgNW3uzWpRJomsEhe-gg_TPdo4PH3zenqAxO0H-4sL5D0QNxNESq_0WEQmxOx4SK5nTLtt4oVqMMHnpQRhsjslCd5c",
     "priceLog": [
-      {
-        "at": "2026.11.15",
-        "field": "domesticKrw",
-        "from": 162630,
-        "to": 162600,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -5333,6 +5319,13 @@
         "field": "domesticKrw",
         "from": 171840,
         "to": 171680,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 171680,
+        "to": 171370,
         "source": "쿠팡"
       }
     ]
@@ -7698,13 +7691,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.24 쿠팡 API 매니저",
+    "checkedAt": "2026.11.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
     "name": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 57536,
+    "priceKrw": 57506,
     "domesticKrw": 68960,
     "domesticSource": "쿠팡 로켓배송",
     "risks": [
@@ -7728,7 +7721,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzssuI9Y",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LUuLhLyl2xQECWIveQqyYUTYdicYebiX7q4YQ5dOiakSaxwbfSQiMCvJf5PMTCrnMfzZNJhgV1k2EgDPg8sL9h5brOglv71eh6NnZtZjOVRxl3eEB1wKbEQQa6Kp3Lg8UgAzowVFtTRCLGapL52QiubLAi6xSOgcqzmf0cjlPtByosKyrfc6AmHAe9GlsEEgWKe7tmyFIKFj4ikdrtPN4OQ9cRB3vUPdW0NwbevGnnL93qTQXmJoS1veTL4hZGObAgDJpp1cv8yxMqG27P38yuEO2fE6zhesyw8JyKMGUtW7mRzXHgMyiCs3lCpqA42ArHzcoxm5X8zFvpQRPtjZJjfn1z9hJnelo0m4fmibLcT1c2P20f5rpGwp0CgJtUeo43VEqfsQ48waJH0mtcTmxop5zoBEmpcUyvHeGQzOnkrZlIf7SF45bMIvr24m5HaQATV0OqOAiDRhBkwxOwShdIkk9qjVtpqbXr2taGdfzH0iP01pOnIVBUBKIzgJkgppLQtztWnqvGcFvJ3JHy4YAw0g0jqNu90wksSOFAymRMzVs3QIix3f76HoEVHZTTs2bzNl6ln37aP3aTlqPabC8qSj4uWHcJ64rgM3J6t7p5QoMkbTgTopUziCyTNAfUNCwpRK5i3rBkx83KnOAQ9Dl4nDLXZjE8ww8fJxgZVbIgbr7iqmxYZX8qwfNa07k39xohMQ7ghm8pZ2",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sda9274f2652a4ead82e972b8b26faf3aR.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sda9274f2652a4ead82e972b8b26faf3aR.jpg",
+    "priceLog": [
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 57536,
+        "to": 57506,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "iherb",
