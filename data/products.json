@@ -190,12 +190,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.11.30 저녁",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 11680,
-    "domesticKrw": 14440,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 10,500 + 배송비 2,500",
+    "domesticKrw": 12940,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 10,440 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -287,6 +287,13 @@
         "from": 13000,
         "to": 14440,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 14440,
+        "to": 12940,
+        "source": "쿠팡 API 10,440 + 배송비 2,500(매니저 저녁, 화면 차단)"
       }
     ]
   },
