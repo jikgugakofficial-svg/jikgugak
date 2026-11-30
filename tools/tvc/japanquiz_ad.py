@@ -143,7 +143,7 @@ def main():
     TL = build_tl(n)
     with open(os.path.join(D, 'timeline.js'), 'w', encoding='utf-8') as f:
         f.write('window.TL=' + json.dumps(TL, ensure_ascii=False) + ';\n')
-    r = ['node', os.path.join(ROOT, 'tools/tvc/render_html.mjs'), os.path.join(D, 'ad.html')]
+    r = ['node', os.path.join(ROOT, 'tools/tvc/render_html.mjs'), os.path.join(D, os.environ.get('AD', 'ad2.html'))]  # ad2.html = 모션 강화판(11/30), 예전 화면은 AD=ad.html
     mp4 = os.path.join(OUT, NAME + '.mp4')
     if os.environ.get('STILLS'):
         ts = os.environ.get('T') or ','.join(f'{b * B + 0.3:.2f}' for b in range(BEATS))
