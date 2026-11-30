@@ -1,0 +1,313 @@
+{
+  "date": "2026-11-30",
+  "scope": "알리 웨어러블·개인 케어·취미(펜 태블릿·RC·개발 보드 포함)",
+  "source": "알리: jikgugak.com/api/search·item(일반가=item API 가격). 쿠팡: jikgugak.com/api/coupang 15회 사용(403·429·stop 없음). 쿠팡·아마존 화면과 제휴 링크는 열지 않음.",
+  "caveats": [
+    "item API 가격은 옵션이 여럿인 상품에서 어느 옵션인지 모름(Huion·XPPen은 검색가가 item 가격보다 많이 낮아 옵션 차이 가능). 매니저가 알리 일반 주소에서 옵션 확인.",
+    "쿠팡 최저가는 같은 모델 이름이 제목에 있는 비로켓(해외판매자 추정) 항목 포함. 쿠팡 일반 주소 확인 때 바코드·구성 재확인 필요.",
+    "알리 배송비는 API 값에 없음. 전부 $150 이하라 관세·부가세 없음(알리 일반 배송 가정).",
+    "바코드는 검색·API로 확인 불가: 모두 method:model로 시작하고 매니저가 쿠팡 Global Trade Item Number·알리 상세 확인 필요."
+  ],
+  "candidates": [
+    {
+      "name": "하이루(Haylou) 모리 프로 Mori Pro ANC 무선 이어폰 (블루투스 5.4, 43dB)",
+      "aliItemId": "1005007398627941",
+      "aliStore": "Haylou Official Store (주문 507, 별 92.8%) / 같은 스토어 1005010369693975 (item 25,589)",
+      "aliPriceKrw": 25390,
+      "coupangQuery": "Haylou Mori Pro",
+      "coupangBest": { "id": "9608371758", "name": "Haylou Mori Pro [ Bluetooth 5.4 -43dB Hi-Fi 노이즈 캔슬링 완전 무선 이어폰", "price": 63190, "rocket": false },
+      "diffKrw": 37800,
+      "pct": 59.8,
+      "matchNote": "쿠팡 제목과 알리 제목이 모두 Mori Pro·블루투스 5.4·43dB ANC로 일치. 쿠팡 다른 판매자 91,800원, 국내 정식(HL-MPBK/MPWH) 158,450원. 색(블랙·화이트) 옵션과 바코드는 매니저가 확인.",
+      "worth": {
+        "q1_search": "예: 하이루는 알리 판매 3천~5천 건대 공식 스토어 상품이 많고 가성비 ANC 이어폰으로 흔히 검색됨(알리 주문 수 근거, 블로그·커뮤니티 근거는 따로 못 찾음)",
+        "q2_pair": "조건부 예: 모델명·스펙은 일치, 바코드·색 확인 전",
+        "q3_verdict": "예: 차이 3만 7천 원(60%)이라 직구각 판정 확실, $20대라 관세 없음"
+      },
+      "recommend": true,
+      "reason": "차이가 가장 크고 같은 제품 짝이 제목으로 분명. 1순위."
+    },
+    {
+      "name": "후이온(Huion) 인스피로이 2 M H951P 펜 태블릿 (8.7x5.4인치, 익스프레스 키 8개)",
+      "aliItemId": "1005005245280093",
+      "aliStore": "HUION Official Store (주문 146, 별 98.8%)",
+      "aliPriceKrw": 73410,
+      "coupangQuery": "Huion Inspiroy 2 M H951P",
+      "coupangBest": { "id": "9210229245", "name": "Huion Inspiroy 2 M H951P 그래픽 태블릿 8.7x5.4 인치 PenTech 3.0 디지털 드로잉 펜 8 익스프레스 키(3", "price": 110010, "rocket": false },
+      "diffKrw": 36600,
+      "pct": 33.3,
+      "matchNote": "쿠팡 제목이 알리와 같은 문구(H951P, 8 익스프레스 키). 쿠팡 다른 판매자는 111,410~135,400원. 알리 검색가 57,374원 vs item 73,410원으로 옵션(키 구성) 차이 가능 → 알리 일반 주소에서 같은 옵션 확인 필요. 해외 가격이 낮은 쪽 옵션이면 차이는 더 커짐.",
+      "worth": {
+        "q1_search": "예: 웹툰·입문 드로잉 태블릿으로 많이 찾음(국내 쿠팡 판매 다수, 알리 공식 스토어 있음)",
+        "q2_pair": "조건부 예: 모델번호 H951P 일치, 옵션 확인 전",
+        "q3_verdict": "예: 차이 3만 6천 원(33%), $60대라 관세 없음"
+      },
+      "recommend": true,
+      "reason": "차이가 크고 모델번호로 짝이 맞음. 2순위."
+    },
+    {
+      "name": "XPPen 데코 미니7 V2 펜 태블릿 (7x4.3인치, 8키)",
+      "aliItemId": "1005005297758401",
+      "aliStore": "XPpen Official Store (주문 337, 별 97.8%) / 다른 판매 4001346439745 (item 35,765)",
+      "aliPriceKrw": 33166,
+      "coupangQuery": "XPPen Deco Mini7 V2",
+      "coupangBest": { "id": "9830289295", "name": "XPPen Deco Mini7 V2 태블릿 16384필압 7x4인치 OSU 드로잉 패드", "price": 52430, "rocket": false },
+      "diffKrw": 19264,
+      "pct": 36.7,
+      "matchNote": "제목에 Deco Mini7 V2가 들어 있고 같은 모델 다른 쿠팡 판매자는 54,630·69,240원(국내 정식 가격대 69,240원 기준이면 차이 3만 6천 원). 쿠팡 최저가 판매자가 해외 판매자 재판매라 정품 여부·무선판(Mini7W)과 구분 필요.",
+      "worth": {
+        "q1_search": "예: 입문·osu 태블릿으로 흔히 검색, 알리 공식 스토어 있음",
+        "q2_pair": "조건부 예: Mini7 V2 일치, 유선판(7W 아님) 확인",
+        "q3_verdict": "예: 차이 1만 9천 원(37%)"
+      },
+      "recommend": true,
+      "reason": "차이가 충분. 쿠팡에 같은 이름 저가·정가 판매자가 섞여 있어 쿠팡 최저가 판매자 확인 후 판단."
+    },
+    {
+      "name": "하이루(Haylou) S40 ANC 무선 헤드폰 (블루투스 6.0, 50dB, LDAC)",
+      "aliItemId": "1005009390995992",
+      "aliStore": "Haylou Official Store (주문 3,226, 별 94.7%) / 1005010305059795 (item 53,466)",
+      "aliPriceKrw": 55506,
+      "coupangQuery": "Haylou S40 ANC",
+      "coupangBest": { "id": "9161742336", "name": "HAYLOU S40 Bluetooth6.0 무선 헤드폰 헤드폰 노이즈 캔슬링 공간 오디오 저지연", "price": 73240, "rocket": false },
+      "diffKrw": 17734,
+      "pct": 24.2,
+      "matchNote": "쿠팡 제목 S40·블루투스 6.0·ANC로 일치(S35 ANC는 72,900원으로 다른 모델). 색 옵션·바코드 확인 필요. 이어패드 등 액세서리 검색결과가 많으니 본체 상품 번호 정확히 지정.",
+      "worth": {
+        "q1_search": "예: 알리 주문 3천 건대로 가장 많이 팔린 하이루 헤드폰",
+        "q2_pair": "조건부 예: 모델명·스펙 일치, 바코드 전",
+        "q3_verdict": "예이나 경계: 차이 1만 7천 원(24%)로 기준은 넘지만 가격 변동에 따라 애매로 바뀔 수 있음"
+      },
+      "recommend": true,
+      "reason": "기준을 넘지만 여유가 크지 않음. 3순위."
+    },
+    {
+      "name": "XPPen 스타 G640 펜 태블릿 (6x4인치, 버전 B)",
+      "aliItemId": "32871479347",
+      "aliStore": "XPpen Official Store (주문 512, 별 96.9%)",
+      "aliPriceKrw": 29365,
+      "coupangQuery": "XPPen Star G640",
+      "coupangBest": { "id": "8579714341", "name": "드로잉 패드 그림 그리는 패드 XP-Pen Star G640 6x4 인치 태블릿 레벨", "price": 44870, "rocket": false },
+      "diffKrw": 15505,
+      "pct": 34.6,
+      "matchNote": "쿠팡 제목에 Star G640이 있으나 알리는 '버전 B', 쿠팡은 버전 표기 없음 → 같은 버전인지 불확실. 쿠팡 다른 판매자 52,860원. 로켓 판매 Deco Fun S(CT640)는 다른 모델.",
+      "worth": {
+        "q1_search": "예: osu·입문용으로 오래 검색되는 저가 태블릿",
+        "q2_pair": "불확실: 버전 B 여부 확인 필요",
+        "q3_verdict": "예: 차이 1만 5천 원(35%)"
+      },
+      "recommend": true,
+      "reason": "버전 확인에 달림. 확인 안 되면 variant로 쓰거나 빼기. 4순위."
+    },
+    {
+      "name": "후이온(Huion) 인스피로이 2 S H641P 펜 태블릿 (6.3x3.9인치)",
+      "aliItemId": "1005005191627702",
+      "aliStore": "HUION Official Store (주문 78, 별 98.5%)",
+      "aliPriceKrw": 61315,
+      "coupangQuery": "Huion Inspiroy 2 S H641P",
+      "coupangBest": { "id": "9132925934", "name": "휴이온 태블릿 Inspiroy2 H641P 무선 타블렛 펜타블렛 액정 웹툰 그래픽태블렛", "price": 76870, "rocket": false },
+      "diffKrw": 15555,
+      "pct": 20.2,
+      "matchNote": "H641P로 일치. 알리 검색가 45,000원과 item 61,315원이 크게 달라 옵션(색·유무선) 차이 큼 → 가장 싼 옵션이 쿠팡과 같은 구성인지 확인 필요. 쿠팡 76,900원(핑크 등) 판매자도 있음.",
+      "worth": {
+        "q1_search": "예: 입문용 6인치 웹툰 태블릿",
+        "q2_pair": "불확실: 알리 옵션 차이 큼",
+        "q3_verdict": "경계: 20.2%로 기준 턱걸이, 옵션에 따라 직구각이 되거나 애매"
+      },
+      "recommend": false,
+      "reason": "옵션이 맞으면 직구각 경계라 우선순위 낮음. 매니저가 알리 옵션 확인해 45,000원 쪽이 같은 구성이면 추천으로 바뀜."
+    },
+    {
+      "name": "XPPen 데코 01 V3 10인치 펜 태블릿",
+      "aliItemId": "4000048662984",
+      "aliStore": "XPpen Official Store (주문 537, 별 99.3%)",
+      "aliPriceKrw": 54747,
+      "coupangQuery": "XPPen Deco 01 V3",
+      "coupangBest": { "id": "8440594154", "name": "엑스피펜 10인치 펜 타블렛, DECO01V3, 블랙", "price": 69000, "rocket": true },
+      "diffKrw": 14253,
+      "pct": 20.7,
+      "matchNote": "모델 Deco 01 V3로 일치, 쿠팡은 로켓 정식 판매·한국 정품 AS. 색 옵션(블랙 등) 맞춰야 함.",
+      "worth": {
+        "q1_search": "예: 쿠팡 로켓 판매 다수로 국내 수요 확인",
+        "q2_pair": "조건부 예",
+        "q3_verdict": "경계: 20.7%, 로켓·국내 AS 감안하면 직구 이점이 작음"
+      },
+      "recommend": false,
+      "reason": "기준 턱걸이에 국내는 로켓 정품. 우선순위 낮음."
+    },
+    {
+      "name": "후이온(Huion) H430P 펜 태블릿",
+      "aliItemId": "32846802182",
+      "aliStore": "HUION Official Store (주문 26)",
+      "aliPriceKrw": 30587,
+      "coupangQuery": "Huion H430P",
+      "coupangBest": { "id": "7568368710", "name": "Huion 왕 H430P 그린 수공 판 태블릿 필적 입력 타블렛 컴퓨터 기판 4096 해상도 검은 필기 감압 5080LPI 드로잉", "price": 40320, "rocket": false },
+      "diffKrw": 9733,
+      "pct": 24.1,
+      "matchNote": "쿠팡 목록에서 H430P는 이 1건뿐이고 제목이 어색함.",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "불확실",
+        "q3_verdict": "아니오: 차이 9,733원으로 1만 원 미만"
+      },
+      "recommend": false,
+      "reason": "탈락: 차이 1만 원 미만."
+    },
+    {
+      "name": "플라이스카이(Flysky) FS-i6X 10채널 RC 조종기 (수신기 포함)",
+      "aliItemId": "1005006102515851",
+      "aliStore": "Dragon model Store (주문 1,298)",
+      "aliPriceKrw": 61568,
+      "coupangQuery": "Flysky FS-i6X",
+      "coupangBest": { "id": "9851888576", "name": "Flysky FS-i6X 2.4GHz 10CH AFHDS 2A RC 송신기 FS-IA6B 드론 비행기 헬리콥터 모드", "price": 41000, "rocket": false },
+      "diffKrw": -20568,
+      "pct": -50.2,
+      "matchNote": "쿠팡 쪽이 오히려 쌈(수신기 구성 차이는 있음).",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "조건부",
+        "q3_verdict": "아니오: 국내가 나음"
+      },
+      "recommend": false,
+      "reason": "탈락: 쿠팡이 더 쌈."
+    },
+    {
+      "name": "라디오마스터 포켓 크러시 Pocket Crush ELRS 조종기",
+      "aliItemId": "1005008044388817",
+      "aliStore": "RM Radio RC Store (주문 507)",
+      "aliPriceKrw": 102337,
+      "coupangQuery": "Radiomaster Pocket",
+      "coupangBest": { "id": "9344289694", "name": "RadioMaster Pocket Hall 짐벌 송신기 원격 제어 휴대용 경량 사전 설치 EdgeTX ExpressLRS 또는 MPM CC250", "price": 107600, "rocket": false },
+      "diffKrw": 5263,
+      "pct": 4.9,
+      "matchNote": "쿠팡 Pocket 본체는 107,600~264,800원으로 버전(Hall·Crush·CC2500·ELRS)이 섞임. 같은 Crush는 118,500원.",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "아니오: 버전 구분이 어려움",
+        "q3_verdict": "아니오: 차이 1만 원 미만"
+      },
+      "recommend": false,
+      "reason": "탈락: 차이 5천 원, 버전 혼재."
+    },
+    {
+      "name": "하이루(Haylou) 솔라 라이트 2 스마트워치",
+      "aliItemId": "1005010470633671",
+      "aliStore": "Haylou Flagship Store (주문 3,079)",
+      "aliPriceKrw": 36374,
+      "coupangQuery": "Haylou Solar Lite 2",
+      "coupangBest": { "id": "7238554811", "name": "스마트시계 스마트워치 HAYLOU 태양광 라이트 1.38 인치 HD 디스플레이 블루투스 5.3", "price": 46260, "rocket": false },
+      "diffKrw": 9886,
+      "pct": 21.4,
+      "matchNote": "쿠팡은 1.38인치 솔라 라이트(1세대), 알리는 1.43인치 AMOLED 솔라 라이트 2 → 다른 모델. 같은 모델이 쿠팡에 없음.",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "아니오: 모델 다름",
+        "q3_verdict": "아니오"
+      },
+      "recommend": false,
+      "reason": "탈락: 같은 모델 없음, 차이도 1만 원 미만."
+    },
+    {
+      "name": "하이루(Haylou) 워치 4S GPS / 플로우버즈 N55·N50 이어폰",
+      "aliItemId": "1005008850261694 / 1005011755232439 / 1005012254132930",
+      "aliStore": "Haylou Official Store",
+      "aliPriceKrw": null,
+      "coupangQuery": "Haylou Watch 4S GPS / Haylou Flowbuds N55 / Haylou Flowbuds N50",
+      "coupangBest": null,
+      "diffKrw": null,
+      "pct": null,
+      "matchNote": "쿠팡 검색에 본체가 없음(밴드·충전선 또는 무관한 상품만 나옴).",
+      "worth": {
+        "q1_search": "보통",
+        "q2_pair": "아니오: 쿠팡 짝 없음",
+        "q3_verdict": "비교 불가"
+      },
+      "recommend": false,
+      "reason": "탈락: 쿠팡에 같은 모델 없음."
+    },
+    {
+      "name": "M5Stack AtomS3 Lite 개발 보드",
+      "aliItemId": "1005009960258652",
+      "aliStore": "Stone's Store (주문 1,019) / M5Stack 공식 스토어 별도",
+      "aliPriceKrw": 15852,
+      "coupangQuery": "M5Stack AtomS3 Lite",
+      "coupangBest": { "id": "9671259025", "name": "M5Stack 공식 ATOMS3 Lite ESP32S3 개발 키트", "price": 22800, "rocket": false },
+      "diffKrw": 6948,
+      "pct": 30.5,
+      "matchNote": "모델 일치(쿠팡 공식 표기). 11/27 파일에서 M5Stack 일부를 이미 다룸.",
+      "worth": {
+        "q1_search": "보통",
+        "q2_pair": "예",
+        "q3_verdict": "아니오: 차이 6,948원으로 1만 원 미만"
+      },
+      "recommend": false,
+      "reason": "탈락: 차이 1만 원 미만."
+    },
+    {
+      "name": "어메이즈핏 밸런스 2 스마트워치 47mm",
+      "aliItemId": "1005011755388235",
+      "aliStore": "Amazfit Store (공식, 주문 568)",
+      "aliPriceKrw": 346431,
+      "coupangQuery": "(쿠팡 호출 안 함, data/candidates.json 11/26 기록 379,000원 사용)",
+      "coupangBest": { "id": "8868960053", "name": "어메이즈핏 스마트워치 Balance 2", "price": 379000, "rocket": true },
+      "diffKrw": 32569,
+      "pct": 8.6,
+      "matchNote": "이미 candidates.json에서 no_ali로 다룬 상품이라 쿠팡 재호출 안 함. 알리 공식 스토어 값이 확인됐으나 $230대라 관세·부가세 부과 시 차이 소멸.",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "조건부",
+        "q3_verdict": "아니오: 8.6%, 관세 붙으면 국내가 나음"
+      },
+      "recommend": false,
+      "reason": "탈락: 차이 8.6%, 면세 한도 초과."
+    },
+    {
+      "name": "오클린·유스마일·필립스 소닉케어·오랄비 전동칫솔",
+      "aliItemId": null,
+      "aliStore": null,
+      "aliPriceKrw": null,
+      "coupangQuery": "(호출 안 함)",
+      "coupangBest": null,
+      "diffKrw": null,
+      "pct": null,
+      "matchNote": "알리 검색 API에 칫솔 본체가 거의 없고 칫솔모·충전기·케이스뿐(오클린 X Pro Elite 본체는 충전 도크 35,300원 정도). 브랜드 공식 스토어 본체 가격 확인 불가.",
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "아니오: 알리 본체 없음",
+        "q3_verdict": "비교 불가"
+      },
+      "recommend": false,
+      "reason": "탈락: 알리 API에서 본체를 못 찾음."
+    },
+    {
+      "name": "3D 프린터 소모품·부품 (크리얼리티 하이퍼 PLA, 엘레구·뱀부 호환 플레이트·노즐)",
+      "aliItemId": "1005009307244431 외",
+      "aliStore": "Ender 3D Direct Store 외",
+      "aliPriceKrw": null,
+      "coupangBest": null,
+      "coupangQuery": "(호출 안 함)",
+      "diffKrw": null,
+      "pct": null,
+      "matchNote": "공식 브랜드 필라멘트는 item 가격이 검색가의 2배 이상으로 옵션이 불명확(Hyper PLA 검색 21,500 vs item 53,250). 뱀부 플레이트·노즐은 호환 제3자 제품이라 정품과 같은 제품으로 못 맞춤. 필라멘트 건조기는 110V 전열기기.",
+      "worth": {
+        "q1_search": "보통",
+        "q2_pair": "아니오",
+        "q3_verdict": "비교 불가"
+      },
+      "recommend": false,
+      "reason": "탈락: 같은 제품 짝을 못 맞춤, 건조기는 110V."
+    }
+  ],
+  "recommendedSummary": [
+    "1. 하이루 Mori Pro (알리 1005007398627941, 25,390원 vs 쿠팡 63,190원, 차이 37,800원 59.8%)",
+    "2. 후이온 인스피로이 2 M H951P (알리 1005005245280093, 73,410원 vs 쿠팡 110,010원, 차이 36,600원 33.3%)",
+    "3. XPPen 데코 미니7 V2 (알리 1005005297758401, 33,166원 vs 쿠팡 52,430원, 차이 19,264원 36.7%)",
+    "4. 하이루 S40 ANC (알리 1005009390995992, 55,506원 vs 쿠팡 73,240원, 차이 17,734원 24.2%)",
+    "5. XPPen 스타 G640 (알리 32871479347, 29,365원 vs 쿠팡 44,870원, 차이 15,505원 34.6%, 버전 B 확인 필요)"
+  ],
+  "coupangCalls": 15,
+  "blanks": [
+    "알리 배송비·옵션별 가격: API는 상품가만 줘서 매니저가 알리 일반 주소에서 확인",
+    "바코드: 쿠팡 Global Trade Item Number·알리 상세 확인 못 함(웹 화면 안 엶)"
+  ]
+}

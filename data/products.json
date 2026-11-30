@@ -8113,5 +8113,248 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i0Pj2b0YWO",
     "image": "https://ads-partners.coupang.com/image1/_u0BF7y_YrCJRTmX_naUUVNatRDa7KjGxGwcie6FBWm4klCzuyv95u4rbHeHpcwKfCDpJQpcV54ho-TUL8Sk3zS3sM0Xv3yAL6tPK34K-KUQ2QRy2w77Xn4J0o5YxslqhMBLVeh47Wdpw1-81Af-4uDLsGF6S8PC0JWmFhJitxBhgTeD7kVEwB5ifsXb_vmBT0PGo1ubYqDqrwuGcnIQXYNU-W4j-IXldJJOGXqrDH23XMwONdB9wmpD6l9P6zVJbWDfgQ7FWkGLzFxmL7LdmKpD9r6JWzSX4qjLwNsIJeR73xwU5OnX5CIKMbW_y6Yi0zr7-UxLHYcSDKDgCjP_nXgH8ctPQLRYAt8Sjvs-_iXG3-gRE4eo2fNiY5b-tfFpuNc4RT9F1atHyGpJihjgK5Vhpk5fZxcAlsjkgCTtRyoDoZHfSQ9CVDwobX5aPMVq7rV295byaU0-PMDvk_CH85-uVcp87U9YfwS7QapttHXqGJ_W65KvTLqodObtonAAGddft3pJ4Wx5i929svgsQHWiXjyOHa60oBA28yU9EyPs"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
+    "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
+    "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
+    "category": "it",
+    "priceKrw": 41505,
+    "domesticKrw": 66970,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "쿠팡에 있는 로켓 유그린 캡처보드(CM629, 39,900원)는 패스스루·PD 충전이 없는 다른 모델이에요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "유그린 USB-C HDMI 캡처 카드을 알리 유그린 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "UGREEN USB-C HDMI 비디오 캡처 카드(제로 레이턴시 패스스루, 100W PD, 4K@30Hz 녹화)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(9340458647, 알리 공식 스토어와 같은 제목, 판매자 상품 66,970)과 알리 Ugreen Official Store 화면(옵션 'Video Capture' 하나, 무료 배송, 화면가 41,462)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIrZkZg",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnbuSz30j83PUnoytYFHHDAZsSF3cFgukkFuVg82Od6hUtHicRW14BG5RT5jMbP1JresxcQrz60WtxO86pZbkaEUdYi7zerJyJdIDRRMr03k7wQhG0LPWcaxdl7KKCBN1SFP5b9pgzKGN8WBDjncv0sPWPCwmzu6hbgz0TTcRxXafNlxUmPvC9shp842tdOXe4osOjUvHIN5U9yBQBPViShw25GebvG7t2sscyNPBz30qQvrIMmTtqPY2TIzYktQLV7bFyf4NAIZFhZA6kcbYRmDn3AwIqcpkmyLXJ8eXdrsascrsifvfrCoSfawKKbuKbVZhY9GppPh8PiVoizcRiVSfipjzIW8LMfW5MNyFGvqZGKjPasuZYSsxfiowltNurN1fZQt1vkaF6pJuy1nEGbyPRpc1GyXhtPEdwO07vToplgPc7xYRR8bbCHH0V8NsWLiWzAnYqQvmPpmB9JykWxEtZP2MmkzhMNAEvud9shnBmsmfDlfhDtb9DgzGfdaoUuqxFxtBC03C0ELR7BXRkfSw7YmQeWnsiK6Oxv5DDPs0frSOx28d0tm3hBJZhwxlK2o5kHJksjkyTmqIvjJDpiSFWkAtPpRbL73c1Zpd45uHXHj5bZ1S5cYuDAZhNHpz1kbIMki9mlLwshC6AUo02NGEKa3OYXVYpvszW27hU844wJOv6j1gugAAmB3dCxqW9YL9y23vGE3Ra",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdcf8971cc5a54fc9919f890beb9bd8abZ.jpg"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
+    "slug": "ali-haylou-mori-pro",
+    "name": "하이루 모리 프로 ANC 무선 이어폰",
+    "category": "audio",
+    "priceKrw": 25390,
+    "domesticKrw": 63190,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "색(블랙·화이트)에 따라 알리 가격이 달라요(11/30 화면 화이트 22,577원). 쿠팡 판매자 상품도 색을 고르는 화면에서 확인하세요",
+      "쿠팡 국내 정식 판매(HL-MPBK) 상품은 158,450원으로 더 비싸요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "하이루 모리 프로 ANC 무선 이어폰을 알리 하이루 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "HAYLOU Mori Pro(블루투스 5.4, 43dB ANC, 6마이크)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(9608371758 'Haylou Mori Pro', 판매자 63,190 — 같은 모델 91,800·158,450 목록도 있음)과 알리 Haylou Official Store 화면(색 옵션, 무료 배송)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIwde0q",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C43Z0ERgtutMayj46ildkt2vO51gDgOhDHx1X7z26IB92Sp5KaqoSQo9aQ7CxIfMrtqOScrGZqwUkYHUE5SsUVywUAs99L8fU8FXgsGeuFyJ0sif2yuj3k0GrI4CqZBJ6aLidGsd8U1N2gPxWof5rqULqAYj6P0RgC28liB057cXsV3H7lsbuvBhW3sN7R8NQwsl1mLadLLG3vXMeOy1RJtmjIytOv6u5ODmfGEdPKd1HE94gD5kVlSkTStIUluDrOsAGvVkhcRBTZHNHCNpLIzLDiEKxpb206QTxTF6xImc9LRkZM3p69NsUp0wy0UK9PstM0VmB147RbB787Zyj1jxq1yffEbmZ76rBcYFHtEuzPveZH28ov79dSeZl0XmoxFJHOJpNfYufCMmjWX2xWPT41zQMQuEzuOcggBBRQtkqrf7GX3efvFy5xwEByJbaxY8go8lqVijbkTr7nzeVPMYMErLtSeRv2jZuMDMcqKPHyhxgGcROlxaFBgaSB5eid47L5CaTsihcaSfGlbwjDUb4ToElY4QTKSBoYOorQrU0RBV9bAA8nIsOXg1fpHxpfaE8OjkS5q7bAvNyYaC2Imb8wuhvbAp4oG8QdNSgetcokUozxKACPMnMrBtqqxc0I0IpRZs3WJOZQEkYMCp0H3KUuHDtadyEyXWKw8AHMZXqmqn3KZHJXEx6kwPw47MBnrNjzBmrBC7CG",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/A77b2e028d9364976a65b07ab45a9e5b4V.jpg"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 15028,
+    "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
+    "slug": "ali-huion-inspiroy-2-m-h951p",
+    "name": "후이온 인스피로이 2 M H951P 펜 태블릿",
+    "category": "it",
+    "priceKrw": 73410,
+    "domesticKrw": 110010,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "알리 배송비 15,028원이 따로 붙어요(11/30 화면). 행사가로 사면 직구각이 될 수 있어요(11/30 화면가 57,374원)",
+      "색(블랙·그린) 옵션이 있어요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "후이온 인스피로이 2 M H951P 펜 태블릿을 알리 후이온 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리 배송비를 더하면 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "Huion Inspiroy 2 M H951P(8.7x5.4인치, PenTech 3.0, 익스프레스 키 8개)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(9210229245 'Huion Inspiroy 2 M H951P', 판매자 110,010 — 같은 모델 122,300~135,400 목록도 있음)과 알리 HUION Official Store 화면(블랙·그린, 배송비 15,028)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIBbBdY",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4kBnc8yr5mEVLMLr5eYslYJsUty1KI11GU32Sgedf0f04WZgxqnuAPNr93FsKGvMeLbSZwixNp57yxTtvuxMqgaBbetHvbbfgLfy8k4y6dKoDjdLX0I45ZxXY25U6rvFSUiO64aW2cY1qgWIUzAulpCS1OlBkuFwD3zTlpzDJDefIJyFXuLy4VIvr9CLxRVDk7an1vTVSSNdcckCMvMzTJWTNBSOuh57roeJCtjKnp9ESfcwgAeGbX2YAGwmCW7fczoeeUtWQLSz2dAZLFUxPrZmNwZK38NbFcoorCffqHr3oQ7cZJ5oyxs0M3TKGHLmiMhsFIxbKhY1XRXoNjgBfDZmYGBZ8jfYzL14C1IencPllpZJSZVt8CP5syfPffR8v1zvrQ3Q0NjoMO6gjHlDlud3fGAkSAT0qYgLMV1xEqqb2DsefHFWPvbJRDSf4tCgdVe5TPKPQtwD05DoEQXrvUbDKgJIUxMx6UVEXtkmVMKU1Khw9t5tTKngSQPNPxAvopJaSeCI6uZa1dCPZ6ZTp7HfAjgIQgywLABcXb8aATziIIOXe7yu4vtAonxGvOG5PwmXiw1PgDZDJkmEqvLtuorWdDr42XQxcGirkai6stYpYxENMsafPrHiwU4uTOq3pSc47dMxYzioFnHQO5d2PHbFaWoG59MJttMGJJgadQFcEIW8GaUXONed4KE24S5rhDAblq0qfiZ8u",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S099b39cda09e4b789b608930a4217b66j.jpg"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
+    "slug": "ali-xppen-deco-mini7-v2",
+    "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
+    "category": "it",
+    "priceKrw": 33166,
+    "domesticKrw": 52430,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "무선판(Deco Mini7W V2)과 다른 유선 모델이에요. 쿠팡 로켓 76,000원 상품은 무선판이에요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "XPPen 데코 미니7 V2 펜 태블릿을 알리 XPPen 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "XPPen Deco Mini7 V2(7x4.3인치, 16384 필압, 유선)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(9830289295 'XPPen Deco Mini7 V2', 판매자 52,430 — 같은 모델 59,370·69,240 목록도 있음)과 알리 XPpen Official Store 화면(옵션 'Deco Mini7 V2' 하나, 무료 배송, 화면가 30,733)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIFsXp6",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2MuugkTNHivY8ix1GbIv3xGTPFp1ZXPtCbzIC790gw2fX6OjDcpYEv9yk3WOx4PADFNEFkgvXWzftzR6IzMWZCWy8U2AogiOmgTWFAUQ3lBXX0HJGnxbUZskSdQDDXiSkijm1yItM7pdzSjVdEZPPZXFAeyQJvLWO5SUATdoPTEGgoVB2pyRtLb69xTdZOgBiNtS9gcPSLNeyGG5pGCvW0oTJaJEMvOsygV0IFfhXz3xMU95BFyCW0ja6C1L1ecj7BYr905XS1JTzYnOOl3CESAaPSoReR6pdNnA2sD4UraPdlclnYaluGipnmOY57sLLH9UXnxXmEyw1yDtfdQjcQvRe5ENW1RqJXcRKMIHK9T6oPNVvufdw5iccfxNREVHnm3ckb5M4FYanMQve4ttYVsYWaFdtL6iZ5Fi8UAgO2xyCNugTgVKKopkfjkctLWlRQl579CZ1Fu9QGDWzu4DU9BPyYXUyNgkuOtBXs2Soqn5SgcsA1xfBvfGvU1A5KoVwydysW8cRhJZicizMwwFdMdLImt80zKKiW4ZBIlk0BldYwiQuFu8M7YCmvfpfoCm2tu7C4BPmF0oN8lP2jplHUo7YNHxplEbm3sT00Dlcf6BleAczpb49YGmweUAfLoLOnzqoQG9qcduE8mYcC51qfQP5sQQfczX4cFKbO88avVO4UJWmglQu6Gs7cm1r30FQPsCmsoQ83L5I",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S11c74a7d7d7642b3afda6ee8a20f5b97P.jpg"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9161742336",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009390995992.html",
+    "slug": "ali-haylou-s40-anc",
+    "name": "하이루 S40 ANC 무선 헤드폰",
+    "category": "audio",
+    "priceKrw": 55506,
+    "domesticKrw": 73240,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "색(블랙·화이트) 옵션이 있어요. 쿠팡 판매자 상품도 색을 확인하세요",
+      "비슷한 이름의 S30·S35는 다른 모델이에요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "하이루 S40 ANC 무선 헤드폰을 알리 하이루 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "HAYLOU S40 ANC(블루투스 6.0, LDAC, 50dB ANC)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(9161742336 'HAYLOU S40 Bluetooth6.0 무선 헤드폰', 판매자 73,240)과 알리 Haylou Official Store 화면(S40 ANC-B·W, 무료 배송, 화면가 55,444)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIJ9Fjo",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnESSTTCStmHkhbMwE9OgMiTL8j9Tg7jQPXji3ECWbK5DMuQ7h94LHNY53IQYe1lCW5SXFaw6ZskOrLCaK9YsOEm6AETnRgWpzCqHyqsjGbQec9uQlT4ydnq1XeF1bTGzHzVECHXPzurm0XvtgUAGTJNQZ6ybv9QU9VUxK1u483p4FCBcQeGx3tCakUbQoAweilv7hNPJSrWcJ8AQkjToFvx7NcXn1WJYdCJkm6QQC3yf8cfRGTuNRXsaRjM5rACyMr9o0uo9hO6C2W7DiFF5I2YQ0fJddgFoXYTfQO5YCYMqIIWIHICHumqYVqIQqhmFVIQz7Bn9UdTjsXoyE8EY4mwVdBvTVlJe3gmAoj9eexRsoBP2pZKq4SJwNET13Sz4JBc72sztUORNAc5BraspNmfFBOzuHZG0EDkZ7vpOEqY13nNbkmlPpgGpHdAyE8smfeHDfN9ZxOSaIO9GYe7M6FTtFVctSyOMxrQJMNNMFZbgF5Y279js2i5gwD6yj8XbYWBAA1sJl6219UotlKf7NmHHnFv4Xm2VFLKU7JNvlbkCGNacEmAc4L1Mjd6h878RdxcQkgkxBuqZRfO77ZLjU8NejLkJZb14VnMHmUAkJnaGi8FQNIL2sNcoOUl0b8HsrSqUIeGpZCXrMhGFSKl5fMupDLvA3VUv2P5uMdyxMxIokyMe3Gs79tQ6lFzYZwMrMsvLuvJ38rGyC",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ac24bd6438b704077b6469cd9af3041880.jpg"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
+    "slug": "ali-xppen-star-g640",
+    "name": "XPPen 스타 G640 펜 태블릿",
+    "category": "it",
+    "priceKrw": 29365,
+    "domesticKrw": 44870,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "알리 상품 이름에 '버전 B'가 붙어 있어요. 쿠팡 판매자 상품은 버전 표기가 없어요",
+      "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "XPPen 스타 G640 펜 태블릿을 알리 XPPen 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "XPPen Star G640(6x4인치, 8192 필압)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(8579714341 'XP-Pen Star G640 6x4 인치', 판매자 44,870 — 52,860 목록도 있음)과 알리 XPpen Official Store 화면(옵션 'StarG640' 하나, 무료 배송, 화면가 24,415)으로 맞춤(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5zZIQmLe0",
+    "buyUrl": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvmvR57S69fGyn8Tt4pCtmLccxQz3g0h5RxzOjpeUC04rVf5QMFixTkIJCNjoNmwxKlW6lh7W1AqHlImzGoVbzFhkwkSeVgaGlcjPRhc4MnSxskVGNhTuU0GtCLBC4ZHF4E62M5F9lantmhuCQAZf58B5iguOcmh8oet6B43cXY1YHzJ4sW9C7ZsCyn0rzacrAF4vlvK8fEJyhoc6KWyFL3DuVGeFCvZKiQzgODuI5xADyvB1ogQ95c065V7WDzv5ATywxrih1PfyBEAv86MfXc7oqdfd3zTlYqd60ZkBqVmQipsOUuNTXJJXLwpUXyq5MKCgr7grBJ2Ntxr1TmIQNH2gpKO6jJfGYnH5yxhxtg41IcdPKKmtDu7fXGWfM7IQ11be59ztHDPUIgLXNUDJlYvCuTVwpcvmso33qNIK2RfaisHcQiE2RLXjxU3uRdih6nI5l0dRBOhjiUnRcZsHXjrCdytTTU0BXy2lWKYa0zlDYYxqj2oxg5WN7pXkS3neOn7F8Qn1spC61Birg8LedF5OKjtVRWBNu7wied9bl9O27CdaRFxdg1Zek0h8vL3bhoNGrXkz4lRIbXAmtMU4vjnJZ7iNHulYaXZfIgvFE5ldTaRELptf2vBQLdgtnsyfc9HM5e3f8pdU1W9DwqqjWIaouEhZQU2cClpn68sPVheUCzmgNhFL08ZScCjVDtFVYkHc5L6nSkNDcrvxxh5VuWrKr6V3CUPfkSUWkxITkyiJ",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se633a6ac40534b20b79f2dc1dd01d2301.png"
   }
 ]
