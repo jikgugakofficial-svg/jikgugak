@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>직구각 릴스 일본 직구 한도 퀴즈 (차분한 판)</title>
+<style>
+  @font-face{font-family:D;src:url("../../tools/tvc/fonts/Freesentation-9Black.ttf")}
+  @font-face{font-family:P;src:url("../../tools/cards/fonts/PretendardVariable.ttf");font-weight:100 900}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#FBF7F3}
+  svg{position:absolute;inset:0}
+</style></head>
+<body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="ga"><stop offset="0" stop-color="#FFC7A6" stop-opacity="0.6"/><stop offset="1" stop-color="#FFC7A6" stop-opacity="0"/></radialGradient><radialGradient id="gb"><stop offset="0" stop-color="#CBD6F2" stop-opacity="0.6"/><stop offset="1" stop-color="#CBD6F2" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-30%" width="140%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1F2E57" flood-opacity="0.13"/></filter>
+    <clipPath id="scr"><rect x="-244" y="16" width="488" height="908" rx="40"/></clipPath>
+  </defs>
+  <g id="cam"></g>
+</svg>
+<script src="timeline.js"></script>
+<script>
+// 11/30 매니저: 운영자 "너무 빠르고 정신없어, 음악도 너무 똑같은 것만" → 차분한 판.
+// 참고한 규칙(운영자가 보낸 영상 2개, Jay Choi 공개 프롬프트 '제품 런칭 영상'): 글자는 읽을 수 있는 속도로(1초에 4단어 이하, 마지막 단어 뒤 한 마디 머묾),
+// 갑자기 튀어나오는 것 없음(0.3초 이상 부드럽게), 카메라는 천천히 한 방향으로만, 박자에 맞춘 쾅·번쩍·흔들림 없음, 한 가지 강조색, 장면은 마디 첫 박에 바뀜.
+document.fonts.load('900 100px D'); document.fonts.load('800 40px P'); document.fonts.load('700 40px P');
+const T = window.TL, BAR = T.bar, BEAT = BAR / 4, B = (n) => n * BAR;
+window.DURATION = T.dur;
+const C = { ink: '#1F2E57', orange: '#D23A10', salmon: '#FFC7A6', gray: '#6B7180', line: '#E4DFDA', bg: '#FBF7F3', white: '#FFFFFF' };
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const pg = (t, a, b) => cl((t - a) / (b - a));
+const eo = (x) => 1 - Math.pow(1 - x, 3);
+const eio = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const lerp = (a, b, p) => a + (b - a) * p;
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const txt = (par, x, y, s, attrs) => { const e = el('text', { x, y, 'text-anchor': 'middle', 'dominant-baseline': 'middle', ...attrs }, par); e.textContent = s; return e; };
+const CAM = document.getElementById('cam');
+const ctx = document.createElement('canvas').getContext('2d');
+const FONT = { D: (s) => `900 ${s}px D`, P: (s) => `800 ${s}px P`, P7: (s) => `700 ${s}px P` };
+const attrsOf = (f, s, fill) => f === 'D' ? { 'font-family': 'D', 'font-size': s, fill } : { 'font-family': 'P', 'font-weight': f === 'P7' ? 700 : 800, 'font-size': s, fill };
+// 보이는 정도: t0에서 0.36초에 걸쳐 나타나고, out이 있으면 그 0.3초 전부터 사라짐
+const vis = (t, t0, out) => eo(pg(t, t0, t0 + 0.36)) * (out == null ? 1 : 1 - pg(t, out - 0.32, out - 0.04));
+
+// 단어 하나씩 부드럽게 떠오르는 줄. hi = 강조색으로 쓸 단어 번호들
+function line(par, str, cx, cy, size, t, t0, o = {}) {
+  const f = o.font || 'D', ws = str.split(' '); ctx.font = FONT[f](size);
+  const sp = ctx.measureText(' ').width * (f === 'D' ? 1.15 : 1), wd = ws.map((w) => ctx.measureText(w).width * 0.985), total = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
+  const gap = o.gap ?? BEAT / 2, outA = o.out == null ? 1 : 1 - pg(t, o.out - 0.32, o.out - 0.04);
+  let x = cx - total / 2;
+  ws.forEach((w, i) => {
+    const p = eo(pg(t, t0 + i * gap, t0 + i * gap + 0.36));
+    if (p > 0 && outA > 0) txt(par, x + wd[i] / 2, cy + (1 - p) * 18, w, { ...attrsOf(f, size, (o.hi || []).includes(i) ? C.orange : (o.fill || C.ink)), opacity: p * outA });
+    x += wd[i] + sp;
+  });
+}
+function card(par, cx, cy, w, h, rx, fill, op, stroke) {
+  const a = { x: cx - w / 2, y: cy - h / 2, width: w, height: h, rx, fill, opacity: op, filter: 'url(#sh)' };
+  if (stroke) { a.stroke = stroke; a['stroke-width'] = 6; }
+  return el('rect', a, par);
+}
+
+// 배경: 크림색 위로 아주 천천히 흐르는 연한 빛 두 덩이
+function bg(g, t) {
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.bg }, g);
+  el('circle', { cx: 880 + 70 * Math.sin(t * 0.22), cy: 520 + 60 * Math.cos(t * 0.18), r: 560, fill: 'url(#ga)' }, g);
+  el('circle', { cx: 180 + 60 * Math.cos(t * 0.2), cy: 1480 + 70 * Math.sin(t * 0.16), r: 600, fill: 'url(#gb)' }, g);
+}
+
+// ── 훅(0~1마디) → 2마디부터 위로 올라가 작은 제목이 됨, 3마디에 사라짐 ──
+function hook(g, t) {
+  const out = B(2); if (t >= out + 0.1) return;
+  const m = eio(pg(t, B(1) - 0.45, B(1) + 0.25)), sc = lerp(1, 0.64, m), cy = lerp(930, 380, m);
+  const hg = el('g', { transform: `translate(540 ${cy}) scale(${sc}) translate(-540 -930)` }, g);
+  line(hg, '일본 직구 면세 한도,', 540, 850, 96, t, 0.25, { out });
+  line(hg, '몇 달러일까요?', 540, 1010, 132, t, 0.25 + BEAT * 2, { out, hi: [0, 1] });
+}
+// ── 장면 제목(위쪽 한두 줄) ──
+function titles(g, t) {
+  line(g, '정답은 150달러', 540, 380, 100, t, B(2) - 0.04, { out: B(3), hi: [1] });
+  line(g, '이번 주 원화로는', 540, 380, 88, t, B(3) - 0.04, { out: B(4) });
+  line(g, '200달러는 미국 특송만', 540, 380, 86, t, B(4) - 0.04, { out: B(5), hi: [1, 2] });
+  line(g, '150달러를 넘으면', 540, 330, 84, t, B(5) - 0.04, { out: B(7) });
+  line(g, '배송비까지 전체에 세금', 540, 440, 84, t, B(5) + 0.05 + BEAT * 2, { out: B(7), hi: [1] });
+  line(g, '결제 전, 달러 합계부터', 540, 350, 84, t, B(7) - 0.04, { out: B(8), hi: [2, 3] });
+  line(g, '프로필 링크 · 장바구니 계산기', 540, 450, 46, t, B(7) + 0.05 + BEAT, { out: B(8), font: 'P', fill: C.gray, gap: 0.12 });
+}
+
+// ── 보기 세 개(2마디) → 정답(3마디) → 원화(4마디) ──
+function options(g, t) {
+  if (t < B(1) || t >= B(4) + 0.1) return;
+  const ans = eio(pg(t, B(2), B(2) + 0.45)), up = eio(pg(t, B(3), B(3) + 0.6)), outAll = 1 - pg(t, B(4) - 0.32, B(4) - 0.04);
+  [['① 100달러', 700], ['② 150달러', 860], ['③ 200달러', 1020]].forEach(([label, y], i) => {
+    const p = eo(pg(t, B(1) + (i + 1) * BEAT, B(1) + (i + 1) * BEAT + 0.4)); if (p <= 0) return;
+    const me = i === 1, dim = me ? 1 : lerp(1, 0.28, ans) * (1 - pg(t, B(3) - 0.15, B(3) + 0.15));
+    if (dim * outAll <= 0) return;
+    const yy = (me ? lerp(y, 700, up) : y) + (1 - p) * 22, sc = me ? lerp(1, 1.05, ans) * lerp(1, 0.86, up) : 1;
+    const cg = el('g', { transform: `translate(540 ${yy}) scale(${sc})`, opacity: p * dim * outAll }, g);
+    card(cg, 0, 0, 620, 124, 62, '#fff', 1);
+    if (me && ans > 0) el('rect', { x: -310, y: -62, width: 620, height: 124, rx: 62, fill: C.orange, opacity: ans }, cg);
+    txt(cg, 0, 5, label, { 'font-family': 'D', 'font-size': 68, fill: C.ink });
+    if (me && ans > 0) txt(cg, 0, 5, label, { 'font-family': 'D', 'font-size': 68, fill: '#fff', opacity: ans });
+  });
+  // 원화
+  const a = B(3) + 0.5, o1 = vis(t, a, B(4)), o2 = vis(t, a + 0.9, B(4));
+  if (o1 > 0) {
+    txt(g, 540, 850 + (1 - eo(pg(t, a, a + 0.36))) * 18, '=', { 'font-family': 'D', 'font-size': 90, fill: C.gray, opacity: o1 });
+    txt(g, 540, 1010 + (1 - eo(pg(t, a + 0.2, a + 0.6))) * 18, T.k150.toLocaleString('ko-KR') + '원', { 'font-family': 'D', 'font-size': 184, fill: C.ink, opacity: vis(t, a + 0.2, B(4)) });
+  }
+  if (o2 > 0) txt(g, 540, 1150, `${T.period} 관세청 과세환율 ${T.fxText}원`, { 'font-family': 'P', 'font-weight': 700, 'font-size': 42, fill: C.gray, opacity: o2 });
+}
+
+// ── 5마디: 미국 특송 200달러 / 일본·그 외 150달러 ──
+function rows(g, t) {
+  const a = B(4), out = B(5); if (t < a - 0.1 || t >= out + 0.1) return;
+  [['미국 특송', '200달러', 780, -0.05, false], ['일본 · 그 외 나라', '150달러', 970, -0.05 + BEAT, true]].forEach(([l, v, y, d, hi]) => {
+    const p = eo(pg(t, a + d, a + d + 0.4)), o = p * (1 - pg(t, out - 0.32, out - 0.04)); if (o <= 0) return;
+    const rg = el('g', { transform: `translate(540 ${y + (1 - p) * 22})`, opacity: o }, g);
+    card(rg, 0, 0, 860, 150, 30, '#fff', 1, hi ? C.orange : null);
+    el('text', { x: -380, y: 4, 'dominant-baseline': 'middle', 'font-family': 'P', 'font-weight': 800, 'font-size': 52, fill: C.ink }, rg).textContent = l;
+    el('text', { x: 380, y: 6, 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-family': 'D', 'font-size': 84, fill: hi ? C.orange : C.ink }, rg).textContent = v;
+  });
+  const o = vis(t, a + BEAT * 3, out);
+  if (o > 0) txt(g, 540, 1130, '영양제·식품은 어디서 와도 150달러', { 'font-family': 'P', 'font-weight': 700, 'font-size': 42, fill: C.gray, opacity: o });
+}
+
+// ── 6~7마디: 가로 막대가 150달러 선을 넘으면 물품가 + 배송비 전체가 주황으로 ──
+function over(g, t) {
+  const a = B(5), out = B(7); if (t < a - 0.1 || t >= out + 0.1) return;
+  const all = vis(t, a - 0.05, out), X0 = 140, W = 800, Y0 = 860, H = 100, LIM = 0.62;
+  const og = el('g', { opacity: all }, g);
+  card(og, X0 + W / 2, Y0, W, H, 50, '#fff', 1);
+  const f = lerp(0.34, 0.8, eio(pg(t, a + 0.7, a + 2.3)));                 // 물품가가 차오름
+  const hot = eio(pg(f, LIM, LIM + 0.06));                                  // 선을 넘으면 색이 바뀜
+  const ship = eio(pg(t, a + 2.9, a + 3.5)) * 0.12;                         // 배송비 구간
+  const mix = (p) => `rgb(${Math.round(lerp(31, 210, p))},${Math.round(lerp(46, 58, p))},${Math.round(lerp(87, 16, p))})`;
+  el('rect', { x: X0, y: Y0 - H / 2, width: W * (f + ship), height: H, rx: 50, fill: mix(hot) }, og);
+  if (ship > 0) el('rect', { x: X0 + W * f - 2, y: Y0 - H / 2, width: 4, height: H, fill: '#fff', opacity: 0.7 }, og);
+  txt(og, X0 + W * f / 2, Y0 + 3, '물품가', { 'font-family': 'P', 'font-weight': 800, 'font-size': 42, fill: '#fff' });
+  const so = vis(t, a + 3.1, out);
+  if (so > 0) txt(og, X0 + W * (f + 0.06), Y0 - H / 2 - 40, '배송비', { 'font-family': 'P', 'font-weight': 800, 'font-size': 38, fill: C.orange, opacity: so });
+  // 150달러 선
+  const lx = X0 + W * LIM;
+  el('line', { x1: lx, y1: Y0 - 96, x2: lx, y2: Y0 + 96, stroke: C.ink, 'stroke-width': 6, 'stroke-dasharray': '4 14', 'stroke-linecap': 'round' }, og);
+  txt(og, lx, Y0 + 132, '150달러', { 'font-family': 'P', 'font-weight': 800, 'font-size': 42, fill: C.ink });
+  // 전체를 묶는 줄과 말
+  const br = eio(pg(t, a + 3.9, a + 4.6)), x1 = X0 + W * 0.92;
+  if (br > 0) { const y = Y0 + 210; el('path', { d: `M ${X0} ${y - 22} L ${X0} ${y} L ${lerp(X0, x1, br)} ${y}` + (br >= 1 ? ` L ${x1} ${y - 22}` : ''), fill: 'none', stroke: C.orange, 'stroke-width': 8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, og); }
+  const bo = vis(t, a + 4.5, out);
+  if (bo > 0) txt(og, X0 + W * 0.46, Y0 + 290 + (1 - eo(pg(t, a + 4.5, a + 4.9))) * 18, '전체 금액에 관세·부가세', { 'font-family': 'P', 'font-weight': 800, 'font-size': 54, fill: C.orange, opacity: bo });
+}
+
+// ── 8마디: 실제 계산기 화면 ──
+const PHONE = el('g', {}, null);
+const [IMGW, IMGH] = T.shot, IW = 488, IH = IW * IMGH / IMGW;
+el('rect', { x: -260, y: 0, width: 520, height: 940, rx: 54, fill: '#0B1228', filter: 'url(#sh)' }, PHONE);
+el('rect', { x: -244, y: 16, width: 488, height: 908, rx: 40, fill: '#fff' }, PHONE);
+el('image', { href: 'site.png', x: -IW / 2, y: 16, width: IW, height: IH, 'clip-path': 'url(#scr)', preserveAspectRatio: 'xMidYMin slice' }, PHONE);
+const HL = el('rect', { fill: 'rgba(210,58,16,.10)', stroke: C.orange, 'stroke-width': 7, rx: 14 }, PHONE);
+function site(g, t) {
+  const a = B(7), out = B(8); if (t < a - 0.1 || t >= out + 0.1) return;
+  const p = eo(pg(t, a - 0.05, a + 0.65));
+  PHONE.setAttribute('transform', `translate(540 ${540 + (1 - p) * 70})`);
+  PHONE.setAttribute('opacity', p * (1 - pg(t, out - 0.32, out - 0.04)));
+  const r = T.rows.goods, h = eo(pg(t, a + BEAT * 1.5, a + BEAT * 1.5 + 0.5));
+  HL.setAttribute('opacity', h); HL.setAttribute('x', -IW / 2 + 10); HL.setAttribute('width', IW - 20);
+  HL.setAttribute('y', 16 + r.y0 * IH - 6); HL.setAttribute('height', (r.y1 - r.y0) * IH + 12);
+  g.appendChild(PHONE);
+}
+
+// ── 9마디: 끝 카드(부드럽게 바뀐 뒤 정지) ──
+function end(g, t) {
+  const a = B(8); if (t < a - 0.1) return;
+  const o = eio(pg(t, a - 0.1, a + 0.45)), eg = el('g', { opacity: o }, g);
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.orange }, eg);
+  const cx = 540, cy = 690, k = 300 / 522, X = (u) => cx - 150 + u * k, Yv = (v) => cy - 150 + v * k, hs = 96 * k;
+  el('rect', { x: X(20), y: Yv(20), width: 482 * k, height: 77 * k, rx: 38 * k, fill: '#fff' }, eg);
+  el('rect', { x: X(425), y: Yv(20), width: 77 * k, height: 482 * k, rx: 38 * k, fill: '#fff' }, eg);
+  el('rect', { x: X(154) - hs, y: Yv(386) - hs, width: 2 * hs, height: 2 * hs, rx: 40 * k, fill: C.ink }, eg);
+  txt(eg, 540, 1000, '직구각', { 'font-family': 'D', 'font-size': 160, fill: '#fff' });
+  txt(eg, 540, 1140, '최종가로 판정', { 'font-family': 'P', 'font-weight': 800, 'font-size': 54, fill: '#fff' });
+  el('rect', { x: 280, y: 1215, width: 520, height: 94, rx: 47, fill: C.ink }, eg);
+  txt(eg, 540, 1262, 'www.jikgugak.com', { 'font-family': 'P', 'font-weight': 800, 'font-size': 42, fill: '#fff' });
+}
+
+window.seek = (t0) => {
+  const t = t0 + 0.02;
+  CAM.innerHTML = '';
+  // 카메라: 처음부터 끝 카드 앞까지 아주 천천히 다가가기만 함(되돌아오지 않음), 끝 카드에서는 정지
+  const z = 1 + 0.045 * eio(pg(t, 0, B(8)));
+  CAM.setAttribute('transform', `translate(540 900) scale(${z}) translate(-540 -900)`);
+  bg(CAM, t); hook(CAM, t); titles(CAM, t); options(CAM, t); rows(CAM, t); over(CAM, t); site(CAM, t); end(CAM, t);
+};
+</script>
+</body></html>
