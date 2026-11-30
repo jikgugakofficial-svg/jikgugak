@@ -3534,21 +3534,22 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.11.27 쿠팡 자동",
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
     "priceKrw": 66382,
-    "domesticKrw": 106150,
-    "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 최저가), 실버, 무료배송(국내 정식 판매 없음)",
+    "domesticKrw": 75700,
+    "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 최저가, 쿠팡 API 기준·색 미확인), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
     "risks": [
       "배송 1~2주",
       "쿠팡에도 국내 정식 판매가 없어 둘 다 국내 A/S는 어려워요",
-      "알리 화면엔 세일가가 더 낮게 보일 수 있어요(판정은 일반가)"
+      "알리 화면엔 세일가가 더 낮게 보일 수 있어요(판정은 일반가)",
+      "쿠팡 같은 상품 번호에 색·판매자마다 가격이 달라요. 사이트는 가장 낮은 값으로 비교했으니 결제 전 색을 확인하세요"
     ],
     "summary": [
-      "에디파이어 공식 스토어의 에보버즈 프로와 쿠팡 같은 모델·같은 실버를 비교했어요.",
-      "알리가 {diff}({pct}) 싸서 직구각이에요. 쿠팡은 예전의 싼 판매자가 빠져 같은 상품 최저가가 올랐어요.",
+      "에디파이어 공식 스토어의 에보버즈 프로와 쿠팡 같은 상품 번호를 비교했어요.",
+      "알리가 {diff}({pct}) 싸지만 기준(20%·₩10,000)에 못 미쳐 애매해요. 쿠팡에 더 싼 판매자가 다시 들어왔어요.",
       "쿠팡엔 국내 정식판이 없고 해외 판매자 상품만 있어요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340326719?itemId=27699634076",
@@ -7691,18 +7692,18 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 알리 자동",
+    "checkedAt": "2026.11.30 쿠팡 매니저",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
     "name": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
     "category": "audio",
     "priceKrw": 57506,
-    "domesticKrw": 68960,
-    "domesticSource": "쿠팡 로켓배송",
+    "domesticKrw": 71100,
+    "domesticSource": "쿠팡 판매자 상품(즉시 할인 적용가, 내일 도착)",
     "risks": [
       "배송 1~3주",
-      "쿠팡 로켓 가격이 색마다 달라요(68,960·71,100·85,000원). 사이트는 가장 낮은 값으로 비교했어요",
+      "쿠팡 화면 가격은 즉시 할인이 붙은 값이에요(11/30 세 색 모두 같음). 할인이 끝나면 국내가가 올라 판정이 바뀔 수 있어요",
       "알리 공식 스토어지만 이 상품 주문 수가 아직 적어요(45건)",
       "알리는 첫 구매·1인 1개 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
     ],
@@ -7716,8 +7717,8 @@
       "domestic": "",
       "overseas": "",
       "model": "SoundPEATS Clip1 (BT 5.4, 돌비 오디오, LDAC)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 쿠팡 같은 상품 번호 9205300277에 68,960·71,100·85,000원(색 옵션)이 있어 가장 낮은 값으로 비교, 색은 미확인(11/24 매니저)",
-      "checkedAt": "2026.11.24"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 쿠팡 같은 상품 번호 9205300277에 68,960·71,100·85,000원(색 옵션)이 있어 가장 낮은 값으로 비교, 색은 미확인(11/24 매니저) / 11/30 매니저 쿠팡 화면: Black·Beige·Dark Black 모두 71,100원(할인 전 85,000원), 판매자 주식회사 양웨무역",
+      "checkedAt": "2026.11.30"
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzssuI9Y",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LUuLhLyl2xQECWIveQqyYUTYdicYebiX7q4YQ5dOiakSaxwbfSQiMCvJf5PMTCrnMfzZNJhgV1k2EgDPg8sL9h5brOglv71eh6NnZtZjOVRxl3eEB1wKbEQQa6Kp3Lg8UgAzowVFtTRCLGapL52QiubLAi6xSOgcqzmf0cjlPtByosKyrfc6AmHAe9GlsEEgWKe7tmyFIKFj4ikdrtPN4OQ9cRB3vUPdW0NwbevGnnL93qTQXmJoS1veTL4hZGObAgDJpp1cv8yxMqG27P38yuEO2fE6zhesyw8JyKMGUtW7mRzXHgMyiCs3lCpqA42ArHzcoxm5X8zFvpQRPtjZJjfn1z9hJnelo0m4fmibLcT1c2P20f5rpGwp0CgJtUeo43VEqfsQ48waJH0mtcTmxop5zoBEmpcUyvHeGQzOnkrZlIf7SF45bMIvr24m5HaQATV0OqOAiDRhBkwxOwShdIkk9qjVtpqbXr2taGdfzH0iP01pOnIVBUBKIzgJkgppLQtztWnqvGcFvJ3JHy4YAw0g0jqNu90wksSOFAymRMzVs3QIix3f76HoEVHZTTs2bzNl6ln37aP3aTlqPabC8qSj4uWHcJ64rgM3J6t7p5QoMkbTgTopUziCyTNAfUNCwpRK5i3rBkx83KnOAQ9Dl4nDLXZjE8ww8fJxgZVbIgbr7iqmxYZX8qwfNa07k39xohMQ7ghm8pZ2",
