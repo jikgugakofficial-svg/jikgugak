@@ -3634,6 +3634,13 @@
         "from": 96840,
         "to": 106150,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 106150,
+        "to": 75700,
+        "source": "쿠팡 API(매니저)"
       }
     ]
   },
@@ -7717,7 +7724,7 @@
       "domestic": "",
       "overseas": "",
       "model": "SoundPEATS Clip1 (BT 5.4, 돌비 오디오, LDAC)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 쿠팡 같은 상품 번호 9205300277에 68,960·71,100·85,000원(색 옵션)이 있어 가장 낮은 값으로 비교, 색은 미확인(11/24 매니저) / 11/30 매니저 쿠팡 화면: Black·Beige·Dark Black 모두 71,100원(할인 전 85,000원), 판매자 주식회사 양웨무역",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 11/24엔 같은 상품 번호 9205300277의 68,960·71,100·85,000원(색 옵션) 중 가장 낮은 값으로 비교(11/24 매니저) / 11/30 매니저 쿠팡 화면: Black·Beige·Dark Black 모두 71,100원(할인 전 85,000원), 판매자 주식회사 양웨무역 → 지금은 71,100원으로 비교",
       "checkedAt": "2026.11.30"
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzssuI9Y",
