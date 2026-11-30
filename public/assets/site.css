@@ -547,6 +547,9 @@ legend { font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px; }
 .beta-bar .beta-go { border: 0; background: var(--point, #1F2E57); color: #fff; font: inherit; font-size: 13px; font-weight: 700; padding: 10px 12px; border-radius: 10px; white-space: nowrap; cursor: pointer; }
 .beta-bar .beta-x { border: 0; background: none; font-size: 22px; line-height: 1; padding: 8px 10px; color: var(--sub, #4B5563); cursor: pointer; }
 @media (min-width: 761px) { .beta-bar { left: auto; right: 20px; bottom: 20px; margin: 0; } }
+.calc-next { margin: 12px 0 0; font-size: 15px; }
+.calc-next a { font-weight: 700; text-decoration: none; }
+.calc-next a:hover { text-decoration: underline; }
 .calc-how { margin-top: 32px; max-width: 760px; }
 .calc-how ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.7; }
 .fb-x { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 26px; line-height: 1; color: var(--muted); cursor: pointer; padding: 6px; }

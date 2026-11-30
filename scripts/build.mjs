@@ -622,6 +622,7 @@ function pageCalculator() {
       <div class="r-total"><span>최종 체감가</span><span data-r="total">-</span></div>
     </div>
     <div class="be" data-out-be></div>
+    <p class="calc-next"><a href="/search" data-out-next>국내 최저가를 모르면 상품 이름으로 찾아보기 →</a></p>
     <p class="muted small">${esc(FX_LABEL)}. 관세율은 품목별 기본세율 예시이며, 실제 세율과 최종 세액은 <a href="https://unipass.customs.go.kr/csp/index.do" target="_blank" rel="noopener">관세청 예상세액 조회</a>와 세관 고지를 따릅니다.</p>
   </section>
 </div>

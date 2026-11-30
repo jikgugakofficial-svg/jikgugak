@@ -91,6 +91,12 @@ function render() {
     else { const b = document.createElement('b'); b.textContent = `$${be} 이하`; beEl.append('상품가가 ', b, '면 직구각'); }
   } else beEl.textContent = '';
 
+  // 판정 다음 행동(11/30): 국내가를 모르거나 다시 확인하고 싶을 때 통합 검색으로
+  const next = $('[data-out-next]');
+  if (next) next.textContent = j.verdict === 'none' ? '국내 최저가를 모르면 상품 이름으로 찾아보기 →'
+    : j.verdict === 'bad' ? '국내 최저가를 상품 이름·링크로 다시 찾아보기 →'
+    : '같은 제품이 맞는지 상품 이름·링크로 확인하기 →';
+
   const q = new URLSearchParams({ ...state, price: inputs.price.value, ship: inputs.ship.value, dom: inputs.dom.value });
   history.replaceState(null, '', '?' + q.toString() + location.hash);
 }
