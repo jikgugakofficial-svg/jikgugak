@@ -547,11 +547,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9njDsi",
     "sample": false,
-    "checkedAt": "2026.11.10 오전",
+    "checkedAt": "2026.11.30 쿠팡 자동",
     "slug": "ali-aula-f75-keyboard",
     "name": "AULA F75 무선 기계식 키보드 (씨솔트블루·회목축)",
     "priceKrw": 53100,
-    "domesticKrw": 59900,
+    "domesticKrw": 53900,
     "domesticSource": "쿠팡 같은 색상·축, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c4P9xsVT",
     "risks": [
@@ -581,6 +581,13 @@
         "field": "domesticKrw",
         "from": 57750,
         "to": 59900,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 59900,
+        "to": 53900,
         "source": "쿠팡"
       }
     ]
@@ -705,11 +712,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9wnwLA",
     "sample": false,
-    "checkedAt": "2026.11.26 쿠팡 자동",
+    "checkedAt": "2026.11.30 쿠팡 자동",
     "slug": "amazon-lego-10309-succulents",
     "name": "레고 보태니컬 다육식물 10309",
     "category": "toy",
-    "domesticKrw": 64620,
+    "domesticKrw": 64150,
     "domesticSource": "쿠팡 ₩56,290 + 배송비 ₩10,000",
     "buyUrl": "https://www.amazon.com/dp/B09Q4GWMZQ",
     "risks": [
@@ -774,6 +781,13 @@
         "from": 64690,
         "to": 64620,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 64620,
+        "to": 64150,
+        "source": "쿠팡"
       }
     ],
     "match": {
@@ -795,11 +809,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.11.30 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 69740,
+    "domesticKrw": 69900,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -842,6 +856,13 @@
         "field": "domesticKrw",
         "from": 71490,
         "to": 69740,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 69740,
+        "to": 69900,
         "source": "쿠팡"
       }
     ]
@@ -7372,11 +7393,11 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.11.30 쿠팡 자동",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
     "priceKrw": 25267,
-    "domesticKrw": 41460,
+    "domesticKrw": 46010,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-sunflower-lecithin-pure-powder-1-lb-454-g/59514",
@@ -7438,6 +7459,13 @@
         "field": "domesticKrw",
         "from": 46270,
         "to": 41460,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.11.30",
+        "field": "domesticKrw",
+        "from": 41460,
+        "to": 46010,
         "source": "쿠팡"
       }
     ]
@@ -8251,13 +8279,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.11.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 33166,
+    "priceKrw": 33078,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8281,7 +8309,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5zZIFsXp6",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2MuugkTNHivY8ix1GbIv3xGTPFp1ZXPtCbzIC790gw2fX6OjDcpYEv9yk3WOx4PADFNEFkgvXWzftzR6IzMWZCWy8U2AogiOmgTWFAUQ3lBXX0HJGnxbUZskSdQDDXiSkijm1yItM7pdzSjVdEZPPZXFAeyQJvLWO5SUATdoPTEGgoVB2pyRtLb69xTdZOgBiNtS9gcPSLNeyGG5pGCvW0oTJaJEMvOsygV0IFfhXz3xMU95BFyCW0ja6C1L1ecj7BYr905XS1JTzYnOOl3CESAaPSoReR6pdNnA2sD4UraPdlclnYaluGipnmOY57sLLH9UXnxXmEyw1yDtfdQjcQvRe5ENW1RqJXcRKMIHK9T6oPNVvufdw5iccfxNREVHnm3ckb5M4FYanMQve4ttYVsYWaFdtL6iZ5Fi8UAgO2xyCNugTgVKKopkfjkctLWlRQl579CZ1Fu9QGDWzu4DU9BPyYXUyNgkuOtBXs2Soqn5SgcsA1xfBvfGvU1A5KoVwydysW8cRhJZicizMwwFdMdLImt80zKKiW4ZBIlk0BldYwiQuFu8M7YCmvfpfoCm2tu7C4BPmF0oN8lP2jplHUo7YNHxplEbm3sT00Dlcf6BleAczpb49YGmweUAfLoLOnzqoQG9qcduE8mYcC51qfQP5sQQfczX4cFKbO88avVO4UJWmglQu6Gs7cm1r30FQPsCmsoQ83L5I",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S11c74a7d7d7642b3afda6ee8a20f5b97P.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S11c74a7d7d7642b3afda6ee8a20f5b97P.jpg",
+    "priceLog": [
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 33166,
+        "to": 33078,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
@@ -8291,13 +8328,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.11.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9161742336",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009390995992.html",
     "slug": "ali-haylou-s40-anc",
     "name": "하이루 S40 ANC 무선 헤드폰",
     "category": "audio",
-    "priceKrw": 55506,
+    "priceKrw": 55359,
     "domesticKrw": 73240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8322,7 +8359,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5zZIJ9Fjo",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnESSTTCStmHkhbMwE9OgMiTL8j9Tg7jQPXji3ECWbK5DMuQ7h94LHNY53IQYe1lCW5SXFaw6ZskOrLCaK9YsOEm6AETnRgWpzCqHyqsjGbQec9uQlT4ydnq1XeF1bTGzHzVECHXPzurm0XvtgUAGTJNQZ6ybv9QU9VUxK1u483p4FCBcQeGx3tCakUbQoAweilv7hNPJSrWcJ8AQkjToFvx7NcXn1WJYdCJkm6QQC3yf8cfRGTuNRXsaRjM5rACyMr9o0uo9hO6C2W7DiFF5I2YQ0fJddgFoXYTfQO5YCYMqIIWIHICHumqYVqIQqhmFVIQz7Bn9UdTjsXoyE8EY4mwVdBvTVlJe3gmAoj9eexRsoBP2pZKq4SJwNET13Sz4JBc72sztUORNAc5BraspNmfFBOzuHZG0EDkZ7vpOEqY13nNbkmlPpgGpHdAyE8smfeHDfN9ZxOSaIO9GYe7M6FTtFVctSyOMxrQJMNNMFZbgF5Y279js2i5gwD6yj8XbYWBAA1sJl6219UotlKf7NmHHnFv4Xm2VFLKU7JNvlbkCGNacEmAc4L1Mjd6h878RdxcQkgkxBuqZRfO77ZLjU8NejLkJZb14VnMHmUAkJnaGi8FQNIL2sNcoOUl0b8HsrSqUIeGpZCXrMhGFSKl5fMupDLvA3VUv2P5uMdyxMxIokyMe3Gs79tQ6lFzYZwMrMsvLuvJ38rGyC",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ac24bd6438b704077b6469cd9af3041880.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ac24bd6438b704077b6469cd9af3041880.jpg",
+    "priceLog": [
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 55506,
+        "to": 55359,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
@@ -8332,13 +8378,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.11.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
     "slug": "ali-xppen-star-g640",
     "name": "XPPen 스타 G640 펜 태블릿",
     "category": "it",
-    "priceKrw": 29365,
+    "priceKrw": 29287,
     "domesticKrw": 44870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8362,7 +8408,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5zZIQmLe0",
     "buyUrl": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvmvR57S69fGyn8Tt4pCtmLccxQz3g0h5RxzOjpeUC04rVf5QMFixTkIJCNjoNmwxKlW6lh7W1AqHlImzGoVbzFhkwkSeVgaGlcjPRhc4MnSxskVGNhTuU0GtCLBC4ZHF4E62M5F9lantmhuCQAZf58B5iguOcmh8oet6B43cXY1YHzJ4sW9C7ZsCyn0rzacrAF4vlvK8fEJyhoc6KWyFL3DuVGeFCvZKiQzgODuI5xADyvB1ogQ95c065V7WDzv5ATywxrih1PfyBEAv86MfXc7oqdfd3zTlYqd60ZkBqVmQipsOUuNTXJJXLwpUXyq5MKCgr7grBJ2Ntxr1TmIQNH2gpKO6jJfGYnH5yxhxtg41IcdPKKmtDu7fXGWfM7IQ11be59ztHDPUIgLXNUDJlYvCuTVwpcvmso33qNIK2RfaisHcQiE2RLXjxU3uRdih6nI5l0dRBOhjiUnRcZsHXjrCdytTTU0BXy2lWKYa0zlDYYxqj2oxg5WN7pXkS3neOn7F8Qn1spC61Birg8LedF5OKjtVRWBNu7wied9bl9O27CdaRFxdg1Zek0h8vL3bhoNGrXkz4lRIbXAmtMU4vjnJZ7iNHulYaXZfIgvFE5ldTaRELptf2vBQLdgtnsyfc9HM5e3f8pdU1W9DwqqjWIaouEhZQU2cClpn68sPVheUCzmgNhFL08ZScCjVDtFVYkHc5L6nSkNDcrvxxh5VuWrKr6V3CUPfkSUWkxITkyiJ",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se633a6ac40534b20b79f2dc1dd01d2301.png"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se633a6ac40534b20b79f2dc1dd01d2301.png",
+    "priceLog": [
+      {
+        "at": "2026.11.30",
+        "field": "priceKrw",
+        "from": 29365,
+        "to": 29287,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
