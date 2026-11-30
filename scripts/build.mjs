@@ -659,7 +659,16 @@ function pageCalculator() {
     <button type="button" class="btn btn-line" data-cart-clear>장바구니 비우기</button>
   </section>
 </div>
-</div>`;
+</div>
+<section class="block calc-how" aria-labelledby="ch-title"><h2 id="ch-title" class="h2">관세가 붙는지, 이렇게 계산해요</h2>
+<ol>
+  <li><b>면세 한도부터 봐요.</b> 미국에서 특송으로 오는 일반 물품은 물품가 200달러(${guideTokens('{krw200}')}원)까지, 그 밖의 나라와 우편은 150달러(${guideTokens('{krw150}')}원)까지 관세와 부가세가 없어요. 건강기능식품·식품은 어디서 오든 150달러예요.</li>
+  <li><b>한도는 물품가로 따져요.</b> 일반 물품은 국제 배송비를 뺀 물품가만 보고, 건강기능식품·식품은 배송비까지 더한 금액으로 봐요.</li>
+  <li><b>넘으면 전체에 세금이 붙어요.</b> 한도를 1달러라도 넘으면 넘은 만큼이 아니라 물품가와 배송비를 더한 전체 금액에 관세(품목별 세율)와 부가세 10%가 붙어요.</li>
+  <li><b>환율은 두 가지를 써요.</b> 한도와 세금은 관세청 주간 과세환율로, 카드로 나가는 돈은 매매기준율로 계산해요. ${esc(FX_LABEL)}.</li>
+  <li><b>국내 최저가와 비교해 판정해요.</b> 최종 체감가가 국내보다 ${Math.round(RULE.minSavePct * 100)}% 이상, 그리고 ₩${krw(RULE.minSaveKrw)} 이상 싸면 직구각, 조금이라도 싸면 애매, 아니면 국내가 나음이에요.</li>
+</ol></section>
+${guideBlock('common', 6, 'aliexpress-customs-duty', '관세·면세 한도, 질문별로 바로 답해요')}`;
   return layout({ title: '해외직구 관세 계산기', description: '미국 $200, 그 외 $150 면세 한도와 관세·부가세를 상품 하나 또는 장바구니 합계로 계산하고, 국내 최저가와 비교해 직구할 각인지 판정해요.', urlPath: '/calculator', body, current: '/calculator', scripts: ['/assets/calculator.js', '/assets/cart.js'] });
 }
 

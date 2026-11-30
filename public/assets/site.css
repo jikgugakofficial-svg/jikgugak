@@ -541,6 +541,14 @@ legend { font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px; }
 .fb-badge { align-self: flex-start; background: var(--point, #1F2E57); color: #fff; font-size: 12px; font-weight: 900; letter-spacing: .08em; padding: 4px 10px; border-radius: 999px; }
 .fb-btns { display: flex; gap: 8px; margin-top: 4px; }
 .fb-btns .btn { flex: 1; }
+.beta-bar { position: fixed; left: 12px; right: 12px; bottom: 16px; z-index: 60; max-width: 460px; margin: 0 auto; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 8px 6px 8px 12px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+.beta-bar p { margin: 0; flex: 1; min-width: 0; font-size: 13.5px; line-height: 1.4; color: var(--ink); }
+.beta-bar .fb-badge { align-self: center; font-size: 11px; padding: 3px 8px; }
+.beta-bar .beta-go { border: 0; background: var(--point, #1F2E57); color: #fff; font: inherit; font-size: 13px; font-weight: 700; padding: 10px 12px; border-radius: 10px; white-space: nowrap; cursor: pointer; }
+.beta-bar .beta-x { border: 0; background: none; font-size: 22px; line-height: 1; padding: 8px 10px; color: var(--sub, #4B5563); cursor: pointer; }
+@media (min-width: 761px) { .beta-bar { left: auto; right: 20px; bottom: 20px; margin: 0; } }
+.calc-how { margin-top: 32px; max-width: 760px; }
+.calc-how ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 10px; font-size: 16px; line-height: 1.7; }
 .fb-x { position: absolute; top: 10px; right: 12px; border: 0; background: none; font-size: 26px; line-height: 1; color: var(--muted); cursor: pointer; padding: 6px; }
 .fb-sub { font-size: 14px !important; }
 .fb-form { display: flex; flex-direction: column; gap: 8px; }

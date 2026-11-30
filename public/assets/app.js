@@ -131,14 +131,27 @@ function sheet(html, cls = '') {
 }
 
 function openBeta() {
-  const { wrap, close } = sheet(`
-    <span class="fb-badge">BETA</span>
-    <h2 id="fb-t">직구각은 지금 베타 서비스예요</h2>
-    <p>관세·배송비까지 더한 최종가 비교를 매일 다듬고 있어요. 불편한 점이나 있었으면 하는 기능을 알려 주시면 <b>적극 반영해서</b> 더 좋은 사이트로 만들게요.</p>
-    <div class="fb-btns"><button type="button" class="btn btn-ink" data-act="fb">의견 보내기</button><button type="button" class="btn btn-line" data-fb-close>둘러볼게요</button></div>`, 'fb-beta');
-  wrap.querySelector('.fb-box').setAttribute('aria-labelledby', 'fb-t');
-  wrap.querySelector('[data-act="fb"]').addEventListener('click', () => { close(); openFeedback('beta'); });
-  wrap.querySelector('[data-fb-close]').focus();
+  // 11/30: 화면을 가리는 창 대신 아래쪽 작은 띠(안 눌러도 12초 뒤 사라짐). 하단 탭·구매 띠·앱 설치 카드 위에 놓아요.
+  const bar = document.createElement('div');
+  bar.className = 'beta-bar';
+  bar.setAttribute('role', 'status');
+  bar.innerHTML = '<span class="fb-badge">BETA</span><p>직구각은 지금 베타예요. 불편한 점을 알려 주세요.</p><button type="button" class="beta-go">의견 보내기</button><button type="button" class="beta-x" aria-label="닫기">×</button>';
+  // 구매 띠는 스크롤하면 나타나므로, 띠가 떠 있는 동안 자리를 다시 잡아요.
+  const place = () => {
+    let lift = 0;
+    document.querySelectorAll('.tabbar, .buybar, .inst-card').forEach((e) => {
+      const s = getComputedStyle(e); if (s.display === 'none' || s.position !== 'fixed') return;
+      const r = e.getBoundingClientRect(); if (r.height && r.top < innerHeight) lift = Math.max(lift, innerHeight - r.top);
+    });
+    bar.style.bottom = lift ? (lift + 8) + 'px' : '';
+  };
+  const close = () => { bar.remove(); removeEventListener('scroll', place); };
+  bar.querySelector('.beta-x').addEventListener('click', close);
+  bar.querySelector('.beta-go').addEventListener('click', () => { close(); openFeedback('beta'); });
+  place();
+  addEventListener('scroll', place, { passive: true });
+  document.body.appendChild(bar);
+  setTimeout(close, 12000);
   track('beta_notice_view');
 }
 
