@@ -414,7 +414,9 @@ ${dealPromo()}
     <a href="/guide#pccc" class="step"><span class="num">2</span><b>통관부호 3초 점검</b><span>유효기간, 등록 이메일, 배송지 우편번호. 결제 전에 세 줄만 확인해요.</span></a>
     <a href="/calculator#cart" class="step"><span class="num">3</span><b>면세 신호등</b><span>미국 특송 $200, 그 외 $150. 장바구니가 한도를 넘는지 바로 알려줘요.</span></a>
   </div>
-</section>`;
+</section>
+${GUIDES.length ? `
+<section class="block guide-qs" aria-labelledby="gq-title"><h2 id="gq-title" class="h2">관세·면세 한도, 질문별로 바로 답해요</h2><ul class="guide-list">${GUIDES.map((g) => `<li><a href="/guide/${esc(g.slug)}">${esc(guideTokens(g.question || g.title))}</a></li>`).join('')}</ul></section>` : ''}`;
   return layout({ title: '', urlPath: '/', body, current: '/', scripts: ['/assets/home.js'], ld: [{ '@type': 'WebSite', name: site.siteName, url: site.siteUrl, inLanguage: 'ko-KR', description: site.description }, { '@type': 'Organization', name: site.siteName, url: site.siteUrl, logo: absUrl('/icon-512.png'), email: site.contactEmail }] });
 }
 
