@@ -1,0 +1,374 @@
+{
+  "date": "2026-11-30",
+  "round": "알리 측정기·공구·작업용 전자기기 2차 (월요일 알리 회차 두 번째)",
+  "method": "알리 가격 = 직구각 /api/item(제휴 API 가격, 호출마다 소폭 변동). 쿠팡 = /api/coupang 검색 결과의 가격(15회 중 14회 사용, 403·429·stop 없음). 쿠팡 rocket은 API가 표시하지 않아 전부 null(매니저가 일반 주소로 확인). 바코드는 알리·쿠팡 API에 없어 확인 못 함 → match.method는 모두 model(제조사 모델명 일치), 바코드 확인 필요. productUrl·제휴 링크는 열지 않음.",
+  "note": "쿠팡 최저 후보는 대부분 알리 상품 재판매(제목이 알리 제목 번역과 거의 같음)라 같은 모델로 보이지만, 알리 API 가격이 본체만인지 구성품(팁·어댑터·플러그) 포함인지는 API가 안 알려줌 → 매니저가 알리 일반 주소에서 옵션 확인 필요. 배송비는 API로 못 봐서 diff에 반영 안 함.",
+  "candidates": [
+    {
+      "name": "FNIRSI SAG-55 마이크로 핫에어건 550W (스탠드·LCD, BGA 리워크)",
+      "aliId": "1005009123701417",
+      "aliPrice": 50303,
+      "aliStore": "FNIRSI Factory Store (주문 1,155, 평점 98.0%, 공식 스토어)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005009123701417.html",
+      "coupangId": "9821301235",
+      "coupangName": "FNIRSI SAG-55 열풍기 550W BGA 리워크 납땜 스테이션 220V110V SMD SMT 용접 수리 도구",
+      "coupangPrice": 84140,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9821301235",
+      "rocket": null,
+      "diff": 33837,
+      "pct": 40.2,
+      "verdict": "직구각 (차이 40%·3.4만 원, 면세 한도 이내)",
+      "sameModel": "모델 SAG-55 일치, 공식 스토어(FNIRSI Factory Store) 상품 vs 쿠팡 재판매(같은 제목 계열, 같은 가격 84,140에 2개 상품번호 9821301235·9821495550). 바코드 확인 불가(method:model). 다른 쿠팡 SAG-55는 98,750~188,300원",
+      "risks": [
+        "알리 옵션별 플러그·전압(110V/220V, EU/US/UK) 확인 필요: 가장 싼 옵션이 한국에 안 맞는 플러그일 수 있음",
+        "쿠팡 최저는 '220V110V' 표기 상품, 알리 가격이 어느 옵션 기준인지 매니저가 확인",
+        "열풍기라 KC 인증·발열 제품 주의 문구 필요, 배송비 미반영"
+      ],
+      "worth": {
+        "q1_search": "예. FNIRSI는 전자기기 수리 취미·커뮤니티에서 자주 언급되고(FNIRSI 상품은 알리 주문 1천 건대), 이번 주 통과한 DSO-TC3·DSO152와 같은 구매층(납땜·수리)",
+        "q2_pair": "예(조건부). 모델 SAG-55 일치, 쿠팡 가격 같은 상품번호 2곳에서 확인. 단 플러그 옵션 확인 필요",
+        "q3_verdict": "예. 차이가 크고 판정이 직구각으로 안정적(한쪽 가격이 10% 흔들려도 유지)"
+      },
+      "recommend": true,
+      "excludeReason": ""
+    },
+    {
+      "name": "FNIRSI DWS-200 납땜 스테이션 200W (C210·C245 핸들)",
+      "aliId": "1005007327187617",
+      "aliPrice": 112706,
+      "aliStore": "FNIRSI Factory Store (주문 1,368, 평점 95.9%, 공식 스토어)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005007327187617.html",
+      "coupangId": "9229660666",
+      "coupangName": "FNIRSI DWS-200 200W 전력 상환 가열 납땜 인두 Staion C210 C245 납땜 인두 핸들 전자 용접 재 작업 스테이션",
+      "coupangPrice": 161670,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9229660666",
+      "rocket": null,
+      "diff": 48964,
+      "pct": 30.3,
+      "verdict": "직구각 (차이 30%·4.9만 원)",
+      "sameModel": "모델 DWS-200 일치, C210·C245 핸들 호환 표기까지 제목 일치. 쿠팡 다른 등록은 211,300원·220,400원. 바코드 확인 불가(method:model)",
+      "risks": [
+        "알리 옵션(핸들·팁 포함 여부, 전원 어댑터 포함 여부, 플러그)에 따라 가격이 달라 가장 싼 옵션일 수 있음: 매니저가 알리에서 본체 구성 확인 필수",
+        "200W 스테이션이라 220V 전원·KC 인증 안내 필요",
+        "쿠팡 DWS-200 재판매 구성(핸들 개수)이 알리와 다를 수 있음"
+      ],
+      "worth": {
+        "q1_search": "예. 수리·전자 취미에서 FNIRSI 납땜 스테이션은 꾸준히 언급(알리 주문 1,368건), 지난주 통과 분야와 연결",
+        "q2_pair": "예(조건부). 모델 일치, 구성 옵션 확인 필요",
+        "q3_verdict": "예. 4.9만 원 차이로 판정이 분명"
+      },
+      "recommend": true,
+      "excludeReason": ""
+    },
+    {
+      "name": "FNIRSI LPM-10A 스마트 케이블 로케이터 (RJ45·RJ11 LAN 라인 트래커)",
+      "aliId": "1005010280762138",
+      "aliPrice": 55831,
+      "aliStore": "FNIRSI Factory Store (주문 2,284, 평점 98.3%, 공식 스토어)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005010280762138.html",
+      "coupangId": "9583151833",
+      "coupangName": "FNIRSI LPM-10A 스마트 케이블 로케이터 RJ45 RJ11 LAN 트래커 간섭 방지 이더넷 수리 네트워크 유지보수",
+      "coupangPrice": 95300,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9583151833",
+      "rocket": null,
+      "diff": 39469,
+      "pct": 41.4,
+      "verdict": "직구각 (차이 41%·3.9만 원)",
+      "sameModel": "모델 LPM-10A 일치(알리 model 필드 lpm-10a). 쿠팡에 더 싼 87,500원(9320461612, 제목에 '호환' 붙음)이 있으나 같은 제목 계열이라 이쪽이 더 싼 최저 후보 → 87,500원 기준이어도 차이 31,669원·36.2%로 직구각. 이름이 비슷한 LPM-10C(111,550원)·키트 구성(146,790원)은 다른 상품이라 제외. 바코드 확인 불가",
+      "risks": [
+        "LPM-10A 본체만인지 톤 발생기(토너)·프로브·케이블 구성품 포함인지 알리 옵션 확인 필요(쿠팡 일부는 '키트' 표기)",
+        "알리 원가(original)와 현재가 차이가 커 가격 변동 가능성",
+        "쿠팡 최저를 '호환' 표기 상품으로 잡을지 매니저 판단 필요"
+      ],
+      "worth": {
+        "q1_search": "예(조건부). 네트워크 케이블 테스터는 IT·설치 쪽 검색이 있고 알리 주문 2,284건으로 수요 확인. 단 검색량 수치는 못 구함",
+        "q2_pair": "예(조건부). 모델명 일치, 구성품 확인 필요",
+        "q3_verdict": "예. 차이 31~39천 원으로 판정 안정적"
+      },
+      "recommend": true,
+      "excludeReason": ""
+    },
+    {
+      "name": "Miniware TS21 휴대용 정밀 납땜 인두 (100W, C210/T210-KU 팁)",
+      "aliId": "1005008874126759",
+      "aliPrice": 44387,
+      "aliStore": "Ansiki Store (주문 30, 평점 98.1%, 비공식 스토어)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005008874126759.html",
+      "coupangId": "8997840761",
+      "coupangName": "MINIWARE TS21 정밀 납땜 인두 라이트 OLED 스크린 100W 솔더 스테이션 C210 팁",
+      "coupangPrice": 57400,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/8997840761",
+      "rocket": null,
+      "diff": 13013,
+      "pct": 22.7,
+      "verdict": "직구각 (경계선: 차이 22.7%·1.3만 원, 배송비·가격 변동에 따라 애매로 바뀔 수 있음)",
+      "sameModel": "모델 TS21·100W 일치. 알리 스토어가 비공식이라 정품 여부는 알리 상품 사진·사양으로 확인 필요. 쿠팡 다른 등록은 65,400원. 바코드 확인 불가",
+      "risks": [
+        "차이 20%·1만 원 경계라 알리 가격이 4~5% 오르거나 배송비가 붙으면 애매로 바뀜",
+        "알리 비공식 스토어(주문 30건), 구성(팁 포함 여부)이 쿠팡과 같은지 매니저 확인 필요",
+        "TS101·TS80P는 이미 뺀 목록에 있음(다른 모델이라 겹치진 않음)"
+      ],
+      "worth": {
+        "q1_search": "예(조건부). 미니웨어 인두 계열은 검색 수요가 있으나 TS21 단독 검색량 수치는 못 구함",
+        "q2_pair": "예(조건부). 모델 일치, 옵션 확인 필요",
+        "q3_verdict": "아니오에 가까움. 경계선이라 판정이 가격 변동에 흔들림 → 추천에서 제외, 보류로 보고"
+      },
+      "recommend": false,
+      "excludeReason": "경계선(22.7%·1.3만 원)이라 판정이 자주 바뀔 위험. 배송비·옵션 확인 뒤 매니저 판단"
+    },
+    {
+      "name": "ZOYI ZT-703S 3-in-1 오실로스코프·멀티미터·신호 발생기 (50MHz 듀얼 채널)",
+      "aliId": "1005006967311985",
+      "aliPrice": 88832,
+      "aliStore": "Stone's Store (주문 589, 평점 98.0%, 비공식 스토어. 검색 때 74,368원, 호출마다 변동)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005006967311985.html",
+      "coupangId": "9633147779",
+      "coupangName": "ZOYI ZT703S 3in1 디지털 오실로스코프 멀티미터 50MHz 280MS 속도 PC 파형 데이터 저장 듀얼 오실로스코프 생성기",
+      "coupangPrice": 113350,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9633147779",
+      "rocket": null,
+      "diff": 24518,
+      "pct": 21.6,
+      "verdict": "직구각 (경계선: 21.6%·2.5만 원)",
+      "sameModel": "모델 ZT-703S 일치(사양 50MHz·280MSa/s 일치). 알리에 703S·706S 업그레이드 혼합 상품이 있어 옵션 확인 필요. 쿠팡 같은 상품번호가 113,350원·116,320원으로 두 가격 노출. 바코드 확인 불가",
+      "risks": [
+        "알리 가격이 74,368~88,832원으로 호출마다 달라 판정 경계(20%)를 오감",
+        "703S/706S 옵션 혼재, 프로브·가방 구성 차이",
+        "FNIRSI DSO-TC3 계열처럼 이미 통과한 분야지만 이 모델은 비공식 스토어"
+      ],
+      "worth": {
+        "q1_search": "예. 오실로스코프+멀티미터 휴대용은 취미·자동차 정비에서 검색 많음(알리 주문 589건)",
+        "q2_pair": "조건부. 703S 모델은 맞으나 옵션 혼재",
+        "q3_verdict": "아니오에 가까움. 알리 가격 변동으로 판정이 흔들림"
+      },
+      "recommend": false,
+      "excludeReason": "알리 API 가격이 호출마다 74~89천 원으로 흔들려 판정(직구각 경계)이 불안정, 옵션(703S/706S) 혼재"
+    },
+    {
+      "name": "FNIRSI 2C53T 3-in-1 오실로스코프·멀티미터·신호 발생기 (50MHz)",
+      "aliId": "1005007941828325",
+      "aliPrice": 105483,
+      "aliStore": "FNIRSI Factory Store (주문 5, 평점 0.0% 표시, 공식 스토어). 더 싼 84,021원 상품(1005012477203125)은 RuiZ Artificial Plants Store(평점 73.3%)라 신뢰 낮음",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005007941828325.html",
+      "coupangId": "8464495321",
+      "coupangName": "FNIRSI 2C53T 3in1 멀티 디지털 오실로스코프 신호 발생기 2채널 50MHz 대역폭 250MS 샘플링 속도 20000 카운트",
+      "coupangPrice": 115620,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/8464495321",
+      "rocket": null,
+      "diff": 10137,
+      "pct": 8.8,
+      "verdict": "애매 (공식 스토어 기준)",
+      "sameModel": "모델 2C53T 일치. 단 2C23T 업그레이드 혼재 상품이 많아 옵션 확인 필요. 2C23T는 이미 뺀 목록에 있음. 바코드 확인 불가",
+      "risks": ["공식 스토어 가격은 쿠팡과 8.8%밖에 차이 안 남", "싼 가격은 평점 낮은 비공식 스토어뿐"],
+      "worth": {
+        "q1_search": "예. FNIRSI 오실로스코프는 인기",
+        "q2_pair": "조건부",
+        "q3_verdict": "아니오. 차이가 20%·1만 원 기준에 못 미쳐 애매"
+      },
+      "recommend": false,
+      "excludeReason": "공식 스토어 기준 차이 8.8%(1.0만 원)로 직구각 기준 미달, 싼 가격은 신뢰 낮은 스토어"
+    },
+    {
+      "name": "FNIRSI DMC-600 블루투스 스마트 클램프 미터",
+      "aliId": "1005013592593015",
+      "aliPrice": 69100,
+      "aliStore": "알리 검색 결과 상품(스토어 정보 미확인)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005013592593015.html",
+      "coupangId": "9807688686",
+      "coupangName": "FNIRSI DMC-600 블루투스 스마트 디지털 클램프 미터 AC DC 전압 및 전류 측정기",
+      "coupangPrice": 75800,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9807688686",
+      "rocket": null,
+      "diff": 6700,
+      "pct": 8.8,
+      "verdict": "국내가 나음 (애매)",
+      "sameModel": "쿠팡에 DMC-600A(69,800원)와 DMC-600(블루투스 75,800원)이 따로 있어 알리 'DMC600'과 어느 쪽이 같은지 불명",
+      "risks": ["모델 짝 불명(DMC-600A vs DMC-600)", "차이 1만 원 미만"],
+      "worth": {
+        "q1_search": "조건부",
+        "q2_pair": "아니오. 모델 변형 짝 불명",
+        "q3_verdict": "아니오. 차이 6.7천 원"
+      },
+      "recommend": false,
+      "excludeReason": "차이 6.7천 원·8.8%로 기준 미달, DMC-600A/600 짝 불명"
+    },
+    {
+      "name": "ToolkitRC M7 200W 10A DC 밸런스 충전기(전압 서보 검사기)",
+      "aliId": "1005006860897340",
+      "aliPrice": 34083,
+      "aliStore": "알리 검색 결과 (주문 1,622)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005006860897340.html",
+      "coupangId": "9283317539",
+      "coupangName": "ToolkitRC M7 200W 10A 밸런스 충전기 방전기 ADP100 포함 1-6S Lipo 배터리 전압 서보 검사기 수신기 신호 테스터",
+      "coupangPrice": 34900,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9283317539",
+      "rocket": null,
+      "diff": 817,
+      "pct": 2.3,
+      "verdict": "국내가 나음",
+      "sameModel": "모델 M7 일치하나 ADP100 어댑터 포함 여부 다름 가능",
+      "risks": ["쿠팡 최저가가 알리와 거의 같음"],
+      "worth": {
+        "q1_search": "예(RC 취미)",
+        "q2_pair": "조건부",
+        "q3_verdict": "아니오. 가격 차이가 없음"
+      },
+      "recommend": false,
+      "excludeReason": "쿠팡 34,900원(ADP100 포함)이 알리 34,083원과 거의 같아 차이 없음"
+    },
+    {
+      "name": "Miniware ES15S 지능형 모션 전동 드라이버",
+      "aliId": "1005006628786831",
+      "aliPrice": 131600,
+      "aliStore": "알리 검색 결과 (주문 76)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005006628786831.html",
+      "coupangId": "9851596692",
+      "coupangName": "미니웨어 ES15S 지능형 모션 컨트롤 전동 드라이버 USB 충전식 무선 드라이버 24개 4mm 비트 세트 LED 라이트",
+      "coupangPrice": 47700,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9851596692",
+      "rocket": null,
+      "diff": -83900,
+      "pct": -63.8,
+      "verdict": "국내가 나음",
+      "sameModel": "모델 ES15S 일치, 알리가 훨씬 비쌈(쿠팡 판매자가 가격이 낮은 번들일 가능성)",
+      "risks": ["쿠팡 같은 상품 번호가 다수(47,700원) 노출돼 알리가 큼"],
+      "worth": {
+        "q1_search": "조건부",
+        "q2_pair": "예",
+        "q3_verdict": "아니오. 국내가 훨씬 쌈, 판정 쓸모는 있으나 직구 추천 불가"
+      },
+      "recommend": false,
+      "excludeReason": "쿠팡 47,700원이 알리 131,600원보다 쌈"
+    },
+    {
+      "name": "Andonstar AD407 HDMI 디지털 현미경 (7인치 LCD, 4MP)",
+      "aliId": "4000958863886",
+      "aliPrice": 128000,
+      "aliStore": "알리 검색 결과 (주문 60, 구형 상품번호)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/4000958863886.html",
+      "coupangId": "7908653584",
+      "coupangName": "현미경, 유지 AD407 메가픽셀 전자 산업용 7 Andonstar 확대 보수 PRO 4 전자 현미경, LCD 디지털 인치",
+      "coupangPrice": 149250,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/7908653584",
+      "rocket": null,
+      "diff": 21250,
+      "pct": 14.2,
+      "verdict": "애매",
+      "sameModel": "쿠팡 최저(149,250원) 제목이 모호하고 '호환' 표기·다른 상품이 섞여 있음. 알리 AD407이 197,600원짜리와 128,000원짜리 두 가지로 보여 짝 불명",
+      "risks": ["차이 14%로 20% 미달", "알리 AD407 가격이 상품마다 다름"],
+      "worth": {
+        "q1_search": "조건부",
+        "q2_pair": "아니오. 짝 불명",
+        "q3_verdict": "아니오"
+      },
+      "recommend": false,
+      "excludeReason": "짝 불명, 차이 14%로 애매"
+    },
+    {
+      "name": "InfiRay P2 Pro 스마트폰 열화상 카메라",
+      "aliId": "1005009175201558",
+      "aliPrice": 326404,
+      "aliStore": "Thermal Camera Store (주문 5, 평점 20.0%)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005009175201558.html",
+      "coupangId": "8531098153",
+      "coupangName": "적외선 열화상 열감지 카메라 누수 탐지기 iPhone 및 Android용 InfiRay P2 Pro USB Type-C P2pro 이미지",
+      "coupangPrice": 429900,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/8531098153",
+      "rocket": null,
+      "diff": 103496,
+      "pct": 24.1,
+      "verdict": "직구각처럼 보이나 신뢰 문제",
+      "sameModel": "모델 P2 Pro 일치. 쿠팡 제목은 상품 사진·번들이 확인되지 않음",
+      "risks": ["알리 스토어 평점 20%·주문 5건으로 신뢰 낮음", "$200 초과 가능성(약 32.6만 원)이라 관세·부가세가 붙음, 계산 필요", "열화상 카메라는 전파·수출 규제 안내가 필요할 수 있음"],
+      "worth": {
+        "q1_search": "예(열화상 카메라는 검색 많음)",
+        "q2_pair": "조건부",
+        "q3_verdict": "아니오. 스토어 신뢰·관세 변수로 판정이 쓸모 있게 안 나옴"
+      },
+      "recommend": false,
+      "excludeReason": "알리 스토어 신뢰 낮음(평점 20%, 주문 5건), 고가라 관세 변수"
+    },
+    {
+      "name": "Wanptek WPS3010H 30V 10A 실험실 전원 공급 장치",
+      "aliId": "1005003151034729",
+      "aliPrice": 50036,
+      "aliStore": "알리 검색 결과 (주문 172)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005003151034729.html",
+      "coupangId": "9808937775",
+      "coupangName": "wanptek wps3010h 30v dc파워서플라이",
+      "coupangPrice": 67400,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9808937775",
+      "rocket": null,
+      "diff": 17364,
+      "pct": 25.8,
+      "verdict": "직구각처럼 보이나 짝 불명",
+      "sameModel": "쿠팡에 같은 브랜드 30V 10A가 53,940원(모델 표기 없음)·67,400원·94,390원 등 섞여 있고 모델(WPS3010H vs NPS3010 계열)이 분명하지 않음. 53,940원이 같은 상품이면 알리 50,781원과 차이가 없음",
+      "risks": ["전원 장치는 KC 전기용품 인증·무게(배송비) 변수", "쿠팡 최저 모델이 불명"],
+      "worth": {
+        "q1_search": "예",
+        "q2_pair": "아니오. 모델 짝 불명",
+        "q3_verdict": "아니오"
+      },
+      "recommend": false,
+      "excludeReason": "쿠팡 최저(53,940원) 모델 불명, 짝 불명이라 판정 못 믿음, KC 인증 이슈"
+    },
+    {
+      "name": "Miniware MHP50 미니 핫플레이트",
+      "aliId": "1005006994664260",
+      "aliPrice": 130300,
+      "aliStore": "알리 검색 결과 (주문 30)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005006994664260.html",
+      "coupangId": null,
+      "coupangName": null,
+      "coupangPrice": null,
+      "coupangCheckUrl": null,
+      "rocket": null,
+      "diff": null,
+      "pct": null,
+      "verdict": "판정 불가",
+      "sameModel": "쿠팡에 MHP50 본체 없음(케이블·MHP30만 나옴)",
+      "risks": [],
+      "worth": { "q1_search": "아니오(수요 작음)", "q2_pair": "아니오. 쿠팡 상품 없음", "q3_verdict": "아니오" },
+      "recommend": false,
+      "excludeReason": "쿠팡에 같은 모델이 없어 비교 불가"
+    },
+    {
+      "name": "HOTO SNAPBLOQ C245 무선 납땜 인두 세트",
+      "aliId": "1005013108806643",
+      "aliPrice": 139800,
+      "aliStore": "알리 검색 결과 (주문 15)",
+      "aliCheckUrl": "https://www.aliexpress.com/item/1005013108806643.html",
+      "coupangId": "9823242162",
+      "coupangName": "HOTO 호토 SNAPBLOQ C245 무선 납땜 인두기 온도조절 휴대용 미니 기판 수리 세트",
+      "coupangPrice": 121300,
+      "coupangCheckUrl": "https://www.coupang.com/vp/products/9823242162",
+      "rocket": null,
+      "diff": -18500,
+      "pct": -13.2,
+      "verdict": "국내가 나음",
+      "sameModel": "모델 C245 납땜 모듈 일치",
+      "risks": [],
+      "worth": { "q1_search": "조건부", "q2_pair": "예", "q3_verdict": "아니오. 국내가 더 쌈" },
+      "recommend": false,
+      "excludeReason": "쿠팡 121,300원이 알리 139,800원보다 쌈"
+    }
+  ],
+  "recommended": [
+    "FNIRSI SAG-55 열풍기 (알리 50,303 vs 쿠팡 84,140, 차이 33,837원·40.2%)",
+    "FNIRSI DWS-200 납땜 스테이션 (알리 112,706 vs 쿠팡 161,670, 차이 48,964원·30.3%)",
+    "FNIRSI LPM-10A 케이블 로케이터 (알리 55,831 vs 쿠팡 95,300, 차이 39,469원·41.4%)"
+  ],
+  "linksNeeded": {
+    "coupangLinks": [
+      { "name": "FNIRSI SAG-55", "generalUrl": "https://www.coupang.com/vp/products/9821301235" },
+      { "name": "FNIRSI DWS-200", "generalUrl": "https://www.coupang.com/vp/products/9229660666" },
+      { "name": "FNIRSI LPM-10A", "generalUrl": "https://www.coupang.com/vp/products/9583151833" }
+    ],
+    "aliLinks": [
+      { "name": "FNIRSI SAG-55", "generalUrl": "https://www.aliexpress.com/item/1005009123701417.html" },
+      { "name": "FNIRSI DWS-200", "generalUrl": "https://www.aliexpress.com/item/1005007327187617.html" },
+      { "name": "FNIRSI LPM-10A", "generalUrl": "https://www.aliexpress.com/item/1005010280762138.html" }
+    ]
+  },
+  "coupangCalls": "15회 중 14회 사용(DWS-200, LPM-10A, DMC600, SAG-55, 2C53T, ToolkitRC M7, ES15S, ZT-703S, AD407, InfiRay P2 Pro, Wanptek WPS3010H, MHP50, TS21, HOTO SNAPBLOQ). 403·429·stop 없음. 알리 item API ApiCallLimit 없음"
+}

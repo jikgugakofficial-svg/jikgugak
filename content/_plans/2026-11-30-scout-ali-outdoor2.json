@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-30",
+  "round": "두 번째 상품 찾기(월요일 알리, 아웃도어·자전거·사진·영상)",
+  "source": "알리 제휴 API 검색·item(일반가 = item API 가격) + 쿠팡 공식 API 실시간 검색(사이트 /api/coupang 15회 모두 사용, 4초 간격, 403·429·stop 없음). 제휴 링크·productUrl·쿠팡·아마존 화면은 열지 않음. 웹 검색은 쓰지 않음(검색량 근거는 알리 주문 수·쿠팡 판매 등록 수로 대체, 한국어 커뮤니티 근거는 못 찾음 → 매니저 확인). 국제 배송비는 API로 모름(차이에 미포함). 가격은 11/30 조회 값. 겹침 확인: products.json·candidates.json(rejected/hold/registered)·기존 scout 파일에 아래 모델 없음.",
+  "recommended": ["iGPSPORT BSC300T", "Wurkkos HD15 헤드램프", "COOSPO BC107"],
+  "candidates": [
+    {
+      "rank": 1, "recommend": "추천(조건부)",
+      "name": "iGPSPORT BSC300T 터치스크린 GPS 자전거 컴퓨터",
+      "aliId": "1005008153155499", "aliPrice": 108622, "aliOriginal": 234180, "aliStore": "IGPSPORT Official Store (주문 1,253건, 평점 95.0%)",
+      "coupangId": "9447034583", "coupangName": "iGPSPORT BSC300T 32G 자전거 터치스크린 풀컬러 GPS 속도계, 블랙, 1개", "coupangPrice": 203000, "rocket": true,
+      "diff": 94378, "pct": 46.5,
+      "verdictDraft": "직구각 (국제 배송비 미반영이어도 큰 차이)",
+      "sameModel": {"method": "model", "domestic": "쿠팡 바코드 미확인", "overseas": "알리 공식 스토어, 바코드 없음", "model": "iGPSPORT BSC300T", "note": "쿠팡은 '32G' 표기. 알리 옵션별 저장공간(16G/32G)·색·센서 번들 여부 확인 필요. 쿠팡 8665578829도 같은 203,000원(32GB 업그레이드). 다르면 variant로 표기", "checkedAt": "2026.11.30"},
+      "risks": ["내장 리튬 배터리(배송 제한 가능)", "알리 대표 옵션이 센서 없는 본체인지·저장공간이 32G인지 매니저가 확인", "쿠팡은 정식 수입 AS, 알리는 해외 보증", "국제 배송비 미반영"],
+      "value3": {
+        "q1_demand": "예: 알리 공식 스토어 주문 1,253건, 쿠팡 로켓 노출·BSC300T 여러 판매자. 한국어 후기·커뮤니티 근거는 직접 못 찾음",
+        "q2_pair": "예(조건부): 모델명 BSC300T가 양쪽 제목에 같음, 저장공간 옵션만 확인하면 됨",
+        "q3_verdict": "예: 차이 약 9.4만 원·46%로 판정이 뚜렷하고 면세 한도(약 $77) 안"
+      },
+      "linksNeeded": "알리 제휴 링크 1, 쿠팡 제휴 링크 1(9447034583). 일반 확인 주소: 알리 https://ko.aliexpress.com/item/1005008153155499.html, 쿠팡 일반 상품 주소(id 9447034583)"
+    },
+    {
+      "rank": 2, "recommend": "추천(조건부)",
+      "name": "Wurkkos HD15 2000루멘 충전식 헤드램프(18650)",
+      "aliId": "1005003978106976", "aliPrice": 40678, "aliOriginal": 104766, "aliStore": "Wurkkos Official Store (주문 603건, 평점 97.0%)",
+      "coupangId": "6829521736", "coupangName": "Wurkkos 듀얼 LED 헤드램프 앵글 손전등, HD15, LH351D SST20 충전식 18650 배터리, 역방향 충전 포함", "coupangPrice": 81600, "rocket": false,
+      "diff": 40922, "pct": 50.2,
+      "verdictDraft": "직구각 (배송비 3천~5천 원을 넣어도 직구각 예상)",
+      "sameModel": {"method": "model", "domestic": "쿠팡 3P, 바코드 미확인", "overseas": "알리 공식 스토어, 바코드 없음", "model": "Wurkkos HD15", "note": "쿠팡 제목은 LH351D+SST20, 알리 제목은 TN-3535+SST20(LED 구성 표기 다름). 알리 옵션(LED·18650 배터리 포함 여부·색온도) 확인 필요. 쿠팡 다른 판매자 HD15는 139,000·193,400원", "checkedAt": "2026.11.30"},
+      "risks": ["LED 구성(LH351D vs TN-3535)이 다르면 variant", "배터리 포함 옵션 여부", "리튬 18650 배터리 포함 시 배송 제한 가능", "다른 알리 판매자 HD15는 34,616~49,895원으로 가격 폭 있음"],
+      "value3": {
+        "q1_demand": "예(약~중): 알리 공식 603건, 쿠팡에 HD15 판매자 4곳 이상. 한국어 후기 근거는 못 찾음",
+        "q2_pair": "예(조건부): 모델명 HD15 일치, LED·배터리 옵션 확인 필요",
+        "q3_verdict": "예: 차이 약 4.1만 원·50%"
+      },
+      "linksNeeded": "알리 제휴 링크 1, 쿠팡 제휴 링크 1(6829521736). 일반 주소: 알리 https://ko.aliexpress.com/item/1005003978106976.html"
+    },
+    {
+      "rank": 3, "recommend": "약한 추천(조건부)",
+      "name": "COOSPO BC107 GPS 자전거 컴퓨터(2.4인치)",
+      "aliId": "1005005336081868", "aliPrice": 28069, "aliOriginal": 68239, "aliStore": "COOSPO Official Store (주문 452건, 평점 95.7%)",
+      "coupangId": "9175355599", "coupangName": "COOSPO BC107BC26 자전거 컴퓨터 GPS 무선 자전거 사이클링 주행 거리계 속도계 2.4 FSTN Bluetooth5.0 ANT 방수 GPS BDS", "coupangPrice": 41810, "rocket": false,
+      "diff": 13741, "pct": 32.9,
+      "verdictDraft": "직구각(경계): 국제 배송비가 3,741원을 넘으면 애매",
+      "sameModel": {"method": "model", "domestic": "쿠팡 3P, 바코드 미확인", "overseas": "알리 공식 스토어, 바코드 없음", "model": "COOSPO BC107(BC26 병기)", "note": "양쪽 제목이 BC107/BC26 병기로 같음. 알리 옵션(센서 번들 유무)이 가장 싼 옵션일 수 있음 → 본체만 옵션인지 확인", "checkedAt": "2026.11.30"},
+      "risks": ["가장 싼 옵션이 본체만인지 확인", "차이가 1.4만 원이라 배송비에 따라 판정이 갈림", "내장 리튬 배터리"],
+      "value3": {
+        "q1_demand": "예(약): 알리 452건, 쿠팡에도 같은 제품 판매자 5곳 이상",
+        "q2_pair": "예(조건부): 제목이 완전히 같은 복사본에 가까움, 옵션 확인 필요",
+        "q3_verdict": "예(약): 차이가 1.4만 원이라 경계, 계산기에서 배송비 입력이 의미 있음"
+      },
+      "linksNeeded": "알리 제휴 링크 1, 쿠팡 제휴 링크 1(9175355599). 일반 주소: 알리 https://ko.aliexpress.com/item/1005005336081868.html"
+    },
+    {
+      "rank": 4, "recommend": "보류",
+      "name": "XOSS G3/G3+ GPS 자전거 컴퓨터",
+      "aliId": "1005009826216122", "aliPrice": 31474, "aliOriginal": 78900, "aliStore": "XOSS Official Store (주문 1,404건, 평점 96.7%)",
+      "coupangId": "9094570635", "coupangName": "XOSS G3/G3+ 자전거 컴퓨터 IP67 방수 사이클링 기어 로드 바이크 산악 자전거 속도계 베이더우+GPS", "coupangPrice": 58900, "rocket": false,
+      "diff": 27426, "pct": 46.6,
+      "verdictDraft": "직구각 예상이나 짝 불명",
+      "sameModel": {"method": "model", "domestic": "쿠팡 3P, 바코드 미확인", "overseas": "알리 공식, 바코드 없음", "model": "XOSS G3 또는 G3 Plus 불명", "note": "양쪽 모두 G3와 G3+가 한 상품 옵션으로 섞임. 알리 최저가 옵션은 G3(Plus 아님)일 가능성이 높아 짝이 맞는지 알 수 없음. 쿠팡 G3 Plus 2.8인치(9202677067)는 70,630원", "checkedAt": "2026.11.30"},
+      "risks": ["G3 vs G3 Plus 옵션 섞임", "내장 리튬 배터리"],
+      "value3": {"q1_demand": "예: 알리 1,404건", "q2_pair": "아니오(현재): G3/G3+ 옵션이 섞여 짝 불명", "q3_verdict": "예이나 2번이 아니오"},
+      "reasonOut": "옵션이 분명하지 않아 이번엔 뺌. 매니저가 알리 옵션 화면에서 G3 Plus 가격을 보면 다시 살릴 수 있음"
+    },
+    {
+      "rank": 5, "recommend": "보류",
+      "name": "SYNCO G2(A2) 무선 라발리에 마이크 2TX+1RX",
+      "aliId": "1005009366174175", "aliPrice": 136507, "aliStore": "Good Photography Store (주문 0건)",
+      "coupangId": "9849904325", "coupangName": "SYNCO 무선 라발리어 마이크 Wr-G2A2 2인 인터뷰 2.4GHz 150m", "coupangPrice": 249700, "rocket": false,
+      "diff": 113193, "pct": 45.3,
+      "verdictDraft": "직구각 예상이나 신뢰 낮음",
+      "sameModel": {"method": "model", "domestic": "쿠팡 3P, 바코드 미확인", "overseas": "알리 3P, 바코드 없음", "model": "SYNCO G2 A2", "note": "알리 제목이 'G2 A1 A2' 병기라 대표 옵션이 A1(송신기 1개)일 수 있음. 쿠팡 A1은 167,800원(9819768981). 알리 공식 Synco 스토어 아님, 주문 0건. 알리 '프로' 68,619원 상품은 다른 제품(복제품 의심)이라 제외", "checkedAt": "2026.11.30"},
+      "risks": ["옵션 A1/A2 불명", "알리 판매자 주문 0건", "알리 '프로' 상품은 다른 제품"],
+      "value3": {"q1_demand": "예(약): 브이로그 무선 마이크 수요, 알리 주문 근거는 약함", "q2_pair": "아니오(현재): 옵션 불명·판매자 신뢰 낮음", "q3_verdict": "예이나 2번이 아니오"},
+      "reasonOut": "알리 판매자 주문 0건에 옵션이 A1/A2 섞임"
+    },
+    {
+      "rank": 6, "recommend": "뺌",
+      "name": "ThinkRider VS200 가상 변속 컨트롤러",
+      "aliId": "1005010706846400", "aliPrice": 25952, "aliStore": "Stone's Store (주문 5,342건)",
+      "coupangId": "9561170073", "coupangName": "ThinkRider VS200 사이클링 Ble 컨트롤러 가상 전송 자전거 트레이너 X2Max XXPRO용 가상 카세트", "coupangPrice": 31650, "rocket": false,
+      "diff": 5698, "pct": 18.0,
+      "verdictDraft": "애매",
+      "sameModel": {"method": "model", "domestic": "3P", "overseas": "3P", "model": "VS200", "note": "쿠팡 다른 VS200은 92,900원·94,700원(별도 옵션 추정)", "checkedAt": "2026.11.30"},
+      "risks": ["차이가 20%·1만 원 미만"],
+      "value3": {"q1_demand": "예(약): 알리 5,342건이나 실내 트레이너 사용자 한정", "q2_pair": "예", "q3_verdict": "아니오: 차이 5,698원, 판정이 애매로 굳음"},
+      "reasonOut": "차이가 1만 원·20% 미만(애매)이라 판정 가치 낮음"
+    },
+    {
+      "rank": 7, "recommend": "뺌",
+      "name": "Sofirn SC31 Pro 2000lm 손전등",
+      "aliId": "1005006943432092", "aliPrice": 27219, "aliNote": "검색가, item 미조회", "aliStore": "알리 3P (주문 306건)",
+      "coupangId": "8780578258", "coupangName": "Sofirn 야외 전술 손전등 ... SC31 프로 SST40 LED 2000LM Anduril", "coupangPrice": 34530, "rocket": false,
+      "diff": 7311, "pct": 21.2,
+      "verdictDraft": "애매 (1만 원 미만)",
+      "sameModel": {"method": "model", "model": "SC31 Pro", "note": "", "checkedAt": "2026.11.30"},
+      "risks": ["차이 7천 원대"],
+      "value3": {"q1_demand": "예(약)", "q2_pair": "예", "q3_verdict": "아니오: 1만 원 미만"},
+      "reasonOut": "차이 7,311원으로 직구각 기준(1만 원) 미달"
+    },
+    {
+      "rank": 8, "recommend": "뺌",
+      "name": "Sofirn IF22A 2100lm EDC 손전등",
+      "aliId": "1005003098370123", "aliPrice": 46114, "aliStore": "Beamax Lighting Store (주문 665건)",
+      "coupangId": "8732935062", "coupangName": "Sofirn IF22A 2100lm 손전등 21700 강력한 빛 SFT40 LED 629M", "coupangPrice": 44900, "rocket": false,
+      "diff": -1214, "pct": -2.7,
+      "verdictDraft": "국내가 나음",
+      "sameModel": {"method": "model", "model": "IF22A", "note": "", "checkedAt": "2026.11.30"},
+      "risks": [],
+      "value3": {"q1_demand": "예(약)", "q2_pair": "예", "q3_verdict": "아니오: 국내가 더 쌈"},
+      "reasonOut": "쿠팡이 더 쌈(국내가 나음)"
+    },
+    {
+      "rank": 9, "recommend": "뺌",
+      "name": "Godox TT685II 카메라 플래시",
+      "aliId": "1005008494146142", "aliPrice": 168000, "aliNote": "검색가", "aliStore": "알리 3P (주문 19건)",
+      "coupangId": "7295084545", "coupangName": "GODOX 고독스 TT685II 2세대 리튬 이온 직사각헤드 스피드라이트", "coupangPrice": 189000, "rocket": false,
+      "diff": 21000, "pct": 11.1,
+      "verdictDraft": "애매 (20% 미만, 쿠팡 정규 대리 145,530원도 있음)",
+      "sameModel": {"method": "model", "model": "TT685II (S/C/N 마운트별 별도)", "note": "마운트(캐논·소니·니콘)별 상품이라 짝 복잡", "checkedAt": "2026.11.30"},
+      "risks": ["마운트 구분", "쿠팡 최저가 정규 대리 145,530원(TT685II-S)이라 실제 차이는 더 작음"],
+      "value3": {"q1_demand": "예", "q2_pair": "아니오: 마운트별 상품", "q3_verdict": "아니오: 20% 미만"},
+      "reasonOut": "차이 11%, 마운트별 상품"
+    },
+    {
+      "rank": 10, "recommend": "뺌",
+      "name": "ThinkRider PP6 파워미터 크랭크셋",
+      "aliId": "1005011527980253", "aliPrice": 104187, "aliNote": "검색가(PP6 DUB 29mm 옵션 불명)", "aliStore": "알리 (주문 1,068건)",
+      "coupangId": "9807148853", "coupangName": "크랭크암 THINKRIDER PP6 자전거용 탄소 섬유 스파이더 파워 미터 크랭크셋 DUB 29mm ...", "coupangPrice": 155660, "rocket": false,
+      "diff": 51473, "pct": 33.1,
+      "verdictDraft": "짝 불명",
+      "sameModel": {"method": "model", "model": "PP6", "note": "쿠팡 옵션이 155,660~431,480원으로 크게 다름(크랭크 길이·규격 옵션). 알리도 90,456~104,187원 옵션 폭", "checkedAt": "2026.11.30"},
+      "risks": ["크랭크 길이·규격 옵션 다수"],
+      "value3": {"q1_demand": "아니오(약): 파워미터는 소수 마니아", "q2_pair": "아니오: 옵션 짝 불명", "q3_verdict": "예이나 2번이 아니오"},
+      "reasonOut": "옵션이 다양해 같은 구성 짝 불명"
+    },
+    {
+      "rank": 11, "recommend": "뺌",
+      "name": "Hohem iSteady V3 스마트폰 짐벌",
+      "aliId": "1005007342916536", "aliPrice": 181600, "aliNote": "검색가", "aliStore": "알리",
+      "coupangId": "8428477625", "coupangName": "호헴 iSteady V3 AI 트랙킹 스마트폰 3축 짐벌", "coupangPrice": 130660, "rocket": true,
+      "diff": -50940, "pct": -39.0,
+      "verdictDraft": "국내가 나음",
+      "sameModel": {"method": "model", "model": "iSteady V3", "note": "", "checkedAt": "2026.11.30"},
+      "risks": [],
+      "value3": {"q1_demand": "예", "q2_pair": "예", "q3_verdict": "아니오: 국내(로켓)가 훨씬 쌈"},
+      "reasonOut": "쿠팡 로켓이 알리보다 쌈"
+    },
+    {
+      "rank": 12, "recommend": "뺌",
+      "name": "FeiyuTech Feiyu Pocket 3",
+      "aliId": "1005013065670250", "aliPrice": 578200, "aliNote": "검색가", "aliStore": "알리",
+      "coupangId": "7828342747", "coupangName": "페이유 포켓3 3세대 Pocket3 kit 4K 분리형 브이로그 미니 액션캠 짐벌", "coupangPrice": 336000, "rocket": false,
+      "diff": -242200, "pct": -41.9,
+      "verdictDraft": "국내가 나음",
+      "sameModel": {"method": "model", "model": "Pocket 3", "note": "", "checkedAt": "2026.11.30"},
+      "risks": [],
+      "value3": {"q1_demand": "예", "q2_pair": "예", "q3_verdict": "아니오"},
+      "reasonOut": "쿠팡이 훨씬 쌈"
+    }
+  ],
+  "alsoChecked": [
+    "Wurkkos TS10 V3: 알리 39,990~76,400원이나 쿠팡 검색에 Wurkkos 본품 없음(no_coupang)",
+    "SmallRig 4060 삼각대: 알리 140,589~171,200원(주문 0~10건), 쿠팡 검색에 같은 모델 없음(no_coupang)",
+    "Boya BY-M1: 알리 19,900원, 쿠팡 미조회(국내 가격대가 비슷할 것으로 보여 제외)",
+    "iGPSPORT BiNavi(쿠팡 380,000원)는 BSC300T와 다른 제품이라 짝으로 쓰지 않음",
+    "이번에 쓴 쿠팡 검색 15회: BiNavi, BC107, XOSS G3, Godox TT685II, Wurkkos TS10 V3, Sofirn SC31 Pro, Hohem V3, Synco G2 A2, VS200, PP6, HD15, IF22A, BSC300, SmallRig 4060, Feiyu Pocket 3"
+  ],
+  "countSummary": "후보 12개(추천 3: BSC300T, HD15, BC107 / 보류 2 / 뺀 7). 알리 item 11건 조회, 쿠팡 15회, 막힘 없음"
+}

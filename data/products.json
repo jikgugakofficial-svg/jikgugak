@@ -8356,5 +8356,47 @@
     "domesticUrl": "https://link.coupang.com/a/i5zZIQmLe0",
     "buyUrl": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvmvR57S69fGyn8Tt4pCtmLccxQz3g0h5RxzOjpeUC04rVf5QMFixTkIJCNjoNmwxKlW6lh7W1AqHlImzGoVbzFhkwkSeVgaGlcjPRhc4MnSxskVGNhTuU0GtCLBC4ZHF4E62M5F9lantmhuCQAZf58B5iguOcmh8oet6B43cXY1YHzJ4sW9C7ZsCyn0rzacrAF4vlvK8fEJyhoc6KWyFL3DuVGeFCvZKiQzgODuI5xADyvB1ogQ95c065V7WDzv5ATywxrih1PfyBEAv86MfXc7oqdfd3zTlYqd60ZkBqVmQipsOUuNTXJJXLwpUXyq5MKCgr7grBJ2Ntxr1TmIQNH2gpKO6jJfGYnH5yxhxtg41IcdPKKmtDu7fXGWfM7IQ11be59ztHDPUIgLXNUDJlYvCuTVwpcvmso33qNIK2RfaisHcQiE2RLXjxU3uRdih6nI5l0dRBOhjiUnRcZsHXjrCdytTTU0BXy2lWKYa0zlDYYxqj2oxg5WN7pXkS3neOn7F8Qn1spC61Birg8LedF5OKjtVRWBNu7wied9bl9O27CdaRFxdg1Zek0h8vL3bhoNGrXkz4lRIbXAmtMU4vjnJZ7iNHulYaXZfIgvFE5ldTaRELptf2vBQLdgtnsyfc9HM5e3f8pdU1W9DwqqjWIaouEhZQU2cClpn68sPVheUCzmgNhFL08ZScCjVDtFVYkHc5L6nSkNDcrvxxh5VuWrKr6V3CUPfkSUWkxITkyiJ",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se633a6ac40534b20b79f2dc1dd01d2301.png"
+  },
+  {
+    "store": "aliexpress",
+    "origin": "other",
+    "method": "express",
+    "shipKrw": 0,
+    "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
+    "domesticStore": "쿠팡",
+    "sample": false,
+    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
+    "slug": "ali-fnirsi-lpm-10a",
+    "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
+    "category": "it",
+    "priceKrw": 55831,
+    "domesticKrw": 87500,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "risks": [
+      "배송 1~3주",
+      "쿠팡 판매자 상품 중 가장 싼 87,500원(제목에 '호환' 표기)과 비교했어요. 다른 판매자는 95,300원~107,590원이에요",
+      "네트워크 기능이 더 많은 LPM-10C, 토너·프로브 키트 상품과 헷갈리지 마세요",
+      "알리 가격은 기본 구성 기준이에요. 결제 전 구성품(본체·수신기·케이블)을 확인하세요",
+      "충전식 배터리가 들어 있어요",
+      "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
+    ],
+    "summary": [
+      "FNIRSI LPM-10A를 알리 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리가 {beKrw} 이하면 직구각이에요."
+    ],
+    "match": {
+      "method": "model",
+      "domestic": "",
+      "overseas": "",
+      "model": "FNIRSI LPM-10A 스마트 케이블 로케이터(RJ45·RJ11, 길이 측정·포트 플래시·PoE 확인), 기본 구성",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명 'FNIRSI LPM-10A LAN 케이블 탐지기'(9320461612, 87,500)와 알리 FNIRSI 공식 스토어 item API(1005010280762138), 알리 검색에서 같은 모델 여러 판매자가 54,400~68,700원으로 고르게 나오는 걸로 맞춤. 알리 화면은 가격 칸이 안 떠 옵션은 못 봄(11/30 매니저)",
+      "checkedAt": "2026.11.30"
+    },
+    "domesticUrl": "https://link.coupang.com/a/i5NXXw9Nbo",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C23nh6DDRwT0UQKGXYvfc9aBnbeiuHKTyZwN0NQBe9082MbfrMWUbnrO09Zy468zsnDNOWN0hRWJ0WZ7cFOq1ziF24KgxAs3fY3OEdJvTFhbj2hW7pzdXElelcHwgjRg1ttxHJWrqwINJm0Y00UuDsz5WTFgMrmaP9ilohOX1bcLiWYCQfvdwklDvzbG7Ex8JyQ6GxFm4RXKEhFtXuMh2z7854LrCfOIA0DNSkbtdOHghJrnGVG0klceSmB9b3fE32frhBLJJ98r25e8jdjDA5fYPJFOBBrBRcxivZ5rwrk4OOio1hxYilYbRfV7k5sq4lAJfQW6rlXqECCe9mvTW6ssyCYomkHX8JTebo2VFpadG1oabZ8wrIR4sQx6pzQSF54TQQowQlNtWXCtcBdxuzYiYtrn3tXe28tDzpHHwdLkgpfwovfqModv7khZLcKm73KOhVVIRofti06SZsaNYBa5xEvigao6PQDz44JM9E0fsQxSd3cQbCCj4kYDbGsHYJAcFGXTWozwbFnUd9YZIMFMYzO0MMFbYiC2Zue5MgTqRFuFu6yz0vZ9R8ylxcjdP0vBhMdcK1WgvDzJmIS6CiuUJWXspPlzSQjPNQbi6NEGvJy2lM7YLMcFjWSSlc9LsGapqIq7CCcUbNMSuW3aFz7jEZQiqiEJ8caV5wqAgrswYjpxxiOCiwNA63oDBhKwfxcnZv9g9nch04",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6f4496d6cffd453aa1601afeb05890baY.jpg"
   }
 ]
