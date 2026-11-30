@@ -3,3 +3,6 @@ node_modules/
 .DS_Store
 .vercel
 __pycache__/
+
+# 내려받은 무료 음원(파일은 올리지 않고 tools/tvc/music/README.md에 출처만)
+tools/tvc/music/**/*.mp3

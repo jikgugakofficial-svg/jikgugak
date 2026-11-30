@@ -1,13 +1,14 @@
-# 약 26초 세로 릴스 "일본 직구 면세 한도, 몇 달러일까요?" — 차분한 판(11/30 운영자: "너무 빠르고 정신없어, 음악도 너무 똑같은 것만")
+# 약 17초 세로 릴스 "일본 직구 면세 한도, 몇 달러일까요?" — 실제 곡 박자에 맞춘 판(11/30 운영자: "너무 루즈해, 전문가 느낌으로 깔끔하게" + "무료 음원 써도 돼")
 #   python tools/tvc/japanquiz_ad.py            → content/2026-12-01-reel-japanquiz/publish/reel-japanquiz.mp4
-#   STILLS=1 python tools/tvc/japanquiz_ad.py   → 정지 화면(T=초,초,… 로 시각 지정)
-#   AD=ad3.html(기본). 예전 화면 ad.html·ad2.html은 120 BPM 박자표(timeline.js의 cards·drops 등)가 필요해서 이 스크립트로는 못 구워요(git 기록의 11/30 이전 판 참고).
+#   STILLS=1 T=초,초,… python tools/tvc/japanquiz_ad.py   → 정지 화면
+#   AD=ad4.html(기본). ad3.html(84 BPM 9마디, 차분한 판)·ad.html·ad2.html(120 BPM)은 박자표가 달라 이 스크립트로는 못 구워요(git 기록 참고).
 # 숫자는 굽는 순간 data/settings.json 과세환율(fx)로 계산해요: 150달러 원화값(원 미만 버림). 상품·가격은 안 써요.
-# 84 BPM, 한 마디 4박 = 2.857초, 9마디 = 25.7초. 장면은 마디 첫 박에 바뀌어요. 장면표는 content/2026-12-01-reel-japanquiz/storyboard.md
-# 음악은 지난 릴스들(120 BPM, Am-F-C-G, 톱니파 신스·박수·심벌)과 다르게: 느린 박, 메이저 세븐 화음의 전기 피아노, 낮은 베이스, 작은 북·림, 칼림바 가락.
+# 음악: Mixkit 무료 곡 "Midnight Funk"(Michael Ramir C., https://mixkit.co/free-stock-music/funk/ , Mixkit Stock Music Free License: 소셜 영상·온라인 광고 가능).
+#   파일은 tools/tvc/music/mixkit/mixkit-1147.mp3 (저장소에는 올리지 않아요. 없으면 tools/tvc/music/README.md 주소에서 다시 받기).
+#   118 BPM. 베이스가 들어오는 순간(곡의 16.27초, tools/tvc/beat_scan.py로 잼)을 정답 장면(8박)에 맞춰 곡의 12.2초부터 34박(17.3초)을 써요.
+#   효과음(딸깍·휙·쿵)은 코드로 만들어 음악 아래에 작게 깔아요.
 import json, os, re, subprocess, sys, time, wave
 import numpy as np
-from scipy.signal import butter, sosfilt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render_b as R
@@ -16,10 +17,12 @@ ROOT = R.ROOT
 D = os.path.join(ROOT, 'content/2026-12-01-reel-japanquiz')
 OUT = os.path.join(D, 'publish')
 NAME = 'reel-japanquiz'
-BPM, BARS = 84, 9
+TRACK = os.path.join(ROOT, 'tools/tvc/music/mixkit/mixkit-1147.mp3')
+BPM, BEATS = 118, 34
 BEAT = 60 / BPM
-BAR = 4 * BEAT
-DUR = BARS * BAR
+DUR = BEATS * BEAT
+DROP, DROP_BEAT = 16.27, 8          # 곡에서 베이스가 들어오는 시각 → 영상의 8박(정답)
+START = DROP - DROP_BEAT * BEAT     # 곡의 이 시각이 영상 0초
 PORT = '8791'  # 8765는 다른 세션이 쓰고 있을 때가 있어요
 SR = 44100
 
@@ -47,108 +50,53 @@ def site_shot():
 
 def build_tl(n):
     return {
-        'bpm': BPM, 'bar': BAR, 'bars': BARS, 'dur': DUR, **n,
+        'bpm': BPM, 'beat': BEAT, 'beats': BEATS, 'dur': DUR, **n,
         'rows': json.load(open(os.path.join(D, 'site-rows.json'), encoding='utf-8')),
         'shot': list(__import__('PIL.Image', fromlist=['Image']).open(os.path.join(D, 'site.png')).size),
     }
 
 
-# ── 악기(이 릴스 전용: 부드러운 소리만) ──
-def tarr(sec):
-    return np.arange(int(sec * SR)) / SR
-
-
-def lp(sig, f):
-    return sosfilt(butter(2, f, 'lowpass', fs=SR, output='sos'), sig)
-
-
-def hp(sig, f):
-    return sosfilt(butter(2, f, 'highpass', fs=SR, output='sos'), sig)
-
-
-def epiano(freq, dur):  # 전기 피아노: 사인 + 금방 사라지는 배음, 살짝 떨림
-    t = tarr(dur)
-    s = np.sin(2 * np.pi * freq * t) + 0.35 * np.sin(2 * np.pi * 2 * freq * t) * np.exp(-t * 6) + 0.12 * np.sin(2 * np.pi * 3 * freq * t) * np.exp(-t * 9)
-    env = (1 - np.exp(-t * 120)) * np.exp(-t * 1.9) * np.minimum(1, (dur - t) / 0.08)
-    return s * env * (1 + 0.07 * np.sin(2 * np.pi * 4.3 * t)) * 0.11
-
-
-def subbass(freq, dur):
-    t = tarr(dur)
-    return (np.sin(2 * np.pi * freq * t) + 0.25 * np.sin(2 * np.pi * 2 * freq * t)) * (1 - np.exp(-t * 80)) * np.exp(-t * 2.6) * np.minimum(1, (dur - t) / 0.05) * 0.3
-
-
-def softkick():
-    t = tarr(0.3)
-    return np.sin(2 * np.pi * (48 * t + 34 * (1 - np.exp(-t * 28)) / 28)) * np.exp(-t * 13) * 0.55
-
-
-def rim(rng):
-    t = tarr(0.09)
-    return (lp(hp(rng.standard_normal(len(t)), 900), 3200) * 0.5 + 0.4 * np.sin(2 * np.pi * 760 * t)) * np.exp(-t * 55) * 0.2
-
-
-def softhat(rng):
-    t = tarr(0.06)
-    return hp(rng.standard_normal(len(t)), 6500) * np.exp(-t * 75) * 0.06
-
-
-def kalimba(freq, dur=0.9):
-    t = tarr(dur)
-    return (np.sin(2 * np.pi * freq * t) + 0.45 * np.sin(2 * np.pi * 2.76 * freq * t) * np.exp(-t * 14)) * (1 - np.exp(-t * 300)) * np.exp(-t * 5.5) * 0.14
-
-
 def music(path):
-    rng = np.random.default_rng(1201)
+    if not os.path.exists(TRACK):
+        raise SystemExit('음원 파일이 없어요: ' + TRACK + ' (tools/tvc/music/README.md 주소에서 받아 주세요)')
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{START:.4f}', '-t', f'{DUR + 0.2:.4f}', '-i', TRACK, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     n = int(SR * DUR)
-    keys, low, drums, mel = np.zeros(n), np.zeros(n), np.zeros(n), np.zeros(n)
-
-    def add(buf, at, sig, g=1.0):
-        i = int(at * SR)
-        if i < 0 or i >= n:
-            return
-        j = min(n, i + len(sig))
-        buf[i:j] += g * sig[: j - i]
-
-    F, Em, Dm, C, G = (174.61, 220.0, 261.63, 329.63), (164.81, 196.0, 246.94, 293.66), (146.83, 174.61, 220.0, 261.63), (130.81, 164.81, 196.0, 246.94), (196.0, 246.94, 293.66, 392.0)
-    chords = [(F, 87.31), (Em, 82.41), (Dm, 73.42), (C, 65.41), (F, 87.31), (Em, 82.41), (Dm, 73.42), (G, 98.0), (C, 65.41)]
-    swing = 0.035
-    for b, (ch, root) in enumerate(chords):
-        t0 = b * BAR
-        last = b == BARS - 1
-        # 화음: 첫 박에 아래에서 위로 살짝 펼쳐 치고, 둘째 박 뒤에 작게 한 번 더
-        for k, f in enumerate(ch):
-            add(keys, t0 + k * 0.022, epiano(f, BAR * (1.0 if last else 0.62)), 1.0)
-            if not last:
-                add(keys, t0 + 2.5 * BEAT + swing + k * 0.018, epiano(f, BEAT * 1.4), 0.55)
-        add(low, t0, subbass(root, BEAT * (3.5 if last else 1.8)))
-        if not last:
-            add(low, t0 + 2.5 * BEAT + swing, subbass(root, BEAT * 1.2), 0.7)
-        if b >= 1 and not last:  # 북은 둘째 마디부터 작게
-            add(drums, t0, softkick()); add(drums, t0 + 2 * BEAT, softkick(), 0.8)
-            add(drums, t0 + BEAT, rim(rng)); add(drums, t0 + 3 * BEAT, rim(rng))
-            for h in range(8):
-                add(drums, t0 + h * BEAT / 2 + (swing if h % 2 else 0), softhat(rng), 0.6 if h % 2 else 1.0)
-    # 가락(칼림바): 성기게, 화면 사건에 맞춘 음만 또렷하게
-    C5, D5, E5, G5, A5, C6, E6 = 523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1318.5
-    at = lambda bar, beat: bar * BAR + beat * BEAT
-    for (bar, beat, f, g) in [(0, 2.5, E5, 0.7), (0, 3.5, G5, 0.7),
-                              (1, 1, C5, 1.0), (1, 2, E5, 1.0), (1, 3, G5, 1.0),          # 보기 셋이 하나씩(둘째 박부터)
-                              (2, 0, C6, 1.0), (2, 0.06, E6, 0.7),                          # 정답
-                              (3, 2.5, A5, 0.7), (3, 3.5, G5, 0.7),
-                              (4, 1, E5, 0.8), (4, 3, D5, 0.6),
-                              (5, 2.5, D5, 0.6), (5, 3.5, E5, 0.6), (6, 2, G5, 0.7), (6, 3.5, A5, 0.6),
-                              (7, 2, E5, 0.7), (7, 3.5, D5, 0.6), (8, 0, C5, 0.9), (8, 0.5, G5, 0.6), (8, 1, C6, 0.6)]:
-        add(mel, at(bar, beat), kalimba(f), g)
-    mix = lp(keys, 4200) * 1.0 + lp(low, 900) * 0.9 + drums * 0.85 + mel * 0.9
-    mix = hp(mix, 35)
-    fade = int(1.6 * SR); mix[-fade:] *= np.linspace(1, 0, fade) ** 1.5  # 끝 카드 아래로 잦아듦
-    mix = np.tanh(mix * 1.05) / np.tanh(1.05)
-    d = int(0.014 * SR); right = mix.copy(); right[d:] = 0.86 * mix[d:] + 0.14 * mix[:-d]
-    st = np.stack([mix, right], 1); st = st / (np.abs(st).max() + 1e-9) * 0.7
+    song = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).astype(np.float64)[:n]
+    if len(song) < n:
+        song = np.vstack([song, np.zeros((n - len(song), 2))])
+    song = song / (np.abs(song).max() + 1e-9)
+    fi = int(0.04 * SR); song[:fi] *= np.linspace(0, 1, fi)[:, None]
+    fo = int(1.3 * SR); song[-fo:] *= (np.linspace(1, 0, fo) ** 1.6)[:, None]   # 끝 카드 아래로 잦아듦
+    # 효과음(render_b의 소리 재료, 작게)
+    R.N = n
+    fx = np.zeros(n)
+    bt = lambda b: b * BEAT
+    add = lambda at, sig, g: R.add(fx, at, sig, g)
+    for b in (0, 0.5, 1, 1.5, 2, 2.5):                    # 훅 단어가 찍힘
+        add(bt(b), R.tick(), 0.35)
+    add(bt(4) - 0.05, R.whoosh(0.28), 0.4)                # 훅이 위로
+    for b in (4.5, 5, 5.5):                               # 보기 알약
+        add(bt(b), R.thud(), 0.3); add(bt(b), R.tick(), 0.4)
+    for b in (6, 6.5, 7, 7.25, 7.5, 7.75):                # 선택 테두리가 훑음
+        add(bt(b), R.tick(), 0.5)
+    add(bt(8), R.bell(1318.5), 0.45); add(bt(8), R.thud(), 0.5)   # 정답
+    add(bt(10) - 0.06, R.whoosh(0.3), 0.45)               # 카드로 변신
+    for k in range(7):                                    # 원화 계기판이 굴러감
+        add(bt(12) + 0.08 + k * 0.07, R.tick(), 0.3)
+    add(bt(16) - 0.06, R.whoosh(0.3), 0.45)               # 표 줄로 변신
+    add(bt(16.5), R.thud(), 0.3)
+    add(bt(20) - 0.06, R.whoosh(0.3), 0.45)
+    add(bt(22), R.bell(987.77), 0.4); add(bt(22), R.thud(), 0.45)  # 150달러 선을 넘음
+    add(bt(23.5), R.thud(), 0.3); add(bt(24), R.whoosh(0.3), 0.3)
+    add(bt(26) - 0.06, R.whoosh(0.32), 0.45)              # 계산기 화면
+    add(bt(27.5), R.tick(), 0.5)
+    add(bt(30) - 0.06, R.whoosh(0.35), 0.5); add(bt(30.25), R.thud(), 0.45)   # 끝 카드
+    mix = song * 0.9 + (fx * 0.5)[:, None]
+    mix = np.tanh(mix * 1.1) / np.tanh(1.1)
+    mix = mix / (np.abs(mix).max() + 1e-9) * 0.82
     with wave.open(path, 'wb') as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
-        w.writeframes((st * 32767).astype(np.int16).tobytes())
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
 
 
 def main():
@@ -159,10 +107,10 @@ def main():
     TL = build_tl(n)
     with open(os.path.join(D, 'timeline.js'), 'w', encoding='utf-8') as f:
         f.write('window.TL=' + json.dumps(TL, ensure_ascii=False) + ';\n')
-    r = ['node', os.path.join(ROOT, 'tools/tvc/render_html.mjs'), os.path.join(D, os.environ.get('AD', 'ad3.html'))]
+    r = ['node', os.path.join(ROOT, 'tools/tvc/render_html.mjs'), os.path.join(D, os.environ.get('AD', 'ad4.html'))]
     mp4 = os.path.join(OUT, NAME + '.mp4')
     if os.environ.get('STILLS'):
-        ts = os.environ.get('T') or ','.join(f'{b * BAR + 2.2:.2f}' for b in range(BARS))
+        ts = os.environ.get('T') or ','.join(f'{b * BEAT + 0.3:.2f}' for b in range(0, BEATS, 2))
         subprocess.run(r + [mp4, '--stills', ts], check=True)
         return
     snd = os.path.join(OUT, 'music.wav')

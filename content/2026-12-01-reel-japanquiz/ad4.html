@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>직구각 릴스 일본 직구 한도 퀴즈 (박자에 맞춘 판)</title>
+<style>
+  @font-face{font-family:D;src:url("../../tools/tvc/fonts/Freesentation-9Black.ttf")}
+  @font-face{font-family:P;src:url("../../tools/cards/fonts/PretendardVariable.ttf");font-weight:100 900}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#FBF7F3}
+  svg{position:absolute;inset:0}
+</style></head>
+<body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="ga"><stop offset="0" stop-color="#FFC7A6" stop-opacity="0.6"/><stop offset="1" stop-color="#FFC7A6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb"><stop offset="0" stop-color="#CBD6F2" stop-opacity="0.6"/><stop offset="1" stop-color="#CBD6F2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4501F"/><stop offset="1" stop-color="#C8320C"/></linearGradient>
+    <filter id="sh" x="-20%" y="-40%" width="140%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1F2E57" flood-opacity="0.14"/></filter>
+    <clipPath id="scr"><rect x="-244" y="16" width="488" height="908" rx="40"/></clipPath>
+  </defs>
+  <defs id="dyn"></defs>
+  <g id="cam"></g>
+</svg>
+<script src="timeline.js"></script>
+<script>
+// 11/30 매니저: 운영자 "너무 루즈해. 모션그래픽 전문가 느낌으로, 최신 트렌드에 맞게 깔끔하게" → 실제 곡의 박자에 맞춘 판.
+// 원칙(docs/marketing/motion-reference.md 4-1): 글자는 반 박마다 한 단어씩 '찍히고', 모든 움직임은 빠르게 들어와 부드럽게 멈춤(0.35~0.5초),
+// 정답 알약 하나가 카드 → 원화 계기판 → 비교 표 줄로 계속 변신(끊는 컷 없음), 큰 사건은 큰 박에. 흔들림·번쩍임·종이 조각 없음.
+document.fonts.load('900 100px D'); document.fonts.load('800 40px P'); document.fonts.load('700 40px P');
+const T = window.TL, BEAT = T.beat, bt = (b) => b * BEAT;
+window.DURATION = T.dur;
+const C = { ink: '#1F2E57', orange: '#D23A10', salmon: '#FFC7A6', gray: '#6B7180', line: '#E4DFDA', bg: '#FBF7F3' };
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ex = (x) => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);                                   // 빠르게 들어와 부드럽게 멈춤
+const bk = (x, s = 1.7) => { x = cl(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); }; // 살짝 넘쳤다 돌아옴
+const ei = (x) => { x = cl(x); return x * x * x; };
+const eio = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const lerp = (a, b, p) => a + (b - a) * p;
+const since = (t, b, d = 0.42) => cl((t - bt(b)) / d);           // b박에서 d초 동안 0→1
+const gone = (t, b, d = 0.2) => cl((t - (bt(b) - d)) / d);       // b박 직전 d초 동안 0→1(나가기)
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const txt = (par, x, y, s, attrs) => { const e = el('text', { x, y, 'text-anchor': 'middle', 'dominant-baseline': 'middle', ...attrs }, par); e.textContent = s; return e; };
+const CAM = document.getElementById('cam'), DYN = document.getElementById('dyn');
+const ctx = document.createElement('canvas').getContext('2d');
+const fontOf = (f, s) => f === 'D' ? `900 ${s}px D` : `${f === 'P7' ? 700 : 800} ${s}px P`;
+const fa = (f, s, fill) => f === 'D' ? { 'font-family': 'D', 'font-size': s, fill } : { 'font-family': 'P', 'font-weight': f === 'P7' ? 700 : 800, 'font-size': s, fill };
+const mixc = (a, b, p) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = h(a), B = h(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], p))).join(',')})`; };
+let CID = 0;
+const clipRect = (x, y, w, h) => { const id = 'c' + (CID++); el('rect', { x, y, width: w, height: h }, el('clipPath', { id }, DYN)); return `url(#${id})`; };
+
+// 한 단어씩 선 아래에서 솟아 '찍히는' 줄. b0 = 첫 단어의 박, step = 단어 사이 박(기본 반 박), outB = 나가는 박
+function mline(par, str, cx, cy, size, t, b0, o = {}) {
+  const f = o.font || 'D', ws = str.split(' '); ctx.font = fontOf(f, size);
+  const sp = ctx.measureText(' ').width * (f === 'D' ? 1.15 : 1), wd = ws.map((w) => ctx.measureText(w).width * 0.985), total = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
+  const q = o.outB == null ? 0 : ei(gone(t, o.outB, 0.18)); if (q >= 1) return;
+  let x = o.left != null ? o.left : cx - total / 2;
+  ws.forEach((w, i) => {
+    const p = ex(since(t, b0 + i * (o.step ?? 0.5), 0.4));
+    if (p > 0) txt(par, x + wd[i] / 2, cy + (1 - p) * size * 1.05 - q * size * 0.45, w, { ...fa(f, size, (o.hi || []).includes(i) ? C.orange : (o.fill || C.ink)), opacity: 1 - q, 'clip-path': clipRect(x - 6, cy - size * 0.66, wd[i] + 12, size * 1.3) });
+    x += wd[i] + sp;
+  });
+}
+
+function bg(g, t) {
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.bg }, g);
+  el('circle', { cx: 880 + 90 * Math.sin(t * 0.5), cy: 520 + 70 * Math.cos(t * 0.4), r: 560, fill: 'url(#ga)' }, g);
+  el('circle', { cx: 180 + 80 * Math.cos(t * 0.45), cy: 1480 + 80 * Math.sin(t * 0.38), r: 600, fill: 'url(#gb)' }, g);
+}
+// 모서리 표시(처음부터 끝 카드 전까지 그대로): 왼쪽 위 로고, 오른쪽 위 꼬리표, 아래 진행 줄
+function frame(g, t) {
+  const o = ex(since(t, 0, 0.5)) * (1 - gone(t, 30, 0.2)); if (o <= 0) return;
+  const fg = el('g', { opacity: o }, g), k = 40 / 522, X = (u) => 70 + u * k, Y = (v) => 266 + v * k;
+  el('rect', { x: X(20), y: Y(20), width: 482 * k, height: 77 * k, rx: 38 * k, fill: C.orange }, fg);
+  el('rect', { x: X(425), y: Y(20), width: 77 * k, height: 482 * k, rx: 38 * k, fill: C.orange }, fg);
+  el('rect', { x: X(154) - 96 * k, y: Y(386) - 96 * k, width: 192 * k, height: 192 * k, rx: 40 * k, fill: C.ink }, fg);
+  el('text', { x: 124, y: 288, 'dominant-baseline': 'middle', 'font-family': 'D', 'font-size': 34, fill: C.ink }, fg).textContent = '직구각';
+  el('text', { x: 1010, y: 288, 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-family': 'P', 'font-weight': 700, 'font-size': 28, fill: C.gray }, fg).textContent = '면세 한도 퀴즈';
+  el('rect', { x: 70, y: 1398, width: 940, height: 6, rx: 3, fill: C.line }, fg);
+  el('rect', { x: 70, y: 1398, width: 940 * cl(t / bt(30)), height: 6, rx: 3, fill: C.orange }, fg);
+}
+
+// ── 0~4박 훅 → 4박에 위로 올라가 제목이 됨 → 8박에 나감 ──
+function hook(g, t) {
+  if (t >= bt(8)) return;
+  const m = ex(since(t, 4, 0.45)), q = ei(gone(t, 8, 0.18));
+  const hg = el('g', { transform: `translate(540 ${lerp(900, 420, m) - q * 40}) scale(${lerp(1, 0.58, m)}) translate(-540 -900)`, opacity: 1 - q }, g);
+  mline(hg, '일본 직구 면세 한도', 540, 810, 100, t, 0);
+  mline(hg, '몇 달러일까요?', 540, 980, 150, t, 2, { hi: [0, 1] });
+  el('rect', { x: 150, y: 1078, width: 780 * ex(since(t, 3, 0.35)), height: 14, rx: 7, fill: C.orange }, hg);
+}
+// ── 제목 줄 ──
+function titles(g, t) {
+  mline(g, '정답은 150달러', 540, 420, 104, t, 8, { outB: 12, hi: [1] });
+  mline(g, '이번 주 원화로', 540, 420, 96, t, 12, { outB: 16 });
+  mline(g, '200달러는 미국 특송만', 540, 420, 88, t, 16, { outB: 20, hi: [1, 2] });
+  mline(g, '150달러를 넘으면', 540, 370, 88, t, 20, { outB: 26 });
+  mline(g, '배송비까지 전체에 세금', 540, 480, 88, t, 21.5, { outB: 26, hi: [1] });
+  mline(g, '결제 전, 달러 합계부터', 540, 380, 88, t, 26, { outB: 30, hi: [2, 3] });
+  mline(g, '프로필 링크 · 장바구니 계산기', 540, 480, 46, t, 27.5, { outB: 30, font: 'P', fill: C.gray, step: 0.25 });
+}
+
+// ── 보기 ①③(4.5~8박)과 선택 테두리 ──
+const OY = [780, 920, 1060];
+function sideOptions(g, t) {
+  if (t < bt(4.5) || t > bt(8) + 0.4) return;
+  [['① 100달러', 0, 4.5, -1], ['③ 200달러', 2, 5.5, 1]].forEach(([label, i, b, dir]) => {
+    const p = bk(since(t, b, 0.36)), a = cl(since(t, b, 0.15)), out = ei(since(t, 8, 0.3)); if (a <= 0 || out >= 1) return;
+    const cg = el('g', { transform: `translate(${540 + dir * out * 700} ${OY[i]}) scale(${0.82 + 0.18 * p})`, opacity: a * (1 - out) }, g);
+    el('rect', { x: -300, y: -58, width: 600, height: 116, rx: 58, fill: '#fff', filter: 'url(#sh)' }, cg);
+    txt(cg, 0, 5, label, { 'font-family': 'D', 'font-size': 66, fill: C.ink });
+  });
+  // 선택 테두리: 6박부터 반 박·4분의 1박마다 보기를 훑다가 8박에 ②에서 멈춤
+  const seq = [[6, 0], [6.5, 1], [7, 2], [7.25, 0], [7.5, 1], [7.75, 2], [8, 1]];
+  let k = -1; seq.forEach(([b], i) => { if (t >= bt(b)) k = i; }); if (k < 0) return;
+  const from = k ? OY[seq[k - 1][1]] : OY[0], y = lerp(from, OY[seq[k][1]], ex(since(t, seq[k][0], 0.1))), a = cl(since(t, 6, 0.12)) * (1 - cl(since(t, 8, 0.25)));
+  if (a > 0) el('rect', { x: 540 - 318, y: y - 76, width: 636, height: 152, rx: 76, fill: 'none', stroke: C.orange, 'stroke-width': 8, opacity: a }, g);
+}
+
+// ── 변신하는 한 모양: ② 알약(4.5박) → 정답(8박) → 큰 카드(10박) → 원화 계기판(12박) → 비교 표 줄(16박) → 나감(20박) ──
+function odometer(par, str, cx, cy, size, t, t0, fill) {
+  ctx.font = fontOf('D', size);
+  const dw = Math.max(...'0123456789'.split('').map((d) => ctx.measureText(d).width)) * 0.97, cw = [...str].map((ch) => /\d/.test(ch) ? dw : ctx.measureText(ch).width * 0.98), total = cw.reduce((a, b) => a + b, 0), H = size * 1.12;
+  let x = cx - total / 2, di = 0;
+  [...str].forEach((ch, i) => {
+    const p = ex(cl((t - t0 - i * 0.045) / 0.62));
+    if (/\d/.test(ch)) {
+      const d = +ch, cur = d - (1 - p) * (7 + di * 2), fl = Math.floor(cur), fr = cur - fl, cp = clipRect(x - 2, cy - H / 2, dw + 4, H), dg = (n) => String(((n % 10) + 10) % 10);
+      if (p > 0) { txt(par, x + dw / 2, cy - fr * H, dg(fl), { 'font-family': 'D', 'font-size': size, fill, 'clip-path': cp }); txt(par, x + dw / 2, cy + (1 - fr) * H, dg(fl + 1), { 'font-family': 'D', 'font-size': size, fill, 'clip-path': cp }); }
+      di++;
+    } else if (p > 0) txt(par, x + cw[i] / 2, cy + (1 - p) * 30, ch, { 'font-family': 'D', 'font-size': size, fill, opacity: p });
+    x += cw[i];
+  });
+}
+function morph(g, t) {
+  if (t < bt(5) || t >= bt(20)) return;
+  const inP = bk(since(t, 5, 0.36)), inA = cl(since(t, 5, 0.15));
+  const hit = since(t, 8, 0.16), bump = t >= bt(8) ? 1 + 0.1 * (1 - ex(since(t, 8, 0.5))) : 1;
+  const m1 = ex(since(t, 10, 0.5)), m2 = ex(since(t, 16, 0.5)), out = ei(gone(t, 20, 0.2));
+  const cy = lerp(lerp(920, 900, m1), 990, m2), w = lerp(lerp(600, 860, m1), 860, m2), h = lerp(lerp(116, 300, m1), 150, m2), rx = lerp(lerp(58, 44, m1), 30, m2);
+  const mg = el('g', { transform: `translate(540 ${cy - out * 60}) scale(${(0.82 + 0.18 * inP) * bump})`, opacity: inA * (1 - out) }, g);
+  const fill = m2 > 0 ? mixc('#D23A10', '#FFFFFF', m2) : hit > 0 ? mixc('#FFFFFF', '#D23A10', hit) : '#fff';
+  const box = { x: -w / 2, y: -h / 2, width: w, height: h, rx, fill, filter: 'url(#sh)' };
+  if (m2 > 0) { box.stroke = C.orange; box['stroke-width'] = 6 * m2; }
+  el('rect', box, mg);
+  // 8박: 번지는 고리 한 번
+  const rp = since(t, 8, 0.45); if (rp > 0 && rp < 1) el('rect', { x: -w / 2 - 60 * ex(rp), y: -h / 2 - 60 * ex(rp), width: w + 120 * ex(rp), height: h + 120 * ex(rp), rx: rx + 60 * ex(rp), fill: 'none', stroke: C.orange, 'stroke-width': 8 * (1 - rp), opacity: 1 - rp }, mg);
+  const cp = clipRect(-w / 2, -h / 2, w, h);
+  // 글자: "② 150달러" → 큰 "150달러" → 원화 계기판 → 표 줄
+  const a0 = 1 - cl(since(t, 10, 0.15));
+  if (a0 > 0) txt(mg, 0, 5, '② 150달러', { 'font-family': 'D', 'font-size': 66, fill: hit > 0.5 ? '#fff' : C.ink, opacity: a0 });
+  const a1 = cl(since(t, 10, 0.3)), q1 = ei(since(t, 12, 0.22));
+  if (a1 > 0 && q1 < 1) txt(mg, 0, 8 - q1 * 200, '150달러', { 'font-family': 'D', 'font-size': lerp(66, 176, m1), fill: '#fff', opacity: a1, 'clip-path': cp });
+  if (t >= bt(12) && m2 < 1) {
+    const o2 = 1 - cl(since(t, 16, 0.15)), cg = el('g', { opacity: o2, 'clip-path': cp }, mg);
+    const ca = ex(since(t, 12, 0.4));
+    if (ca > 0) txt(cg, 0, -98 + (1 - ca) * 40, '150달러 =', { 'font-family': 'P', 'font-weight': 800, 'font-size': 44, fill: '#FFD9C7', opacity: ca });
+    odometer(cg, T.k150.toLocaleString('ko-KR') + '원', 0, 36, 150, t, bt(12) + 0.08, '#fff');
+  }
+  if (m2 > 0) {
+    const a = cl(since(t, 16.25, 0.3));
+    el('text', { x: -380, y: 4, 'dominant-baseline': 'middle', 'font-family': 'P', 'font-weight': 800, 'font-size': 52, fill: C.ink, opacity: a }, mg).textContent = '일본 · 그 외 나라';
+    el('text', { x: 380, y: 6 + (1 - ex(since(t, 16.25, 0.4))) * 30, 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-family': 'D', 'font-size': 84, fill: C.orange, opacity: a }, mg).textContent = '150달러';
+  }
+}
+// 원화 아래 작은 줄(13.5박), 미국 특송 줄(16.5박), 영양제 줄(18박)
+function extras(g, t) {
+  const a = ex(since(t, 13.5, 0.35)) * (1 - ei(gone(t, 16, 0.18)));
+  if (a > 0) txt(g, 540, 1118 + (1 - ex(since(t, 13.5, 0.35))) * 20, `${T.period} 관세청 과세환율 ${T.fxText}원`, { 'font-family': 'P', 'font-weight': 700, 'font-size': 42, fill: C.gray, opacity: a });
+  if (t >= bt(16.5) && t < bt(20)) {
+    const p = ex(since(t, 16.5, 0.42)), out = ei(gone(t, 20, 0.2)), rg = el('g', { transform: `translate(540 ${lerp(700, 810, p) - out * 60})`, opacity: cl(since(t, 16.5, 0.15)) * (1 - out) }, g);
+    el('rect', { x: -430, y: -75, width: 860, height: 150, rx: 30, fill: '#fff', filter: 'url(#sh)' }, rg);
+    el('text', { x: -380, y: 4, 'dominant-baseline': 'middle', 'font-family': 'P', 'font-weight': 800, 'font-size': 52, fill: C.ink }, rg).textContent = '미국 특송';
+    el('text', { x: 380, y: 6, 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-family': 'D', 'font-size': 84, fill: C.ink }, rg).textContent = '200달러';
+    mline(g, '영양제·식품은 어디서 와도 150달러', 540, 1140, 42, t, 18, { outB: 20, font: 'P7', fill: C.gray, step: 0.25 });
+  }
+}
+
+// ── 20~26박: 막대가 22박에 150달러 선을 넘음 → 전체가 주황, 23.5박 배송비, 24박 묶는 줄 ──
+function over(g, t) {
+  if (t < bt(20) || t >= bt(26)) return;
+  const out = ei(gone(t, 26, 0.2)), og = el('g', { transform: `translate(0 ${-out * 60})`, opacity: 1 - out }, g), X0 = 140, W = 800, Y0 = 880, H = 104, LIM = 0.62;
+  const tr = ex(since(t, 20, 0.4));
+  el('rect', { x: X0 + W / 2 - W * tr / 2, y: Y0 - H / 2, width: W * tr, height: H, rx: 52, fill: '#fff', filter: 'url(#sh)' }, og);
+  // 20.5~22박: 선까지 차오름(선에 닿는 순간이 22박) → 23박까지 0.8로
+  const f = t < bt(22) ? LIM * eio(cl((t - bt(20.5)) / (bt(22) - bt(20.5)))) : lerp(LIM, 0.8, ex(since(t, 22, 0.45)));
+  const hot = cl(since(t, 22, 0.14)), ship = bk(since(t, 23.5, 0.36)) * 0.12 * (t >= bt(23.5) ? 1 : 0);
+  if (f > 0.01) el('rect', { x: X0, y: Y0 - H / 2, width: Math.max(H, W * (f + ship)), height: H, rx: 52, fill: mixc('#1F2E57', '#D23A10', hot) }, og);
+  if (ship > 0.01) el('rect', { x: X0 + W * f - 2, y: Y0 - H / 2, width: 4, height: H, fill: '#fff', opacity: 0.75 }, og);
+  if (f > 0.2) txt(og, X0 + W * f / 2, Y0 + 3, '물품가', { 'font-family': 'P', 'font-weight': 800, 'font-size': 44, fill: '#fff', opacity: cl((f - 0.2) * 8) });
+  const sa = ex(since(t, 23.5, 0.3));
+  if (sa > 0) txt(og, X0 + W * (f + 0.06), Y0 - H / 2 - 40 + (1 - sa) * 20, '배송비', { 'font-family': 'P', 'font-weight': 800, 'font-size': 40, fill: C.orange, opacity: sa });
+  // 150달러 선: 20.25박에 그려지고, 22박에 한 번 튕김
+  const lx = X0 + W * LIM, lp = ex(since(t, 20.25, 0.35)), kick = t >= bt(22) ? 1 + 0.25 * (1 - ex(since(t, 22, 0.4))) : 1;
+  el('line', { x1: lx, y1: Y0 - 100 * lp * kick, x2: lx, y2: Y0 + 100 * lp * kick, stroke: C.ink, 'stroke-width': 6, 'stroke-dasharray': '4 14', 'stroke-linecap': 'round' }, og);
+  if (lp > 0) txt(og, lx, Y0 + 138, '150달러', { 'font-family': 'P', 'font-weight': 800, 'font-size': 44, fill: hot > 0.5 ? C.orange : C.ink, opacity: lp });
+  const br = ex(since(t, 24, 0.45)), x1 = X0 + W * 0.92, y = Y0 + 216;
+  if (br > 0) el('path', { d: `M ${X0} ${y - 22} L ${X0} ${y} L ${lerp(X0, x1, br)} ${y}` + (br > 0.98 ? ` L ${x1} ${y - 22}` : ''), fill: 'none', stroke: C.orange, 'stroke-width': 8, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, og);
+  mline(og, '전체 금액에 관세·부가세', X0 + W * 0.46, Y0 + 296, 56, t, 24.5, { font: 'P', fill: C.orange, step: 0.25 });
+}
+
+// ── 26~30박: 실제 계산기 화면 ──
+const PHONE = el('g', {}, null);
+const [IMGW, IMGH] = T.shot, IW = 488, IH = IW * IMGH / IMGW;
+el('rect', { x: -260, y: 0, width: 520, height: 940, rx: 54, fill: '#0B1228', filter: 'url(#sh)' }, PHONE);
+el('rect', { x: -244, y: 16, width: 488, height: 908, rx: 40, fill: '#fff' }, PHONE);
+el('image', { href: 'site.png', x: -IW / 2, y: 16, width: IW, height: IH, 'clip-path': 'url(#scr)', preserveAspectRatio: 'xMidYMin slice' }, PHONE);
+const HL = el('rect', { fill: 'rgba(210,58,16,.10)', stroke: C.orange, 'stroke-width': 7, rx: 14 }, PHONE);
+function site(g, t) {
+  if (t < bt(26) || t >= bt(30) + 0.05) return;
+  const p = ex(since(t, 26, 0.5)), out = ei(gone(t, 30, 0.2));
+  PHONE.setAttribute('transform', `translate(540 ${lerp(1500, 572, p) - out * 80}) rotate(${lerp(7, 0, p)}) scale(0.86)`);
+  PHONE.setAttribute('opacity', cl(since(t, 26, 0.12)) * (1 - out));
+  const r = T.rows.goods, h = ex(since(t, 27.5, 0.35));
+  HL.setAttribute('opacity', cl(h * 3)); HL.setAttribute('x', -IW / 2 + 10); HL.setAttribute('width', (IW - 20) * h);
+  HL.setAttribute('y', 16 + r.y0 * IH - 6); HL.setAttribute('height', (r.y1 - r.y0) * IH + 12);
+  g.appendChild(PHONE);
+}
+
+// ── 30~34박: 끝 카드(아래에서 주황이 밀고 올라온 뒤 정지) ──
+function end(g, t) {
+  if (t < bt(30) - 0.02) return;
+  const w = ex(since(t, 30, 0.4)), eg = el('g', { 'clip-path': clipRect(-100, lerp(2020, -100, w), 1280, 2200) }, g);
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.orange }, eg);
+  const lp = bk(since(t, 30.25, 0.45)), la = cl(since(t, 30.25, 0.15)), lg = el('g', { transform: `translate(540 690) scale(${0.8 + 0.2 * lp}) translate(-540 -690)`, opacity: la }, eg);
+  const cx = 540, cy = 690, k = 300 / 522, X = (u) => cx - 150 + u * k, Yv = (v) => cy - 150 + v * k, hs = 96 * k;
+  el('rect', { x: X(20), y: Yv(20), width: 482 * k, height: 77 * k, rx: 38 * k, fill: '#fff' }, lg);
+  el('rect', { x: X(425), y: Yv(20), width: 77 * k, height: 482 * k, rx: 38 * k, fill: '#fff' }, lg);
+  el('rect', { x: X(154) - hs, y: Yv(386) - hs, width: 2 * hs, height: 2 * hs, rx: 40 * k, fill: C.ink }, lg);
+  const ta = ex(since(t, 30.5, 0.4));
+  txt(eg, 540, 1000 + (1 - ta) * 40, '직구각', { 'font-family': 'D', 'font-size': 160, fill: '#fff', opacity: cl(ta * 2) });
+  const tb = ex(since(t, 30.75, 0.4));
+  txt(eg, 540, 1140 + (1 - tb) * 30, '최종가로 판정', { 'font-family': 'P', 'font-weight': 800, 'font-size': 54, fill: '#fff', opacity: cl(tb * 2) });
+  const tc = bk(since(t, 31, 0.4));
+  const ug = el('g', { transform: `translate(540 1262) scale(${0.85 + 0.15 * tc})`, opacity: cl(since(t, 31, 0.15)) }, eg);
+  el('rect', { x: -260, y: -47, width: 520, height: 94, rx: 47, fill: C.ink }, ug);
+  txt(ug, 0, 0, 'www.jikgugak.com', { 'font-family': 'P', 'font-weight': 800, 'font-size': 42, fill: '#fff' });
+}
+
+window.seek = (t0) => {
+  const t = t0 + 0.02;
+  CAM.innerHTML = ''; DYN.innerHTML = ''; CID = 0;
+  const z = 1 + 0.05 * eio(cl(t / bt(30)));      // 끝 카드 전까지 천천히 다가가기만
+  CAM.setAttribute('transform', `translate(540 900) scale(${z}) translate(-540 -900)`);
+  bg(CAM, t); frame(CAM, t); hook(CAM, t); titles(CAM, t); sideOptions(CAM, t); morph(CAM, t); extras(CAM, t); over(CAM, t); site(CAM, t); end(CAM, t);
+};
+</script>
+</body></html>

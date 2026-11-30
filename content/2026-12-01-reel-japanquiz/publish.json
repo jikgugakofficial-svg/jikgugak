@@ -2,7 +2,7 @@
   "approved": false,
   "approvedBy": "",
   "schedule": "2026-12-01T03:25:00Z",
-  "note": "12/1(화) 12:25 릴스(12월부터 주 1편). 11/30 운영자 \"너무 빠르고 정신없어, 음악도 너무 똑같은 것만\" → 차분한 판(ad3.html, 약 26초, 84 BPM 9마디)으로 다시 만듦: 크림 바탕·남색 글자·주황 강조 하나, 글자는 단어마다 부드럽게 떠올라 한 마디쯤 머묾, 카메라는 천천히 다가가기만. 음악은 새로 만든 곡(전기 피아노·낮은 베이스·칼림바). 과세환율 1,342.82원(2026.11.29~12.05) → 150달러 201,423원. 상품·가격 없음. 근거·장면표는 storyboard.md, 규칙은 docs/marketing/motion-reference.md 4-1.",
+  "note": "12/1(화) 12:25 릴스(12월부터 주 1편). 11/30 운영자 의견 세 번(\"빠르고 정신없어\" → \"너무 루즈해\" → \"전문가 느낌으로 깔끔하게, 무료 음원 써도 돼\")을 거쳐 박자에 맞춘 판(ad4.html, 17.3초, 118 BPM 34박)으로 만듦. 음악은 Mixkit 무료 곡 \"Midnight Funk\"(Michael Ramir C., Mixkit Stock Music Free License, tools/tvc/music/README.md), 베이스가 들어오는 순간을 정답에 맞춤. 과세환율 1,342.82원(2026.11.29~12.05) → 150달러 201,423원. 상품·가격 없음. 근거·장면표는 storyboard.md, 규칙은 docs/marketing/motion-reference.md 4-1.",
   "livecheck": {
     "checkBy": "2026-12-01 11:40 KST 전",
     "items": [
