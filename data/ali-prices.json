@@ -350,7 +350,30 @@
       "found": true,
       "apiPrice": 26896,
       "result": "same"
+    },
+    "ali-ugreen-usbc-hdmi-capture-passthrough": {
+      "itemId": "1005010586936330",
+      "at": "2026-11-30T02:58:51.182Z",
+      "recordedKrw": 41505,
+      "found": false,
+      "note": "not_found"
+    },
+    "ali-haylou-mori-pro": {
+      "itemId": "1005007398627941",
+      "at": "2026-11-30T02:58:53.040Z",
+      "recordedKrw": 25390,
+      "found": true,
+      "apiPrice": 25390,
+      "result": "same"
+    },
+    "ali-huion-inspiroy-2-m-h951p": {
+      "itemId": "1005005245280093",
+      "at": "2026-11-30T02:58:53.897Z",
+      "recordedKrw": 73410,
+      "found": true,
+      "apiPrice": 73410,
+      "result": "same"
     }
   },
-  "updatedAt": "2026-11-29T20:56:34.885Z"
+  "updatedAt": "2026-11-30T02:58:54.733Z"
 }

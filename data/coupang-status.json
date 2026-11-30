@@ -1,6 +1,6 @@
 {
-  "at": "2026-11-30T01:27:28.516Z",
-  "mode": "links",
+  "at": "2026-11-30T02:58:57.570Z",
+  "mode": "hourly",
   "ok": true,
-  "message": "링크 만들기: 쿠팡 6개, 알리 5개 → data/new-links.json"
+  "message": "- 사진 못 찾음: amazon-beats-powerbeats-pro-2 (검색어 '비츠 파워비츠 프로 2 운동용 이어폰' 상위 10개에 같은 상품 번호 없음 → coupangKeyword 고치기)"
 }
