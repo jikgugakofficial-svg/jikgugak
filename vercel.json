@@ -8,6 +8,46 @@
       "source": "/blackfriday",
       "destination": "/sale",
       "permanent": true
+    },
+    {
+      "source": "/p/cable-organizer-kit-30",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/english-paperback",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/ereader-wifi",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/hand-coffee-grinder",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/multivitamin-120",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/omega3-1000-180",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/protein-bar-12",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/p/wireless-charging-stand-3in1",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "crons": [
