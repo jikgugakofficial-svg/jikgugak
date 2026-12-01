@@ -444,6 +444,79 @@ function matchLine(p) {
   return `<p class="match-line">${icon.check || ''}${txt}${when}</p>`;
 }
 
+// 가격 변동 기록(12/1 운영자 "응, 만들어"): products.json의 priceLog를 날짜별로 줄여 그래프와 표로 보여 줘요.
+// 같은 날 여러 번 바뀐 값은 그날 마지막 값만 쓰고, 결국 그대로면 뺍니다(다른 판매자 값이 잠깐 섞인 기록).
+// 아마존 쪽 가격은 싣지 않아요(절대 규칙 2). 색은 색각 이상 구분 검사를 통과한 두 색(#3558A8 · #D23A10)이에요.
+function priceHistory(p) {
+  const DAY = 86400000;
+  const ts = (s) => { const [y, m, d] = s.split('.').map(Number); return Date.UTC(y, m - 1, d); };
+  const md = (s) => s.slice(5);
+  const today = kstToday().replace(/-/g, '.');
+  const defs = [['domesticKrw', '국내 최저가', '#3558A8', 'c']];
+  if (p.store !== 'amazon') defs.push(['priceKrw', p.storeName + ' 상품가', '#D23A10', 's']);
+  const series = [];
+  for (const [field, label, color, shape] of defs) {
+    const log = (p.priceLog || [])
+      .filter((e) => e.field === field && typeof e.from === 'number' && typeof e.to === 'number' && /^\d{4}\.\d\d\.\d\d$/.test(e.at || ''))
+      .map((e, i) => ({ ...e, i })).sort((a, b) => (a.at < b.at ? -1 : a.at > b.at ? 1 : a.i - b.i));
+    if (!log.length || log[log.length - 1].to !== p[field]) continue; // 지금 값과 안 이어지는 기록은 보여 주지 않아요
+    const byDay = new Map();
+    log.forEach((e) => byDay.set(e.at, e.to));
+    const start = log[0].from; let prev = start; const pts = [];
+    for (const [at, to] of byDay) { if (to !== prev) { pts.push({ at, from: prev, to }); prev = to; } }
+    if (!pts.length) continue;
+    const vals = [{ at: null, v: start }, ...pts.map((x) => ({ at: x.at, v: x.to }))];
+    const lo = vals.reduce((a, b) => (b.v < a.v ? b : a)); const hi = vals.reduce((a, b) => (b.v > a.v ? b : a));
+    series.push({ field, label, color, shape, start, pts, now: prev, lo, hi });
+  }
+  if (!series.length) return '';
+  const firstAt = series.flatMap((s) => s.pts.map((x) => x.at)).sort()[0];
+  const t1 = Math.max(ts(today), ts(firstAt) + DAY); const t0 = ts(firstAt) - Math.max(2 * DAY, (t1 - ts(firstAt)) * 0.08);
+  const all = series.flatMap((s) => [s.start, ...s.pts.map((x) => x.to)]);
+  let lo = Math.min(...all), hi = Math.max(...all); const pad = Math.max((hi - lo) * 0.12, hi * 0.01); lo -= pad; hi += pad;
+  const W = 360, H = 190, L = 56, R = 10, T = 12, B = 24;
+  const x = (t) => +(L + ((t - t0) / (t1 - t0)) * (W - L - R)).toFixed(1);
+  const y = (v) => +(T + (1 - (v - lo) / (hi - lo)) * (H - T - B)).toFixed(1);
+  const ticks = [lo + pad, (lo + hi) / 2, hi - pad];
+  const grid = ticks.map((v) => '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="#E6E8EC" stroke-width="1"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="11" fill="#6B7280">₩' + krw(Math.round(v / 100) * 100) + '</text>').join('');
+  const lines = series.map((s) => {
+    let d = 'M' + x(t0) + ' ' + y(s.start);
+    s.pts.forEach((q) => { d += 'H' + x(ts(q.at)) + 'V' + y(q.to); });
+    d += 'H' + x(t1);
+    const marks = s.pts.map((q) => {
+      const cx = x(ts(q.at)), cy = y(q.to); const tip = '<title>' + esc(md(q.at) + ' ' + s.label + ' ₩' + krw(q.to)) + '</title>';
+      return s.shape === 'c'
+        ? '<circle cx="' + cx + '" cy="' + cy + '" r="4" fill="' + s.color + '" stroke="#fff" stroke-width="2">' + tip + '</circle>'
+        : '<rect x="' + (cx - 4) + '" y="' + (cy - 4) + '" width="8" height="8" rx="1" fill="' + s.color + '" stroke="#fff" stroke-width="2">' + tip + '</rect>';
+    }).join('');
+    return '<path d="' + d + '" fill="none" stroke="' + s.color + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>' + marks;
+  }).join('');
+  const when = (o) => (o.at ? md(o.at) : '기록 시작 때') + '의 ' + krw(o.v) + '원';
+  const sentence = series.map((s) => {
+    const tail = s.now === s.lo.v ? ' 지금 값이 기록된 값 가운데 가장 낮아요.' : s.now === s.hi.v ? ' 지금 값이 기록된 값 가운데 가장 높아요.' : '';
+    return s.label + '는 ' + s.pts.length + '번 바뀌었어요. 가장 낮았을 때는 ' + when(s.lo) + ', 가장 높았을 때는 ' + when(s.hi) + '이에요.' + tail;
+  }).join(' ');
+  const rows = series.flatMap((s) => s.pts.map((q) => ({ ...q, label: s.label, color: s.color, shape: s.shape }))).sort((a, b) => (a.at < b.at ? 1 : a.at > b.at ? -1 : 0));
+  const shown = rows.slice(0, 10);
+  const sw = (s) => '<i class="ph-sw' + (s.shape === 's' ? ' is-sq' : '') + '" style="background:' + s.color + '"></i>';
+  const legend = series.map((s) => '<span>' + sw(s) + esc(s.label) + ' <b>₩' + krw(s.now) + '</b></span>').join('');
+  const table = '<table class="ph-table"><thead><tr><th scope="col">날짜</th><th scope="col">구분</th><th scope="col">바뀐 가격</th><th scope="col">변화</th></tr></thead><tbody>'
+    + shown.map((r) => '<tr><td>' + esc(md(r.at)) + '</td><td>' + sw(r) + esc(r.label) + '</td><td>₩' + krw(r.to) + '</td><td>' + (r.to > r.from ? '+' : '−') + '₩' + krw(Math.abs(r.to - r.from)) + '</td></tr>').join('')
+    + '</tbody></table>';
+  const aria = p.name + ' 가격 변동 그래프. ' + sentence;
+  return '<section class="block ph" aria-labelledby="ph-title"><h2 class="h2" id="ph-title">가격 변동 기록</h2>'
+    + '<p class="ph-sum">' + esc(md(firstAt)) + '부터 ' + esc(md(today)) + '까지 직구각이 기록한 변화예요. ' + esc(sentence) + '</p>'
+    + '<div class="ph-legend">' + legend + '</div>'
+    + '<svg class="ph-chart" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria) + '">' + grid
+    + '<text x="' + x(ts(firstAt)) + '" y="' + (H - 6) + '" text-anchor="middle" font-size="11" fill="#6B7280">' + esc(md(firstAt)) + '</text>'
+    + '<text x="' + (W - R) + '" y="' + (H - 6) + '" text-anchor="end" font-size="11" fill="#6B7280">' + esc(md(today)) + '</text>'
+    + lines + '</svg>'
+    + table
+    + (rows.length > shown.length ? '<p class="muted small">표에는 최근 ' + shown.length + '건만 있어요. 그 전 ' + (rows.length - shown.length) + '건은 그래프에 있어요.</p>' : '')
+    + '<p class="muted small">제휴 프로그램 공식 API와 화면 확인으로 기록한 값이에요. 모든 상품을 매시간 다시 보지는 않아서, 그 사이의 변화는 빠질 수 있어요.'
+    + (p.store === 'amazon' ? ' 아마존 쪽 가격은 기록에 싣지 않아요.' : ' 상품가는 배송비·세금을 더하기 전 값이에요.') + (/배송비/.test(p.domesticSource || '') ? ' 국내 최저가는 따로 붙는 배송비를 더한 값이에요.' : '') + '</p></section>';
+}
+
 function pageProduct(p) {
   const ev = p.ev;
   const v = VERDICT[ev.verdict];
@@ -583,6 +656,7 @@ ${domesticSaleNotice()}
   <h2 id="before-title">결제 전 30초 체크</h2>
   <div><a href="/guide#address">영문 주소 넣는 법</a><a href="/guide#pccc">통관부호 유효기간 확인</a><a href="/guide#combine">합산과세 주의</a></div>
 </section>
+${priceHistory(p)}
 ${qaHtml}
 ${guideBlock({ amazon: 'us', aliexpress: 'ali', iherb: 'iherb' }[p.store] || 'common', 3)}`;
   return layout({ title: `${p.name} 직구 vs 쿠팡 최종가, 관세 포함`, description: desc, urlPath: `/p/${p.slug}`, body, ld, image: p.image || '', scripts: ev.kind === 'priced' ? [] : ['/assets/mini-calc.js'] });
