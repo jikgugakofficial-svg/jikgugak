@@ -10,7 +10,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynB86MpNI",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-omega-3-premium-fish-oil-100-fish-gelatin-softgels-1-100-mg-per-softgel/62118",
     "sample": false,
-    "checkedAt": "2026.11.25 저녁",
+    "checkedAt": "2026.12.01 오전",
     "slug": "iherb-cgn-omega3-premium-100",
     "name": "캘리포니아골드뉴트리션 오메가3 프리미엄 피쉬 오일 100정",
     "priceKrw": 16579,
@@ -72,7 +72,7 @@
     "domesticUrl": "https://link.coupang.com/a/ibpAfOIwSW",
     "buyUrl": "https://kr.iherb.com/pr/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-tablets-100-mg-per-tablet/16567",
     "sample": false,
-    "checkedAt": "2026.11.25 저녁",
+    "checkedAt": "2026.12.01 오전",
     "slug": "iherb-doctors-best-magnesium-240",
     "name": "닥터스베스트 고흡수 마그네슘 240정 (1정당 100mg)",
     "priceKrw": 28026,
@@ -2178,7 +2178,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4TgU9I",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-jarro-dophilus-eps-120-veggie-caps-5-billion-cfu-per-capsule/7006",
     "sample": false,
-    "checkedAt": "2026.11.25 저녁",
+    "checkedAt": "2026.12.01 오전",
     "slug": "iherb-jarrow-dophilus-eps-120",
     "name": "자로우 도피러스 EPS 유산균 100억 CFU 120캡슐",
     "priceKrw": 52270,
@@ -4080,7 +4080,7 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.25 저녁",
+    "checkedAt": "2026.12.01 오전",
     "slug": "iherb-cgn-organic-spirulina-720",
     "name": "캘리포니아골드뉴트리션 유기농 스피룰리나 500mg 720정",
     "priceKrw": 41759,
@@ -6525,13 +6525,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 알리 자동",
+    "checkedAt": "2026.12.01 오전",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
     "priceKrw": 30047,
-    "domesticKrw": 57900,
+    "domesticKrw": 73100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
     "risks": [
@@ -6550,8 +6550,8 @@
       "domestic": "",
       "overseas": "",
       "model": "KZ ZS10 Pro X (4BA+1DD)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(KZ ZS10 PRO X, ZS10PROX)과 알리 제휴 API 제목(Stone's Store, KZ ZS10 PRO X)으로 맞춤(11/16 매니저). 마이크 유무·색은 따로 맞추지 않음. ZS10 Pro·ZS10 Pro 2와 다름",
-      "checkedAt": "2026.11.16"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(KZ ZS10 PRO X, ZS10PROX)과 알리 제휴 API 제목(Stone's Store, KZ ZS10 PRO X)으로 맞춤(11/16 매니저). 마이크 유무·색은 따로 맞추지 않음. ZS10 Pro·ZS10 Pro 2와 다름. 12/1 쿠팡 화면(8054846488) 확인: 상품명 KZ ZS10 PRO X, 판매자 상품 73,100원, 옵션 마이크 있는 검정",
+      "checkedAt": "2026.12.01"
     },
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005006677926866.html",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3IOfDxfy5k0cZweSr0E9Id3bYJ1909INSOJ6QLMb2CstkJTKk8GmE2bPSe2fy65BD1GDbQlPgMKwozaMyC6icFvRx6dxlu7yjjtywnyueENyenIu0CUYVODp6gBIqvo4E7zAk1GrGDRGasCHyLx0laZyyekNJ4IN4XMHxn1laj9bGvGs7p04H6WpueRpJwip7XvkWAVOeF4jEfhV1AdtgG9yrQddidjhGL0kLpfcmcwtk6I3rEwr2ddbRsTc9VmDDBrkYMuYiXbBW10IPLrY7ZWMpfggKQi7FJUxRTELqCwO073yreZptwn3OSBTgJ7tJ5IzlrJzK9e3Wl9RadO25oZqeirbfRtr0IMJPS6fscibLVx2JNsktqJLX7rLCTGUPsAF4qjMsjrYWuVO14hMsv23C4MtVFdMaN0tYajBxpKoHxAy9HBDq21FXMjSKY70Az00TocBLXpbLpyUDE1KxrasWAaBo65lAYqvDXwXPOQMYOXBev3e0Y828FIRfNi3SoOnMQpKcpnC5ABjJmoOszSAwFrHym3jLfWaHqkM5aQmTcQJeIjIdgYWc6Wqh9X94k7zUxmjKgnVBW89lN2CRCD7uadCQJuL55iL76Hak9E6Lv32EwABHEUZ7yDsNq4hUj0ZYgNI5EanSdevIre7BSfOPWlUeFCnYu5ByPlKPKzt4WHPfax8fQtMPFvBVhSSLORKntOxZyFX",
@@ -6605,6 +6605,13 @@
         "from": 29555,
         "to": 30047,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 57900,
+        "to": 73100,
+        "source": "쿠팡"
       }
     ]
   },
@@ -8290,7 +8297,7 @@
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
       "배송 1~3주",
-      "무선판(Deco Mini7W V2)과 다른 유선 모델이에요. 쿠팡 로켓 76,000원 상품은 무선판이에요",
+      "무선판(Deco Mini7W V2)과 다른 유선 모델이에요. 쿠팡 로켓배송 상품 중엔 무선판도 있으니 모델명을 확인하세요",
       "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
       "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
     ],
