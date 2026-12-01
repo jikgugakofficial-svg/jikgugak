@@ -877,11 +877,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Iw36i",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.01 쿠팡 자동",
     "slug": "amazon-sony-wh-1000xm6",
     "name": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 459000,
+    "domesticKrw": 468000,
     "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 459,750~), 무료배송 · 내일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0F3QJLD3B",
     "risks": [
@@ -932,6 +932,13 @@
         "from": 468000,
         "to": 459000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 459000,
+        "to": 468000,
+        "source": "쿠팡"
       }
     ]
   },
@@ -945,11 +952,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9ORzhI",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.01 쿠팡 자동",
     "slug": "amazon-logitech-mx-master-3s",
     "name": "로지텍 MX Master 3S 무선 마우스",
     "category": "it",
-    "domesticKrw": 91500,
+    "domesticKrw": 93590,
     "domesticSource": "쿠팡 로켓직구, 무료배송 · 3일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0B11LJ69K",
     "risks": [
@@ -1025,6 +1032,13 @@
         "field": "domesticKrw",
         "from": 87900,
         "to": 91500,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 91500,
+        "to": 93590,
         "source": "쿠팡"
       }
     ],
@@ -1292,12 +1306,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.01 쿠팡 자동",
     "slug": "amazon-sennheiser-hd600",
     "name": "젠하이저 HD 600 오픈형 헤드폰",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(10.22 확인)",
-    "domesticKrw": 340340,
+    "domesticKrw": 318000,
     "domesticSource": "쿠팡 쿠폰 적용가, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCantMWq",
     "buyUrl": "https://www.amazon.com/dp/B00004SY4H",
@@ -1384,6 +1398,13 @@
         "from": 325300,
         "to": 340340,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 340340,
+        "to": 318000,
+        "source": "쿠팡"
       }
     ]
   },
@@ -1395,12 +1416,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.26 쿠팡 자동",
+    "checkedAt": "2026.12.01 쿠팡 자동",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
-    "domesticKrw": 467700,
+    "domesticKrw": 482700,
     "domesticSource": "쿠팡, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
@@ -1417,13 +1438,6 @@
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9153372586",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9251/b5b67e869837e0a35a1adf7e04e0640bc455b92c9d48463d3b8348dff49a.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "domesticKrw",
-        "from": 519000,
-        "to": 482700,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.11",
         "field": "domesticKrw",
@@ -1485,6 +1499,13 @@
         "field": "domesticKrw",
         "from": 519000,
         "to": 467700,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 467700,
+        "to": 482700,
         "source": "쿠팡"
       }
     ],
@@ -1553,12 +1574,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.01 쿠팡 자동",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 54400,
+    "domesticKrw": 54000,
     "domesticSource": "쿠팡 일반판매가(와우 49,780), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
@@ -1602,6 +1623,13 @@
         "field": "domesticKrw",
         "from": 52400,
         "to": 54400,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "domesticKrw",
+        "from": 54400,
+        "to": 54000,
         "source": "쿠팡"
       }
     ],
@@ -4843,11 +4871,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.24 저녁",
+    "checkedAt": "2026.12.01 알리 자동",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 35336,
+    "priceKrw": 31785,
     "domesticKrw": 56070,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -4874,13 +4902,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "priceKrw",
-        "from": 35680,
-        "to": 35316,
-        "source": "알리"
-      },
       {
         "at": "2026.11.11",
         "field": "priceKrw",
@@ -4943,6 +4964,13 @@
         "from": 35112,
         "to": 35336,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "priceKrw",
+        "from": 35336,
+        "to": 31785,
+        "source": "알리"
       }
     ]
   },
@@ -7209,7 +7237,8 @@
       "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(SHURE 슈어 SM7B 보컬 방송 녹음용 다이나믹 마이크)과 아마존 ASIN(웹 검색: desertcart 여러 나라 사이트, 아마존 화면은 열지 않음)으로 맞춤. 쿠팡 105,900·127,500원 'SM7B' 표기 상품은 정품가와 너무 달라 비교에서 뺌(11/18 매니저)",
       "checkedAt": "2026.11.18"
     },
-    "domesticUrl": "https://link.coupang.com/a/iLSToJT7OC"
+    "domesticUrl": "https://link.coupang.com/a/iLSToJT7OC",
+    "image": "https://ads-partners.coupang.com/image1/K1zDx1PCHNTd1cZ0KxYulis5at-HS1WjIJxzAycNUAdx4XCKxN19TI58ZUmwUKGoRaNAI5Am2fESGoc2aVy_wGJuq-MU5XViVCyB-Fet16FBTZ2qFnvzfqBYx4eDauVE-iY5EBH4gV9bAJD1cFhAyO7daNy2wC69ugiu_2EpA8jTNnqVlV2qjjUQ07jr-N-YxQBJrUziODKcBjuFIbA2XOQZBu6qeEi8SqLC-gP-ICmr7OhNsUUYpltxIZDwyUGWC3pX_w8wiAbXcx9TLMj4nAhpoI5kGxBbGV5a-1hRhgbBUHHmVNceokl9YZ_uS3K_uMX5k-ywf-HEjEMa38UhgxpzEZf35_6EljZP4S6lDdhMV-spC64sTCyAYuDcO9CXd2Rgi7lwf_tJePiSrVldAxZG124T4AHcD8TNwOyfoCRw7IA20v_QbDrGcWx9-rneFCFBYjKC-6EAGSo37s966S2QwmIKBxJ4uyRvpML6zWwnlOrfKbDlwWiJ7ngFNv9-LMNK4SrdwLJiDhIZuKCe8ZRMwXD0vJykPl41g7viiQ=="
   },
   {
     "store": "aliexpress",
@@ -7219,13 +7248,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.24 저녁",
+    "checkedAt": "2026.12.01 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9774599606",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004887739101.html",
     "slug": "ali-redragon-k530-pro",
     "name": "레드라곤 K530 PRO 드라코닉 60% 무선 기계식 키보드",
     "category": "it",
-    "priceKrw": 29403,
+    "priceKrw": 28936,
     "domesticKrw": 75290,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7273,6 +7302,13 @@
         "from": 29217,
         "to": 29403,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.01",
+        "field": "priceKrw",
+        "from": 29403,
+        "to": 28936,
+        "source": "알리"
       }
     ]
   },
@@ -8434,13 +8470,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.12.01 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
     "slug": "ali-fnirsi-lpm-10a",
     "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
     "category": "it",
-    "priceKrw": 55831,
+    "priceKrw": 55241,
     "domesticKrw": 87500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8466,6 +8502,15 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5NXXw9Nbo",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C23nh6DDRwT0UQKGXYvfc9aBnbeiuHKTyZwN0NQBe9082MbfrMWUbnrO09Zy468zsnDNOWN0hRWJ0WZ7cFOq1ziF24KgxAs3fY3OEdJvTFhbj2hW7pzdXElelcHwgjRg1ttxHJWrqwINJm0Y00UuDsz5WTFgMrmaP9ilohOX1bcLiWYCQfvdwklDvzbG7Ex8JyQ6GxFm4RXKEhFtXuMh2z7854LrCfOIA0DNSkbtdOHghJrnGVG0klceSmB9b3fE32frhBLJJ98r25e8jdjDA5fYPJFOBBrBRcxivZ5rwrk4OOio1hxYilYbRfV7k5sq4lAJfQW6rlXqECCe9mvTW6ssyCYomkHX8JTebo2VFpadG1oabZ8wrIR4sQx6pzQSF54TQQowQlNtWXCtcBdxuzYiYtrn3tXe28tDzpHHwdLkgpfwovfqModv7khZLcKm73KOhVVIRofti06SZsaNYBa5xEvigao6PQDz44JM9E0fsQxSd3cQbCCj4kYDbGsHYJAcFGXTWozwbFnUd9YZIMFMYzO0MMFbYiC2Zue5MgTqRFuFu6yz0vZ9R8ylxcjdP0vBhMdcK1WgvDzJmIS6CiuUJWXspPlzSQjPNQbi6NEGvJy2lM7YLMcFjWSSlc9LsGapqIq7CCcUbNMSuW3aFz7jEZQiqiEJ8caV5wqAgrswYjpxxiOCiwNA63oDBhKwfxcnZv9g9nch04",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6f4496d6cffd453aa1601afeb05890baY.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6f4496d6cffd453aa1601afeb05890baY.jpg",
+    "priceLog": [
+      {
+        "at": "2026.12.01",
+        "field": "priceKrw",
+        "from": 55831,
+        "to": 55241,
+        "source": "알리"
+      }
+    ]
   }
 ]

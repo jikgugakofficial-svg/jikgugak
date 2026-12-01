@@ -83,59 +83,59 @@
     "amazon-sony-wh-1000xm6": {
       "productId": "8832674019",
       "keyword": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
-      "at": "2026-11-28T04:59:10.910Z",
-      "recordedKrw": 468000,
+      "at": "2026-12-01T05:06:37.273Z",
+      "recordedKrw": 459000,
       "found": true,
-      "apiPrice": 459000,
+      "apiPrice": 468000,
       "isRocket": true,
-      "diff": -9000,
+      "diff": 9000,
       "result": "applied"
     },
     "amazon-logitech-mx-master-3s": {
       "productId": "7242698793",
       "keyword": "로지텍 MX Master 3S 무선 마우스",
-      "at": "2026-11-28T04:59:14.893Z",
-      "recordedKrw": 87900,
+      "at": "2026-12-01T05:06:41.289Z",
+      "recordedKrw": 91500,
       "found": true,
-      "apiPrice": 91500,
+      "apiPrice": 93590,
       "isRocket": false,
-      "diff": 3600,
+      "diff": 2090,
       "result": "applied"
     },
     "amazon-crocs-classic-clog": {
       "productId": "7320672616",
       "keyword": "크록스 클래식 클로그 10001",
-      "at": "2026-11-28T04:59:19.067Z",
-      "recordedKrw": 56900,
+      "at": "2026-12-01T05:06:45.372Z",
+      "recordedKrw": 55640,
       "found": true,
       "apiPrice": 55640,
       "isRocket": false,
-      "diff": -1260,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-stanley-quencher-40oz": {
       "productId": "6792297030",
       "keyword": "스탠리 퀜처 H2.0 텀블러 1.18L",
-      "at": "2026-11-28T04:59:23.093Z",
+      "at": "2026-12-01T05:06:49.604Z",
       "recordedKrw": 38400,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-timemore-c3s-grinder": {
       "productId": "7320682315",
       "keyword": "타임모어 C3S 핸드 커피 그라인더",
-      "at": "2026-11-28T04:59:26.927Z",
-      "recordedKrw": 51080,
+      "at": "2026-12-01T05:06:53.597Z",
+      "recordedKrw": 48530,
       "found": true,
       "apiPrice": 48530,
       "isRocket": false,
-      "diff": -2550,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "iherb-on-gold-standard-whey-5lb": {
       "productId": "6714215076",
       "keyword": "옵티멈 골드 스탠다드 100% 웨이 프로틴 2.27kg",
-      "at": "2026-11-28T04:59:31.013Z",
+      "at": "2026-12-01T05:06:57.470Z",
       "recordedKrw": 137500,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -143,29 +143,29 @@
     "amazon-sennheiser-hd600": {
       "productId": "8542629824",
       "keyword": "젠하이저 HD 600 오픈형 헤드폰",
-      "at": "2026-11-28T14:32:13.354Z",
-      "recordedKrw": 325300,
+      "at": "2026-12-01T05:07:01.270Z",
+      "recordedKrw": 340340,
       "found": true,
-      "apiPrice": 340340,
+      "apiPrice": 318000,
       "isRocket": true,
-      "diff": 15040,
+      "diff": -22340,
       "result": "applied"
     },
     "amazon-bose-qc-ultra-headphones-2": {
       "productId": "9153372586",
       "keyword": "보스 QC 울트라 헤드폰 2세대",
-      "at": "2026-11-28T14:32:21.160Z",
+      "at": "2026-12-01T05:07:09.406Z",
       "recordedKrw": 467700,
       "found": true,
-      "apiPrice": 467700,
+      "apiPrice": 482700,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": 15000,
+      "result": "applied"
     },
     "amazon-audio-technica-ath-m50x": {
       "productId": "301650987",
       "keyword": "오디오테크니카 ATH-M50x 모니터 헤드폰",
-      "at": "2026-11-28T14:32:25.291Z",
+      "at": "2026-12-01T05:07:13.432Z",
       "recordedKrw": 209280,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -173,18 +173,18 @@
     "amazon-aeropress-original": {
       "productId": "8123350236",
       "keyword": "에어로프레스 오리지널 커피메이커",
-      "at": "2026-11-28T14:32:37.215Z",
-      "recordedKrw": 52400,
+      "at": "2026-12-01T05:07:25.443Z",
+      "recordedKrw": 54400,
       "found": true,
-      "apiPrice": 54400,
+      "apiPrice": 54000,
       "isRocket": true,
-      "diff": 2000,
+      "diff": -400,
       "result": "applied"
     },
     "ali-qcy-h3-anc-headphones": {
       "productId": "7876965230",
       "keyword": "QCY H3 ANC 노이즈캔슬링 헤드폰",
-      "at": "2026-11-28T14:32:41.278Z",
+      "at": "2026-12-01T05:07:29.743Z",
       "recordedKrw": 40870,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -192,7 +192,7 @@
     "ali-xiaomi-smart-band-10-pro": {
       "productId": "9644182900",
       "keyword": "샤오미 스마트 밴드 10 프로",
-      "at": "2026-11-28T14:32:45.231Z",
+      "at": "2026-12-01T05:07:33.321Z",
       "recordedKrw": 99600,
       "found": true,
       "apiPrice": 99600,
@@ -802,15 +802,19 @@
     "amazon-shure-sm7b": {
       "productId": "8526632283",
       "keyword": "슈어 SM7B 다이내믹 보컬 마이크",
-      "at": "2026-11-28T14:32:29.182Z",
+      "at": "2026-12-01T05:07:17.663Z",
       "recordedKrw": 838350,
-      "found": false,
-      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "imageAdded": true,
+      "found": true,
+      "apiPrice": 838350,
+      "isRocket": false,
+      "diff": 0,
+      "result": "same"
     },
     "ali-redragon-k530-pro": {
       "productId": "9774599606",
       "keyword": "레드라곤 K530 PRO 드라코닉 60% 무선 기계식 키보드",
-      "at": "2026-11-28T14:32:33.208Z",
+      "at": "2026-12-01T05:07:21.461Z",
       "recordedKrw": 75290,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -818,10 +822,10 @@
     "ali-sonoff-zbminir2": {
       "productId": "9319489567",
       "keyword": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
-      "at": "2026-11-28T14:32:17.207Z",
+      "at": "2026-12-01T05:07:05.551Z",
       "recordedKrw": 29100,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-doctors-best-ala-600-180": {
       "productId": "8460206154",
@@ -1043,5 +1047,5 @@
       "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-11-30T14:29:54.545Z"
+  "updatedAt": "2026-12-01T05:07:37.476Z"
 }
