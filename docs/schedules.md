@@ -12,6 +12,8 @@ Claude 예약 작업은 저장소 밖에 있어서 여기에 적어 둬요. 새�
 | 이름 | 언제 (KST) | 하는 일 | ID |
 | --- | --- | --- | --- |
 | 직구각 스레드 당일 확인 | 일~금 10:05 | 그날 `content/<오늘>-th-*/publish.json` livecheck → approved:true(5% 규칙), 게시(11:22) 시각 넘겨 실행되면 승인 안 하고 보고. 없는 날은 그냥 끝 | jikgugak-thread-livecheck |
+| 직구각 게시 확인 (스레드 11:22 뒤) **(12/2 운영자 결정, 법정 ③)** | 매일 11:33(앱이 몇 분 늦춰 11:43쯤 돎) | 오늘 `publish.json` approved:true·예약 시각 지남·`publish-result.json` 없음인 폴더가 있으면 publish 작업을 한 번 수동 실행 → 결과를 status.md 맨 위에 기록. approved:false는 건드리지 않음, 없으면 아무것도 안 함 | 앱 · jikgugak-publish-check-thread |
+| 직구각 게시 확인 (릴스 12:25 뒤) **(12/2)** | 매일 12:37 | 위와 같음(릴스·낮 글) | 앱 · jikgugak-publish-check-reel |
 | 직구각 아침 점검 (가격·세일) | 매일 10:30 | 가격(매니저 브라우저)·세일(sale-scout)·월요일 과세환율·후보 확인, site-inspector 점검 → 바뀐 것만 커밋, 3~6줄 보고 + **오늘 할 일 정리 `docs/today.md`**(11/23 운영자: 묻지 않아도 매일 자동으로. 오늘 올라가는 것·대표님 할 일·매니저 할 일·어제 숫자·이번 주 준비 상태, 목·금엔 다음 주 준비도 확인) | jikgugak-morning-check |
 | 직구각 저녁 점검 (가격만) | 매일 18:00 | 가격만, 브라우저 안 열리면 건너뜀 | jikgugak-evening-check |
 | 직구각 상품 찾기·등록 **(11/30 16:02 운영자 "멈춰"로 끔, 12/2 법정 안건 ⑥ 답까지. 아침 점검의 후보 등록 단계도 멈춤)** | **매일 13:30**(11/9 운영자: 상품 서치·등록 꾸준히) | product-scout 1~3명 후보 → 쿠팡 공식 API·아마존 ASIN 웹 검색·알리 /api/item·아이허브 화면 확인 → 통과만 등록, 제휴 링크는 gh로 Actions links → 빌드·점검·푸시 | jikgugak-weekly-candidates |
