@@ -414,7 +414,7 @@
     "amazon-beats-studio-pro": {
       "productId": "7568571509",
       "keyword": "비츠 스튜디오 프로 무선 헤드폰",
-      "at": "2026-11-28T21:55:01.316Z",
+      "at": "2026-12-02T22:03:27.191Z",
       "recordedKrw": 218000,
       "found": true,
       "apiPrice": 218000,
@@ -425,15 +425,15 @@
     "amazon-beats-powerbeats-pro-2": {
       "productId": "8605086546",
       "keyword": "비츠 파워비츠 프로 2 운동용 이어폰",
-      "at": "2026-11-28T21:55:05.354Z",
+      "at": "2026-12-02T22:03:31.145Z",
       "recordedKrw": 254030,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-beats-solo-4": {
       "productId": "8163708318",
       "keyword": "비츠 솔로 4 무선 헤드폰",
-      "at": "2026-11-28T21:55:09.364Z",
+      "at": "2026-12-02T22:03:35.056Z",
       "recordedKrw": 201750,
       "found": true,
       "apiPrice": 201750,
@@ -444,7 +444,7 @@
     "amazon-bose-qc-headphones": {
       "productId": "7579231557",
       "keyword": "보스 QC 헤드폰",
-      "at": "2026-11-29T03:18:01.356Z",
+      "at": "2026-12-02T22:03:59.142Z",
       "recordedKrw": 269000,
       "found": true,
       "apiPrice": 349000,
@@ -455,7 +455,7 @@
     "amazon-bose-qc-earbuds": {
       "productId": "8350898413",
       "keyword": "보스 QC 이어버드",
-      "at": "2026-11-29T03:18:04.241Z",
+      "at": "2026-12-02T22:04:03.118Z",
       "recordedKrw": 164000,
       "found": true,
       "apiPrice": 229000,
@@ -466,7 +466,7 @@
     "amazon-bose-qc-ultra-earbuds-2": {
       "productId": "8903883649",
       "keyword": "보스 QC 울트라 이어버드 2세대",
-      "at": "2026-11-29T03:18:08.199Z",
+      "at": "2026-12-02T22:04:07.161Z",
       "recordedKrw": 359000,
       "found": true,
       "apiPrice": 359000,
@@ -759,7 +759,7 @@
     "amazon-beats-pill-2024-matte-black": {
       "productId": "9570716552",
       "keyword": "비츠 필 블루투스 스피커 2024",
-      "at": "2026-11-29T03:18:12.218Z",
+      "at": "2026-12-02T22:04:11.164Z",
       "recordedKrw": 242620,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -767,7 +767,7 @@
     "ali-baseus-bowie-mp1": {
       "productId": "9719002042",
       "keyword": "베이스어스 보위 MP1 ANC 무선 이어폰",
-      "at": "2026-11-29T03:18:16.379Z",
+      "at": "2026-12-02T22:04:15.215Z",
       "recordedKrw": 135900,
       "found": true,
       "apiPrice": 135900,
@@ -778,7 +778,7 @@
     "ali-truthear-zero-red": {
       "productId": "9498763335",
       "keyword": "트루히어 x 크리나클 제로:레드 유선 이어폰",
-      "at": "2026-11-29T03:18:20.303Z",
+      "at": "2026-12-02T22:04:19.149Z",
       "recordedKrw": 126870,
       "found": false,
       "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -786,10 +786,10 @@
     "ali-tangzu-waner-sg2-red-lion": {
       "productId": "9691700942",
       "keyword": "탕주 완얼 S.G II 레드 라이온 유선 이어폰",
-      "at": "2026-11-29T03:18:24.545Z",
+      "at": "2026-12-02T22:04:23.158Z",
       "recordedKrw": 58500,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-sonoff-minir4": {
       "productId": "9555459833",
@@ -863,31 +863,34 @@
     "ali-edifier-x3-pro": {
       "productId": "9543665355",
       "keyword": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
-      "at": "2026-11-28T21:55:13.395Z",
+      "at": "2026-12-02T22:03:39.180Z",
       "recordedKrw": 69950,
-      "found": false,
-      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "found": true,
+      "apiPrice": 69950,
+      "isRocket": false,
+      "diff": 0,
+      "result": "same"
     },
     "ali-edifier-evobuds": {
       "productId": "9143978758",
       "keyword": "에디파이어 에보버즈 세미인이어 노이즈캔슬링 이어폰",
-      "at": "2026-11-28T21:55:17.345Z",
+      "at": "2026-12-02T22:03:43.191Z",
       "recordedKrw": 96240,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-soundpeats-pop-clip2": {
       "productId": "9552899870",
       "keyword": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
-      "at": "2026-11-28T21:55:21.338Z",
+      "at": "2026-12-02T22:03:47.103Z",
       "recordedKrw": 82900,
       "found": false,
-      "note": "검색 상위 8개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-sharge-icemag-3": {
       "productId": "9709885359",
       "keyword": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh",
-      "at": "2026-11-29T03:17:52.491Z",
+      "at": "2026-12-02T22:03:51.130Z",
       "recordedKrw": 146000,
       "found": false,
       "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -895,12 +898,12 @@
     "ali-soundpeats-clip1": {
       "productId": "9205300277",
       "keyword": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
-      "at": "2026-11-29T03:17:56.251Z",
-      "recordedKrw": 68960,
+      "at": "2026-12-02T22:03:55.130Z",
+      "recordedKrw": 71100,
       "found": true,
       "apiPrice": 85000,
       "isRocket": true,
-      "diff": 16040,
+      "diff": 13900,
       "result": "held"
     },
     "iherb-now-rhodiola-500-120": {
@@ -1047,5 +1050,5 @@
       "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-02T00:24:38.229Z"
+  "updatedAt": "2026-12-02T22:04:27.131Z"
 }
