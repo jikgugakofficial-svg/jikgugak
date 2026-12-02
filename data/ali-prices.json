@@ -297,27 +297,26 @@
     },
     "ali-nitecore-edc37": {
       "itemId": "1005010375163129",
-      "at": "2026-11-25T10:31:04.038Z",
+      "at": "2026-12-02T00:24:38.230Z",
       "recordedKrw": 124009,
       "found": true,
-      "apiPrice": 124009,
-      "result": "same"
+      "apiPrice": 122334,
+      "result": "applied"
     },
     "ali-ravemen-fr500": {
       "itemId": "1005009135052399",
-      "at": "2026-11-25T10:31:06.344Z",
+      "at": "2026-12-02T00:24:40.908Z",
       "recordedKrw": 58757,
       "found": true,
-      "apiPrice": 58757,
-      "result": "same"
+      "apiPrice": 64458,
+      "result": "applied"
     },
     "ali-magene-s3plus": {
       "itemId": "1005004995165695",
-      "at": "2026-11-25T10:31:07.078Z",
+      "at": "2026-12-02T00:24:41.663Z",
       "recordedKrw": 17833,
-      "found": true,
-      "apiPrice": 17833,
-      "result": "same"
+      "found": false,
+      "note": "not_found"
     },
     "ali-fnirsi-dso-tc3": {
       "itemId": "1005005292253988",
@@ -407,5 +406,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-01T05:07:40.891Z"
+  "updatedAt": "2026-12-02T00:24:42.011Z"
 }

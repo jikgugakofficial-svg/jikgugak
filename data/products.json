@@ -7868,13 +7868,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.25 쿠팡 API 매니저",
+    "checkedAt": "2026.12.02 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8942890682",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010375163129.html",
     "slug": "ali-nitecore-edc37",
     "name": "나이트코어 EDC37 8000루멘 EDC 손전등",
     "category": "home",
-    "priceKrw": 124009,
+    "priceKrw": 122334,
     "domesticKrw": 189370,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7898,7 +7898,16 @@
     },
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2pzvZk0Yox66sUp5EA0v2sP1fC7t1CgZOjScyTlgw1qc64WQkP6RYNutqbSjlx7iPfIYhtm3BJHWjepp4w43qAUaB7BAkEZ6AEEBim4tmWMsILj2m97uXqsekQwSDVX1iRY1T4WjzhHVK1TJqhDaRGqD5zCVlQSaHZMMqTroEIN3bzWUBUbMgiR5RZtsxIgoxFogGIei18L7zdlOiw2ZWeMW58hRTg3V1GV3mudoHX5l0J8ZOixMyxj8yKIw8UItvd9jTcjzzFepaBM7NaakrNT51mAXUCxhJlYhFg4DmOfixQnisfrwofVbFITcd9G3NY9wL2LFVD8PS6pN0errE5XfgCbjS7D5sCKewn7slyA7bxnI9shiTOK2qH9YzGkhfznK9jOQw3UBwPi0IpI0glnrFvZTZkO4mWiCyggfpaxlUEZGXyNrISRP3ZtkVLhXgztO3J1FJQ17Zc6us6tqJHemQHVfteRq4I1flnfWrBzfC8OtVsGxENT2IyD10pZvn5J9ZgBRL5VpwzsPL5ZhZ8ozoATHi0yDAgRkrvPjKu5Pa79uiQ1axNlvGoDblEommgor6mhBHujlMyXW9fqgMAWihHufwdVfrzh2WAW6gTPxGUnTmozz8vWBtD5ACYOYhrdk7gdKjT8Y3BeZm4Jdh2xnUI2q36ewMPZOliab3j1UTOJYHpXnbcBrlPpW1E87tlTxZoDbP7hsN",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S54ec760a539b4065b914d0fa251dfab9k.jpg",
-    "domesticUrl": "https://link.coupang.com/a/iXvkKcR4lU"
+    "domesticUrl": "https://link.coupang.com/a/iXvkKcR4lU",
+    "priceLog": [
+      {
+        "at": "2026.12.02",
+        "field": "priceKrw",
+        "from": 124009,
+        "to": 122334,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
@@ -7908,13 +7917,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.25 쿠팡 자동",
+    "checkedAt": "2026.12.02 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9553969101",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009135052399.html",
     "slug": "ali-ravemen-fr500",
     "name": "레이브맨 FR500 자전거 전조등(가민·와후 마운트 호환)",
     "category": "home",
-    "priceKrw": 58757,
+    "priceKrw": 64458,
     "domesticKrw": 99260,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7946,6 +7955,13 @@
         "from": 99110,
         "to": 99260,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.02",
+        "field": "priceKrw",
+        "from": 58757,
+        "to": 64458,
+        "source": "알리"
       }
     ]
   },
