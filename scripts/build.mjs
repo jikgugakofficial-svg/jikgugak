@@ -444,6 +444,33 @@ function matchLine(p) {
   return `<p class="match-line">${icon.check || ''}${txt}${when}</p>`;
 }
 
+// 영수증 줄마다 근거(12/2 운영자 "판결대로 해", 법정 ⑦ ㉠): 한도·세금 줄이 어느 관세청 안내에서 나온 건지 영수증 안에 펼쳐 보여 줘요.
+// 주소 셋은 매니저가 12/2 원문을 열어 확인: FAQ 463(목록통관 150달러·미국발 200달러), FAQ 501(건강기능식품은 물품가격 + 운송료 150달러), 예상세액 조회(넘으면 공제 없이 총과세가격에 과세).
+const SRC = {
+  limit: 'https://www.customs.go.kr/call/ad/crmcc/selectFaqViewPage.do?mi=6822&cnslKnwlSrno=463',
+  supp: 'https://www.customs.go.kr/call/ad/crmcc/selectFaqViewPage.do?mi=6822&cnslKnwlSrno=501',
+  tax: 'https://www.customs.go.kr/kcs/ad/tax/BuyTaxCalculation.do',
+};
+const srcLink = (k, label) => '<a href="' + esc(SRC[k]) + '" target="_blank" rel="noopener">' + label + '</a>';
+// o가 있으면 상품 페이지용(그 상품의 한도·품목·세율로), 없으면 계산기용(일반 설명)
+function receiptSources(o) {
+  const li = [];
+  if (o) {
+    li.push('<li><b>상품가·배송비</b> ' + esc(o.priceNote) + '</li>');
+    li.push(o.listClearance
+      ? '<li><b>면세 한도 $' + o.limit + '</b> 물품가격이 150달러(미국에서 특송으로 오면 200달러) 이하면 관세·부가세가 없어요. 일반 물품은 국제 배송비를 빼고 물품가격만 봐요. ' + srcLink('limit', '관세청 안내: 목록통관의 범위') + '</li>'
+      : '<li><b>면세 한도 $' + o.limit + '</b> ' + esc(o.catLabel) + '은 어디서 와도 150달러 기준이고, 물품가격에 배송비를 합친 금액으로 봐요. ' + srcLink('supp', '관세청 안내: 건강기능식품 통관') + '</li>');
+    li.push('<li><b>관세 ' + o.ratePct + '%</b> ' + esc(o.catLabel) + '에 쓰는 기본세율 예시예요. 품목 분류에 따라 실제 세율은 다를 수 있어요. ' + srcLink('tax', '관세청 해외직구물품 예상세액 조회') + '</li>');
+  } else {
+    li.push('<li><b>면세 한도</b> 물품가격이 150달러(미국에서 특송으로 오면 200달러) 이하면 관세·부가세가 없어요. 일반 물품은 국제 배송비를 빼고 물품가격만 봐요. ' + srcLink('limit', '관세청 안내: 목록통관의 범위') + '</li>');
+    li.push('<li><b>건강기능식품·식품</b> 어디서 와도 150달러 기준이고, 물품가격에 배송비를 합친 금액으로 봐요. ' + srcLink('supp', '관세청 안내: 건강기능식품 통관') + '</li>');
+    li.push('<li><b>관세</b> 종류마다 쓰는 기본세율 예시예요. 품목 분류에 따라 실제 세율은 다를 수 있어요. ' + srcLink('tax', '관세청 해외직구물품 예상세액 조회') + '</li>');
+  }
+  li.push('<li><b>부가세 10%</b> 한도를 넘으면 공제 없이 물품가격과 배송비를 합친 전체에 관세가 붙고, 거기에 관세를 더한 금액의 10%가 부가세예요. ' + srcLink('tax', '관세청 면세 기준 안내') + '</li>');
+  li.push('<li><b>환율</b> ' + esc(site.fx.label) + '. 한도와 세금은 이 환율로 계산해요.</li>');
+  return '<details class="r-src"><summary>줄마다 근거 보기</summary><ul>' + li.join('') + '</ul></details>';
+}
+
 // 가격 변동 기록(12/1 운영자 "응, 만들어"): products.json의 priceLog를 날짜별로 줄여 그래프와 표로 보여 줘요.
 // 같은 날 여러 번 바뀐 값은 그날 마지막 값만 쓰고, 결국 그대로면 뺍니다(다른 판매자 값이 잠깐 섞인 기록).
 // 아마존 쪽 가격은 싣지 않아요(절대 규칙 2). 색은 색각 이상 구분 검사를 통과한 두 색(#3558A8 · #D23A10)이에요.
@@ -564,6 +591,7 @@ ${matchLine(p)}
   <div class="r-row"><span>부가세 10%</span><span${c.dutyFree ? ' class="ok"' : ''}>₩${krw(c.vat)}${c.dutyFree ? ' · 면세' : ''}</span></div>
   <div class="r-total"><span>합계</span><span>₩${krw(c.total)}</span></div>
   <small>${esc(site.fx.label)} · 최종 세액은 세관 고지를 따라요</small>
+  ${receiptSources({ limit: c.limit, listClearance: cat.listClearance, catLabel: cat.label, ratePct: Math.round(c.rate * 100), priceNote: p.store === 'aliexpress' ? '알리익스프레스 제휴 프로그램 공식 API로 받은 일반가예요(신규 회원가·쿠폰 적용 전).' : p.storeName + ' 상품 화면에서 확인한 값이에요.' })}
 </div>
 <div class="signal"><div class="lights" aria-hidden="true"><i class="${sig[0]}"></i><i class="${sig[1]}"></i><i class="${sig[2]}"></i></div><span>${sigText}</span></div>
 ${ev.verdict !== 'good' && (p.krwPriced ? ev.beKrw != null : ev.breakeven != null) ? `<p class="muted small">이 상품은 ${esc(p.storeName)} 가격이 <b>${p.krwPriced ? '₩' + krw(ev.beKrw) : '$' + ev.breakeven} 이하</b>로 내려가면 직구각이에요.</p>` : ''}`;
@@ -694,6 +722,7 @@ function pageCalculator() {
       <div class="r-row"><span data-r="rate">관세</span><span data-r="duty">-</span></div>
       <div class="r-row"><span>부가세 10%</span><span data-r="vat">-</span></div>
       <div class="r-total"><span>최종 체감가</span><span data-r="total">-</span></div>
+      ${receiptSources()}
     </div>
     <div class="be" data-out-be></div>
     <p class="calc-next"><a href="/search" data-out-next>국내 최저가를 모르면 상품 이름으로 찾아보기 →</a></p>
@@ -729,6 +758,7 @@ function pageCalculator() {
       <div class="r-row"><span>부가세 10%</span><span data-cr="vat">-</span></div>
       <div class="r-total"><span>최종 체감가</span><span data-cr="total">-</span></div>
       <div class="r-row" data-cr-domrow hidden><span>국내가 합계</span><span data-cr="dom">-</span></div>
+      ${receiptSources()}
     </div>
     <p class="muted small">쇼핑몰마다 한 상자로 보고 계산해요(특송 기준). 같은 판매자에게 같은 날 산 물건은 따로 주문·배송해도 합쳐질 수 있어요(<a href="/guide#combine">합산과세</a>, 판매자·구매일이 다르면 따로 보는 게 원칙). 알리는 판매자가 다르면 따로 계산될 수도 있지만, 여기선 넉넉하게 합쳐서 봐요. ${esc(FX_LABEL)}. 관세율은 품목별 기본세율 예시이며 실제 세액은 세관 고지를 따릅니다.</p>
     <button type="button" class="btn btn-line" data-cart-clear>장바구니 비우기</button>
