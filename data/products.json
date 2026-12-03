@@ -4292,7 +4292,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2026.11.17 쿠팡 자동",
+    "checkedAt": "2026.12.03 오전 쿠팡 매니저",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
@@ -4317,7 +4317,7 @@
       "domestic": "",
       "overseas": "ASIN B0CCZ26B5V",
       "model": "Bose QuietComfort Headphones(1세대) 블랙",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 같은 상품 번호에 색별 가격이 달라 API 최신값 사용",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 같은 상품 번호에 색별 가격이 달라 API 최신값 사용 / 12/3 매니저 쿠팡 화면: 269,000원(쿠폰 80,000원 할인, 할인 전 349,000원, 기본 옵션 화이트스모크) 그대로, API 349,000원은 쿠폰 전 가격",
       "checkedAt": "2026.11.09"
     },
     "image": "https://ads-partners.coupang.com/image1/yToGrRHYPIWzKCe_yZJ4xQspO7V-R6Owsj4dCcW9GC-NXZpy4fnm5TrYJg_XjCxx9JQLP5zqakD5TkUvSEEDsk3FErMfU2MFCOlvFGq4Z4Qu1YidQAUeNwcgB0yjEaUu270s6H3n4fA9tFMA_ODa2UXBWbzIPDYsbtGhnv9oFeWFL9E0VuOpkEAtPCdKY85XOqbVLOvt4UqWPUIkLHa5USy-vkeN0nvUHh2T5ml73oTB7mXqJ89lSn5j9iV1W1H_U6VCiz1X7w3xehTFGJYdIiJ46t51Kqp8mz_F-x0JXbCxsMlx2ZiLZGQQBkEwAVz2u0hiP5NYcMoglvkZVkbJJevRoMFX-vx1bK880XOb9wGbqhsZTMPtJBoBpS28I3yrcdO9Fsat1G7vg8Ppy2e-5dwhdPRTaq96dfXta65t8Mc8L3zSV9DDWx0KbFMsoU8LalyeKsellBtl5mEmQy2bXT5-1on1pTWFZbz2-wmM6WKBUHDovqE3M-nfX4EXguVTyOolM17iF3ngkiyai33lh8MRU7UBaER-xLsTKml3H7o=",
@@ -4356,11 +4356,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.11.13 쿠팡 자동",
+    "checkedAt": "2026.12.03 오전 쿠팡 매니저",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
-    "domesticKrw": 164000,
+    "domesticKrw": 169000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
@@ -4380,7 +4380,7 @@
       "domestic": "",
       "overseas": "ASIN B0D8BZDPXB",
       "model": "Bose QuietComfort Earbuds(2024) 블랙 888507-0100",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 색 옵션 미확인",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 색 옵션 미확인 / 12/3 매니저 쿠팡 화면: 기본 옵션 화이트 스모크 169,000원(할인 전 229,000원, 판매자 엑스나인), 블랙 옵션 가격은 따로 못 봄",
       "checkedAt": "2026.11.09"
     },
     "image": "https://ads-partners.coupang.com/image1/SIRyVTEtc2HV7U0xSKRM55Mjy0CF9Xnot5hz4Cpl1ft3vibjCf6zeaFnGyUJp_JfEPs3EIryPx2Dpizv46AmiBls34s9dGwKYdu55YJGybNTjAkOoU79tskTQhhOmPgwVZHGwnv7Rvmflzoh04tXcTngXJAZqplSMD0aPFa7OB7xoRda1bcZzmKXKelkbqwBxvEvOclXXLXJN0YgPOIzukBWR1b0SZdekQRxfivHHvtkpUF8G5MtKHb-r21dqXfMEbDfKWPI_xDZFvnW5j8asUqYm1QnzhCg85RU7Jw77PX4XJmlWiKO2dKckl3ge3EXdbvkk0UUjnKBEzY2rV_zOOcatWRgbqLA9C6-tIP60tnDhelqR60c2-hQ2aPvQcbAoegeTRAYY0876iLPDImb-0txfUUPDhN7jUuHY3pSIbH0in5xf_g4IvJfKF-7OnPU3J1vcM3RaVsaQa9NzZZjVw2XCm2RvMTckqPiMgd9IqDgEnyw54kfCd5N3EZN-YTT9WR1UbiMmxLmqft4maUfeK-Tn1KOyY-_f4f0pGcn8zFRgvmwWdxwz7AJyCVbsY47jBhozHmLb4_DEHrIbO1JTtwYTg==",
@@ -4390,6 +4390,13 @@
         "field": "domesticKrw",
         "from": 169000,
         "to": 164000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.03",
+        "field": "domesticKrw",
+        "from": 164000,
+        "to": 169000,
         "source": "쿠팡"
       }
     ],
@@ -5570,7 +5577,7 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.11 쿠팡 자동",
+    "checkedAt": "2026.12.03 오전 쿠팡 매니저",
     "slug": "ali-moondrop-chu2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVuRlEi",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CogRJU9pVzmRNozV57SjUb6HvXXuvLYXy1ujDWvXn9OHhrHTTaPMZbocE9o4j3zfdDLP5MclN9nwQ6u1Sc3zFGwDzw7RlANvhZY34q4oqn3SO0CupnZQ15xSTqZYFzKIDanIZIdzY4nKYcaSkZ3GzDEVarMMVFD7evrX5YRBEku9A4VWgMbjAEGhUhLzl1uBnnR4gUM6USijvpyV9Ih8qPVYDJhMuQ9mCfdkvUm3e2Qas4Zjy68uhwPmkwHXrBWnd6qzoaQJtKLq84Z5V7cIySkmKY5Zl6Nnf86tplRSJ6revVTWNM5YtOLetZXnkbqXljuG21YxDg6LI5WXWwLLd119a0SEolIDHG72wbwVPYcUOBonOsXSXAgOAS7kk05H0v5oO5BclK6a7RrdgztNo8ZZR5wWixwwRFYGDLg7gDDSnBJotIiZSgZohDwtbFsOecvCEFwBUImpqN7Ke5MHXJCnXfN1LbrPAd7ml2dgyNkemlpSV2o5lGohdbIwHD2XmFreaJjRmeAxVVjJrS7lNQo2IcZkyiFPjjXH1AL45th2TLXJrIrpnjl47skmnbet8Fm9qb8I1DuPvCrTI0sY4u3P8Twe118PLScG6EDU3cP4PcSU5ftt4YLSquEiFTCcvT9LPPxFTxu5wtyTw36vPWGda0TYiuYGchCpWNOLcE4KbUlkPEMQXu5zC3pDFJEdFoE8UINkH3Lbvm",
@@ -5578,7 +5585,7 @@
     "name": "문드롭 츄2 (CHU II) 유선 인이어 이어폰",
     "category": "audio",
     "priceKrw": 32773,
-    "domesticKrw": 98800,
+    "domesticKrw": 89100,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9725175748",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005006499470555.html",
@@ -5598,7 +5605,7 @@
       "domestic": "",
       "overseas": "",
       "model": "MOONDROP CHU II 3.5mm (DSP 아님)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(문드롭 츄2 CHU II)과 알리 제휴 API 제목(HiFiGo Store, 문드롭 공식 스토어 아님)으로 맞춤. 마이크 유무 옵션 미확인(11/11 매니저)",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(문드롭 츄2 CHU II)과 알리 제휴 API 제목(HiFiGo Store, 문드롭 공식 스토어 아님)으로 맞춤. 마이크 유무 옵션 미확인(11/11 매니저) / 12/3 매니저 쿠팡 화면: 같은 상품 번호 기본 옵션(츄2+T41 폼 이어팁) 89,100원, 츄2+MC1은 +9,700원(98,800원) → 국내 최저 옵션 89,100원으로 비교(판매자 잇템다리, 12/24 도착). 알리 API 대표 옵션가 26,683원은 기록 32,773원과 달라 옵션 차이로 보고 기록 유지",
       "checkedAt": "2026.11.11"
     },
     "priceLog": [
@@ -5607,6 +5614,13 @@
         "field": "domesticKrw",
         "from": 89100,
         "to": 98800,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.03",
+        "field": "domesticKrw",
+        "from": 98800,
+        "to": 89100,
         "source": "쿠팡"
       }
     ]
@@ -7770,7 +7784,7 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 매니저",
+    "checkedAt": "2026.12.03 오전 쿠팡 매니저",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
@@ -7795,7 +7809,7 @@
       "domestic": "",
       "overseas": "",
       "model": "SoundPEATS Clip1 (BT 5.4, 돌비 오디오, LDAC)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 11/24엔 같은 상품 번호 9205300277의 68,960·71,100·85,000원(색 옵션) 중 가장 낮은 값으로 비교(11/24 매니저) / 11/30 매니저 쿠팡 화면: Black·Beige·Dark Black 모두 71,100원(할인 전 85,000원), 판매자 주식회사 양웨무역 → 지금은 71,100원으로 비교",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(사운드피츠 Clip1 오픈형 이어클립 돌비오디오 LDAC, 로켓)과 알리 제휴 API 제목(SoundPEATS Official Store, 클립1 BT V5.4 돌비)으로 맞춤. 11/24엔 같은 상품 번호 9205300277의 68,960·71,100·85,000원(색 옵션) 중 가장 낮은 값으로 비교(11/24 매니저) / 11/30 매니저 쿠팡 화면: Black·Beige·Dark Black 모두 71,100원(할인 전 85,000원), 판매자 주식회사 양웨무역 → 지금은 71,100원으로 비교 / 12/3 매니저 쿠팡 화면: 일반할인가 71,100원 그대로(와우할인 68,270·할인 전 118,000원), API 85,000원은 다른 값이라 반영 안 함",
       "checkedAt": "2026.11.30"
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzssuI9Y",
