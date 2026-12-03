@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>직구각 릴스 반품 관세 환급 6개월 퀴즈</title>
+<style>
+  @font-face{font-family:D;src:url("../../tools/tvc/fonts/Freesentation-9Black.ttf")}
+  @font-face{font-family:P;src:url("../../tools/cards/fonts/PretendardVariable.ttf");font-weight:100 900}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#FBF7F3}
+  svg{position:absolute;inset:0}
+</style></head>
+<body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="ga"><stop offset="0" stop-color="#FFC7A6" stop-opacity="0.6"/><stop offset="1" stop-color="#FFC7A6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb"><stop offset="0" stop-color="#CBD6F2" stop-opacity="0.6"/><stop offset="1" stop-color="#CBD6F2" stop-opacity="0"/></radialGradient>
+    <filter id="sh" x="-20%" y="-40%" width="140%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1F2E57" flood-opacity="0.14"/></filter>
+    <clipPath id="scr"><rect x="-244" y="16" width="488" height="908" rx="40"/></clipPath>
+  </defs>
+  <defs id="dyn"></defs>
+  <g id="cam"></g>
+</svg>
+<script src="timeline.js"></script>
+<script>
+// 12/3 매니저: 12/1 일본 한도 퀴즈(ad4.html, 운영자 "게시해")와 같은 기준(docs/marketing/motion-reference.md 4-1)으로 만든 판.
+// 글자는 반 박마다 한 단어씩 찍히고, 정답 알약 하나가 달력 카드 → 개월 수 세기 → '관세 환급 대상' 카드로 계속 변신해요. 흔들림·번쩍임 없음.
+// 숫자는 6개월·125뿐(관세청 해외직구물품 관세환급 안내 cntntsId=828, 가이드 overseas-return-duty-refund). 상품·가격·환율 없음.
+document.fonts.load('900 100px D'); document.fonts.load('800 40px P'); document.fonts.load('700 40px P');
+const T = window.TL, BEAT = T.beat, bt = (b) => b * BEAT;
+window.DURATION = T.dur;
+const C = { ink: '#1F2E57', orange: '#D23A10', salmon: '#FFC7A6', gray: '#6B7180', line: '#E4DFDA', bg: '#FBF7F3' };
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ex = (x) => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.pow(2, -10 * x);
+const bk = (x, s = 1.7) => { x = cl(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+const ei = (x) => { x = cl(x); return x * x * x; };
+const eio = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const lerp = (a, b, p) => a + (b - a) * p;
+const since = (t, b, d = 0.42) => cl((t - bt(b)) / d);
+const gone = (t, b, d = 0.2) => cl((t - (bt(b) - d)) / d);
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+const txt = (par, x, y, s, attrs) => { const e = el('text', { x, y, 'text-anchor': 'middle', 'dominant-baseline': 'middle', ...attrs }, par); e.textContent = s; return e; };
+const CAM = document.getElementById('cam'), DYN = document.getElementById('dyn');
+const ctx = document.createElement('canvas').getContext('2d');
+const fontOf = (f, s) => f === 'D' ? `900 ${s}px D` : `${f === 'P7' ? 700 : 800} ${s}px P`;
+const fa = (f, s, fill) => f === 'D' ? { 'font-family': 'D', 'font-size': s, fill } : { 'font-family': 'P', 'font-weight': f === 'P7' ? 700 : 800, 'font-size': s, fill };
+const mixc = (a, b, p) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = h(a), B = h(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], p))).join(',')})`; };
+let CID = 0;
+const clipRect = (x, y, w, h, rx = 0) => { const id = 'c' + (CID++); el('rect', { x, y, width: w, height: h, rx }, el('clipPath', { id }, DYN)); return `url(#${id})`; };
+
+// 한 단어씩 선 아래에서 솟아 '찍히는' 줄. 너비가 max(기본 900)를 넘으면 글자 크기를 줄여요.
+function mline(par, str, cx, cy, size, t, b0, o = {}) {
+  const f = o.font || 'D', ws = str.split(' ');
+  const meas = (s) => { ctx.font = fontOf(f, s); const sp = ctx.measureText(' ').width * (f === 'D' ? 1.15 : 1), wd = ws.map((w) => ctx.measureText(w).width * 0.985); return { sp, wd, total: wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1) }; };
+  let m = meas(size); const max = o.max || 900;
+  if (m.total > max) { size = Math.floor(size * max / m.total); m = meas(size); }
+  const { sp, wd, total } = m;
+  const q = o.outB == null ? 0 : ei(gone(t, o.outB, 0.18)); if (q >= 1) return;
+  let x = o.left != null ? o.left : cx - total / 2;
+  ws.forEach((w, i) => {
+    const p = ex(since(t, b0 + i * (o.step ?? 0.5), 0.4));
+    if (p > 0) txt(par, x + wd[i] / 2, cy + (1 - p) * size * 1.05 - q * size * 0.45, w, { ...fa(f, size, (o.hi || []).includes(i) ? C.orange : (o.fill || C.ink)), opacity: 1 - q, 'clip-path': clipRect(x - 6, cy - size * 0.66, wd[i] + 12, size * 1.3) });
+    x += wd[i] + sp;
+  });
+}
+
+function bg(g, t) {
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.bg }, g);
+  el('circle', { cx: 880 + 90 * Math.sin(t * 0.5), cy: 520 + 70 * Math.cos(t * 0.4), r: 560, fill: 'url(#ga)' }, g);
+  el('circle', { cx: 180 + 80 * Math.cos(t * 0.45), cy: 1480 + 80 * Math.sin(t * 0.38), r: 600, fill: 'url(#gb)' }, g);
+}
+// 모서리 표시: 왼쪽 위 로고, 오른쪽 위 꼬리표, 아래 진행 줄
+function frame(g, t) {
+  const o = ex(since(t, 0, 0.5)) * (1 - gone(t, 30, 0.2)); if (o <= 0) return;
+  const fg = el('g', { opacity: o }, g), k = 40 / 522, X = (u) => 70 + u * k, Y = (v) => 266 + v * k;
+  el('rect', { x: X(20), y: Y(20), width: 482 * k, height: 77 * k, rx: 38 * k, fill: C.orange }, fg);
+  el('rect', { x: X(425), y: Y(20), width: 77 * k, height: 482 * k, rx: 38 * k, fill: C.orange }, fg);
+  el('rect', { x: X(154) - 96 * k, y: Y(386) - 96 * k, width: 192 * k, height: 192 * k, rx: 40 * k, fill: C.ink }, fg);
+  el('text', { x: 124, y: 288, 'dominant-baseline': 'middle', 'font-family': 'D', 'font-size': 34, fill: C.ink }, fg).textContent = '직구각';
+  el('text', { x: 1010, y: 288, 'text-anchor': 'end', 'dominant-baseline': 'middle', 'font-family': 'P', 'font-weight': 700, 'font-size': 28, fill: C.gray }, fg).textContent = '반품 환급 퀴즈';
+  el('rect', { x: 70, y: 1398, width: 940, height: 6, rx: 3, fill: C.line }, fg);
+  el('rect', { x: 70, y: 1398, width: 940 * cl(t / bt(30)), height: 6, rx: 3, fill: C.orange }, fg);
+}
+
+// ── 0~4박 훅 → 4박에 위로 올라가 제목이 됨 → 8박에 나감 ──
+function hook(g, t) {
+  if (t >= bt(8)) return;
+  const m = ex(since(t, 4, 0.45)), q = ei(gone(t, 8, 0.18));
+  const hg = el('g', { transform: `translate(540 ${lerp(900, 420, m) - q * 40}) scale(${lerp(1, 0.6, m)}) translate(-540 -900)`, opacity: 1 - q }, g);
+  mline(hg, '반품 관세 환급,', 540, 800, 104, t, 0);
+  mline(hg, '6개월은 어느 날부터?', 540, 960, 124, t, 1.5, { hi: [0], max: 940 });
+  el('rect', { x: 110, y: 1050, width: 860 * ex(since(t, 3, 0.35)), height: 14, rx: 7, fill: C.orange }, hg);
+}
+// ── 제목 줄 ──
+function titles(g, t) {
+  mline(g, '정답은 수입신고 수리일', 540, 420, 92, t, 8, { outB: 12, hi: [1, 2] });
+  mline(g, '세금 낸 날이 아니에요', 540, 420, 92, t, 12, { outB: 16, hi: [3] });
+  mline(g, '수리일부터 6개월', 540, 420, 104, t, 16, { outB: 20, hi: [1] });
+  mline(g, '조건을 맞추면', 540, 420, 104, t, 20, { outB: 26 });
+  mline(g, '6개월 안에 보세구역 반입 후 수출', 540, 1110, 44, t, 22.5, { outB: 26, font: 'P7', fill: C.gray, step: 0.25 });
+  mline(g, '부가세는 125에 확인', 540, 380, 92, t, 26, { outB: 30, hi: [1] });
+  mline(g, '프로필 링크 · 반품 환급 가이드', 540, 480, 46, t, 27, { outB: 30, font: 'P', fill: C.gray, step: 0.25 });
+}
+
+// ── 보기 ①②(4.5·5박)와 선택 테두리 ──
+const OY = [780, 920, 1060], PW = 680;
+function sideOptions(g, t) {
+  if (t < bt(4.5) || t > bt(8) + 0.4) return;
+  [['① 결제한 날', 0, 4.5, -1], ['② 세금 낸 날', 1, 5, 1]].forEach(([label, i, b, dir]) => {
+    const p = bk(since(t, b, 0.36)), a = cl(since(t, b, 0.15)), out = ei(since(t, 8, 0.3)); if (a <= 0 || out >= 1) return;
+    const cg = el('g', { transform: `translate(${540 + dir * out * 760} ${OY[i]}) scale(${0.82 + 0.18 * p})`, opacity: a * (1 - out) }, g);
+    el('rect', { x: -PW / 2, y: -58, width: PW, height: 116, rx: 58, fill: '#fff', filter: 'url(#sh)' }, cg);
+    txt(cg, 0, 5, label, { 'font-family': 'D', 'font-size': 62, fill: C.ink });
+  });
+  // 선택 테두리: 6박부터 보기를 훑다가 8박에 ③에서 멈춤
+  const seq = [[6, 0], [6.5, 1], [7, 2], [7.25, 1], [7.5, 0], [7.75, 1], [8, 2]];
+  let k = -1; seq.forEach(([b], i) => { if (t >= bt(b)) k = i; }); if (k < 0) return;
+  const from = k ? OY[seq[k - 1][1]] : OY[0], y = lerp(from, OY[seq[k][1]], ex(since(t, seq[k][0], 0.1))), a = cl(since(t, 6, 0.12)) * (1 - cl(since(t, 8, 0.25)));
+  if (a > 0) el('rect', { x: 540 - PW / 2 - 18, y: y - 76, width: PW + 36, height: 152, rx: 76, fill: 'none', stroke: C.orange, 'stroke-width': 8, opacity: a }, g);
+}
+
+// ── 변신하는 한 모양: ③ 알약(5.5박) → 정답(8박) → 달력 카드(10박) → 개월 수 세기(16.5~19박) → '관세 환급 대상' 카드(22박) → 나감(26박) ──
+const FL = [16.5, 17, 17.5, 18, 18.5, 19];
+function morph(g, t) {
+  if (t < bt(5.5) || t >= bt(26)) return;
+  const inP = bk(since(t, 5.5, 0.36)), inA = cl(since(t, 5.5, 0.15));
+  const hit = since(t, 8, 0.16), bump = t >= bt(8) ? 1 + 0.1 * (1 - ex(since(t, 8, 0.5))) : 1, bump3 = t >= bt(22) ? 1 + 0.07 * (1 - ex(since(t, 22, 0.5))) : 1;
+  const m1 = ex(since(t, 10, 0.5)), m3 = ex(since(t, 22, 0.5)), out = ei(gone(t, 26, 0.2));
+  const cy = lerp(lerp(OY[2], 930, m1), 880, m3), w = lerp(lerp(PW, 560, m1), 860, m3), h = lerp(lerp(116, 560, m1), 250, m3), rx = lerp(lerp(58, 44, m1), 40, m3);
+  const mg = el('g', { transform: `translate(540 ${cy - out * 60}) scale(${(0.82 + 0.18 * inP) * bump * bump3})`, opacity: inA * (1 - out) }, g);
+  const fill = m3 > 0 ? mixc('#FFFFFF', '#D23A10', m3) : m1 > 0 ? mixc('#D23A10', '#FFFFFF', m1) : hit > 0 ? mixc('#FFFFFF', '#D23A10', hit) : '#fff';
+  // 달력 고리 두 개(카드일 때만)
+  const ra = m1 * (1 - m3);
+  if (ra > 0.02) [-150, 150].forEach((x) => el('rect', { x: x - 12, y: -h / 2 - 30 * ra, width: 24, height: 64, rx: 12, fill: C.ink, opacity: ra }, mg));
+  el('rect', { x: -w / 2, y: -h / 2, width: w, height: h, rx, fill, filter: 'url(#sh)' }, mg);
+  const cp = clipRect(-w / 2, -h / 2, w, h, rx);
+  // 큰 사건(8박 정답, 22박 환급 대상)에만 번지는 고리 한 번
+  [8, 22].forEach((b) => { const rp = since(t, b, 0.45); if (rp > 0 && rp < 1) el('rect', { x: -w / 2 - 60 * ex(rp), y: -h / 2 - 60 * ex(rp), width: w + 120 * ex(rp), height: h + 120 * ex(rp), rx: rx + 60 * ex(rp), fill: 'none', stroke: C.orange, 'stroke-width': 8 * (1 - rp), opacity: 1 - rp }, mg); });
+  // 달력 머리띠
+  const hb = 132 * m1 * (1 - m3);
+  if (hb > 1) {
+    el('rect', { x: -w / 2, y: -h / 2, width: w, height: hb, fill: C.orange, 'clip-path': cp }, mg);
+    const ha = cl(since(t, 10.25, 0.3)) * (1 - cl(since(t, 22, 0.12)));
+    if (ha > 0) txt(mg, 0, -h / 2 + hb / 2 + 3, '수입신고 수리일', { 'font-family': 'P', 'font-weight': 800, 'font-size': 50, fill: '#fff', opacity: ha, 'clip-path': cp });
+  }
+  const yb = hb / 2;   // 몸통 가운데
+  // 알약 글자
+  const a0 = 1 - cl(since(t, 10, 0.15));
+  if (a0 > 0) txt(mg, 0, 5, '③ 수입신고 수리일', { 'font-family': 'D', 'font-size': 62, fill: hit > 0.5 ? '#fff' : C.ink, opacity: a0 });
+  // 10.5~16박: "여기서부터"
+  if (t >= bt(10.5) && t < bt(16) + 0.25) {
+    const p = ex(since(t, 10.5, 0.4)), q = ei(since(t, 16, 0.2)), cg = el('g', { 'clip-path': cp, opacity: 1 - q }, mg);
+    txt(cg, 0, yb - 14 + (1 - p) * 60 - q * 80, '여기서부터', { 'font-family': 'D', 'font-size': 112, fill: C.ink, opacity: cl(p * 2) });
+    const p2 = ex(since(t, 11, 0.4));
+    if (p2 > 0) txt(cg, 0, yb + 96 + (1 - p2) * 30 - q * 80, '6개월을 세요', { 'font-family': 'P', 'font-weight': 700, 'font-size': 46, fill: C.gray, opacity: cl(p2 * 2) });
+  }
+  // 16~22박: 달력 장이 넘어가며 1 → 6개월
+  if (t >= bt(16) && m3 < 1) {
+    const oa = 1 - cl(since(t, 22, 0.15)), cg = el('g', { 'clip-path': cp, opacity: oa }, mg);
+    let n = 0; FL.forEach((b) => { if (t >= bt(b)) n++; });
+    const pa = cl(since(t, 16, 0.25));
+    for (let i = 0; i < 6; i++) {   // 아래 점 여섯 개
+      const on = i < n, pop = on ? bk(since(t, FL[i], 0.3)) : 1;
+      el('circle', { cx: (i - 2.5) * 62, cy: yb + 168, r: 15 * (on ? 0.6 + 0.4 * pop : 1), fill: on ? C.orange : C.line, opacity: pa }, cg);
+    }
+    if (n > 0) {
+      const p = ex(since(t, FL[n - 1], 0.22));
+      txt(cg, 96, yb - 2, '개월', { 'font-family': 'D', 'font-size': 100, fill: C.ink, opacity: n === 1 ? cl(p * 2) : 1 });
+      if (n > 1 && p < 1) txt(cg, -78, yb - 14 - p * 150, String(n - 1), { 'font-family': 'D', 'font-size': 210, fill: C.orange, opacity: 1 - p });
+      txt(cg, -78, yb - 14 + (1 - p) * 150, String(n), { 'font-family': 'D', 'font-size': 210, fill: C.orange, opacity: cl(p * 2.5) });
+      if (p < 1) el('line', { x1: -w / 2 + 30, x2: w / 2 - 30, y1: lerp(h / 2, -h / 2 + hb, p), y2: lerp(h / 2, -h / 2 + hb, p), stroke: C.line, 'stroke-width': 6, opacity: (1 - p) * 0.9 }, cg);   // 넘어가는 장의 가장자리
+    }
+  }
+  // 22박~: "관세 환급 대상"
+  if (m3 > 0) {
+    const a = cl(since(t, 22, 0.3)), p = ex(since(t, 22, 0.4));
+    txt(mg, 0, 8 + (1 - p) * 30, '관세 환급 대상', { 'font-family': 'D', 'font-size': 112, fill: '#fff', opacity: a, 'clip-path': cp });
+  }
+}
+// ── 12~16박: 아닌 보기 둘에 줄이 그어짐 ──
+function struck(g, t) {
+  if (t < bt(12) || t >= bt(16)) return;
+  const out = ei(gone(t, 16, 0.2));
+  [['세금 낸 날', 760, 12, 13], ['결제한 날', 320, 12.5, 13.5]].forEach(([label, x, b, sb]) => {
+    const p = bk(since(t, b, 0.36)), a = cl(since(t, b, 0.15)); if (a <= 0) return;
+    const s = ex(since(t, sb, 0.3)), cg = el('g', { transform: `translate(${x} ${1300 - out * 40}) scale(${0.82 + 0.18 * p})`, opacity: a * (1 - out) }, g);
+    el('rect', { x: -190, y: -52, width: 380, height: 104, rx: 52, fill: '#fff', filter: 'url(#sh)' }, cg);
+    txt(cg, 0, 4, label, { 'font-family': 'P', 'font-weight': 800, 'font-size': 48, fill: mixc('#1F2E57', '#9AA0AD', s) });
+    if (s > 0) el('line', { x1: -140, y1: 2, x2: -140 + 280 * s, y2: 2, stroke: C.orange, 'stroke-width': 8, 'stroke-linecap': 'round' }, cg);
+  });
+}
+
+// ── 26~30박: 실제 가이드 화면(부가세 줄에 테두리) ──
+const PHONE = el('g', {}, null);
+const [IMGW, IMGH] = T.shot, IW = 488, IH = IW * IMGH / IMGW;
+el('rect', { x: -260, y: 0, width: 520, height: 940, rx: 54, fill: '#0B1228', filter: 'url(#sh)' }, PHONE);
+el('rect', { x: -244, y: 16, width: 488, height: 908, rx: 40, fill: '#fff' }, PHONE);
+el('image', { href: 'site.png', x: -IW / 2, y: 16, width: IW, height: IH, 'clip-path': 'url(#scr)', preserveAspectRatio: 'xMidYMin slice' }, PHONE);
+const HL = el('rect', { fill: 'rgba(210,58,16,.10)', stroke: C.orange, 'stroke-width': 7, rx: 14 }, PHONE);
+function site(g, t) {
+  if (t < bt(26) || t >= bt(30) + 0.05) return;
+  const p = ex(since(t, 26, 0.5)), out = ei(gone(t, 30, 0.2));
+  PHONE.setAttribute('transform', `translate(540 ${lerp(1500, 572, p) - out * 80}) rotate(${lerp(7, 0, p)}) scale(0.86)`);
+  PHONE.setAttribute('opacity', cl(since(t, 26, 0.12)) * (1 - out));
+  const r = T.rows.vat, h = ex(since(t, 27.5, 0.35));
+  HL.setAttribute('opacity', cl(h * 3)); HL.setAttribute('x', -IW / 2 + 10); HL.setAttribute('width', (IW - 20) * h);
+  HL.setAttribute('y', 16 + r.y0 * IH - 6); HL.setAttribute('height', (r.y1 - r.y0) * IH + 12);
+  g.appendChild(PHONE);
+}
+
+// ── 30~34박: 끝 카드 ──
+function end(g, t) {
+  if (t < bt(30) - 0.02) return;
+  const w = ex(since(t, 30, 0.4)), eg = el('g', { 'clip-path': clipRect(-100, lerp(2020, -100, w), 1280, 2200) }, g);
+  el('rect', { x: -100, y: -100, width: 1280, height: 2120, fill: C.orange }, eg);
+  const lp = bk(since(t, 30.25, 0.45)), la = cl(since(t, 30.25, 0.15)), lg = el('g', { transform: `translate(540 690) scale(${0.8 + 0.2 * lp}) translate(-540 -690)`, opacity: la }, eg);
+  const cx = 540, cy = 690, k = 300 / 522, X = (u) => cx - 150 + u * k, Yv = (v) => cy - 150 + v * k, hs = 96 * k;
+  el('rect', { x: X(20), y: Yv(20), width: 482 * k, height: 77 * k, rx: 38 * k, fill: '#fff' }, lg);
+  el('rect', { x: X(425), y: Yv(20), width: 77 * k, height: 482 * k, rx: 38 * k, fill: '#fff' }, lg);
+  el('rect', { x: X(154) - hs, y: Yv(386) - hs, width: 2 * hs, height: 2 * hs, rx: 40 * k, fill: C.ink }, lg);
+  const ta = ex(since(t, 30.5, 0.4));
+  txt(eg, 540, 1000 + (1 - ta) * 40, '직구각', { 'font-family': 'D', 'font-size': 160, fill: '#fff', opacity: cl(ta * 2) });
+  const tb = ex(since(t, 30.75, 0.4));
+  txt(eg, 540, 1140 + (1 - tb) * 30, '프로필 링크에서', { 'font-family': 'P', 'font-weight': 800, 'font-size': 54, fill: '#fff', opacity: cl(tb * 2) });
+  const tc = bk(since(t, 31, 0.4));
+  const ug = el('g', { transform: `translate(540 1262) scale(${0.85 + 0.15 * tc})`, opacity: cl(since(t, 31, 0.15)) }, eg);
+  el('rect', { x: -260, y: -47, width: 520, height: 94, rx: 47, fill: C.ink }, ug);
+  txt(ug, 0, 0, 'www.jikgugak.com', { 'font-family': 'P', 'font-weight': 800, 'font-size': 42, fill: '#fff' });
+}
+
+window.seek = (t0) => {
+  const t = t0 + 0.02;
+  CAM.innerHTML = ''; DYN.innerHTML = ''; CID = 0;
+  const z = 1 + 0.05 * eio(cl(t / bt(30)));
+  CAM.setAttribute('transform', `translate(540 900) scale(${z}) translate(-540 -900)`);
+  bg(CAM, t); frame(CAM, t); hook(CAM, t); titles(CAM, t); sideOptions(CAM, t); morph(CAM, t); struck(CAM, t); site(CAM, t); end(CAM, t);
+};
+</script>
+</body></html>

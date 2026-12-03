@@ -13,7 +13,7 @@
 | 파일 | 곡 · 만든 사람 | 분류(사이트 표기) | 길이 | 빠르기 | 쓰기 좋은 곳 | 쓴 릴스 |
 | --- | --- | --- | --- | --- | --- | --- |
 | mixkit-1147.mp3 | Midnight Funk · Michael Ramir C. | Funk · Pop · Motivating | 1:47 | 118 BPM | 조용한 도입(0~16.2초) 뒤 **16.27초에 베이스가 들어옴** → 정답·판정 순간에 맞추기 좋음 | 12/1 일본 한도 퀴즈(곡의 12.2~29.5초) |
-| mixkit-474.mp3 | What About Action? · Diego Nava | House · Dance-Pop | 1:57 | 121 BPM | 처음부터 센 박, 가운데 조용한 구간 뒤 다시 커짐(마디 31쯤) | 아직 안 씀 |
+| mixkit-474.mp3 | What About Action? · Diego Nava | House · Dance-Pop | 1:57 | 121 BPM | 처음부터 센 박, 가운데 조용한 구간 뒤 다시 커짐(**63.69초, 128번째 박**) → 조용한 훅 뒤 정답에 맞추기 좋음 | 12/8 반품 환급 퀴즈(곡의 59.72~76.6초) |
 | mixkit-729.mp3 | Pop Track 03 · Lily J | Electronic | 1:37 | 약 109 BPM | 2마디째부터 고르게 센 박 | 아직 안 씀 |
 | mixkit-1167.mp3 | Close Up · Michael Ramir C. | Corporate Music | 1:35 | 105 BPM | 차분한 박, 뒤로 갈수록 커짐 | 아직 안 씀 |
 
