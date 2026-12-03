@@ -2687,11 +2687,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5jYuey",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-60-veggie-capsules/9346",
     "sample": false,
-    "checkedAt": "2026.11.29 쿠팡 자동",
+    "checkedAt": "2026.12.04 쿠팡 자동",
     "slug": "iherb-jarrow-fem-dophilus-5b-60",
     "name": "자로우 펨도필러스 50억 CFU 60캡슐",
     "priceKrw": 58192,
-    "domesticKrw": 35630,
+    "domesticKrw": 35570,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2716,13 +2716,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.16",
-        "field": "domesticKrw",
-        "from": 35790,
-        "to": 30890,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "domesticKrw",
@@ -2784,6 +2777,13 @@
         "field": "domesticKrw",
         "from": 35650,
         "to": 35630,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.04",
+        "field": "domesticKrw",
+        "from": 35630,
+        "to": 35570,
         "source": "쿠팡"
       }
     ]
@@ -4552,11 +4552,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYhYh77",
     "sample": false,
-    "checkedAt": "2026.11.29 쿠팡 자동",
+    "checkedAt": "2026.12.04 쿠팡 자동",
     "slug": "amazon-lego-10328-bouquet-of-roses",
     "name": "레고 보태니컬 장미 꽃다발 10328",
     "category": "toy",
-    "domesticKrw": 61140,
+    "domesticKrw": 62920,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0CGY4X222",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7792209105",
@@ -4581,13 +4581,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/B2EkeAR_gz5tkXYNB05zuKfZf1I6LZs_lqxn9Jzd5RKGuWK3R1-vz-FIlOF-_vUQNOzmYbk76vvlZjRZGq9nG247iqWCQLVaZ042GfmadckBS4d8w0odhS18Hro9EcH3iJNvUzNDRRdtHsPeQSW77D5sgzwOh5tA8o0o4gMjx_cKcnJOmUAjEzRcE6OzFym2znTCBRVxr0ge7btz17iJO9ER709wJLc86vLHO9RBEUXi-uOOgJnf2u5XkXBbvKtunNlxAjYmv0T-bpyTH6_sHCiMpA6e0YI9yueCDOHBNAX6zA4tj7sy38ecZFtbyPXBeA00S5pEF9FeTpdzDf5Jp3IdxOSxPUC5jbtCFmB_mK1cDv9iDXeJgZU7-JQcItVVW9uSed_uDPwPHoVx7mdpWVcNolJxRlAftPlGQQu0Ge0pe3p548LVsP_PQG0oSGMMNPkBCrw_t1ebjJLZ0GPKYGMyuUTZ6AJTvWOhSSSUx4v_NzuyaINDFdBwR2p0_AmYVxMawvbVd_K5gT932Czsj8MdMAnWvhBd8Bw6HFx7OHsHrbc_OiH3Pfh8y-POYdHLLwdcKouXl-LA5vln",
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "domesticKrw",
-        "from": 60430,
-        "to": 58430,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "domesticKrw",
@@ -4649,6 +4642,13 @@
         "field": "domesticKrw",
         "from": 58850,
         "to": 61140,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.04",
+        "field": "domesticKrw",
+        "from": 61140,
+        "to": 62920,
         "source": "쿠팡"
       }
     ]
@@ -5142,11 +5142,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqpFIgm",
     "sample": false,
-    "checkedAt": "2026.11.27 오전 쿠팡 화면",
+    "checkedAt": "2026.12.04 쿠팡 자동",
     "slug": "amazon-sennheiser-momentum-4",
     "name": "젠하이저 모멘텀 4 와이어리스 헤드폰",
     "category": "audio",
-    "domesticKrw": 304300,
+    "domesticKrw": 289000,
     "domesticSource": "쿠팡 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0B6GHW1SX",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7776776856",
@@ -5171,13 +5171,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/ZlOp5aSGn_KJNEzSZu2YPOlTQJTvobXGXAcWj2taA6wHKSL2onnOCw7NJeiBgnSd29XXau6pdrW_gGNOOqyuCVAMgsPv-pjof3Dosrl81HiXRlAiVcTnIa6KpdtTxnL2AToFBt2Aa2q0bQVrKzMs-Amu6XEOwKtyU17-b8zysmgoQD-UfIuL0NRj2iJ2_sTo0Qiyb0rnY_WjpBqqHDtjMmr4gD4idMZoj2vAf7xev0ZCA-z1Q5VOWLbQ4AEgQEoG0vZtr6qWK69HzYXZd8psxxmF0b-9rzDpWa5lDrIBdxJgn3Z4SqSWNu3kSsfDL-0vmm0wwI49Wy92GvWnXPjRZGCMkOBBsdXU_3pEmnhU01BxpcAQ8CNTsa23HOFXawbty2Ndt654YF91kjKrbGZWX4sYL4c78IdWJjcvYtUa_yZj64ruWGQJ_P0TD4kQpttws-gzZKvFYj0IsBmPs_dVxaxdxpEV0PQRCe4HYd1SNr5UDexvbe6aaZXvCTv0VV4dEd79RQii8FE-V-IJPo1GxpYyroKWHUVIn_Ad47fHo6ympwRZF52A-J482VLD0WnoNdv3hbhMavz_Ipg=",
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "domesticKrw",
-        "from": 293660,
-        "to": 322710,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.12",
         "field": "domesticKrw",
@@ -5240,6 +5233,13 @@
         "from": 398990,
         "to": 304300,
         "source": "쿠팡 화면(블랙 로켓 일반판매가)"
+      },
+      {
+        "at": "2026.12.04",
+        "field": "domesticKrw",
+        "from": 304300,
+        "to": 289000,
+        "source": "쿠팡"
       }
     ]
   },
