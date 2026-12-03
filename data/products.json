@@ -3891,10 +3891,10 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.03 저녁",
     "slug": "iherb-cgn-s-acetyl-glutathione-120",
     "name": "캘리포니아골드뉴트리션 S-아세틸 L-글루타치온 100mg 120캡슐",
-    "priceKrw": 57371,
+    "priceKrw": 48766,
     "domesticKrw": 81300,
     "domesticUrl": "https://link.coupang.com/a/icOCWUcqGW",
     "domesticSource": "쿠팡 120정 1개 최저가, 무료배송(해외 배송)",
@@ -3956,6 +3956,13 @@
         "from": 56998,
         "to": 57371,
         "source": "아이허브 화면(매니저)"
+      },
+      {
+        "at": "2026.12.03",
+        "field": "priceKrw",
+        "from": 57371,
+        "to": 48766,
+        "source": "아이허브 화면(매니저 저녁)"
       }
     ]
   },
