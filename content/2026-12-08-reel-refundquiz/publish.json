@@ -1,6 +1,6 @@
 {
-  "approved": false,
-  "approvedBy": "",
+  "approved": true,
+  "approvedBy": "운영자 \"게시해\" 2026-12-03 12:56(매니저가 다음 주 묶음 8개 미리보기에서 릴스 영상과 캡션을 보여 준 뒤, 팀장 검수 게시 가능)",
   "schedule": "2026-12-08T03:25:00Z",
   "series": "2026-12-07-week-sns (반품 관세 환급 6개월 퀴즈)",
   "note": "12/8(화) 12:25 릴스(주 1편). 12/1 일본 한도 퀴즈(ad4)와 같은 기준(docs/marketing/motion-reference.md 4-1)으로 만든 약 16.9초(121 BPM 34박). 정답 알약이 달력 카드 → 1~6개월 세기 → '관세 환급 대상' 카드로 변신. 음악은 Mixkit 무료 곡 \"What About Action?\"(Diego Nava, Mixkit Stock Music Free License, tools/tvc/music/README.md), 곡이 다시 커지는 순간을 정답(8박)에 맞춤. 숫자는 6개월·125뿐(관세청 해외직구물품 관세환급 안내 cntntsId=828, 매니저 12/3 원문 확인). 상품·가격·환율 없음. 끝 장면은 직구각 가이드 화면(제목 아래 환율 줄은 뺌).",
