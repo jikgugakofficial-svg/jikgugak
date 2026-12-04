@@ -821,30 +821,20 @@
       "model": "Active 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글에서 Bip 6와 비교 고민 댓글(둥근 화면 선호), 알리 공식 스토어 판매",
-      "at": "2026-11-25T20:12:09.771Z",
-      "status": "no_coupang",
+      "at": "2026-12-04T19:54:04.358Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
+      "ali": [],
+      "coupang": [
         {
-          "id": "1005012010307613",
-          "title": "Amazfit Active 2(A2437)용 충전 베이스 Amazfit Active2 BIP6 어댑터 액세서리용 스마트 워치 마그네틱 충전기",
-          "price": 3820,
-          "orders": 54,
-          "rating": "96.4%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S48f8d719765547f689263492747118d72.jpg",
-          "url": "https://ko.aliexpress.com/item/1005012010307613.html"
-        },
-        {
-          "id": "1005008664588206",
-          "title": "Amazfit Active 2(A2437)용 충전 베이스, Amazfit Active 2 Square(A2434)용 마그네틱 충전기 및 Amazfit BIP6(A2435)용 어댑터",
-          "price": 8100,
-          "orders": 10,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3291dcdb72f94b9fbc14efaced1cc45bP.png",
-          "url": "https://ko.aliexpress.com/item/1005008664588206.html"
+          "id": "9439766520",
+          "name": "Amazfit Active 2 Smart Watch 어메이즈핏 액티브 2 스마트 워치 44mm 레드 실리콘",
+          "price": 195100,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/L4IPGtS-Anhb-S14Lxm0auTR4O9IQEoYEMsDRG5UvU3GOH0klAtxyls6cJKerFnuKkBdghXcJFRZLAQ7tNsbfFUeLVOoP8uoja7bW5_g5c8I6hmt91-Y8o29V1tad3mCZWteHOoTttwmQWTN0ilhHm_dYruzNcmQMw1jNenFz-qVcJP1k0HKAH_WNtDA3COGf200elctMmrfSfbY2qfbYBBzlyLG4HpcN-a9C0vIt1Etyag440WiXJbJdYgfbdWpuW3egn6qdo5HZVi2FK-Z1qCkyChahs-uofkI927ru3dPWuclOWgn482n12yxDblJaYpycFle5W4Opqo4dE7aqRJl_lhD2WAa1rrZ9sKesO3iJIMPFBe4q53YMt_W4EYiZ2jv1LpTOnZl0D55OHhpLuFNEaMJVQPb841tB6w5v0JJjdCHVfyQ1YInuGeRuynpEFOwn9mMwlG4YLANHK_5swz2lllULXX8MAGzMoGiuX_Ps1bnGvjiMNp6468ue97mprVlYCyoMNajBfWiTlSXSzoUscSwnJ1un1Ij6jFegxCCisA=",
+          "url": "https://www.coupang.com/vp/products/9439766520"
         }
-      ],
-      "coupang": []
+      ]
     },
     "Anker 511 Charger Nano 3 30W": {
       "q": "Anker 511 Charger Nano 3 30W",
@@ -852,7 +842,7 @@
       "model": "Nano 3",
       "cat": "it",
       "why": "운영자 예시 모델, 앤커 공식 스토어 알리 상시 판매·국내 정발 있음(웹 근거 약함)",
-      "at": "2026-11-25T20:12:13.860Z",
+      "at": "2026-12-04T19:54:09.415Z",
       "status": "none",
       "coupangTop": 5,
       "ali": [],
@@ -864,7 +854,7 @@
       "model": "Space A40",
       "cat": "audio",
       "why": "퀘이사존 알리 코인샵 정발판 4.9만 원 핫딜 댓글에서 가성비·국내 AS 호평",
-      "at": "2026-11-25T20:12:17.801Z",
+      "at": "2026-12-04T19:54:13.155Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -876,24 +866,24 @@
       "model": "ACE68 V2",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 21종에 포함($39.05), 스위치 옵션별 가격 갈림",
-      "at": "2026-11-25T20:12:21.762Z",
+      "at": "2026-12-04T19:54:17.128Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012047729328",
           "title": "MCHOSE ACE68 V2 게이밍 키보드 0.001mm 8KHz 폴링 레이트 256k 스캔 레이트 0.008ms 초저지연 유선 TTC 홀 센서 키보드",
-          "price": 60213,
-          "orders": 434,
-          "rating": "98.3%",
+          "price": 61843,
+          "orders": 336,
+          "rating": "98.5%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf240b93c43b242909d4a036df4231c657.jpg",
           "url": "https://ko.aliexpress.com/item/1005012047729328.html"
         },
         {
           "id": "1005011937658037",
           "title": "MCHOSE ACE60 ACE68 V2 게이밍 키보드 0.005mm/0.001mm RT 16K/128K/256K 스캔 레이트 8KHz 폴링 레이트 홀 이펙트 RT DKS SOCD RGB",
-          "price": 46231,
-          "orders": 5,
+          "price": 54850,
+          "orders": 7,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se0b5029bb0864f6a9f9f9a658c907303U.png",
           "url": "https://ko.aliexpress.com/item/1005011937658037.html"
@@ -901,7 +891,7 @@
         {
           "id": "1005012053861273",
           "title": "MCHOSE ACE68 V2 게이밍 키보드 0.001mm 8KHz 폴링 레이트 256k 스캔 레이트 0.008ms 초저지연 유선 TTC 홀 센서 키보드",
-          "price": 74200,
+          "price": 72700,
           "orders": 3,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scf035ca6585a4860ae9abda9d73f299fF.jpg",
@@ -914,26 +904,26 @@
           "name": "MCHOSE Ace68 V2 8K 한글 래피드트리거 자석축 68키 유선 게이밍키보드 국내정발",
           "price": 79900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/abYvwdhosxarRKL2aVeIVV2NFnXvTmSHyUmaVaGLIMgi4-BkFewljic7MGhd2IU8aMy7uDMwqmSSLr9fL8Hhl8MpOmJH4vZ8zxQK5hxgGWh__MYEDrq51y3q_I8-pibUOdEp4RLBzzN2o2M5ZVa92fA0q2fs0PeydPmvx-cYU5qf3BR75dc9OzZt4WtHcJ9bU0RB68xHSov4mOr2LXPnyCpWS-fG2AqZKWO1Mt3xZLB64bgXmtAU_1hVgMNGp9rLqenLpCBUl4bi6G2oIxlUL8AjHj7_Vv3aCwUkY7V1qC2Jbl7FZ6h4qn_HeY6dkXb6NfUdahVFLGjwZ1UTp-VP94fE7M2PXWeVgQDjMOEAWY8sxaXKDlLGinKtQ8PaYgsJxLkdztCd3pK-0yn6U3jwDG7vB5Prf4GCr-vDk7FZqy0v80uKqGcdiYsL29C8pZzbWDRT1bSaYZFDTKOZFXpnrl7dkPDzshUCC5VCX7f9-VP-d7TAUBq-v_Xg_HOKGHjBQhWy4FFxcl5aLIUUPJnZkcwip3-t2W9dEMklTsawc6pSLlagxlyVUiyNpGI=",
+          "image": "https://ads-partners.coupang.com/image1/RqSOCQ80_-DHF1FgRtob2L09tDWWeARwCxw_HGWc5loq0BbsAv55n8BgXvaLITsB7FmhQEhRBhURKPktddNomlGWzQwfXbw8T5WNs9KcufXKRQieU7uMhQNiOOAZF6ZPgzNUQTsLBeV_j5lzd0Ly1SDO_28yBprg6PZzLFUpgdwONFkEwyVycLBnMxpgS2JTEy2tw5-B4aVZ8-9QQ3hXg11-An1TCBPL6kz2mQrkJxjgrt4sxBS9NCn4NOEVe9fF-prrn343Y2bWsXbOiLkGPpzJZwCXBGZ10yJg8655T10j4wGSK4o-_gy7m24kWB9gMPIi1o6p6d5pknVNVGABytbk97OiWn-S_ECZgM81Poef9n7g7Gv4Z55-OJOjuqtY7HuYUNzep5E-5_WusjM_jFDJCod-f1M1C1DJyWQYyB_b_2T2T120S8PKZrx3rvzSZ9gsE6iCh9tL8Xj3UDn4CeOX37RaSzzIDO_pvGEviKJk5-dWYrJUXuJY-BOlPXELd8BTRXeGFJujhd7MY9drjMw2h9J7O413FVtbdDRQRlcFu-vc3NLHZ73pdA==",
           "url": "https://www.coupang.com/vp/products/9540667109"
         },
         {
           "id": "9540667109",
           "name": "MCHOSE Ace68 V2 8K 한글 래피드트리거 자석축 68키 유선 게이밍키보드 국내정발",
-          "price": 79990,
+          "price": 79900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/gfqc095cFE_Mp4hEgZX5B8y2ObAm6SQkZmcynMCK-eXYlCENWRdXwKH__B9wnqA4tR2-B1Yl9061PGn2ZTjaMYJM2EKTvaV1Il-IkudUk3mVo78TIjXKA7oCB_UgujVdro7Q0uqhkN0iWt_AW9GErI6T1nAJPWBSc7kuuQVgQSCNL0NoOL7j1TDyD2lG4TLTVHftzugtRtMlnJ7lVNqte2eUy37PboohjPqTXmY8bOM1YBKta8K6djs00Ycmf3zc-u2jHW4vayFYtoE4KQsfUBTMdPOQtY7qEW75iFyPZHHqGRjOOj2Tyh5pD9QMoADbCkPS51J8vVVKAVAs8eXHNs_Xj_GKqXHAu-Mt0cxj5L_eH3boCd69rs2pmqcBgzaAzRm-qpRHMqEhR4PysanbBspXapMyREFE6JaoAFqbGdOf7QUeQIrEsRF8wV9dj08IuNJ1E0WEmcTJgHzj6ytCPRP6N2-aN3Y5uT6rBjHvFFpGiNZEzja3neC193cAyR3ELuo5FWI2mRRElkZovwSeoAVe7zsNgd9TMb5t-2Ne8Gzhffzmu8Krzx64Hg==",
+          "image": "https://ads-partners.coupang.com/image1/65aQcOgZB7Arz6w76xvWhMZQSeVgitYpmvCnEwVuvLx9ZX_LDm5UdMtZot3KBEdYHCSUqW4izJ2IWye8O85zqPdD5bod5IJAwoH7e9m2U4ukHuK8O7kmtvIjvEgEKqvPxWRfFZz627tfkyerSgPZNDVNv9ZinuV7sQf5W6zWnycbsTl_ewERA1Ml7sDYOpXHyWTk8U9ZZCuiQc1zGNUYbejA1N8b2RXWr_6S50dBCLbg2ZAtHVMUcHo5ILS_DZ4ckJW-lAVuTldDIOHkcRITdm0syPkEzXo_BjE8mkgaB7BvhXAwrbH7UJf3hST65zGMf9lYbY4arSJfUA6epiYIP60tgWSJ6cbSY6IA3TURevIAf5rQ9bFyEfNx3r0cqhuDJZVXhLU2OQTIlTDhG3Su3T1cxAyksT-Ei5TmoBuA5BFg8bALt9DGUEYRaTgcRkYZ4jDqA0yNUUAH6H_uMdnrYEA0KhqRuoXY7RZJZ69KRFtbrmRSRgkPZVQkg30P_fUWEFqLwi4MkKZKHFKrpjQ3WUte5a5rmlz-r-FDCZ31_imhEDVf_c8ZfA7QxQ==",
           "url": "https://www.coupang.com/vp/products/9540667109"
         }
       ],
       "best": {
         "aliId": "1005012047729328",
         "coupangId": "9540667109",
-        "aliTotal": 60213,
+        "aliTotal": 61843,
         "coupangPrice": 79900,
         "verdict": "good",
-        "diff": 19687,
-        "pct": 25
+        "diff": 18057,
+        "pct": 23
       }
     },
     "QCY AilyBuds Pro+": {
@@ -942,7 +932,7 @@
       "model": "AilyBuds Pro+",
       "cat": "audio",
       "why": "다모앙·밈코 사용 후기 글 존재(AilyBuds Pro 계열), QCY 상위 인기 라인",
-      "at": "2026-11-25T20:12:25.872Z",
+      "at": "2026-12-04T19:54:21.121Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -954,28 +944,39 @@
       "model": "Balance 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글 국내가 35~36만 원, 고가라 국내외 가격 차 클 수 있음",
-      "at": "2026-11-26T03:07:08.512Z",
-      "status": "no_ali",
+      "at": "2026-12-04T19:54:25.010Z",
+      "status": "new",
       "coupangTop": 10,
-      "ali": [],
-      "coupang": [
+      "ali": [
         {
-          "id": "8868960053",
-          "name": "어메이즈핏 스마트워치 Balance 2",
-          "price": 379000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/ijDTB0tIiVc9C22dildy0DkBNijqzmMhttAooWnWshyfdzBqeRChNM5oMSR8tWv_QkqohZfh7H7w5gWr9DSEkEepPkHBGHtG6XKjYIowsFx6rzuCaym-FT5ZVHFh052vq8z7SjVOJZbnEWY1AKKvlgcn0KnVd6SU-4Vt_ffkuytm453YX0hnhMC8JeiIFXDJX9d6H5iaLkAw5_ffnqPM96KKiacCLN5VasbJxqhx9XalBF3iolKz1kWPkObNy03YCRlx5GeV1UXmI1Nttg4SWxTShLUsvREIBY6s-8iLazJoy0VOYugG4yNOCXGkCyoyNcc0ZFuBrGdx9BfP6f0OWMgMpWhq8K4jxn79XJagEui89yfOsSjV-XucHokmNZ4sJueOmMgisVGk5EoqEi91aD6I6u1P8tacfHVj8pCC9-Cd9xZqkyM_WxDac4SUJtHGb84d4O4QLOYZIYlnGztJ3Qi3sn3E1PsD27vFcTjgCUKoBNpglZUh4-L08wqakVdIOKKOH7bZRk4d6bCZw2-dXZlvly0fsiISIP6C44W5gQ==",
-          "url": "https://www.coupang.com/vp/products/8868960053"
-        },
+          "id": "1005011755388235",
+          "title": "Amazfit 글로벌 버전 Balance 2 스마트워치 47mm 최대 21일 배터리 수명 170개 이상의 멀티 스포츠 운동 모드",
+          "price": 414000,
+          "orders": 515,
+          "rating": "96.9%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S86252e35f9394ce8ba9819f646b7f34ed.png",
+          "url": "https://ko.aliexpress.com/item/1005011755388235.html"
+        }
+      ],
+      "coupang": [
         {
           "id": "8880986145",
           "name": "Amazfit Balance 2 47mm AMOLED 사파이어글래스 배터리 21일",
-          "price": 417830,
+          "price": 328560,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/eoHMDVOkEtStckgSest0wd5PcrUA9pmqjC0MKA2hg_u8nV7cWP8OzYD3EM1kNMDpSRfC081WaI0fm_hVbxthtPb3tOWBXrkoh3Qd1sSiTK0T_K8AvnUaDUMDwDyjGGfTsNuDPmsjcJ_Ldm9Y2xct-VG_MJ0bUN92iOuVAgOe8kgL98axxojQR7uD849ADWuB1Qz5Lztgha5NgvpHz69y9CcOSWPiWwuAbsREHdyxghpgmyWk1fyslytriUVP83y1jIKu_YWDgdfcKh2-2YiOw2MG0lkwN7LK_A3jfZyVjQJhixbjZ43_dKzK4NlqbsIny3jOLa2nkYBYtt3HFz9aSlkml1-9o_sCkctC2sTw3uJaJ8XOmdGvNIOCyDze20G82zNmksoiKZwglDWvef6PAgJeoJIDZbRY5SAtHZoSZKdB3KsD7c3PjNpTbVYaH40qbrsWy9ESwF_NlWur9ECUxOXbUNV-eCq7LRdDEN-SXkl8FO8I7htkugT7kJSKMQMW1chrGhapdxVLgzJCkC24bo1CeoifvlBgERwbuSOXSus=",
+          "image": "https://ads-partners.coupang.com/image1/sBbd8j3LpSPHsHcmsHj3f49c4Vfw1bZ9hr1qhl5jacMJbvKD_g4IyHYCRlktYVC7cwKwxYLDNgDEYZMQW8fPrKknxRBe4yrDMrFgNmRmQ90iRjf76VTr2C7VDGoREG9FTZeFpw4KAKtkQoqcPkGhtnXI3vzqW0lSyNaTsxxwCdzwAUOJ81vCTXqRYaHAsf1wguMfJKzWyCKu3jqm7MzZz_dkAN-1WOfzcItkQtaBL_XL6vGKaLtfXHJh9F60gf133J5DfNcysZ7MUZtVwZXV_GHCDj4enhzYmwlxxjHon1Dn8GMxQps5lY5Hclkk4HmNxTvOj3At2Put7bOPlt1w0sWkW0rI_hfn4yVEoIPuO5dOacsjNUTcY-qak38_oMOBPm0phWaBoYehv8tFfTR0cLJ1lI68jRrPVT3pcCmZMjJwFvW0u3QKh4RvdTTeRHXBOqqyCoJelE4wuPMaZ_Q441NralwdFj9i-pUTUwC6xOMritwa8Jwx6U_Qb71DP_LIrQNwPpzq1Zd2UB49BnrnVVJ6wTaUAnTOd82c6B3zLNVc8do=",
           "url": "https://www.coupang.com/vp/products/8880986145"
         }
-      ]
+      ],
+      "best": {
+        "aliId": "1005011755388235",
+        "coupangId": "8880986145",
+        "aliTotal": 455400,
+        "coupangPrice": 328560,
+        "verdict": "bad",
+        "diff": -126840,
+        "pct": -39
+      }
     },
     "Xiaomi Smart Air Purifier 4 Lite": {
       "q": "Xiaomi Smart Air Purifier 4 Lite",
@@ -983,7 +984,7 @@
       "model": "Air Purifier 4 Lite",
       "cat": "home",
       "why": "퀘이사존 알리 핫딜 $60대(2024.07), 샤오미 생활가전 알리 대표 품목",
-      "at": "2026-11-26T03:07:12.567Z",
+      "at": "2026-12-04T19:54:29.328Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -995,7 +996,7 @@
       "model": "Watch 5 Lite",
       "cat": "it",
       "why": "퀘이사존 Bip 6 글 댓글에서 7만 원 미만 대안으로 추천, GPS·통화·AOD 지원",
-      "at": "2026-11-26T03:07:16.707Z",
+      "at": "2026-12-04T19:54:33.030Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -1003,9 +1004,9 @@
         {
           "id": "8684721627",
           "name": "글로벌 버전 Redmi Watch 5 Lite Bluetooth 전화 통화 1 96\" 디스플레이 150 모드 5ATM 방수 Smartwatch",
-          "price": 98750,
+          "price": 102500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/aoBeU9xOvnG0fiOsantrf6Cau__gJsb_dgJwPsQMTlzgTJedtaapWXxoSdDHTcUXmPiIkZjP8muKZQJhKs4CT7RBswp9YjpYRgDzKPmWb4FpkprlZiNeXMXkyG7dN59RSPQi7XH_Gfbes14EcftmLHMcyqg59Mex7EPheM6LDJP6XWKUJanV3TUnEnt-15NnHqFxKEwPN4ehH5tcx3KT9Q5jaNMCLbNvj3qogYdYdTLPNAV_pKlF_ExY9L_EVZRd5l2NKppCFjyuEUzSn7l68XJutnhRcwZAoKmcYvdjiHiwMylxkqlmp5wmwQ1zYjnbUUL6AfDYtKtVto8M8y--bVjvFW-PA0f9EL8icwxvFPbRP3GzHP1jJ7-QqLBwNOY6kO9Jr0T3cP988dVw9vqqzCSLXHcWJAs4DvmdHEJ-DZC1mmP4W_S2hVgHW6_7mGYLXg_PM0Lc10BL79IPmi3v3RzUdZiE4joy3Yh71-07n-eMJNg0T-i-Hg1oqxKzGfoApbIetlc0W2HqonUNHpCL4IuVDm22s6cgD37vE9BiWIqO",
+          "image": "https://ads-partners.coupang.com/image1/TbpiqH2zaRvqGySgTSXwylj_Pqx8geLMnCBHbLRbeRc6jDBY7sj_bNNRCwp_SztUOhPX5dNzPOZWAEEL4Sj7mNUQrpi22Hon_lmazlNz2LRXRQaKYJ4hf7egZ4J4mJsL0Mln2z6ZK7Uxo5nXVoQ7zZ9NPJaeCuy3N4X-C9uMQXmEhh0Orcj9oPpWuBVjk9p0M2-diNRv4bxWqlbSkT4-RuL8AFlMQyXnwcX3M1n4Hcob5K4dc2g-QpJ4cwnFMXrQW9Dkr0lX1YfVXo8qVrMAsv_VQJRqO_zhzUAgIjRS083WujJKKaFZ5FXleTmN27MFcojoD72JBkg8RmEIm3QKxl0NiAXiFBLrAKOLXDBWUA9y6giLdX67CGXItOAwAoZN7Jptk_aK97anHdUGDg8KvleJZZsaiD5zpsik0C67CfshpnVMy1D8MZdW674zMaR9TK-V1owG5PFL7sibVLrI0TRN5NYK35VQCHcoECiwmRbwspGPhwidrZA28639CbYBNtd5g5KYheNRWhhqwAgPsFDqBPz4v8TdKwbLF5w-1-K6KIkA",
           "url": "https://www.coupang.com/vp/products/8684721627"
         },
         {
@@ -1013,15 +1014,7 @@
           "name": "글로벌 버전 Redmi Watch 5 Lite Bluetooth 전화 통화 1 96\" 디스플레이 150 모드 5ATM 방수 Smartwatch",
           "price": 102500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/sovbQZ8P7MCXIoZRsnwham2dkz87KOiDfFjacqN-vXIqmNqQTJjaFDrFy0SJ12NELgbdQDvp3BOMYGXUgEqfvH9Og7KCFkOf523EmTkXIYpcL0fGpNuhQ29m-8dQv-Xgti0S-N1_CeUTi7JU6xuCT6NePqwLDiVCDGuwr58WjLy3RtGlMJ3JhF2S9i2Lj3ArTm77SafNZ9LB6MUUdnbD1NPPfblqfq8eEPpCbb82_GgWr7izWsoUL7Is-wUejUE-oWRXrPJkpvj0W7m-wkm40a9ssdKjTDp_gzgT_Eq3Z-8fYkIquYhW5UUz433NgJ1fB1Du7zv2vfvlu9rl3tqDE245VLq6xpFEI-aKLiAeaqb6GXVY2Gx6NqomYXu5vJQba3ngZiNMex5J5DQ4LHyqio5ih7AIFGT2Hi0uQgCiYY2GwO3p2RpzMhyMEkaBK1pt_X1aOxdfy76RKYCKEOlYdJPxz2FzTvJgznmofxgh0YAryqYX4HVoESDU9cTs8yHqmjA9HctwUI4HDw9iK8_yXlUhL6GZNYUZsWx2ctiUHHnJ",
-          "url": "https://www.coupang.com/vp/products/8684721627"
-        },
-        {
-          "id": "8684721627",
-          "name": "글로벌 버전 Redmi Watch 5 Lite Bluetooth 전화 통화 1 96\" 디스플레이 150 모드 5ATM 방수 Smartwatch",
-          "price": 102500,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/c3_R14noSmPG-_r0c3v3tW2lHkGlhlpFXOkcRjaIV4Oee1SBRRagJnWwv5jcy3g6Mt_8fwv-27vHqZPGxw352_tMuWP6Sx7qRHZ7lbHnyZiZfHuyWSL3fD5_lzddqLns4aSdBEo2GSwrCqO7JP9ntOisYWAekDdr-ruCd8wfWZlcfPlwIX-LvZeeA8nlNm1ZzYASo2ObVeMn1wJxJY7v1XWy5LXyugTNALDhHRnpRQivFunlnFcovA04FaEYld2qXFEzdlRgSm1dEZH_8l7_Ah97kSqoWHkFh6gSYKYGY8On4TxT9K2XhAVRTenhXEP21woujlm5IZY9yPR_wvU7PtvzsdPfeOmEqCcJeGriKSzHHoqJDsH740C11hEY-72syxKpw5nJ4e4PccMYU6kZGhPVf0Yw-m6ZHBD07T2lpF1m_J-6qYnwXk09PWkdrz__3Ttqyg25IWP3t9avWxGbYp2QnjkvgrLjl2BiZY9FfLFPajUHfhcpnRXxoaJqHQP6mYZkaxqXzEq_cLbu0W-KOAj8jBIs8jw4KTDBmh2d8g==",
+          "image": "https://ads-partners.coupang.com/image1/Bh8eolkVDvRWHQkiBu-OSrsKV22KZeAZrnbEtE54yoxdOUCoDJCenXwz-PVp_MjMyLb-REhKT0ocJPQeOIv1iv_CEPgmdvOflqLmbjCBZWS5a5dB_bPoXeDqBaF7L1RIvo_JOxBQDUiVB4fxfbvEKR51OX57UMrFf3cZUDnUo6o5hMcWMnV1lpOWoEK_eh02AudJhb52Pv98jrpNTtAwjZbJ7UW2EUra9aJi6nmzb9Elm19FlApke2jDHhFltNXbmDMoxAurlZc8yvzMBLBp8_Lxj7UPn8bu7WAsIJlxddCWRyDUyDLxHCCLqkSxoUYZ1DQVwAu1UYHaibt7KQUoVDlYFSaSarw8l9xObbDZG7PPMWSVtK4TYWseAlcVT3vmKwM5d21djD79gPAiyI7g5GMYGwHajwQX3CBwTBk3-4UkYKTT_tAd9kR__d_muIbFTqbVNW36PgPa9w-CmJsJkOde7Cn1b2lDeduuGd9RYc0qu65xbHjtiFGgQAXmvojoV1LeDDyRWSGlPGC71P_LJvF-5s-IvoU0ykdJwXll2D8yIw==",
           "url": "https://www.coupang.com/vp/products/8684721627"
         }
       ]
@@ -7240,5 +7233,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-04T11:17:44.301Z"
+  "updatedAt": "2026-12-04T19:54:37.152Z"
 }

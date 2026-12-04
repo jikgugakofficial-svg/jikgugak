@@ -30,7 +30,17 @@
       "change": "15%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "알리"
+    },
+    "ali-nitecore-ap01:priceKrw": {
+      "at": "2026-12-04T19:55:39.242Z",
+      "slug": "ali-nitecore-ap01",
+      "field": "priceKrw",
+      "recorded": 26896,
+      "api": 35187,
+      "change": "31%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
     }
   },
-  "updatedAt": "2026-12-04T11:18:48.263Z"
+  "updatedAt": "2026-12-04T19:55:40.687Z"
 }
