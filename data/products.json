@@ -190,11 +190,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.11.30 저녁",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 11680,
-    "domesticKrw": 12940,
+    "domesticKrw": 13800,
     "domesticSource": "쿠팡 Coupang Global 1개(120정) 10,440 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -218,20 +218,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "priceKrw",
-        "from": 11693,
-        "to": 11702,
-        "source": "매니저 브라우저 확인"
-      },
-      {
-        "at": "2026.11.10",
-        "field": "domesticKrw",
-        "from": 13110,
-        "to": 14390,
-        "source": "매니저 브라우저 확인(쿠팡)"
-      },
       {
         "at": "2026.11.11",
         "field": "domesticKrw",
@@ -294,6 +280,13 @@
         "from": 14440,
         "to": 12940,
         "source": "쿠팡 API 10,440 + 배송비 2,500(매니저 저녁, 화면 차단)"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 12940,
+        "to": 13800,
+        "source": "쿠팡"
       }
     ]
   },
@@ -5591,14 +5584,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.05 쿠팡 자동",
+    "checkedAt": "2026.12.05 알리 자동",
     "slug": "ali-moondrop-chu2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVuRlEi",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CogRJU9pVzmRNozV57SjUb6HvXXuvLYXy1ujDWvXn9OHhrHTTaPMZbocE9o4j3zfdDLP5MclN9nwQ6u1Sc3zFGwDzw7RlANvhZY34q4oqn3SO0CupnZQ15xSTqZYFzKIDanIZIdzY4nKYcaSkZ3GzDEVarMMVFD7evrX5YRBEku9A4VWgMbjAEGhUhLzl1uBnnR4gUM6USijvpyV9Ih8qPVYDJhMuQ9mCfdkvUm3e2Qas4Zjy68uhwPmkwHXrBWnd6qzoaQJtKLq84Z5V7cIySkmKY5Zl6Nnf86tplRSJ6revVTWNM5YtOLetZXnkbqXljuG21YxDg6LI5WXWwLLd119a0SEolIDHG72wbwVPYcUOBonOsXSXAgOAS7kk05H0v5oO5BclK6a7RrdgztNo8ZZR5wWixwwRFYGDLg7gDDSnBJotIiZSgZohDwtbFsOecvCEFwBUImpqN7Ke5MHXJCnXfN1LbrPAd7ml2dgyNkemlpSV2o5lGohdbIwHD2XmFreaJjRmeAxVVjJrS7lNQo2IcZkyiFPjjXH1AL45th2TLXJrIrpnjl47skmnbet8Fm9qb8I1DuPvCrTI0sY4u3P8Twe118PLScG6EDU3cP4PcSU5ftt4YLSquEiFTCcvT9LPPxFTxu5wtyTw36vPWGda0TYiuYGchCpWNOLcE4KbUlkPEMQXu5zC3pDFJEdFoE8UINkH3Lbvm",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71478de1cc0042f1b3e41ec3f5d2177dg.jpg",
     "name": "문드롭 츄2 (CHU II) 유선 인이어 이어폰",
     "category": "audio",
-    "priceKrw": 32773,
+    "priceKrw": 31173,
     "domesticKrw": 98800,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9725175748",
@@ -5643,6 +5636,13 @@
         "from": 89100,
         "to": 98800,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "priceKrw",
+        "from": 32773,
+        "to": 31173,
+        "source": "알리"
       }
     ]
   },

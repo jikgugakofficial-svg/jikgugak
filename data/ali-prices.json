@@ -106,11 +106,11 @@
     },
     "ali-moondrop-chu2": {
       "itemId": "1005006499470555",
-      "at": "2026-11-27T04:34:18.538Z",
+      "at": "2026-12-05T02:42:03.185Z",
       "recordedKrw": 32773,
       "found": true,
-      "apiPrice": 27014,
-      "result": "held"
+      "apiPrice": 31173,
+      "result": "applied"
     },
     "ali-fosi-q4": {
       "itemId": "1005002448803062",
@@ -201,18 +201,19 @@
     },
     "ali-baseus-bowie-mp1": {
       "itemId": "1005009920180201",
-      "at": "2026-11-27T04:34:20.849Z",
-      "recordedKrw": 45614,
+      "at": "2026-12-05T02:42:05.978Z",
+      "recordedKrw": 45628,
       "found": true,
-      "apiPrice": 45628,
-      "result": "applied"
+      "apiPrice": 66698,
+      "result": "held"
     },
     "ali-truthear-zero-red": {
       "itemId": "1005005589751589",
-      "at": "2026-11-27T04:34:21.714Z",
+      "at": "2026-12-05T02:42:06.740Z",
       "recordedKrw": 76092,
-      "found": false,
-      "note": "not_found"
+      "found": true,
+      "apiPrice": 88121,
+      "result": "held"
     },
     "ali-tangzu-waner-sg2-red-lion": {
       "itemId": "1005011615420740",
@@ -405,5 +406,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-04T19:55:40.687Z"
+  "updatedAt": "2026-12-05T02:42:07.606Z"
 }
