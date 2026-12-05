@@ -802,11 +802,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 69900,
+    "domesticKrw": 59730,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -857,6 +857,13 @@
         "from": 69740,
         "to": 69900,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 69900,
+        "to": 59730,
+        "source": "쿠팡"
       }
     ]
   },
@@ -870,11 +877,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Iw36i",
     "sample": false,
-    "checkedAt": "2026.12.01 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "amazon-sony-wh-1000xm6",
     "name": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 468000,
+    "domesticKrw": 462800,
     "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 459,750~), 무료배송 · 내일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0F3QJLD3B",
     "risks": [
@@ -932,6 +939,13 @@
         "from": 459000,
         "to": 468000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 468000,
+        "to": 462800,
+        "source": "쿠팡"
       }
     ]
   },
@@ -945,11 +959,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9ORzhI",
     "sample": false,
-    "checkedAt": "2026.12.01 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "amazon-logitech-mx-master-3s",
     "name": "로지텍 MX Master 3S 무선 마우스",
     "category": "it",
-    "domesticKrw": 93590,
+    "domesticKrw": 93560,
     "domesticSource": "쿠팡 로켓직구, 무료배송 · 3일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0B11LJ69K",
     "risks": [
@@ -964,13 +978,6 @@
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7242698793",
     "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/2a64/235c763e7e1395a4c9f6d0863df2e2afdca73686b061bd67982bc337dd40.jpg",
     "priceLog": [
-      {
-        "at": "2026.10.28",
-        "field": "domesticKrw",
-        "from": 98800,
-        "to": 95220,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.10.31",
         "field": "domesticKrw",
@@ -1032,6 +1039,13 @@
         "field": "domesticKrw",
         "from": 91500,
         "to": 93590,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 93590,
+        "to": 93560,
         "source": "쿠팡"
       }
     ],
@@ -1186,11 +1200,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynCabQ4OW",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "amazon-timemore-c3s-grinder",
     "name": "타임모어 C3S 핸드 커피 그라인더",
     "category": "home",
-    "domesticKrw": 48530,
+    "domesticKrw": 48360,
     "domesticSource": "쿠팡 로켓직구, 무료배송 · 3일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0CC4ZNBKL",
     "risks": [
@@ -1225,6 +1239,13 @@
         "field": "domesticKrw",
         "from": 51080,
         "to": 48530,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 48530,
+        "to": 48360,
         "source": "쿠팡"
       }
     ],
@@ -1409,12 +1430,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
-    "domesticKrw": 482700,
+    "domesticKrw": 519000,
     "domesticSource": "쿠팡, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
@@ -1431,13 +1452,6 @@
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9153372586",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9251/b5b67e869837e0a35a1adf7e04e0640bc455b92c9d48463d3b8348dff49a.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "domesticKrw",
-        "from": 482700,
-        "to": 519000,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.12",
         "field": "domesticKrw",
@@ -1499,6 +1513,13 @@
         "field": "domesticKrw",
         "from": 467700,
         "to": 482700,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 482700,
+        "to": 519000,
         "source": "쿠팡"
       }
     ],
@@ -5654,14 +5675,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.27 알리 자동",
+    "checkedAt": "2026.12.05 알리 자동",
     "slug": "ali-fosi-q4",
     "domesticUrl": "https://link.coupang.com/a/iAjCVAb6hU",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmjFQcc9fZcBZyKU6KI0fH7mquEK3lHeqFaaesEXTPKQawzRS89FVZXoHbCU8UhGXfvw67PMJMSV3lZuR3kRS6GEeB0msB53fiQTum5n77aV1TAzGw8kaWsQGaKEzsAbWaV2cSE29BIYdv0DmKBimhAbBQw6uMqXepl1R4pfcvgvQdMKpgj72F1ZAHkdQZUWjHIM9d9FUvvrYtssgeGQMfhGNIWYDBbuuO1CNbIrbs2YyiFIehdJXLcGaEz8l0X1nA34GT0ys7D380lAClKeIQFZsdLmmiVAtdNRQQEsQUbysgxq5OGrUQowbcxiGLWS9IgD7LxNb0h5YKsKXLE0G8jxQZAhlaS4UFSTTfdDmnGXAy2S00Dp3LDZdod9hPKeOnTefEpJToIy4FIKojVmPYvZC8NueLbitSJ1bavvjsivVhK4rmeVd4tfOYPWQPNylC1tH34NZI7GWWm32Yn5QyxJDnp5tiyFZ7iy4RggECaryqLJoiMGrYjCN1Klo7hFtBmqC0GloZkLUt2gmPTwEAwZ7RF4C0ddGGuFkhJKRUTwZ6ld4J1iXHpWll0USkzud4koVWrOt5bx9mSjbjlQeVl4AHft7oETaOQE4rJirIK4oRy1TWJjvOZhGekuarqiXSvmQ1YhN0wF0FVFv7qmCKCykKqks8mYb7yBpzmNTrqOMPK6e4vLPk4NPmdsEyeKs2sakIGwj2oDi0",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/A5b901685149643f1a661b7d54a26db6f6.jpg",
     "name": "포시오디오 Q4 USB DAC 헤드폰 앰프",
     "category": "audio",
-    "priceKrw": 47434,
+    "priceKrw": 52867,
     "domesticKrw": 102760,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7401672495",
@@ -5686,13 +5707,6 @@
       "checkedAt": "2026.11.11"
     },
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "domesticKrw",
-        "from": 101970,
-        "to": 102110,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.18",
         "field": "priceKrw",
@@ -5754,6 +5768,13 @@
         "field": "priceKrw",
         "from": 47262,
         "to": 47434,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "priceKrw",
+        "from": 47434,
+        "to": 52867,
         "source": "알리"
       }
     ]
@@ -7471,11 +7492,11 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 자동",
+    "checkedAt": "2026.12.05 쿠팡 자동",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
     "priceKrw": 25267,
-    "domesticKrw": 46010,
+    "domesticKrw": 43810,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-sunflower-lecithin-pure-powder-1-lb-454-g/59514",
@@ -7544,6 +7565,13 @@
         "field": "domesticKrw",
         "from": 41460,
         "to": 46010,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.05",
+        "field": "domesticKrw",
+        "from": 46010,
+        "to": 43810,
         "source": "쿠팡"
       }
     ]

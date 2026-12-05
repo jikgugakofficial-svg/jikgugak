@@ -60,7 +60,37 @@
       "change": "16%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "알리"
+    },
+    "amazon-lego-10309-succulents:domesticKrw": {
+      "at": "2026-12-05T11:14:07.602Z",
+      "slug": "amazon-lego-10309-succulents",
+      "field": "domesticKrw",
+      "recorded": 64150,
+      "api": 74500,
+      "change": "16%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
+    },
+    "ali-tangzu-waner-sg2-red-lion:priceKrw": {
+      "at": "2026-12-05T11:15:02.488Z",
+      "slug": "ali-tangzu-waner-sg2-red-lion",
+      "field": "priceKrw",
+      "recorded": 24382,
+      "api": 29480,
+      "change": "21%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
+    },
+    "ali-sonoff-minir4:priceKrw": {
+      "at": "2026-12-05T11:15:02.907Z",
+      "slug": "ali-sonoff-minir4",
+      "field": "priceKrw",
+      "recorded": 11378,
+      "api": 13423,
+      "change": "18%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
     }
   },
-  "updatedAt": "2026-12-05T02:42:07.606Z"
+  "updatedAt": "2026-12-05T11:15:03.333Z"
 }
