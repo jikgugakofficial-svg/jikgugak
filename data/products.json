@@ -4186,11 +4186,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXCff0C",
     "sample": false,
-    "checkedAt": "2026.12.02 오전",
+    "checkedAt": "2026.12.06 쿠팡 자동",
     "slug": "amazon-beats-studio-pro",
     "name": "비츠 스튜디오 프로 무선 헤드폰",
     "category": "audio",
-    "domesticKrw": 218000,
+    "domesticKrw": 216700,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0C8PR4W22",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7568571509",
@@ -4214,7 +4214,16 @@
       "checkedAt": "2026.11.09"
     },
     "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요",
-    "image": "https://ads-partners.coupang.com/image1/LeyO_LNS0JH_brDlLTrD2HtIP3EHcBNLo8f7RrYuvd49IMiYvqso2H6LCb9phpZnniXklyQSeb57SCFbXx6g_RBm5wjeqcJ3et_lAKYRUBa35dQY3gZfJPKTDv9_XFQuTXKTxQvzJpmsG1VSM06LUxy-gdO82JeAeQcfZxG0FNVfUlcqKVnjvrcGkv-ikyixu-4gOVNjMk5e4rwLv8xF5oo_MQFgkOs7xFjq2ZOaEyINW3uqSCPZKx42zYAanpRJ0Wq0ZyGP59JJPVf1lkMtbhk-B3MXTUYJUUiA5uFlXQhtf7Ajl97ER5AR8Pj-vSVbdlyGTKAm9qOBgYS303JeXb4Aoo7X-TjHA4WlBfhtjMdqTgE3v9-tfyns3g73iFuIMRpiwmg3Nr4yR3djIpa6ftpY6dQG9uvK7Z4TA1ca254n9d6Ro85IJ0x5IvtdNzJCylT1XGpWaf4bm2wdJvNT8GXrQ_mYvya-RW3ipyQmHGPtMlB07R8y3F_cIMAaZyd8gD_eSG8OLrA="
+    "image": "https://ads-partners.coupang.com/image1/LeyO_LNS0JH_brDlLTrD2HtIP3EHcBNLo8f7RrYuvd49IMiYvqso2H6LCb9phpZnniXklyQSeb57SCFbXx6g_RBm5wjeqcJ3et_lAKYRUBa35dQY3gZfJPKTDv9_XFQuTXKTxQvzJpmsG1VSM06LUxy-gdO82JeAeQcfZxG0FNVfUlcqKVnjvrcGkv-ikyixu-4gOVNjMk5e4rwLv8xF5oo_MQFgkOs7xFjq2ZOaEyINW3uqSCPZKx42zYAanpRJ0Wq0ZyGP59JJPVf1lkMtbhk-B3MXTUYJUUiA5uFlXQhtf7Ajl97ER5AR8Pj-vSVbdlyGTKAm9qOBgYS303JeXb4Aoo7X-TjHA4WlBfhtjMdqTgE3v9-tfyns3g73iFuIMRpiwmg3Nr4yR3djIpa6ftpY6dQG9uvK7Z4TA1ca254n9d6Ro85IJ0x5IvtdNzJCylT1XGpWaf4bm2wdJvNT8GXrQ_mYvya-RW3ipyQmHGPtMlB07R8y3F_cIMAaZyd8gD_eSG8OLrA=",
+    "priceLog": [
+      {
+        "at": "2026.12.06",
+        "field": "domesticKrw",
+        "from": 218000,
+        "to": 216700,
+        "source": "쿠팡"
+      }
+    ]
   },
   {
     "store": "amazon",
@@ -6525,12 +6534,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 알리 자동",
+    "checkedAt": "2026.12.06 알리 자동",
     "slug": "ali-sonoff-snzb-02d",
     "domesticUrl": "https://link.coupang.com/a/iIA5cW37Ku",
     "name": "소노프 SNZB-02D 지그비 온습도 센서 (LCD, 1개)",
     "category": "it",
-    "priceKrw": 13535,
+    "priceKrw": 14861,
     "domesticKrw": 27900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8807347296",
@@ -6598,6 +6607,13 @@
         "from": 13571,
         "to": 13535,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "priceKrw",
+        "from": 13535,
+        "to": 14861,
+        "source": "알리"
       }
     ]
   },
@@ -6609,12 +6625,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 오전",
+    "checkedAt": "2026.12.06 알리 자동",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 30047,
+    "priceKrw": 32576,
     "domesticKrw": 73100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
@@ -6696,6 +6712,13 @@
         "from": 57900,
         "to": 73100,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "priceKrw",
+        "from": 30047,
+        "to": 32576,
+        "source": "알리"
       }
     ]
   },
