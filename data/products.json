@@ -4386,11 +4386,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.03 오전 쿠팡 매니저",
+    "checkedAt": "2026.12.06 쿠팡 자동",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
-    "domesticKrw": 169000,
+    "domesticKrw": 164000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
@@ -4427,6 +4427,13 @@
         "field": "domesticKrw",
         "from": 164000,
         "to": 169000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "domesticKrw",
+        "from": 169000,
+        "to": 164000,
         "source": "쿠팡"
       }
     ],
@@ -4575,11 +4582,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYhYh77",
     "sample": false,
-    "checkedAt": "2026.12.04 쿠팡 자동",
+    "checkedAt": "2026.12.06 쿠팡 자동",
     "slug": "amazon-lego-10328-bouquet-of-roses",
     "name": "레고 보태니컬 장미 꽃다발 10328",
     "category": "toy",
-    "domesticKrw": 62920,
+    "domesticKrw": 61120,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0CGY4X222",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7792209105",
@@ -4604,13 +4611,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/B2EkeAR_gz5tkXYNB05zuKfZf1I6LZs_lqxn9Jzd5RKGuWK3R1-vz-FIlOF-_vUQNOzmYbk76vvlZjRZGq9nG247iqWCQLVaZ042GfmadckBS4d8w0odhS18Hro9EcH3iJNvUzNDRRdtHsPeQSW77D5sgzwOh5tA8o0o4gMjx_cKcnJOmUAjEzRcE6OzFym2znTCBRVxr0ge7btz17iJO9ER709wJLc86vLHO9RBEUXi-uOOgJnf2u5XkXBbvKtunNlxAjYmv0T-bpyTH6_sHCiMpA6e0YI9yueCDOHBNAX6zA4tj7sy38ecZFtbyPXBeA00S5pEF9FeTpdzDf5Jp3IdxOSxPUC5jbtCFmB_mK1cDv9iDXeJgZU7-JQcItVVW9uSed_uDPwPHoVx7mdpWVcNolJxRlAftPlGQQu0Ge0pe3p548LVsP_PQG0oSGMMNPkBCrw_t1ebjJLZ0GPKYGMyuUTZ6AJTvWOhSSSUx4v_NzuyaINDFdBwR2p0_AmYVxMawvbVd_K5gT932Czsj8MdMAnWvhBd8Bw6HFx7OHsHrbc_OiH3Pfh8y-POYdHLLwdcKouXl-LA5vln",
     "priceLog": [
-      {
-        "at": "2026.11.16",
-        "field": "domesticKrw",
-        "from": 58430,
-        "to": 70800,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "domesticKrw",
@@ -4672,6 +4672,13 @@
         "field": "domesticKrw",
         "from": 61140,
         "to": 62920,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "domesticKrw",
+        "from": 62920,
+        "to": 61120,
         "source": "쿠팡"
       }
     ]
@@ -6730,12 +6737,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 알리 자동",
+    "checkedAt": "2026.12.06 알리 자동",
     "slug": "ali-trn-vx-pro-plus",
     "domesticUrl": "https://link.coupang.com/a/iIA5c7AhmC",
     "name": "TRN VX Pro+ 8BA+1DD 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 46563,
+    "priceKrw": 45668,
     "domesticKrw": 66260,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8379294884",
@@ -6762,13 +6769,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cne436PtYBWz7qihgBioJfgpWOeGK3LP0iTn8mxCy6bR2TvzzuGWM7q2HC2Nu7PCHoGR1hbZNRhpk7GNiln3G5fyaZJzUHxS5DwJWg8t5LIjhJFaNuWdKXdOUyssmVVmoq2CR4lnDbq5198ACcO46TRXxB2bazcs17LvgkJbleH4hSH9mY2oEhs9Z15MBQo0hTS6Oj1kIyOmOUXNn8isBzokXyvWfc3YibRkr6EZqyUSQzalRB4E3nhARTAJtV0HjcktZtg543KnScMXf23nETTwyDr5QVAq9EKLRHaskKk501Ie15voIxOL1oJjxTioU15HOrXmxkmS0MSXPzh5f3E86IhDt677goA1dAqKj5z9Abw8pNJL35Iks7OVmpNG9WtV7z26H3aC4F4TLnUN0dMQUAbNxloqN7G96KHYRz9P4heUwUyAPnvkPOqolcg19wKe8kSELPtRz4gPowVUPsBwPVl2EQYsydA50NLL6ZpETfHyyqVHYWn3bC70kqnbnmtZ3aQAFPsgnghfMhFYj9K9g7s8BY31PGwLsZLdCL7ak1hkE1yspLmUwYfeNJDwG5jXCu0tcsJXeaQBR7IyteU0EqQV4zWpKcIgeRgX63vrLzMvUPGty00yl8XpjibQgwGSnclUY2478OTB18o8kIL6HSrHPPTa8yqT7O0tDVBpBUCzezAKQU73VWVYuUPc1zL6cc5plttew4",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S84bc544faae04a55897cbeb284bc6f6at.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 46292,
-        "to": 46445,
-        "source": "알리"
-      },
       {
         "at": "2026.11.18",
         "field": "domesticKrw",
@@ -6831,6 +6831,13 @@
         "from": 46689,
         "to": 46563,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "priceKrw",
+        "from": 46563,
+        "to": 45668,
+        "source": "알리"
       }
     ]
   },
@@ -6842,12 +6849,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.28 알리 자동",
+    "checkedAt": "2026.12.06 알리 자동",
     "slug": "ali-qcy-crossky-c30s",
     "domesticUrl": "https://link.coupang.com/a/iIA5dcg3wa",
     "name": "QCY 크로스키 C30S 오픈형 클립 이어폰",
     "category": "audio",
-    "priceKrw": 37978,
+    "priceKrw": 41538,
     "domesticKrw": 65800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8906816172",
@@ -6921,6 +6928,13 @@
         "field": "priceKrw",
         "from": 38336,
         "to": 37978,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.06",
+        "field": "priceKrw",
+        "from": 37978,
+        "to": 41538,
         "source": "알리"
       }
     ]

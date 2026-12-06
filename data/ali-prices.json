@@ -185,18 +185,18 @@
     },
     "ali-trn-vx-pro-plus": {
       "itemId": "1005007347440400",
-      "at": "2026-11-28T14:33:13.208Z",
-      "recordedKrw": 46689,
+      "at": "2026-12-06T09:30:18.786Z",
+      "recordedKrw": 46563,
       "found": true,
-      "apiPrice": 46563,
+      "apiPrice": 45668,
       "result": "applied"
     },
     "ali-qcy-crossky-c30s": {
       "itemId": "1005012387181102",
-      "at": "2026-11-28T14:33:15.509Z",
-      "recordedKrw": 38336,
+      "at": "2026-12-06T09:30:20.936Z",
+      "recordedKrw": 37978,
       "found": true,
-      "apiPrice": 37978,
+      "apiPrice": 41538,
       "result": "applied"
     },
     "ali-baseus-bowie-mp1": {
@@ -249,11 +249,10 @@
     },
     "ali-ugreen-nexode-mini-100w-12000": {
       "itemId": "1005007443357573",
-      "at": "2026-11-28T14:33:15.925Z",
-      "recordedKrw": 75719,
-      "found": true,
-      "apiPrice": 75472,
-      "result": "applied"
+      "at": "2026-12-06T09:30:21.778Z",
+      "recordedKrw": 75472,
+      "found": false,
+      "note": "not_found"
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
@@ -406,5 +405,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-06T01:16:40.744Z"
+  "updatedAt": "2026-12-06T09:30:22.089Z"
 }

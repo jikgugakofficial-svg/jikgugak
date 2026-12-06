@@ -120,7 +120,17 @@
       "change": "24%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "알리"
+    },
+    "amazon-bose-qc-ultra-earbuds-2:domesticKrw": {
+      "at": "2026-12-06T09:29:26.779Z",
+      "slug": "amazon-bose-qc-ultra-earbuds-2",
+      "field": "domesticKrw",
+      "recorded": 359000,
+      "api": 299000,
+      "change": "17%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
     }
   },
-  "updatedAt": "2026-12-06T01:16:40.745Z"
+  "updatedAt": "2026-12-06T09:30:22.089Z"
 }
