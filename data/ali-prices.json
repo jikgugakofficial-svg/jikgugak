@@ -264,26 +264,26 @@
     },
     "ali-edifier-evobuds": {
       "itemId": "1005009928084299",
-      "at": "2026-11-29T12:37:17.710Z",
-      "recordedKrw": 54341,
+      "at": "2026-12-07T09:01:29.131Z",
+      "recordedKrw": 54223,
       "found": true,
-      "apiPrice": 54194,
+      "apiPrice": 54112,
       "result": "applied"
     },
     "ali-soundpeats-pop-clip2": {
       "itemId": "1005012825291018",
-      "at": "2026-11-29T12:37:19.316Z",
-      "recordedKrw": 51432,
+      "at": "2026-12-07T09:01:31.326Z",
+      "recordedKrw": 51293,
       "found": true,
-      "apiPrice": 51293,
-      "result": "applied"
+      "apiPrice": 62231,
+      "result": "held"
     },
     "ali-sharge-icemag-3": {
       "itemId": "1005012286582196",
-      "at": "2026-11-29T12:37:20.036Z",
-      "recordedKrw": 89752,
+      "at": "2026-12-07T09:01:32.146Z",
+      "recordedKrw": 104957,
       "found": true,
-      "apiPrice": 89500,
+      "apiPrice": 104711,
       "result": "applied"
     },
     "ali-soundpeats-clip1": {
@@ -405,5 +405,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-07T00:41:29.570Z"
+  "updatedAt": "2026-12-07T09:01:32.511Z"
 }

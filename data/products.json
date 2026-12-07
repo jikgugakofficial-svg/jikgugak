@@ -7840,13 +7840,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.07 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 54223,
+    "priceKrw": 54112,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7886,6 +7886,13 @@
         "from": 54194,
         "to": 54223,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.07",
+        "field": "priceKrw",
+        "from": 54223,
+        "to": 54112,
+        "source": "알리"
       }
     ]
   },
@@ -7946,13 +7953,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.07 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9709885359",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012286582196.html",
     "slug": "ali-sharge-icemag-3",
     "name": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh (Qi2.2 25W)",
     "category": "it",
-    "priceKrw": 104957,
+    "priceKrw": 104711,
     "domesticKrw": 146000,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7992,6 +7999,13 @@
         "from": 89500,
         "to": 104957,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.07",
+        "field": "priceKrw",
+        "from": 104957,
+        "to": 104711,
+        "source": "알리"
       }
     ]
   },

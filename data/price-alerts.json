@@ -1,5 +1,42 @@
 {
   "note": "자동 가격 반영 중 사람이 볼 것: 판정이 바뀐 상품(요약 문장 확인) · 변화가 커서 반영 안 한 상품(옵션 확인) · 금액을 직접 쓴 문장. 처리하면 지워요.",
-  "items": {},
-  "updatedAt": "2026-12-07T00:41:29.571Z"
+  "items": {
+    "ali-ravemen-fr500:domesticKrw": {
+      "at": "2026-12-07T09:00:45.286Z",
+      "slug": "ali-ravemen-fr500",
+      "field": "domesticKrw",
+      "recorded": 99260,
+      "api": 68210,
+      "change": "31%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
+    },
+    "ali-edifier-evobuds:text": {
+      "at": "2026-12-07T09:01:31.326Z",
+      "slug": "ali-edifier-evobuds",
+      "reason": "가격이 바뀌었는데 요약·주의 문장에 금액을 직접 쓴 곳이 있어요. 토큰({diff} 등)으로 바꾸거나 고쳐 주세요",
+      "lines": [
+        "쿠팡엔 에디파이어 공식 판매가 아닌 해외 구매대행 판매자 상품만 있어요(다른 판매자 124,900원도 있음)"
+      ]
+    },
+    "ali-soundpeats-pop-clip2:priceKrw": {
+      "at": "2026-12-07T09:01:32.145Z",
+      "slug": "ali-soundpeats-pop-clip2",
+      "field": "priceKrw",
+      "recorded": 51293,
+      "api": 62231,
+      "change": "21%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
+    },
+    "ali-sharge-icemag-3:text": {
+      "at": "2026-12-07T09:01:32.511Z",
+      "slug": "ali-sharge-icemag-3",
+      "reason": "가격이 바뀌었는데 요약·주의 문장에 금액을 직접 쓴 곳이 있어요. 토큰({diff} 등)으로 바꾸거나 고쳐 주세요",
+      "lines": [
+        "쿠팡엔 샤지 공식 판매가 아닌 판매자 상품만 있어요(146,000원 두 곳, 154,100원·케이블 묶음 147,900원도 있음)"
+      ]
+    }
+  },
+  "updatedAt": "2026-12-07T09:01:32.511Z"
 }

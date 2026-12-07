@@ -3466,14 +3466,14 @@
       "model": "NeoBuds Pro 2",
       "cat": "audio",
       "why": "에디파이어 ANC 이어폰 상위 모델, 국내 정발·알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:31:53.099Z",
+      "at": "2026-12-07T08:59:57.297Z",
       "status": "no_coupang",
-      "coupangTop": 7,
+      "coupangTop": 10,
       "ali": [
         {
           "id": "1005006075728176",
           "title": "[월드 프리미어] Edifier Neobuds Pro 2 -50dB 능동형 소음 제거 TWS 블루투스 이어폰 LDAC 고해상도 오디오 8-MIC ENC",
-          "price": 183600,
+          "price": 276400,
           "orders": 0,
           "rating": "0.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se9126be1d6c24a04b70c73ea8cf1f8b9Z.jpg",
@@ -3488,7 +3488,7 @@
       "model": "TWS1 Pro 2",
       "cat": "audio",
       "why": "에디파이어 가성비 ANC 이어폰, 국내 정발·알리 공식 스토어. 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:31:57.119Z",
+      "at": "2026-12-07T09:00:01.315Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3500,17 +3500,27 @@
       "model": "NM790",
       "cat": "it",
       "why": "렉사 NVMe SSD 가성비 모델, 용량별(1·2·4TB) 가격이 크게 달라 용량 맞춰야 함. 국내 유통(쿠팡)·알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:32:01.249Z",
-      "status": "no_ali",
+      "at": "2026-12-07T09:00:05.075Z",
+      "status": "new",
       "coupangTop": 10,
-      "ali": [],
+      "ali": [
+        {
+          "id": "1005006488800821",
+          "title": "렉사 SSD 1TB NM790 내장형 솔리드 스테이트 드라이브 512GB 2TB 4TB ARES M2 2280 PCIe Gen4x4 NVMe 정품 하드 디스크 (데스크탑, PS5용)",
+          "price": 176000,
+          "orders": 10,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S725f8a3be16d4aa1a7b2c3d7ad812695U.jpg",
+          "url": "https://ko.aliexpress.com/item/1005006488800821.html"
+        }
+      ],
       "coupang": [
         {
           "id": "9146073932",
           "name": "렉사 Lexar NM790 SSD 2TB PCIe Gen4 NVMe M.2 2280 내부 솔리드 스테이트 드라이브 (LNM790X002T-RNNNU)",
           "price": 333600,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/3bYmP3QHlL2oQISb3XRomK0NTbX_mDmLvlvcCZoG1z1-MRooV6MCgx5P5jjEObIIVsx19vkVqdmK9_v6KKIX_FHC1KXPK-2qyRCyDBhL3aK889-VC9Vcf7X6moRBwzWUaSmtiLW4EDUv1GZ8Sj3EJUYE8NiZnwhalnN9zReQ1d3bdcx-bV_CRkqSukOvF4gRC1TT2sxr8I5IWTQaLpOipF0ZDLGy8iwK-hyF8JUmA8KC2qcB7lYA2ekxeQ9-HJt76j_XRYzxW9GW6zw9iwnJIITCfR8C_5U21RneQFPepYo8cMNXZIX80R2qwOUq9BamOS_0c8ProMEVnBlZ4IU4UWlIUMwd7XnrOw3hWzY5q5M8GSXkcHd5oGK92UOUOSgxXkyCuCn9_syL9KhQoIk3VemlwBLZd3JYLcLSdktyTWOVaelYcmd6pgYiOoxalljAnBNexvAv5vC4icVnnpzwOrg7GmECfk9AQ0jpX_er1ECY8yWmF2K7V4gRuZM_8OJWHacWEbvwT_CJGnkswmeay8U5qJlwbqWrJ4BZEeTZ4w==",
+          "image": "https://ads-partners.coupang.com/image1/jmc9fm_iK2QPukuWjsorh6QoSMLFkdg-Aq7bebqgB5HhrggLfnXcm26WaABGga2sV--OzAv1OiVIc2n0zdq4NIytT-KkbPz-WXZAR8QV4w1IMCvG6cCE-d-f89clL-3lvVFcdzdtoBGf26BroQmuT3UIS507DmVgSsV8lhfQcmM_1xAkcFV4HmlcbaMrk7m195bdKtkyMrin2nRE8InB4PXyBc6zYBwgI9rrNTkeuDCdyZvvkN8XUI2emd1nw5dGlL87GooMT58UErNne9l2_i5-09GUtP_FbAky_nU28JBm36Ms6pP85NEuS7xL1ZnkSdAjtl8x-w1JGTkCTqB7qkSOfEbvAdH6eSWNgt4Pz4QynGgpiwc9EozCmSo47fB-umyWxl1jD8KEXKTdtO38FbljAScE1c1kt4a7Yt7nKX0wat8lcMvG92XvmTW4Mf3Uq-JCwdpEmzf7Mco14twzrf5rNYM20tWHOI8rD6pqZTx4l_yolP98AfGPatSpOByxAx1DjI4a4_6KmgG-0FvkDSJxfV6PUtKSIBf_OEyIBRI=",
           "url": "https://www.coupang.com/vp/products/9146073932"
         },
         {
@@ -3518,10 +3528,19 @@
           "name": "렉사 1TB NM790 NVMe SSD 히트싱크 포함 74006500 MBs M.2 2280 PCIe Gen 4x4",
           "price": 434500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Olabn5wzn9AqhE7LOnAqoPz9xtJ1w0wNz7N6DBXY_ETgO08hwHgHmx3TIl-XK4X1oBGzRztLhXQgwiDHnNVGHYzJl9XONNkSFcrCw8sw71WuCXqjWsGYehiWGemY2nnAVke0MNsvKXgNZGFjsUBb_P2KWLoF47aAlZjIZnt6ViYEEn4JY3x-bqlmA7WCEh21kK6sjQyQxL4m7PJLQgXYAIzllor6N283N7eNHEgHClD2t2lH7AwQCt-8VItpa3qSfmej-RsDmkeJFpANvlF6rPxAnLxLEu4ARIhOytgnExfPifjjMad0qSDp_Thfwj6v_YhMVyb9Q7VLwRXOTG2PV9dFDeJX-lnhEmcs06vAQtvLvc2zfz3YQDEcMvQ9LntCqpAGeBS4JIN05TdLd1wK0cx5HdARSU31orGrLGJZu6SPbDBeQzyDM0hXDDkBw7Wn1jq0OjNUrxkoll6wqgUW_hXvWrhMV1WCiwQdUdkHGHNP0VT2YHM2c6pu96hnF-opr73d-SlQqLFhdaZv-CJk0jBKGDQsMKit2EM43Jl83Q==",
+          "image": "https://ads-partners.coupang.com/image1/gjY9sxO_hiGyqXLlgkA5EE-1dwvJoXKKTCNYNNy9syX5CU6MMgzeFV0RdReCr7lWk0brjk8NhVeK821GD3sZ4fiGTWf2zUW6MPAi6S3ARWxT1itJf4wXapcb4qXzbVKjisTloAzxq3MH4lPvXcCTJuIUab65ea1Azc1XVBPBXz4oRiHsrbosj4kxIAf_2F9SaxRA_fXWhqoJpxDPp-qSAphDT-iDY1ZOo8s0lQvTraVwJdJYtCd9l24H4pi7nfKIRDzZG8ZbvQahbVF-BHkeaLOMxONVTYgaY8rUHJN8Qx-i_4jwCUCcKu8K_4a93EdY1AuJSI2djpAja_wc3w3VbY5JieovU_2faHt_SbOQzw23uCWEfougrqpOQQOc6Y3uvY94HwRxvOZe6Sha2XQUD-zKUhTcJHkTImuIAFrbF0IWzRNykv6Y4ATEWYMWAdT88PiT_VIO2YxujKxDQFhb8Sggg-aCv9lacKLq82nZF9FH8nDmnob8PabTNN1QofPZuS8BAUn6mbE_yli1Nn51BOW--QDKaaIqW1Yx3Gpg1DZI",
           "url": "https://www.coupang.com/vp/products/9831356234"
         }
-      ]
+      ],
+      "best": {
+        "aliId": "1005006488800821",
+        "coupangId": "9146073932",
+        "aliTotal": 176000,
+        "coupangPrice": 333600,
+        "verdict": "good",
+        "diff": 157600,
+        "pct": 47
+      }
     },
     "Bambu Lab A1 mini": {
       "q": "Bambu Lab A1 mini",
@@ -3529,26 +3548,34 @@
       "model": "A1 mini",
       "cat": "it",
       "why": "뱀부랩 입문 3D 프린터, 국내 정발가 대 글로벌 스토어 가격 차이 확인. Combo(AMS lite 포함)·단품 구분 필요. 부피 커서 배송비 주의. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:32:05.121Z",
+      "at": "2026-12-07T09:00:09.561Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
       "coupang": [
         {
+          "id": "9027678667",
+          "name": "[스페어파트] BambuLab 뱀부랩 A1 Mini 터치스크린",
+          "price": 34800,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/TSrS1CHJw2zt5hicTZdzTARK6hisPNLGMO6TYZKKj1lgs8nHBRi-TDmQACjvyj-FR3QojWR57WkX0xGbo8j1TKyIa_Jab4IY8lCAhlNa1HGTHadqXOaRMkNgR8HH6OIRH4-DTGQCq8-CLnLfJu5LS1F-UR_Oscx6EoWyWjTbElFoKdcRiEJGoraqFN-QEK4tYja798w2YDKEaDhcKbE9Cwu-jvlfPWpLExKGZSnwFH6B61IFT83aXkgk8RF3PZCa3GYMhYcpZCF0tZyfQ8Loy9cTfFgMFKXJZQwy3gF2GYySoKflxUguEG7VRHT0a3YygSMYQNFK7RWgs1pqJFBNtk1JgtlrjgwbMnUnmlxA6hhcAlS7XO78KPkjjG-hu-sH46On4SQTKvFJiSW-GNLnqHIDRrEhy_wtpt-IuKB-m6TlwNhngZMWAh5rjJDxJOXvAjfckC5v4oeJdgfm2xCxbx8lJnCEo3WXRdx9Hpp5pXjZ5iGAhBJKxtPC8FCyQZ4pmLobQ21RaDOd5c-TdyBKJBz3tROWa6uOyDnVi_JnWWQc",
+          "url": "https://www.coupang.com/vp/products/9027678667"
+        },
+        {
+          "id": "9728691352",
+          "name": "Bambu Lab A1 Mini 3D 프린터 FDM 시제품 피규어 제작",
+          "price": 297180,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/f9l0oiAmUw-GBKZrfw-aFlctC0PhowZjGKov4jxLgzdeuzF5UurNa0UyZW1H4m4T2fzF3EcelfVk4kE5RHqWpsmKml--EA0fwkdpwVUriuzpj-Pech80wr7_XDoTKOURGPoJDDumEWOkpwdPwrXBAcHIbuheVQZTHkszNYB_qfKidn43CE1vhRu-F1fviQH_1Pz2tkv_nv9kkLY7wP7-NIkG3vYrTamDik73eXPXTaCeSqjF-mEiXhsPsOoyWyAUQApx9vDFFyR5TR_OVI0512G9xN03mk5mWqz6ZNOPZRDvP_zXrSDLO7X4I6el5WoQq56lx4qwQ3FuOs1oetMX1cHpwyWsWGB0vXe8lZJkg14ZtC0y3nqYbDZuIt2ekPC-FATMW1dY0WFftpV96R71WM23XsbonLeuGejqWG_dPxqbInUNTFAPRGbyKn2N-9qcgoJfofTGWJ7mASXnXU7w3ozHiQtnogPzQ3ttDPQ_IXphRZ3Fc3PYDizKvjztP1wR3-KeUHWFOsy1XIqWd1IBSRvAG1niLvG0F56yS2PfMg==",
+          "url": "https://www.coupang.com/vp/products/9728691352"
+        },
+        {
           "id": "8561319085",
           "name": "Bambu Lab A1 mini 3D 프린터 글로벌판",
           "price": 305500,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/l6Q9iVncVFCk6fQ3l306GtedEQQw3stAxuu39Fx44JNEHB7wopPXKI7mOzzkSeLIxY_mVCPiA-zcbqfNjS_7SrXY1iANpfL1CqWMO0ujliZZP-3KRmPBSjDJc1akINrkQX-M1K6ONokWmWB1-aisTgp-Uilt2dIvLFIFHgBF0fGILot8g9-A6221KbbqSdoWgKH4ZARQCqHQIrStQDZ_Vk9pxG-1oBCVCJZNDlvCP2zkj7twJnXdkHYqEodIxyO_fWp0X-J_oSYPt9fu3yNdiGeCBxf8AvpIKK6TvYY4WdbUKruSSr__hL2LtYiAVLXVXyU-riE8Nl8oz2nwsQN0cxTEnj7-sCzZX57bVRwV67KXaps8nhABfPySHnMoFBhTmsxRnV07RQzfQ1Zx6-I0TvGUT08dnR249ze0SgeUVV47KfbWqMrleK4NHU02OnU4pqZ76CcwDMFrWw46guvbJX110g4CFuRAGl0WKwK1Z0rPHIKNR66_2tLe07cZMvyZEQhWM0Thah6zNUwx_6WRxyzeFjRVMJ7du_qPN6VnXAg=",
+          "image": "https://ads-partners.coupang.com/image1/Jn6DAqkV8NsfUoHaJgBlu0lHjrnFp8PtWo0yRqERkZNgRD1j-Y-PBHde6KIgFw2mdn9GVWxl2QTqKy1ti3CgC_Pv-QIqqJ225M32Wv6NMRHDDxk-WzIac-hzRj9t9CkqSH2YfhYKzrSCu3wE9BnZXqjAFeJ8Z7MdPydvJlGwxlMr-vntAbuXR2kKA_NSAcpl2eXSvbqBxSZfYxUneCMUrtEJUDKJCQZczzManlOHg_gxqBOLOLeTCwciYf4mP-hq2akv5WRBbiM6ShXMfBxNWaafN7s-T2pbCPvBpw2eetseMU1A0_aM-dntnwOcSJ5ofBq6s7sMmFyNHMthbyUCdCicOujAsaQczDPHheRXcRNHg5w4tcge2ahVeZUFTAYmSG3rXHkcZ6_AYwu2H4e9IxGbGaFa1RyMNoFyLvokZvpOuDL4jkUSZ_VNCQ3RU8J3r91CRbmMFrYJgvck1oQCgwRRcbGzNMllKTQ1FcRT6jNPAlt8lCso8WL5qo0lvhCP5Y3nwI0U2K0noFZcQfz2EeYGkUJH3BGNosJFtoi7",
           "url": "https://www.coupang.com/vp/products/8561319085"
-        },
-        {
-          "id": "9700975863",
-          "name": "Bambu Lab A1 Mini 뱀부랩 A1 미니 3D프린터 글로벌 버전 덕유항공 국내 AS 보장, 뱀부랩 한국 공식서비스 센터",
-          "price": 499000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/1CH622jiSF207xRc1PHk0J_P3cq0uKAiZWEOAgeGiUn9lAMJW8LL0DvdbVHGONkyVpvythV3-FdM3ox5Vt9UGpGyCv0iX07_UNgJ14agpISpoMX2cWyLVJyTosVO9FoUFVJta7bSyH2Y3wgNEEM2-fG2RwNjJom3wdtBsbYNELT1FqKaqHwwAgTPHKQK9aFmakh-qq_AR3DQ2ZQTs2INPSg-wmlhNpQbCS6Pe4OioqLPMk0P4KSZdMtD2yCGOVII_khI9aPHM3N7rkQtiGM81iSFytVpfrt3JJWn7n2En2kUSGtwF9w_DVDs1yFsINPit1Zr0f_g48OHt9ABTGpEDEM_FP6eHvF5v9VFR__6bICD0zqZKi-YbSkcWdAB4u2cUDh7X1xQcGosOP4uyoQVOQzWXgRreyn1X7oTYVInMmePOdfjZ9yXzbAunIs9SydxBbALwW-tzxVzxaxUJRUeNVnOAR1YdGwr5XSgqZTu0HXTodnOyZbRXyadCxkGlfrbLrKn5hBarrZLGgVDcMvzzXmI1MxRZ1SvuFVu1Z3HEm7wxSw=",
-          "url": "https://www.coupang.com/vp/products/9700975863"
         }
       ]
     },
@@ -3558,72 +3585,54 @@
       "model": "Centauri Carbon",
       "cat": "it",
       "why": "엘레구 밀폐형 3D 프린터 신작(2025), 알리 공식 스토어 판매. 국내 유통 여부 불확실. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:32:09.130Z",
+      "at": "2026-12-07T09:00:13.108Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005009567595057",
-          "title": "ELEGOO Centauri Carbon 260x271mm 양면 PEI PEO PET PEY 히트베드 스프링 스틸 시트용 빌드 플레이트",
-          "price": 7220,
-          "orders": 289,
-          "rating": "95.5%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se9f8d54681d4420b9c279ae02ca5fe87q.png",
-          "url": "https://ko.aliexpress.com/item/1005009567595057.html"
-        },
-        {
           "id": "1005012453802983",
           "title": "Elegoo CC 2 핫엔드 0.2/0.4/0.6/0.8mm 조립형 압출기 핫엔드 키트 업그레이드 (Elegoo Centauri Carbon 2 핫엔드 / Centauri 노즐용)",
-          "price": 11550,
-          "orders": 142,
+          "price": 11350,
+          "orders": 145,
           "rating": "97.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1c30b970028349b5893e680cc776318eB.jpg",
           "url": "https://ko.aliexpress.com/item/1005012453802983.html"
-        },
-        {
-          "id": "1005012272650920",
-          "title": "Elegoo Centauri Carbon 핫엔드 / Centauri 노즐용 Elegoo CC 핫엔드 0.2/0.4/0.6/0.8mm 조립된 익스트루더 핫엔드 키트 업그레이드",
-          "price": 11650,
-          "orders": 104,
-          "rating": "98.9%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa49861b3eabb404fad4db4063f4d8f93Z.jpg",
-          "url": "https://ko.aliexpress.com/item/1005012272650920.html"
         }
       ],
       "coupang": [
         {
-          "id": "9831645313",
-          "name": "Elegoo Centauri 용 핫 엔드 키트 서미스터 세라믹 히터 Centauri Carbon 3D 프린터 용 업그레이드 된 가열 요소 열 센서",
-          "price": 10900,
+          "id": "9850475811",
+          "name": "ELEGOO Centauri Carbon 2용 빌드 플레이트 매끄러운 질감의 유연한 CC2 히티드 베드 모델 제거 용이 다채",
+          "price": 27400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/2vGBi4OkX9NfvMdj2v24AskYhpqwpXRfbPQQrnQMAhCmsSX5SrsC5AjHTMQko-OIr8aTKkyAoqftSw80UjKY-jcHT6AfocV5cMHguqaOJfZRGMdf3xrjmhdCwxqcSqbv6y-akhwr4BBX7yPJD4b2vh2KNxbVC8A3HzKlXgbYEx4B09VAy9IbQG_F2h2-_uo8WrSCn6u16DMx3K1VXGpdlbz31pH-iqkPdD0g1I82019lnDDexY7VXkuoCx7MOiB9LQUrhHkOAnc8GCMmNgSl_9PX865bmbArCj1e20elN-pLsN4c-WB-lCekywloGCWZ8lv7QzAq4zaypW6OpxFnzU4i9dXztximAiRBv2-4-FS_p9wKo39OXIlwnQhbYuGvMWc0QH27zae6A4RWpHYZuHu8sJYjHt3LFt_83Xz1q8HYeenmF9TidxLAcj98knqLZ4U3YQu0TYDFWij2OiJS_z-E0VsCfeMGVYBqZxmASfBFLkVZWj1rtVuvK_LjmxYrtbAf4iP1BFKVwInFkrR0ZzeJ5eztQjbYeOR6Y0raHQ==",
-          "url": "https://www.coupang.com/vp/products/9831645313"
+          "image": "https://ads-partners.coupang.com/image1/hQqJtNL3bxixOObbhZbY8Se7HouzIklS4BqgEoz2NZl8VnN0GiiMLhXBH9xb9bYI1YwY4gEfjL5r_kef38a_-xJT87vCYnqSBMd2o_WRhbscU3Duxz9ZvdworhfNA7c6XRQggemH5RgUI9D3hY1pkA6czhQy_aeYi731JZqJAFQQa98IPJnScl-Z_JAjRuHsl3CrggAlbOycEtrfbElY0G29l5D35aavujQggqJwxK6av_YLIyYDcKeXDHBhxNMGWqMf78a2I1WHXh2VbCsZS58jjZpKNe69ijXt1JJGKbrbRY5mzSH7t1HI6fAIIDK6aqw_CtUhDvIxqeyyR82u94M3C6cY9mJ-3XkWy6EOakhg8MA1vqgtvbBKFeLKQ-78O5wpcvEBAEhmFaCy3DwAqlduD4m6WyTb3ejQzqFXvYaiTnNKvU1jiUF2H5ToGzYvqYATkQNVbWugq0VtmyzeEOGn7FL3CCJG3AtMHpNk30J3YqBMFSOM6JTFx3hDx57q24Bs0PDImu-2XD_2mZtKnQ4fdUvMvCxJp7LwlP9mZjLW",
+          "url": "https://www.coupang.com/vp/products/9850475811"
         },
         {
-          "id": "9831645313",
-          "name": "Elegoo Centauri 용 핫 엔드 키트 서미스터 세라믹 히터 Centauri Carbon 3D 프린터 용 업그레이드 된 가열 요소 열 센서",
-          "price": 11800,
+          "id": "9850187029",
+          "name": "ELEGOO Centauri Carbon 2용 빌드 플레이트 매끄러운 질감의 유연한 CC2 히티드 베드 모델 제거 용이 다채",
+          "price": 27400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/iP4IPd00sHGTPVc8iMbJY2DfWQ2LybaX-wwK9iAtuJ-Sz6I7nUKM-w46Coizgqa4h1G4Y-x0yQ9pQNTABc36jZQDaN8MOpr9DOehwA3BCqtEJQ78mWRZ4jyj-P585dIVWteokaILiE9zfZOekTexuo-N-lseO1wEIgkw__n6d_AwFKpI_a4cW5zX-GJSZsRzdpk2uFB66GmCAjQnRmAR3vXz3xa-dTUnRDm6pbTAjArZ43-uzZtYBA1_KJ9tyjRCB8Vo4Kod7ebyPSf87MBMWIZAhrhejUZhJ-3D1C7MJm-Qq6YpqZIuyJ3uEI6wcsDbEHROJ51xarXAiwQIbUWLe3ZGBdgGDjJIXT-aWYiMzZkhw2LGdGDiV4OM2QPKYfWzKBWb7e036de-L23gDP7r7yq4TxFOx7a4DN7CdwMHVMoC_8eW_DAx_qbtq63yeTnSBLNKfU1It4O8gz0GhZBzB3_afeAcxITlh73U7bhMZmrvuB04EbG-YxjyOT3Q83H1b-gkJ1VbOm2PKrlzvqSfnokQUmiBWTIdOxmKo2ZlPnk=",
-          "url": "https://www.coupang.com/vp/products/9831645313"
+          "image": "https://ads-partners.coupang.com/image1/NsptWJcXA1gXxcoPNsbZSj6gF1wjll8k-SXE8K7sdnplR51h3T0MTILrwDEp4VcWj_T3Gm0rhdcZf9omd8W5WOjY-kIpyy8Y0szItZgXlOIQ9YQ89u5Xe0ID_5RVWMDVsuErlkNCrEWuxZw652rIuzup2bvylP0UlseZSrZNEmwM8rultOWLCk8pTOid46R0Uup3UlDnfzIAHqLusSM_VjRO5t27QXjSdmdEt6URkfUCureKPWKtUxTUHD9cZ-lrNJxtpcm_YmCagLZ_uzDH4QZHn8dBwHdORDafUqGvBh_hAZFLvvWxQMb2gHOKZ9us5VkoQMgJqWbmXrSvGwj_GwPI1KyCyzxZQUlkAMfw1PfNJXUYhh-YyVeVRqKOahuFxFl4TgZw1n2uqNMNoAgVC1FGWvG_fivwdmORqQB4qsk1LjuLMJaMwqZzBnbzAbi2yixnMVGEMXyn9RUuL6h5q1uLxV05H29cSrgSVpcdxSzY1AFUps4CduKsZn5U9QvQqSfyrxphF2tH7XIWX7ovEhuJ4sXP65F37nJDGHGsKko=",
+          "url": "https://www.coupang.com/vp/products/9850187029"
         },
         {
-          "id": "9843219996",
-          "name": "Centauri Carbon용 경화강철 기어 Centauri Carbon Extruder용  기어 Elegoo Centauri carbon 2 3d 프린터",
-          "price": 28400,
+          "id": "9836421246",
+          "name": "ELEGOO Centauri Carbon 2용 빌드 플레이트 매끄러운 질감의 유연한 CC2 히티드 베드 모델 제거 용이 다채",
+          "price": 27400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Z5RRA9yJ_TJFt3JiZyWcto8yo2pCnb15Hq7bBYWVvAG5Onr4larl85-YrfNG9bPn4opLpPjiiZIkHqNBpqV6H0mTa9CFr8Hi5ts-jRGjGmH4WSFjOtkHuzBxhix_ZDVfGg-MCxL0DnSLjbjWh4gwC1hg7jnDWwnUAlmr3otC43HF6i-kJ8qpztMyGTkrYe50lupvSXM0Tj9pLFaj6--C3Y1vIixFF8bAjmFTY-nvVQAvYlKEmxo2973x0ocXjA9mnflXNZY_zqt_qlAdAZ26mG1ksmcWiaM3H8NawcMM_-tDd-qy5SKJ55WDgD8xEIt_pF4PV_LyuNRtCB0fez6afMGWrcl38GnIej4aYuOoPvxmR3qu8mn4qzJgQB6ezkGAhnhATGhKMBiIWCoZhhUDcJjdtCnmQ2tAIUhHOCp-PVj2wCQmjyefXkU_An6ZYJ-rRDmvaf_a189KVMLuM2bGlKhlc-LA16VpRgSbtr1jApNf-jZdhq5mDT7dBegUURntedJ1-00tBuzCMdK3USFMnVE0-bQzsny-kyGadWd6GA0d",
-          "url": "https://www.coupang.com/vp/products/9843219996"
+          "image": "https://ads-partners.coupang.com/image1/sMDkY5TD6ZaA-HpqsCCKD1v1ujx8nGxdTvI3MDS0iHnr2kwQRCq666OBI9_ODQI1nTuFtVzhIy-rdj2IIO4zfUFRxQNQ2SD7IBzodKLyQHzr-7LoKWWccoVgihuIPRAkh4XChDa-MRX6TZpqPcouJAIs1I4UkTtVuk9lgn8kwL2DQ7HGXcwVQkQ-hIH5PuKkMhvf7YVqaPFmTwkUBHsGMsNUUNxsTRARpHtGVJwjtiQbmZkVYjeKcU8tKcGwYKVwFPNV3NM0KkUYXrXid3VGC5aG5vrtsDO3w98MBN813-JAM0xhkW72EOh71phl8-aKMNqzyi-P9zuAXJ-YTKNz0wzPTH7MZxhrmp1JPf__AO2vu-pVO5AibVgtJJMtm27sUpfzBTGMf38bb5SGnJRRRqPTh9XBNBUncS9Wg6RfnzX7hyrLLsjLvUyU-R7o3P34asw7iHEC6romFzeqxk1g6AqFYqeDUZCeYNlbIwshUkicoLHdGQpR45Mz3Wz7f-_rYocQfpgyZMo6aaui6loSYSMgQylECWLt0c9nCiN59hI=",
+          "url": "https://www.coupang.com/vp/products/9836421246"
         }
       ],
       "best": {
-        "aliId": "1005009567595057",
-        "coupangId": "9831645313",
-        "aliTotal": 7220,
-        "coupangPrice": 10900,
-        "verdict": "meh",
-        "diff": 3680,
-        "pct": 34
+        "aliId": "1005012453802983",
+        "coupangId": "9850475811",
+        "aliTotal": 11350,
+        "coupangPrice": 27400,
+        "verdict": "good",
+        "diff": 16050,
+        "pct": 59
       }
     },
     "Naturehike Mongar 2": {
@@ -3632,24 +3641,15 @@
       "model": "Mongar 2",
       "cat": "home",
       "why": "네이처하이크 백패킹 2인 텐트 인기 모델(Cloud Up 2와 같은 브랜드), 알리 공식 스토어·국내 유통. 20D/210T 등 소재 버전 구분. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T21:53:53.411Z",
+      "at": "2026-12-07T09:00:17.208Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005013100917446",
-          "title": "Naturehike Mongar 2인용 초경량 캠핑 텐트 20D 나일론 PU4000 방수 3계절 백패킹/야외 하이킹/트레킹 텐트",
-          "price": 141600,
-          "orders": 47,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7bbf868fc61e4c8d92c0ff593690449fZ.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013100917446.html"
-        },
-        {
           "id": "1005008417384920",
           "title": "Naturehike Mongar UL 하이킹 텐트 1 2 인 15D 나일론 초경량 방수 더블 레이어 야외 배낭 여행 캠핑 텐트",
-          "price": 192200,
-          "orders": 10,
+          "price": 205600,
+          "orders": 9,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sab775c294e784d0294dcca8959d5482a2.jpg",
           "url": "https://ko.aliexpress.com/item/1005008417384920.html"
@@ -3657,47 +3657,56 @@
         {
           "id": "1005013488708080",
           "title": "Naturehike Mongar UL 2인용 초경량 3계절 배낭여행 캠핑 텐트 15D 나일론 방수 야외 하이킹 텐트",
-          "price": 199000,
-          "orders": 3,
+          "price": 178600,
+          "orders": 4,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa483933790fa4ccfa468b8e39188a25eZ.jpg",
           "url": "https://ko.aliexpress.com/item/1005013488708080.html"
+        },
+        {
+          "id": "1005011707305078",
+          "title": "Naturehike Mongar 캠핑 텐트 배낭 여행용 대피소 텐트 방수 휴대용 초경량 야외 캠핑 1 2 3 명",
+          "price": 150700,
+          "orders": 2,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a189e38ff824409873afda7d818c31bM.jpg",
+          "url": "https://ko.aliexpress.com/item/1005011707305078.html"
         }
       ],
       "coupang": [
         {
-          "id": "9841947348",
-          "name": "네이처하이크 Mongar 업그레이드 캠핑 텐트 1/2/3인용 방수 경량 풋프린트 포함",
-          "price": 300600,
+          "id": "8757223544",
+          "name": "네이처하이크 Mongar UL 하이킹 텐트 1&2인 15D 나일론 초경량 배낭 방수 더블 레이어 야외 캠핑",
+          "price": 171100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/5MAxYadSkLCl1V3t5PFRPnvC38SoaiL4DE2FHNclxgOXb9GmlG8zRUXYGoHFQmarzEXz6eB2gKgLVefHXEznJyy5EudvNH6ErWDeBMRupyXNJO0Xk6M-4vS4fBPzRTUcF73aVG_f2zt9YcL4c4-m96kQdwTV0COGxxBAgP6OBY14jrE4SRQNnxW-Kv9DC2oT-zFTjHP1yfngg9dgBn21KcPPJ8b2VaO0PxX8JRiVy3VwmEve9Cle6dFqgtqip2990D0rgUqsNJ40pSfRHETOHou7I-EyAHFw5ty42Z6BwNbH8pE69SYhOJM5DYqUE4OW7GEfAKMU0WAqWsIj5HFHYKu7p72joz8C9mG0dZz_S06MDXtet8ide5CDy4Kg3ag_0himQ89WCD_VwcVa8-KxsW8wrap77CyRFhGWjiurOMCy-MkBEabjMyVmKhcgKwm8mUZSkvJSHEkPrfdYJeuYboNvRG6Y6udFBMzx87Ou8Mjt0N-e0L9jE0saDGofIv3iRkwrwnOt2_5tSvRnwROziX1ZE1w16JH9JpFWWhzopJOxi3hP",
-          "url": "https://www.coupang.com/vp/products/9841947348"
+          "image": "https://ads-partners.coupang.com/image1/UHbBvW2HIvN1pgJxUFxwhV2weD6gfnaoxbL6hYtzf7d68oaOvCtODSEqNrwCU-sTv8aK3PPl8xzdd52bnx7_rR8kH_r71_rHlAXIbVGGHK87XMj1y8_nckjME6ll6Smt-Cp_jVJH8y7zwq-qQ30dUsb5mmqt1DtMH0M-X_-uGfvuupV8Eqcdy64dn07B68RoxhwwggbXKbdzmJusE9fbRX9SGsb_jw3w7Rrts4hxkqJBnAXuMqpzy0A51F6m0VC4TLPNqnpXqurOE3uDM2Buwv9iH-UW35ZtZK2oFaa7esQ2N6AmlLLgRtdaXX4LzVsbBmnLlNSjBtNyzEa17BIUsffGRpC2LbgwcySq-zz8_qOrCRkXIRiEH--SLySxZAz3YF4mIoft5NUixbGEoVxKW-6cz8jBogWbkIAOr8ZOKNCeMPqp_qQiaXtkEImHSiPAxO78QTA1QejGWbUcfzG6B7mfJk39uo2DiWTTaX6gZ-dCH9PtGYsZHFqOgv2J9f5tPMhbVyhXM-2J4gWFKaA1OL_Y2fE9Pfawx7NiagOetQ==",
+          "url": "https://www.coupang.com/vp/products/8757223544"
         },
         {
-          "id": "9841947348",
-          "name": "네이처하이크 Mongar 업그레이드 캠핑 텐트 1/2/3인용 방수 경량 풋프린트 포함",
-          "price": 300600,
+          "id": "8620462650",
+          "name": "네이처하이크 Mongar 2 텐트 210T 폴리에스테르 캠핑 하이킹 초경량 방수 배낭 3계절 야외 백패킹",
+          "price": 200500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Szlkb45oy3qWNiBdS0hRkzW9vNG5N6dvFAMFu2lgk7imPX6KS15FfKk_-IRFxPslPGIS5zcBwIS2JOKBgS01nCe2FsFQJLb_wsD_A_We4okgekEdGr6p4miPl861HSFknWYAjbIrgDjD-3y-oKPwAwoCc8wyBdsHt2RM2PW9qiq5NTE1AJdE_uESy-x7F9s20G6b4_KVDRHxNhvW8uyZHsTgmh6KtTlGvQGDifOrGFsPbRxPxb8eqjSUNa8sgHrnzu3iX-RdoUsueFuWbksFC_e-zmk-41_Om-czIi6xuo2feDejdomgQOTbyL-Dw5czeXeHyPEq1C4f20Q3Z7xw9li-Nz86Mv6bh9p0kS5SemiLsq7c7kEtel1GAvEW2ZSg-7PmZkH5M-QjkE5ffH_fnMQe7IlMxZoNPmS3nytgvjT3bMEBl7HsWfBPuhbOdcC3GJkbczRpXh2Q9UEaUfJJo4updeqQ3kxKR2tgcIVO2MCJ9PLziRUHSQN3lRU_aIdKszkf6oYgR7Lz3P3CGwxdrG2TP6ejLobJslfzeoKjhgYsKG8=",
-          "url": "https://www.coupang.com/vp/products/9841947348"
+          "image": "https://ads-partners.coupang.com/image1/Mfpw3SwsAzgUUz3EMfxdhX3QtmtV7yc_1VREooDGTAw6kv1DOZCr1Bg54hIr8lqFrIUkbXJGRUtZxSGY2R0mTXbhTAMB8KGZIeDtJoQ_9I13J8CSxP40nlnWHobWOxUuDPuV9EmPzu7v7pgh9xTLMPuW1c74vTp054F7GuBuGW--m4iX4CLYbj0sVO7xi4tR_iYDtwuKi2zKPnpzU2YT-zfER9DeVrqmgmHPh6tVMZtRGYwWFYLFlvoeIK6TgZ5lqolUPY77428VONTYlAQoT1wlkNm63PiB3yX--Lmul5zZkRpFEOSr4eq8JwR5Eu2-sLN_ooLjd6e_85lXZXu6ceHTaBJAYQ32lJnkR3YPji4jTPUnIV1dwRNun27S8mMLHPZFIeyqN3beFpsw2_xNIwShnUOW2cox8gUlLAhWvGTdaGmmO0bh-DXexa-eaS3QZlOqJFtdw6YdtGbggAZeSnep3aLtfDY6qOEA5_-zifYD9xbvA9Bz8mZlI7M8G_wWm33lFJwnfY3uqQtIKNfCXjGz46NisAb1oD7jVlXoK_CK",
+          "url": "https://www.coupang.com/vp/products/8620462650"
         },
         {
-          "id": "9841947348",
-          "name": "네이처하이크 Mongar 업그레이드 캠핑 텐트 1/2/3인용 방수 경량 풋프린트 포함",
-          "price": 401600,
+          "id": "9780333857",
+          "name": "Naturehike Mongar PU4000mm 4 공식 숍 2인용 텐트 텐트 경량 아웃도어 전용 그랜드",
+          "price": 211690,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/M5shiNWgOWV4RBO7M35B-DoKzEC4XSoqHDmtmbVEcBDxkQLmDLjwaroGKeamUbj6-CCEpZBxxV_Bknv74SWMtlRsp60a2F8zB_ohlFbeyFOOW81edz5civ_jkCQpoC9Q1g8S7mxORM1CPZzIvWwIU6O2YhJTuAGLa9p61MPrahDHl4v9gIqc8YLKwSZeJ_xIO_bJwC2C0fmrx8hECeRD6cdCChezzDPjl-CpURmBu8aGzOsZC9ToAz2d0fz-kIp5sXHwrvOwunXCBp2i2AOVEKBEiDUShjaCmlO8_QFnfEVe-iH7aYRF9iUsT8a5iMpn0WdKp3eyOChLhwyCb3EkMpCodYnMKhrjndMYikbMVjaW5XFxIo8BeXTcm-xHjNI4Qd4FJyFxOEs95821lFaTeYksr1NmDwGHhyTAt0c7OZhqsOnFuEk4N_RRwKbHfX423iZ0UDV1PFZnw6FyYbn_q90ufzxU93VljSw0Wqnaf0TbOWhE59kj-OCQA83jQihKm2nV7xvVErlNvLzbFjAmDtlYTfm8Fb4DwltUKctNFGMqpcA=",
-          "url": "https://www.coupang.com/vp/products/9841947348"
+          "image": "https://ads-partners.coupang.com/image1/pXUKPbvJ924Il8a7pT1x3gL8CWritvsn5a81pRKLYNUNjR0sHVoFHtOkE_f7k49_DoqYoVTp7Lri7tM0VJVGsKLpmG8TCbATD7aK61GwZRI8PhUf4r5EuAVPkgmy3fNxNhmNLxGQqz_E7XdcAp1T64WnGB7HPyesVX6c_x65rAsCtnMj8x7mLKaEXixfqR1Ez8QbCRT6fddLx0gUsnUL-mIpBi_aBuqvaY8tNmNBOxrkR0HvxG0-p4B2mSe0pCTUoUYw221IJ3b-_aheEDQsf4XqgUutSA1NyIbDYjDRWnbgIJ4rKfz_OL4p48iZLlKeuURueceSdOPcl-05H70QxbtOaYLgotZnk_ePuiZ2Twl6FwrbTx87dZGMbPYSW900aASENrjZBLa-kybLn1D1Hncdpx75ac2OJ_ICTi2B9aQnj0-QadQiuiLwsmA52Xv2DAR3UzwUva01c_-6V7NBBt_s-zC6Wm5fG56YxF3TrEiwEkBc8XvfmHac8jtVWo18Q6ecQp6wzpHVWktMDbrwF90gq4lIBOI7qEFk-ZJgIBVo",
+          "url": "https://www.coupang.com/vp/products/9780333857"
         }
       ],
       "best": {
-        "aliId": "1005013100917446",
-        "coupangId": "9841947348",
-        "aliTotal": 141600,
-        "coupangPrice": 300600,
-        "verdict": "good",
-        "diff": 159000,
-        "pct": 53
+        "aliId": "1005008417384920",
+        "coupangId": "8757223544",
+        "aliTotal": 244252,
+        "coupangPrice": 171100,
+        "verdict": "bad",
+        "diff": -73152,
+        "pct": -43
       }
     },
     "CGN Ubiquinol 100mg 120c": {
@@ -4649,7 +4658,7 @@
       "model": "MeloBuds Pro",
       "cat": "audio",
       "why": "퀘이사존 알리 핫딜 QCY HT08 멜로버즈 30,776원(무배, 할인코드+코인 적용, 25.07.03). 색(블랙·화이트·골드) 옵션 맞출 것",
-      "at": "2026-11-28T21:53:57.514Z",
+      "at": "2026-12-07T09:00:21.216Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4661,7 +4670,7 @@
       "model": "MeloBuds N60",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 N60 ANC 최종가 약 $18.43(26.04.03), 귀찌·커널형 모음글에도 $23.66(26.02.02)",
-      "at": "2026-11-28T21:54:01.411Z",
+      "at": "2026-12-07T09:00:25.110Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -7214,5 +7223,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-07T00:40:25.313Z"
+  "updatedAt": "2026-12-07T09:00:29.056Z"
 }
