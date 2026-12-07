@@ -4682,7 +4682,7 @@
       "model": "MeloBuds N50",
       "cat": "audio",
       "why": "루리웹 알리 QCY Melobuds N50 23,919원(쿠폰+코인, 26.04.08)",
-      "at": "2026-11-28T21:54:05.305Z",
+      "at": "2026-12-07T23:18:12.425Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4694,36 +4694,36 @@
       "model": "Crossky C30",
       "cat": "audio",
       "why": "루리웹 알리 QCY Crossky C30 클립형 24,773원(쿠폰+코인, 26.04.10). C30S와 다른 모델이라 구분 필요",
-      "at": "2026-11-28T21:54:09.300Z",
+      "at": "2026-12-07T23:18:16.337Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005007393960298",
           "title": "큐씨와이 Crossky C30 이어 클립 이어폰, 블루투스 5.4, 무선 오픈 이어 스포츠, TWS 이어버드, 이중 연결 헤드폰",
-          "price": 30900,
-          "orders": 265,
-          "rating": "96.5%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sef8bd9ee13ce44abb425a9e5591596d8h.jpg",
+          "price": 27848,
+          "orders": 257,
+          "rating": "96.8%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7e647dac30a14b899c99f0ecddeaf60cp.jpg",
           "url": "https://ko.aliexpress.com/item/1005007393960298.html"
         },
         {
           "id": "1005007529297549",
           "title": "QCY Crossky C30 이어클립 무선 이어폰 Bluetooth 5.4 오픈 이어 스포츠 TWS 이어버드 듀얼 연결 헤드폰 클립온 헤드셋",
-          "price": 31600,
-          "orders": 73,
-          "rating": "90.9%",
+          "price": 28524,
+          "orders": 75,
+          "rating": "91.7%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2928c7b025e496bb27435fc3dccaf52f.jpg",
           "url": "https://ko.aliexpress.com/item/1005007529297549.html"
         },
         {
-          "id": "1005007532202733",
-          "title": "QCY Crossky C30 무선 이어폰 블루투스 5.4 이어클립 TWS 스포츠 이어버드 오픈형 이어클립 듀얼 연결 헤드폰",
-          "price": 31600,
-          "orders": 54,
-          "rating": "95.1%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6af74ba6d5014e9dbe1feed65562042a7.jpg",
-          "url": "https://ko.aliexpress.com/item/1005007532202733.html"
+          "id": "1005012924194609",
+          "title": "QCY Crossky C30 무선 이어폰 BH24QT33A 블루투스 5.4 오픈 타입 4 마이크 ENC 이어버드 오픈 이어 클립 헤드폰 스포츠용",
+          "price": 27696,
+          "orders": 52,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd0976ec22ab48f28a676b81832573ecL.jpg",
+          "url": "https://ko.aliexpress.com/item/1005012924194609.html"
         }
       ],
       "coupang": []
@@ -4808,17 +4808,17 @@
       "model": "Crossky C50",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 Crossky C50 최종가 약 $17.07(26.04.03)",
-      "at": "2026-11-28T21:54:13.434Z",
+      "at": "2026-12-07T23:18:20.327Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005009084986255",
           "title": "QCY Crossky C50 오픈 이어 무선 이어버드 블루투스 6.0 컴포트 클립온 이어폰 4 마이크 AI 클리어 콜 베이스 부스트 헤드폰 35시간 재생 시간 스포츠 러닝용",
-          "price": 41100,
-          "orders": 9290,
+          "price": 38253,
+          "orders": 8643,
           "rating": "97.3%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S997c420aa78845e0aefccaf30c1ea177Z.jpg",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9a42eb2b7bf0406ca891c146ebaf27d86.jpg",
           "url": "https://ko.aliexpress.com/item/1005009084986255.html"
         }
       ],
@@ -4830,39 +4830,57 @@
       "model": "H3S",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 H3S ANC 헤드폰 최종가 약 $20.37(26.04.03). 등록된 H3 ANC와 다른 후속 모델",
-      "at": "2026-11-28T21:54:17.361Z",
-      "status": "no_coupang",
+      "at": "2026-12-07T23:18:24.288Z",
+      "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005009940780547",
           "title": "QCY H3S -56dB 어댑티브 ANC 오버이어 헤드폰 하이 레졸루션 LDAC 공간 음향 무선 이어폰 블루투스 6.0 듀얼 드라이버 102H 헤드셋",
-          "price": 50300,
-          "orders": 2142,
+          "price": 45750,
+          "orders": 1945,
           "rating": "96.3%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb5aaf5ee8cce499eb46c631b103720523.jpg",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S629fa67e4bd24dd49511386d10a6de88L.jpg",
           "url": "https://ko.aliexpress.com/item/1005009940780547.html"
         },
         {
           "id": "1005010311409980",
           "title": "QCY ANC 무선 헤드폰 H3S 56dB 노이즈 캔슬링 하이 레졸루션 3D 공간 오디오 이어폰 LDAC 블루투스 6.0 오버 이어 헤드셋",
-          "price": 51300,
-          "orders": 72,
-          "rating": "97.9%",
+          "price": 46575,
+          "orders": 66,
+          "rating": "98.1%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4e5b4d40ada46599d88d848989dfcc1o.jpg",
           "url": "https://ko.aliexpress.com/item/1005010311409980.html"
         },
         {
           "id": "1005010338993531",
           "title": "QCY H3S 오버이어 헤드폰 무선 블루투스 6.0 하이 레졸루션 LDAC 공간 음향 이어폰 듀얼 드라이버 -56dB 적응형 ANC 헤드셋 102시간",
-          "price": 51300,
-          "orders": 39,
+          "price": 46575,
+          "orders": 45,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S420489ac26f64e7c9d0b4980bd175692k.jpg",
           "url": "https://ko.aliexpress.com/item/1005010338993531.html"
         }
       ],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9844983424",
+          "name": "QCY H3S EXTREME ANC 노이즈캔슬링 56dB 블루투스 6.0 무선 헤드셋",
+          "price": 50900,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/f0bojqPnlYHy82-Pf1CzsKzQhOfTJAJVBnyU-dMXsQlunufNjHWZP-CoeMdU44bym2LtW3lxllK1z--aIF0xQQIcwPZ_xuszo7cP6nfTomc_-mF7pLU12EiSayGNlaFtXMMuFTaHbP25uznqtQNshz8QxfTwv6CE1hLGsp47M64_BIVgJZ7B7WLA-W4tLilECTmUW_lOB_Qr_9tXpVsDaAgB7YB-t70tw1aW70h20iJ1ed7_-DkYbMcwKw-AXPBQDRCQkeJ1T0htlEirjdgDl1LbeKU8G4jhyYk5VQiA5Dzazgfj4DG2Xl_L-4bCQGBuSGF_6DLCKGRYZNp-3ySt2LovsTPfoNnT1XiOvlMUGEQLZRSV4BX-_CsHYWp02AVSRgVy4oj9ye-2PMvYXW1qH6XDatRlH0obIkP6bxmm9x8FqtrygmZx0pA88kaRV6wt4ZwQ45wlCa9godEDCTdtQ7Z4vvSP35uO9l9pqH64tv04VgZaTx78LRPoHfRDx769o4_Cho20goq9kNr86-h28NhNYYo2vkDAUWzT8FM=",
+          "url": "https://www.coupang.com/vp/products/9844983424"
+        }
+      ],
+      "best": {
+        "aliId": "1005009940780547",
+        "coupangId": "9844983424",
+        "aliTotal": 45750,
+        "coupangPrice": 50900,
+        "verdict": "meh",
+        "diff": 5150,
+        "pct": 10
+      }
     },
     "QCY T13 ANC": {
       "q": "QCY T13 ANC",
@@ -4870,36 +4888,36 @@
       "model": "T13 ANC",
       "cat": "audio",
       "why": "루리웹 알리 QCY T13 ANC 18,816원(코인+코드, 26.04.09). 등록된 일반 T13과 다른 모델(댓글엔 T13 ANC2 언급, 세대 확인 필요)",
-      "at": "2026-11-28T21:54:21.412Z",
+      "at": "2026-12-07T23:18:28.271Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005010285535355",
           "title": "QCY T13 ANC 이어폰 Bluetooth 5.3 능동형 소음 제거 무선 헤드폰 4 마이크 ENC TWS 이어 버드 0.068s 낮은 대기 시간 30Hrs",
-          "price": 26450,
-          "orders": 4648,
+          "price": 25750,
+          "orders": 4368,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb880d43f65af45a1bf3c428c35003bd1E.jpg",
           "url": "https://ko.aliexpress.com/item/1005010285535355.html"
         },
         {
-          "id": "1005005222129894",
-          "title": "큐씨와이 T13 ANC 무선 이어폰, 블루투스 5.3, TWS ANC 노이즈 캔슬링 헤드폰, 4 마이크 ENC 헤드셋, 인이어 핸즈프리 이어버드",
-          "price": 27250,
-          "orders": 2146,
-          "rating": "96.2%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S52bd5899fca74e8ebec81823b6541396P.jpg",
-          "url": "https://ko.aliexpress.com/item/1005005222129894.html"
-        },
-        {
           "id": "1005009559267301",
           "title": "QCY T13 ANC 이어폰 Bluetooth 5.3 능동형 소음 제거 무선 헤드폰 4 마이크 ENC TWS 이어 버드 0.068s 낮은 대기 시간 30Hrs",
-          "price": 29300,
-          "orders": 2033,
+          "price": 24693,
+          "orders": 2011,
           "rating": "96.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S094e54c37d01434b86d7f7869125e1886.jpg",
           "url": "https://ko.aliexpress.com/item/1005009559267301.html"
+        },
+        {
+          "id": "1005005222129894",
+          "title": "큐씨와이 T13 ANC 무선 이어폰, 블루투스 5.3, TWS ANC 노이즈 캔슬링 헤드폰, 4 마이크 ENC 헤드셋, 인이어 핸즈프리 이어버드",
+          "price": 25060,
+          "orders": 1908,
+          "rating": "96.2%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sef818cc44ef44d55b75720cc2ff0b444g.jpg",
+          "url": "https://ko.aliexpress.com/item/1005005222129894.html"
         }
       ],
       "coupang": [
@@ -4908,18 +4926,18 @@
           "name": "QCY 노이즈 캔슬링 블루투스 이어폰, QCY-T13 ANC APP, 블랙, 7시간",
           "price": 23900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/XaAqgTfK4Xd9UDDBXYzhzm7u7wfCZSrt-MKqxV5uTsmxGw33UhSfifsNGCTReyDfWk6qaUJYgwm6dDUkNdFOSitmbqNuchUsUytQ0REC25IVaQEQ4HX-1cmUiPpGaXPLdfTfAtJ1_QD18NvWDmIZXFkKod6_G89qOBn_uWGSc-tIG_8uXZu_ahuXkbarr0d6dcfyLaYAGnM8yR1OlwSJ2B-kjGaAcCtXxi37ipeltDmZ2NGNJboqUJsN0WlRbqj-FdeHJK6SXXA0a2LUpqKaXt9boOL9DOiDpUctgDnm0_PQvwfX-7pt_FlaNdQnSiHQTJMgYxFoaGCOe0GoTvDXRCV8TrxiAN3hU9U5LpjoUbX3IbiGUjq9R1Y8JgJIKh36GrEwbB0yXx3emDflYfWrxJ1nfadz249L9Bl7l8HJZP34mSp5SjUg9FzvSOTXgon5Mqae88lzInU_aF6edqVvrzu8lZptrKFgtCT_Xj06_y0tk1eaiu-V404X6e96s623c47NiHtliIw4Ca5Rz_UlR8Hl",
+          "image": "https://ads-partners.coupang.com/image1/5Hmt_NJiS2w_yjMB5E2RvO0h8v7YJMKAZAQk2JlUAGMubW86WmmKXeyj1tStnuk01FjWTa_CmE2efK0VoJbh2t26k1HNbcoMBh2ecnedy1L8E7BpoSIuVUpVkrLnuU85ovvWeTGxJqt7kKmtnEaxCEdzg6MFMDqFXaMRXoIzy6GAozf814hMsQIuhgzqTtuQb0ABxyeYF_Y8dleOKrxDv-q8zGvzH_NxT4DVPHp_Ka9ExmW0ebDOGlAHP2y7f4gDt3uUEo4xptqnLHMK0bIU5VO7aD1hlnTCrPUyCeLkNuB61cmw3VYiNpVVewcuB3yQYldFf664jBsATl3TVbQRQmja0BbrudwBsp5TMumJuFBrGkL6XYI7BjeIvaYIfkXZRWDiYWqcAO2fTgfudblaodA1OGnkcmeTPLwIADn_ts_raeWKw2AKxgjQbvpZILPnQhZGIBq0mqyCLa7ieczGU5scdhwBhuuVF3Kk2WCF785diymsWsZ5albTvbFCbNKUTwkWnT5sIygm2Ij_diAVdqeK1w==",
           "url": "https://www.coupang.com/vp/products/7273823749"
         }
       ],
       "best": {
         "aliId": "1005010285535355",
         "coupangId": "7273823749",
-        "aliTotal": 26450,
+        "aliTotal": 25750,
         "coupangPrice": 23900,
         "verdict": "bad",
-        "diff": -2550,
-        "pct": -11
+        "diff": -1850,
+        "pct": -8
       }
     },
     "Edifier MR5": {
@@ -4928,7 +4946,7 @@
       "model": "MR5",
       "cat": "audio",
       "why": "루리웹 알리 에디파이어 MR5 스피커 $89.49(무배·코드+코인+결제할인, 26.11.01). 광군제 중 반복 핫딜",
-      "at": "2026-11-29T03:17:20.270Z",
+      "at": "2026-12-07T23:18:32.294Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -4936,17 +4954,17 @@
         {
           "id": "8797237900",
           "name": "에디파이어 MR5 트라이앰프 파워 스튜디오 모니터 스피커 글로벌버전 유럽형 플러그 220V",
-          "price": 140670,
+          "price": 148070,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/iBWLjzL9FjR11beHiOoi7hTeAezSY65VKtmEEw7OeaDLyI3P7khTJqIXm2Cnuaf5zgnRv9Bl4vCkxkggv1ZS4aHGMfU1pWtigJVwbhOXAocjuEeWB2Vj1lMyMb8MRnnN5iEJLRPsjcdcwnIpbaF_Gz6ejt_kfhXK7oFDcN7Ne4P_G3yFH_EicqrJbsZPUlU3qRslQVzGsfAJV2XPaza3lkOZ_k6VYLH7B7jRU3JNma_FIbaZMQFgsFihADdPyDaZ9p3nUk38ySHOcv9kIHD_fkJN45ENsuU8r7yJSxvMsRCXt5JHGvf1iDokwtGV30NdWz1JkCUCGqBWgMRoLEBwqn4dC1gXAjXM98PKCZMvRjdzZpvpWJVYXqQkOC1_uHmRauM5l7PbS_dNZ8oW5_ddEfczFuPJRuwKxUR4YOnRkmxk-lRPuUp_B3Sk5WYy7-xDJ5QpJoMnV7LzQdZZzpef-JQzWeZjEgAji-t37XWy3QO68E06g7cZOt2ciVfrAUmkVVhBuu3r8urB2orM4NbYiTfkIjIm8X4mwjmrysOKWU980c6G6A==",
+          "image": "https://ads-partners.coupang.com/image1/7Bss9uwTQzwYElUA7MiJ5h53kPU78ogZN_Hjb4X-79mYKEg-APyLYDabpaOLcYlIF32Mdz6O1qph3WiedtZeM-Hg-mDbaXhNX4BBQrejCS8fUVPlAHWIU4kZA7RwMgExbWbDM2eWRpQuZBKlou4lfvJR1KQJ4LZ-alqr9KuCTpyE9bicaBgASmnDrG8i3IPtwlptb8Ma6VTqwdi0VbwubuutFMCQ7qMhfEIqjODGicSTc2TqbAeOwjounD7Xy-rK_zLc_z1U8Yj5JhC4hic4LbsbFfwtDBQZ_DBRHhmvIZsgPsHq65g-HwU37pGCquLCXMCxGNSnLySXZBAMeuB_1WEHbHgEkuFzUFmjd9gQ86eDv2lIRoPkFToxVXToOuXetgR0yVolqSKl2OHznFzxqh3Mq4dk8w3pPOyf2QyRkf1KXzB19TpBctDzwyrRvBf3GO33OQW7AfXzdd3XnNthdbidviN7v-E-3Aae6zKfWNwVub1edu6F0qPHAYDDg4dVHO60npMPrKyniQl0Kpe1A0uG13PIgtirk1CvrDYhmu0--r3oeQ==",
           "url": "https://www.coupang.com/vp/products/8797237900"
         },
         {
           "id": "8797237900",
           "name": "에디파이어 MR5 트라이앰프 파워 스튜디오 모니터 스피커 글로벌버전 유럽형 플러그 220V",
-          "price": 140670,
+          "price": 148070,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/vy2_TleNOTaEKp36v7fSt28tytpI8BA3plo5x_HMHJcytwDX5i-uLslYmzODrJu_yI3btBTIzwFE_73KDVQ1AGAOCooPCGX3gZDtuG96yWhjbfJ1oiApvwyRQgooBtlvBD3dMzaKCR9sgduwnWwdhK334wEM8uHAG75QotLe4dikAjZv_sU-6p0LTBgLgbl2JwtC4FnlE_P4ksglFuWvCat4KrjwLo2DIxgxvn-PO-m6ZPbNDqwTxqm6TfxSOJZhKhW0slRSoxR7RAoxNU1HDlloS24aW_70yr1ao1cyzeSTOe7KBnsm0exKWsneYAP0e63Hdw_5LleTIUEarWcVt-xmJ629aIuIaVvFwLHoVwFU2qDJbXjc47pXZLeoRlPLDBi5V0rxm6PL1Dw_P8v9_Dgw5iSX--mUMaSlTnMtp_KMxzmtD_bdRjMzFP8rqAnS-J05HNz3QMhbUzfjsvxPiz9OI2WpUVgn6p5dPEtu3H92h8EU2iZ1QB3c0tIcqQfdlCK4Fmr0tZoorgYfoIZqFld0eypx0eaySlH_jV1syS7zCq1k9A==",
+          "image": "https://ads-partners.coupang.com/image1/-Ydl2s_rpJYBNKH_-Yn7kll2XBrp9QM0m_hpX18APrxD0t7-XxkeOsxs6swHQpFWLZSczkhS8UXPBImUOugwAD-rjNotI_U_g4_WJinI1cPckG97KVThWZiO6LvsrbUwgsL9F1qmNQpDArvEUJFKwwJmPcEmPYz_FFufXWR6e6gs9dJVLJvJsOLVjZXH3OmNA5tMJ80jcdkXgWmYAR38nG9kG19a2rHCt6DveqPRStHymk38Ny7SALxUE8WlbjKMS6J-xqR5TsX_dKuv196M4JWMMBVTW-nepFZ5QPPPB7FXu7gzoFEj66Z35V5it47IUr3gH5sGA--uDwD3u_RIxp-D4j4cO6jnHQoqb18H6Xnlv66_MZ4dmTykRTQFH7oT5Te-6nRfZZFhpvctm8jpik7En5G1dmmWGw8gruQq32YPQ11OWI5eoi5rIIiYfw_P32Rket5nI0f2M4H5_5Mr3tfNBPu_XPuTa7PlZ7H2ZkV_jvVDPltMAzNo_S_98jkNVM-CQTH6yyoacvcaAN1I6Z1ibRYPVaqPvpWpxqQkZ2UriSU=",
           "url": "https://www.coupang.com/vp/products/8797237900"
         }
       ]
@@ -4957,33 +4975,25 @@
       "model": "MR3",
       "cat": "audio",
       "why": "루리웹 알리 유튜버 공동구매 모음에 에디파이어 MR3 2.0 스피커 약 $44.20(코드 적용, 26.03.15). 색(블랙·화이트) 옵션 맞출 것",
-      "at": "2026-11-29T03:17:24.372Z",
+      "at": "2026-12-07T23:18:36.249Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
       "coupang": [
         {
-          "id": "8497805399",
-          "name": "[CTK] (입고완료) 에디파이어 MR3 블루투스 스피커 스튜디오 오디오 Edifier MR3BT 돼지코포함",
-          "price": 48700,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/BHr7x0HxykcQqDQYBPWXCzuwCLLLMad2-OKu_Da3L27llIc9CsvwPoq3o2Y2EoSeqp60VlMUy-XG4Emy3R75iv4_-cndySUV72Xyl9FdOm6pQRoY_1ZhWzeQndHH9V2Kj0wSSX8QZqMlwAAtNQV0YYexTCZhlrqY2lyU1vgR-Mp0-XiD3WSwgAKKdoEf9AzEW3D_SST-lTAHeb2W1eQOzGYPWYdbRMAN9dn6-NnXEELOr1-xI76KzZSM_0kxrttWPKwJuYos2DKbmcXQfBgcsWZcN9gk4UWgpmT66i1xVyu1ItJJKrivhRc4JOuFbe_3pfx3jiWsuIgffpZOyoJaJHPEwIwud-qlLfrjsuMH4ctln94nA4FnB8TQ47g1Ma3j9b_BP5ujzwMQBxuqOqtgiynB8afnZmQmSdqz_h9qP5mPmLHThjr32nZYTfFROdFCu99bBp2ImL_QPRblYQMebKsbkFv5VERcuG5QjqNYJ_GJ1AsNUxU56DQpO2SGPklIgOxOFtj0qq1-5pWx0Gb6FdaBXJTFcKGUrzoH7x9iXI4hozPY4g==",
-          "url": "https://www.coupang.com/vp/products/8497805399"
-        },
-        {
           "id": "9210387279",
           "name": "에디파이어 MR3 스튜디오 2.0 블루투스 모니터 스피커 글로벌버전 유럽형 플러그 220V",
-          "price": 63410,
+          "price": 65210,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/x74AFN4DczuC6ahHxw03mDGzT2ht4ghXg8mdXsSfj6A1lEvZByhEE9DyPvvUHxgt6N-tbXJA2wrfTrUZy9-nx2o54P420lm4Dwoq552xF452FWwnuhoBoAek81xO_kGN_lUsk-pU750lM7rsR8qVagoTM0S1mAXWG_AB6b4XPlOayJ6AcXnsv4RAsZEFq0X196ni7NVwHtJGujaI_OrMK614SskYeznGQPDbD--FcchqU5Q4-Irq2otNmj5sID1gXWgYEz29_Cc09RzE5S-F7UVk3uekyL-RFanufq2g0ECB-IOU0LRqv1N_nqhBt6GpaM2lv2-BXK9yil-gXzqu0Qo_XRvmJvglANgHi4sjZxDKY_qidCNc57hsQpnOKqcYW2as4fnEOA2uXqn3bAWDqG4hUUO76ehTu3lOabS-gWCkJOKa8kyfJSADZM4bouhwopKhgsrJk-4cSXSdxSHqkmKeZJ8uOE-jODCJ4jdLR1S6PZH8QJr8Y0auFZh8ztkezjruS8hb_0tDk-rgx2txGNYTgOVAds6gB9PecGTfyDJEJFc=",
+          "image": "https://ads-partners.coupang.com/image1/DPHtG7B_WnEQQKwYDCfDAfRviTfYoKGoF3k5Ds9z1Cs8y6ScSewkDVEgx7RpzqXF1_ozM_ORE3Q6ZNMzzxLbL9cNgz2xjagNDmCvYXAq2_aJG4n6T8EWMlq0VvOdcy5ZLxj7VVzEb6IKoz6U42a_zYYsjarISyBjmZbJZpBo8a1XWLT_4UvNUy22U8TVFWxL_CNXTUH3SyCe9Tw9EhO3-FlvbdrWpuBr63fM6XnstyJPIMps0Yde0DBPjhev27CESYhiDvzy4c7JVdqKcflze2YXnJO4vY9K0RxpEVFW_VxdetHb5ttoR9vsttz7OwAcqLDkJA6XfIdT12Or3NxSW71nNiQGlXZlsH4qLdfJ1ZLqBpbMzql8JJXBDRAtIiCNI15LT2jlAAZKcIQqzqZKMu4baI_8ub53gqQ8rZFsMEuLhHyxyjwDh8ZvQZkVJJ9JpXCjtPm0d8nQ20CLvtcp7zd1_pEQkKHL-TCEYVRSBd5hn_GzGCkuHDFszsxwnNx33LJPpsmHX39nu2SqfKCfrba-CF-zIyt36dfnT_KM0XMCmVs=",
           "url": "https://www.coupang.com/vp/products/9210387279"
         },
         {
           "id": "9210387279",
           "name": "에디파이어 MR3 스튜디오 2.0 블루투스 모니터 스피커 글로벌버전 유럽형 플러그 220V",
-          "price": 63410,
+          "price": 65210,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/hJl-LcGNES_xNYuXhAYE01WBMY66gSQU5n637_utV07p2MWTroiuZKEM24nB91acKB82Cg2mUsV_4jRYSbrTX7vyNSdJ7JcZq1YAclmK18PgmcksDBh2F9Up0wXxdfb9nVqa11F4dKIoTg62tx0BEP9Qm-koAMGk8Knu-HzMOD4N2gR4gI4U_V9w39tmVyjTnziXFZKV2lz4MEUj0WMGtNpmSXhlJnZ8UudJP3PXaWF9_He-5NHvqxa4XZ058FcmIoPgF3h1rEHbS-sUONP2S-ARkP3BrsSFd3PSdr0GVZprP19yatMHlPSy8nCJFyILQOu1Rrtrm6foKwHcI0KfWoY345DUJQXsW-1yiGeNT7YlDFGBYbqDqIQwsqCqeDqa7G_DS4rzMaf0gBiPGeV_FZeYWTbfo0JRSXJ1ODMEyNq0LOas5DeyXdghnaJ8zK7GvyNQMFpZ7ng33JMc9jlW9c3RJcgz70mT7BH4kFlulj6bW_9i-PXc_kcexLeg-HFfgGk_TTMbLikluCMfufS1Ewz4-t7ygFtMuyyoFEyBVOEhQsE=",
+          "image": "https://ads-partners.coupang.com/image1/IYvSnJarNhcNUda_ISl2xN0aCJ4BqiNnultWLUuKUH2bgGq-FdH9wtq-uQXpLvHTK8IK_fVAx_t0EkHe5wlWHUGaqSgYOFQ0kVZhPnFPG4A7Sbpln_YvEs6iJ1mFi1e9LsALc2LOOyoIXhtXHX4h0oCeOfj3435hmvnS3tMUzUE72tAUHFSqqD3UlKW6hPlBd28NFag0e00ib4Hp-Cx6voL9htlp5T8MsLxpN-Ok18VN0-t2pPYQMsdch9s3obRwk_T13MJ1N2vWJRtfNQyFTAr8om5TXLCWcy1PmqabGfFsYR4OJgsyMXcvRbV4T5ZO6XHA3pe2uuDTdOeQ_HqSTfzJpGx6JPXyniDDlvAu-0vb1fhNm4deIEZGnIK5o_nyEb6s4IwtGKP13avVgDT80uB6q1wpCIelX7sf1LdRJEjyEZFbSjjWM7HYqJiQYbSZZhEK2INKIf5PZcPeBA_e1vgLmGK2C6P4H0RnwBnPaY-c2QiY309B8KWrWWIkkUxORc4PyVB1gJIiibpCz6LNgvPJtkbAtm2kKYgNKvtdr_9pebso",
           "url": "https://www.coupang.com/vp/products/9210387279"
         }
       ]
@@ -4994,24 +5004,24 @@
       "model": "ES20",
       "cat": "audio",
       "why": "루리웹 알리 에디파이어 ES20 포터블 스피커 $38.89(무배·코드+코인, 25.04.14)",
-      "at": "2026-11-29T03:17:28.261Z",
+      "at": "2026-12-07T23:18:40.394Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005008634383496",
           "title": "Edifier 휴대용 블루투스 스피커 ES20 무선 스피커 야외 블루투스 사운드 박스 IP67 방수 조명 딥 베이스",
-          "price": 55300,
-          "orders": 86,
-          "rating": "98.3%",
+          "price": 46575,
+          "orders": 90,
+          "rating": "98.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5db19c851c614271a898668e17da3290v.jpg",
           "url": "https://ko.aliexpress.com/item/1005008634383496.html"
         },
         {
           "id": "1005012898636387",
           "title": "Edifier ES20 IP67 방수 휴대용 블루투스 스피커 딥 베이스 및 주변 조명 효과 마이크가 있는 야외 무선 스피커",
-          "price": 59800,
-          "orders": 45,
+          "price": 51508,
+          "orders": 46,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd5ed61ca5fd64f67a9a3e2ecb7de117ak.jpg",
           "url": "https://ko.aliexpress.com/item/1005012898636387.html"
@@ -5019,7 +5029,7 @@
         {
           "id": "1005011592704153",
           "title": "Edifier ES20 휴대용 블루투스 스피커, IP67 방수 야외 스피커, RGB 조명, 딥 베이스, 무선 사운드 박스",
-          "price": 55300,
+          "price": 55100,
           "orders": 7,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfe49b39645974e8ebf70819442f9ce18a.png",
@@ -5030,36 +5040,36 @@
         {
           "id": "8627156465",
           "name": "[신제품]에디파이어 IP67 방진방수 최대15시간 재생 휴대용 블루투스5.4 스피커,ES20",
-          "price": 51000,
+          "price": 49000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/8HhmKXwp-J3PEi0_8NwsR4UiyImpJ90LR7XoQ7jzWRVVeTcC7CqSvHASJ4uMOpCid1aaNwytb8xSTaX65cG6egtRVSyR56jxGBefZQfKdVs-rx2VrzDa8gR0v9CSf0MyuAI6s3I7I_LaVoxCGll0tF6uOkYxmO9JJueARP_-X9jeRdPsnTminEj21fv8CbbOKnE2E1CFQnFUhwE_-fBfUxkfsQt26lqvMY_O5Sq2kISLB_tbOQJ9JFW4ZXfhYDIjjkUb0Pr0dUstlRaIyhLNc1hbzd7d0tXzjaNP8Oy_qxcmUmoGqEOT4glxo7u06dPNf7xE82CK5hPSKZeZer1EkKMun90lL7aAQAVe9D3xDdOXLv-eM6BVGzw0G5Mtr5lPZkYFcIdzRTfruKAlDxbrGi5V5jtBzGzodFvEWHlLoIUyo7lW2OvFjhpNgGiR7CwKo1MZkCN0QEf21iBDyRAmmf9VyNEGvc3acfk5etbSPyaddEiL6MKRMJGklCd-fnux5SSHftztOy5_GC8597zTQTAhY4aseGQ6leIguq6q",
+          "image": "https://ads-partners.coupang.com/image1/oxguEdITxXKs4Gx4o1mrUnXuVHSMo66hbIffxHiEfu7L-KBEfYwVaJs1S9F2S7LDnPwLvtyAXX0H0f1_bdlyKImm5H5uJhqoXBDSDNhAz84zNz0RZ8IPV-ichplXIhXT20VMw2r885iCAp0jVVjWmiUjusypmXJSatjy_Rrg5pkXOkBZET0mBIa6whgwqQwk8UJD4Amqz239c5flDh3qMuN2UZ2fkGQfpWM9HPEcL9esTkSevJmiDKsx6TQ57ZsO_7wrdRf5QcndG7OHdX8aqtOe_kiRH6-KYqH-nX_T1oB8_4RVT3o33Ne7qEZrfA1Eba_mBjMVeoV2dueeNXJOW7CZm0dywyF01mG3DpDuhC1he6aautf2zzMrJWgDmmMHtgBJybyB-f8vEZKnIfL7ZItzdKd0mlDBtB1qzi-XnPXniJdNyeRZWpYSBl5ibnFLtjEM6Ig-toUcIZjSs3yIwISPe2yn0Yg_3LEybwG6MssJ9uPLCeaLNruWwvKs1l8oaKHb5BhWOp7dsZKfFvDkVJm00xwk7zY63G-M2x7_WA==",
           "url": "https://www.coupang.com/vp/products/8627156465"
         },
         {
           "id": "8627156465",
           "name": "[신제품]에디파이어 IP67 방진방수 최대15시간 재생 휴대용 블루투스5.4 스피커,ES20",
-          "price": 51000,
+          "price": 49000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/CvEYM5EbZmsGjfZSCubDxTyN4zcDS9A0AQyS4N7mRxSopPNuU6y6lO3NteK3sMYeiwqgFU0JDol-xkGxSZj8xX6tbtjU_IYO91PIxWwMYnn_ASRWjcEzBb-i5eabAlETdEWGCWHtAJrR0oSqX9rmKqoDaSNdAwWLFyGan17Tq-DBYNczQRDtdz33yhLKXJOWV9JgCYAV7WPAL_Sco4mT_MwQh-VD7jGu97Yqv0nxigStY3pD6brsmDNr1t-0f6XCxFEdQywB1Z7xM1BYsP09qPZV1BdW3nrStBgXpKOQ6EY3KwtxnjzIajQ7hNJm4NrCiTAorz2d4nlW05khrj-pXP6u9KeePRFwx0bd7QkuX9FkLGSuSsqIEDcArRfWq-JDt0GQxUAbhdxY-KovtmOES2xM3WGQ1xD6pzdpa_6aVoPLGSOn9iqalEBmI6Axt3KJsMC77JNsQMJVTyNZMVzsekM6f-iIiBsr2tDfhbsORah_JamkplaThuHmmaOoK_msaOCQlRzJim69tuD2Jr33u4i49F2p6wcsV5MM17Y=",
+          "image": "https://ads-partners.coupang.com/image1/ZJI6S7j-NPjlnLBkZBBYYPR2wR1SUbE8CnqkVCpkLr9Dg2iTWpdx4YZzU9fXzJK_xc_Og_V6tcrGUo4xQNzbZsCgNNqP0MRGf9ejEfaZ22TieywbZR_Djve6NUdyMAhf694FRHf6sacZXmNLuKk_OT7miQSsjthLnz4NGM820DdWoIc0Kp2WL2okK-GV8J4TJDFB6wA5RGha0NybkwUfiTLbJ6OeRyT3A4c5nSxFfcs0GpdF9T0oMJBJTUhpsOu8OnNfpu10Nj3pK_Db06qUcWX3ZUlBTeEQaD-pZ7LJnMWxDtLI4RxvmGD9SH3MkqtVEM3h9Qz8dccua8PEJ7u2jUrmN1Sqv0Zuc8UGiOlKp8KHdimwlwCxQIO6SYgczh3i216QDiVuH9YIbouN1FhJ9O4pp_P9jnRcSPknkiP1oHzzK2D46XWnuq8nKS510EM34mKP37ayAItHwvcfztgy5FhrjOE-6AgjpttnYO_lqZ1mxFisr9QoDnarEHOlFJQdDRV98lsnrfcECw_aOv-0xHhtoRkZK0TguaHhvhg=",
           "url": "https://www.coupang.com/vp/products/8627156465"
         },
         {
           "id": "9004362364",
           "name": "에디파이어 ES20 포터블 블루투스 스피커 6W",
-          "price": 51580,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/aKlzQcSMdDSxlSI2aDsEDUoTC37OVTY90EQy4zdbUK4C4kXHA9WhJH0bfE4GEU5Hu5UB9--cl8PKNCgeriZDxDiGCzlvlza_dvyUr0o0HlAyaFVvCuJOiB5guuMoUWCMmTmHYnn_euuUtBzISxKT8ORVc7e_jqXxp1smAixzxXbKeXy-PYSotHV6QOl6R5ck34bJ13YAG0TrAyc9uRn8qul9vbgvN6sj_0ae1V5vpMQIZzMLJQtv-RH1CagrBnNg6bvGAb1l9mo_fXaw3pHjeGSmhQQf9pRLU5xMgF7xBY_61-gBqY5wr6SganXOhknlaXCkBdpGdbScYMCx2LE1oLmGJhyIaxPuqppp4oiBwX-IDwVPYMEYuYrhc44JFgSpo2uhAborWacDDwSzo2CmOTdyqei5sDLj_dBjDamCY1QHt53p43C8LlTGYGbOllXHeHlxdci9lWR39eBn2xB5Y96WZA2RELSQpgOQS1fxnt4k7nPwoffalW3EkVynKEIjoSRT9LvTpt0srtV-rGQ=",
+          "price": 53720,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/0IqhPdRdASI_7q0A0CHaA9Su71C2VU6YcTtYQxgTy0MyBN8UKrJZ6MHxUxEK289M4mO53ilL7nbtoTQbOqWcSdwk15OAuHmiqZltwDdySfgyyJd73pCMcE0ydHh3eHM6izuEkcRu5tZgDaWSV1zAHgOjwLoZ4Nup5X6Cl9D25wulfpivZvnMjnVBvFU5jfmAjKhO3IxTBu1EGhjiRN_92QaLnBDi-A9njALoh84-_mxqA3uquot-mSWU5m3V9DClVEVRcbsyfn98DD86Eh6Gv7CiTOpj3n0F5KwCBVxHqVlVUhRP9yOkF7ijixOmwQRe8Las02SdZjtkChqps9yfABW4zt4p6BTnTrbv4dq4_KhGPS2w88E64Wz_RTTrFiofKP6NW3lGngltflR6h9_J4pdVPahQYkzlUKQsb_b4C3NtYCI8Fb8q2ZbnSickM5vlKvldRrENHb_yk7eaq_47Wbatagq1QP60uos0qD_fEobtWnVzNFtDZBntsBsahFx1UsBqnrRG4bpCfPBQhSPwj6nQrMhsCnke3JH_bpk9o8o=",
           "url": "https://www.coupang.com/vp/products/9004362364"
         }
       ],
       "best": {
         "aliId": "1005008634383496",
         "coupangId": "8627156465",
-        "aliTotal": 55300,
-        "coupangPrice": 51000,
-        "verdict": "bad",
-        "diff": -4300,
-        "pct": -8
+        "aliTotal": 46575,
+        "coupangPrice": 49000,
+        "verdict": "meh",
+        "diff": 2425,
+        "pct": 5
       }
     },
     "Edifier Stax Spirit S3": {
@@ -7223,5 +7233,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-07T09:00:29.056Z"
+  "updatedAt": "2026-12-07T23:18:44.303Z"
 }

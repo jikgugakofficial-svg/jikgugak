@@ -50,18 +50,18 @@
     },
     "ali-edifier-m90-speaker": {
       "itemId": "1005011600003372",
-      "at": "2026-11-29T20:56:33.145Z",
-      "recordedKrw": 291099,
+      "at": "2026-12-07T23:19:47.218Z",
+      "recordedKrw": 290314,
       "found": true,
-      "apiPrice": 290314,
+      "apiPrice": 287529,
       "result": "applied"
     },
     "ali-soundcore-liberty-4-pro": {
       "itemId": "1005007868177829",
-      "at": "2026-11-29T20:56:34.017Z",
-      "recordedKrw": 129450,
+      "at": "2026-12-07T23:19:47.776Z",
+      "recordedKrw": 129086,
       "found": true,
-      "apiPrice": 129086,
+      "apiPrice": 126268,
       "result": "applied"
     },
     "ali-edifier-evobuds-pro": {
@@ -288,11 +288,11 @@
     },
     "ali-soundpeats-clip1": {
       "itemId": "1005010270567752",
-      "at": "2026-11-29T20:56:30.724Z",
-      "recordedKrw": 57536,
+      "at": "2026-12-07T23:19:44.347Z",
+      "recordedKrw": 57506,
       "found": true,
-      "apiPrice": 57506,
-      "result": "applied"
+      "apiPrice": 78740,
+      "result": "held"
     },
     "ali-nitecore-edc37": {
       "itemId": "1005010375163129",
@@ -405,5 +405,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-07T09:01:32.511Z"
+  "updatedAt": "2026-12-07T23:19:48.170Z"
 }
