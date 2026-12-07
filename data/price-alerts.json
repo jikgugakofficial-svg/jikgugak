@@ -141,7 +141,36 @@
       "to": "국내가 나음",
       "source": "쿠팡",
       "reason": "반영하면 판정이 바뀌어요. 실물 확인 후 가격과 요약 문장을 같이 고쳐 주세요(자동 반영 안 함)"
+    },
+    "ali-sonoff-zbminir2:priceKrw": {
+      "at": "2026-12-07T00:41:27.625Z",
+      "slug": "ali-sonoff-zbminir2",
+      "field": "priceKrw",
+      "recorded": 10177,
+      "api": 12244,
+      "change": "20%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
+    },
+    "ali-kz-zsn-pro-2:verdict": {
+      "at": "2026-12-07T00:41:28.540Z",
+      "slug": "ali-kz-zsn-pro-2",
+      "field": "priceKrw",
+      "recorded": 18225,
+      "api": 20251,
+      "from": "직구각",
+      "to": "애매",
+      "source": "알리",
+      "reason": "반영하면 판정이 바뀌어요. 실물 확인 후 가격과 요약 문장을 같이 고쳐 주세요(자동 반영 안 함)"
+    },
+    "ali-edifier-x3-pro:text": {
+      "at": "2026-12-07T00:41:29.570Z",
+      "slug": "ali-edifier-x3-pro",
+      "reason": "가격이 바뀌었는데 요약·주의 문장에 금액을 직접 쓴 곳이 있어요. 토큰({diff} 등)으로 바꾸거나 고쳐 주세요",
+      "lines": [
+        "쿠팡엔 에디파이어 공식 판매가 아닌 해외 구매대행 판매자 상품만 있어요(다른 판매자 86,000원도 있음)"
+      ]
     }
   },
-  "updatedAt": "2026-12-06T18:17:57.459Z"
+  "updatedAt": "2026-12-07T00:41:29.571Z"
 }

@@ -3059,7 +3059,7 @@
       "model": "X10",
       "cat": "home",
       "why": "오클린 전동칫솔 상위 모델, 국내 정발·알리 공식 판매. 색상·칫솔모 구성 맞춰야 함. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T04:58:14.977Z",
+      "at": "2026-12-07T00:39:53.366Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3071,15 +3071,15 @@
       "model": "Ultimate 2",
       "cat": "it",
       "why": "8BitDo 무선 게임패드(국내 유통 + 알리 공식 스토어). Ultimate 2C와 이름 비슷해 구분 필요. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T04:58:19.051Z",
+      "at": "2026-12-07T00:39:57.364Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005004698856770",
           "title": "TMR 조이스틱, 전환 가능한 트리거, 모션 제어, 8단 속도를 갖춘 PC 및 Android용 8BitDo Ultimate 2 무선 게임 컨트롤러",
-          "price": 62100,
-          "orders": 5547,
+          "price": 67700,
+          "orders": 5370,
           "rating": "97.5%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S42bef25c3a964da3b4074a07d58ac7e4U.jpg",
           "url": "https://ko.aliexpress.com/item/1005004698856770.html"
@@ -3087,48 +3087,56 @@
         {
           "id": "1005012013826953",
           "title": "8BitDo Ultimate 2C 블루투스 컨트롤러 무선 게임패드 (홀 이펙트 조이스틱 포함) 닌텐도 스위치 / 스위치 2 / OLED 콘솔용",
-          "price": 29500,
-          "orders": 1845,
+          "price": 27050,
+          "orders": 1802,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34fb1ff5e83486aa61cf72e18359adbT.jpg",
           "url": "https://ko.aliexpress.com/item/1005012013826953.html"
         },
         {
-          "id": "1005009024916843",
-          "title": "Nintendo Switch,OLED 콘솔용 홀 효과 조이스틱이 포함된 스위치 2 무선 게임 패드용 8BitDo Ultimate 2C Bluetooth 컨트롤러",
-          "price": 36500,
-          "orders": 435,
-          "rating": "98.7%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf77c9cdf602041a19b2a1e86f0b18a71i.jpg",
-          "url": "https://ko.aliexpress.com/item/1005009024916843.html"
+          "id": "1005009561846505",
+          "title": "TMR 조이스틱, 모션 컨트롤을 갖춘 PC 및 Android용 8BitDo Ultimate 2 무선 게임 컨트롤러 - WUCHANG: Fallen Feathers",
+          "price": 70500,
+          "orders": 1168,
+          "rating": "97.5%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S26f39f65807c45ee83eb1a204c0d5fbaE.jpg",
+          "url": "https://ko.aliexpress.com/item/1005009561846505.html"
         }
       ],
       "coupang": [
+        {
+          "id": "8940793977",
+          "name": "Nintendo Switch 2용 8BitDo Ultimate Bluetooth 컨트롤러 NS OLED 콘솔용 홀 이펙트 조이스틱이 포함된 무",
+          "price": 37100,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/GkuuLiIX-ChqdKGhGmHY_4zXB9DSH4Lu6gPyMW31JqxwBbHGZYskKQn9TyROhB2QS6mGs3PhsboQxpER4vZooaD0WlJ7ORU-EPrpDx5JO8WqAho2fZt85W6VJwJo9UYk_INT0ERa3-BLrAsSiHruzPhXe09s70LOcIruRp3Z3gJUcKBSta8mSns8yQ893WY2kPm8_sNhKuc13b3E5Jjhr0cNBLcgIhWttQRj2Rid6VCBT-o_zAUB3AoZQ-46MWEbQ2ftKqY6V51LnbAT7H754pfMpWx90jJqGthgwAXtJikHXy6Vipg5gxuh11N20p8hxUJUMU3SW0vjrb7trg08PfhtbJ4E7gQCAo56in5mc0S7SkLhPBG2TkiCiBYjxJuhoYXQdaw22P4rvdoWGl4iQTGpz7TsaKGva7SflonBOpxpvcnWvUnwrD-9Q9ntXmBV1bHXCNJQQX5jymfqUbcMbZB2g234mLVh5hLlXcGmoyP5kBnWe8fEX1w6MDsDP1x7gzeIjBLcBChXUX13BuvNNScZD08htNukWiR48nHToQ==",
+          "url": "https://www.coupang.com/vp/products/8940793977"
+        },
         {
           "id": "8887608986",
           "name": "국내정발 8BitDo 얼티밋2 2.4G 컨트롤러 Ultimate 2 Wireless Controller",
           "price": 62980,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/8pnnAsgszMt9GDQO8rXLOhK-HaXQFyAuGzgdlv0UpPSvyZGuX6URFJ0UkKPvw5_upAyUMAxmglTP7ZIJxpgoPfx5T0bINj4hvduFAzjyxyJ5S7-wq3ZwwGtWxil38tWhmV576_EtIRKJgVDQAEgOwdy_hw8j9pJT21m6cRoshMEVjXsl6-EsJQEpSahIj8E85WNrhFjqt2xbSLTWN01e6JbBTL-IR6lXyeizsq0iTgIVnTo0hGFBWuM--yWckteTtaSPaGnTXDkcw8iIW0Di-6RTC2xqlX9OR5ceNF0P9alk0YZ2eEBnk2tEEPHH6TxF1xZFVmJoiYyhrJ2sojzMLkSjzF_FrA5b9KUac97wZlHK39IZF8a_v6iHviQDQkHqyc1PR4uSdVfFXSWdMepsUI7xz5t4L6jS3FfBSHitotqMlqIVxFxio0xaZkyiStwAGsLmXtvPhBjpcbI-IXKUP60UF6UvKhF83dnYFMbKKxC3tobNybIdoP0eXpjanXRrWTrJH8UcWbRhoXspOA7dmfvNfy-_gsfhlTi2Zt-F3SN0yvFe",
+          "image": "https://ads-partners.coupang.com/image1/V1qNkTqm0mNmd3_3V2Ux_qyJtAihXuYgQUhUqDdClQupoXHturzZwtCcxEtH_3b4NW7NAoAFFiTRsdkJGyT7gguc-yq7KbEfAN0K-lKddz-P2z_DEVhrqrE95_P1Bi3v-lf-CJYGSrZ-bn4RsbdLqmC88-VVKkbPxlfvbZ_sPfv8-Q-E9LLudSIKk-B3AJbqrcuVA7F4duHGRggLDlTCcfGy0a43XXE-i-PGwo-eK_NlRUJuZ_5kXNaSF2_f1YUwYQF9kBphJX2UEAwCwgV6rTFyWet8xqKNna3UofmaZT-EXqdEN_7oVoDtpnzKBqoBRXlu5VLRDBv5G6HlsjC_iF81ZPYdN_5hD6MtKVXcMR8pZkiu3riOEZR47Kn4wfyLSUPiFtt8oT5zhAbszyO4dOX3PyH5ZDOYdZNcmbYgGdbLhnzN7Lg2KtfuHRlQT4eIQXv33dGhofiwMhRAF4kd1I-3hBVTzq7fktVctnbA-U_9FinPv3WI4j3XQkz3zDaJlMNv-W80Wwl3fD8F4NYhJva3iTAmQfZM6zIs-uGHIw==",
           "url": "https://www.coupang.com/vp/products/8887608986"
         },
         {
-          "id": "8909168137",
-          "name": "국내정발 8BitDo Ultimate 2 Bluetooth 얼티밋2 블루투스 컨트롤러",
-          "price": 79000,
+          "id": "8887608986",
+          "name": "국내정발 8BitDo 얼티밋2 2.4G 컨트롤러 Ultimate 2 Wireless Controller",
+          "price": 62980,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/Aj7TI7rv1de8a67kAtpB3zRYrUC7i9at7aISbmR2HHJT_7neF8lvAu1aq8zkRdqcLtSCp0zzin8eVB9scUbCAJ9cLqGxJDSD4CTaK4GEL4SiNT5-V4Bwv0VOwn3FMUs4pKfGcyVxR_A0qqQF1-js_nJ0DYGqwDPE-0ENPezitEVmZ6fplNzMHk1wPPPnJO30yKNPA_ivSLYiUscTFE-ux94AQ31I2r-MklqMQc3yb4xn3ZyrL_ZUifVs4X9mxNCDItlvnIQ63eg1emINgt2rAz2WCZbQG_BSSbhu28gWdtgVPYeu_n7a8U8_rhsHIUx4Jfl1v8KofDGMbU9x7VHFQmzW8wxBBTPjrrGDSs63FMmbH5PmAIkXDUQZOFAfOFYqn2atgqF3fuW6_C2_cfFa1DWirYBbF0qpmM7kt6mCGUMkM0CYWhzzdKWpgPvbX0E2HDotISh7QH8Cv2TJlyBt8Lo_Z9qFzmRAGW8DEUxyLMLPuBOB2_hR3JJBUvYFp0MnUALRWjkVlS6WWkb8OGPLB4U2oQxY75s1mogKlJRYATPZ_ANN",
-          "url": "https://www.coupang.com/vp/products/8909168137"
+          "image": "https://ads-partners.coupang.com/image1/SU-UyHYHwdGuFN-ISdNWkZgtexX9nPWrRtocd_l-AZ1jLOKxhksXFOkrBq-cc1f6jV6Z5psR4h5QJf4U37mBo6EB-x0DrO2-pGx_RYEXFlQr7v1wUXSgbJ9qF_9JYn1qP024jdDc3NZPjwvidlJMQjX47jpJHiTdzFeh2y_B7Ks2odMVlg_9-rYXwq-zmx7aPvdA7y5Neiyc9KKevtGhl2LjVFjYZ9wIvItO9fUsc6p0kl36B37TQXyI4KIl2Q66QxdGYfhffMNIW_oj_wnNstws8G8l0PP8EeFuwEfGoi5fdyGbBCt3c1RaQ2GMU43hv4CfAfXJo1D_PPEuF6VVTS0SwdIM0nylGa-NZi_LaPqanZYcGVM7DZdBuemmugZusMpLiZl3Bm_5ECsF6XNqLZwhMtOXC8SswA4JgStuyP8LZMLWB4s04Qhu9BvzK1kNBMELw_7dnfT1Aazv5hhfO7lniVGSszvpXfCkKz_06bjzUDCyHyUQqY2YK66vps7N-3BW6zrFLTdisSQ0YO6Cx13l_tUusdRjDPjd6hSgDcs=",
+          "url": "https://www.coupang.com/vp/products/8887608986"
         }
       ],
       "best": {
         "aliId": "1005004698856770",
-        "coupangId": "8887608986",
-        "aliTotal": 62100,
-        "coupangPrice": 62980,
-        "verdict": "meh",
-        "diff": 880,
-        "pct": 1
+        "coupangId": "8940793977",
+        "aliTotal": 67700,
+        "coupangPrice": 37100,
+        "verdict": "bad",
+        "diff": -30600,
+        "pct": -82
       }
     },
     "8BitDo Pro 2": {
@@ -3137,39 +3145,64 @@
       "model": "Pro 2",
       "cat": "it",
       "why": "8BitDo 프로 2 무선 컨트롤러, 알리 공식 스토어 판매·국내 유통. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T04:58:22.959Z",
-      "status": "no_coupang",
+      "at": "2026-12-07T00:40:01.645Z",
+      "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006458599504",
           "title": "8Bitdo 무선 SN30 Pro 게임 패드 Nintend Switch 2 NS 용 Bluetooth 게임 컨트롤러 조이스틱 MacOS Android Steam Raspberry Pi",
-          "price": 37194,
-          "orders": 1664,
-          "rating": "98.3%",
+          "price": 38636,
+          "orders": 1793,
+          "rating": "97.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se20e59d9c37240efb9788eb010da291eu.jpg",
           "url": "https://ko.aliexpress.com/item/1005006458599504.html"
         },
         {
-          "id": "1005011781421373",
-          "title": "8BitDo Pro 2 유선 게임패드 USB 컨트롤러 닌텐도 스위치 윈도우 스팀 라즈베리 파이 NS 스위치 게임 컨트롤러",
-          "price": 34500,
-          "orders": 136,
-          "rating": "99.8%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea2eddb47eac4b0683ead28eebf67af9Y.jpg",
-          "url": "https://ko.aliexpress.com/item/1005011781421373.html"
-        },
-        {
-          "id": "1005010520657253",
-          "title": "8BitDo Pro 2 유선 게임패드 USB 컨트롤러 닌텐도 스위치 윈도우 스팀 라즈베리 파이 NS 스위치 게임 컨트롤러",
-          "price": 27708,
-          "orders": 121,
-          "rating": "99.6%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8a48590c93f467bbff71f7a84bd6ed5H.jpg",
-          "url": "https://ko.aliexpress.com/item/1005010520657253.html"
+          "id": "1005006730116622",
+          "title": "8Bitdo SN30 Pro 블루투스 게임패드 (닌텐도 스위치 2용) 무선 게임 컨트롤러 조이스틱 (NS, MacOS, 안드로이드, Steam, 라즈베리 파이 지원)",
+          "price": 37582,
+          "orders": 1008,
+          "rating": "97.9%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3dddf6f7be984038bcc2c44ccb362d98Z.jpg",
+          "url": "https://ko.aliexpress.com/item/1005006730116622.html"
         }
       ],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9246970822",
+          "name": "8Bitdo Pro 2 홀 이펙트 조이스틱 Bluetooth 컨트롤러 스위치/스위치 PC macOS Android Steam Raspberry Pi",
+          "price": 85400,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/MrmQ4RclWtar-Qj5MkqRueGZl8OusgV5dGbZcRYxW4quObC-5xMa9XXOL9jgqaxe8twF2zq4FyLreKpJcuDPQS82n33fYPkxJPWaB6VH7RkHcHvy6PEXY54MV1zQjZV3JRXGZfGUSgqFFe3U2bAoHACeuS0KI9zPA7HvChstf0G7C4UHsYpOh627_Nac8RLHh2Q9m_7XjijJFGyt7cz06trkKNR69oUwXZPl-ED3Fd7NR124KqFiHeXkwpGXJPlUmPtEiMI8iNvvMENqV3bmtqo9K6wnBoepl46HfsI3t2pwAe0ei99kJmxX6AgPqEpcjLeND8NQV7Eqr8OM4LbGEoPVYjtz37RgBTEPDcsYfp0VGiClfR-hPSuUli3wqjW534ncENtkptdUqKOGscp3x3oTPUVgGKs_lRNTo_5UW30nBlxDNlhmRt6c2aSYDxgrZ1Bw4PulJKM-XsQkHQVNaiVSSW_dUGfzWCREm-OhqHvnFUfPH4JVKFBsqRW_svnIYxNHxfU6HkY2P3JkFfOTkiVOD11aENYBwlTYciYeog==",
+          "url": "https://www.coupang.com/vp/products/9246970822"
+        },
+        {
+          "id": "8249851503",
+          "name": "엑스박스 컨트롤러 8Bitdo Pro 2 홀 이펙트 조이스틱/홀 트리거 유선 백 버튼 포함 3.5mm 오디오 잭 및 마이크 음소거 Xbox Series X S One Windo",
+          "price": 86000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/bnR0IOrxN51U_hSIbm0HHMW_v_VzDMBUQ6kLuYlZ011sQHpUp0mZHZiR505PdeoybdeDDC-cqr9csYTTF_9TYTug22WNrEBc0sZ7h_l2Dpimz_w3qrX3el5vnAwqIi0fg3mWxqgHv4oPfu598ivrZAzrO4m61aYXbixR2ehbX3wetySg42hNNonN5QstjcPA8hLwmTOPHI3dV-YX-wxyjOQuhr4jCUkOjvs59DLsNKBTUAU__ahzCFvbRBvJW4QADpnc0x4LY5Hpe_DR9WTGJ7Xh1GUCPsoVgtUuxJVW2h9_gDaF3R11HXw4EuOv7WMn5xXMus7kP1EcU34g8f01vxVSGp15lyMdF7MN6H0Fb7WPuqgI03KeDwpWHx1HRmLSL_cWqbtmZBBMZTFZCO5hSmkIm-aXVrS9U68MyCGi9sFgik-0vbcIwwFSnnIYQ_l0I2IYciyf-t5el4aM1ERJKZJqqavDZAAhMDqabjh_RxU0UF9THqIEnL0ccPCP-puPqns5MKh_ABPHtrD053jJL6ID7QzDUWsen-hydPNmDYE=",
+          "url": "https://www.coupang.com/vp/products/8249851503"
+        },
+        {
+          "id": "9748846813",
+          "name": "골든루트 8BitDo 팔비또 Pro 3 무선 게임패드 컨트롤러 조이스틱 PC 충전독포함프로2 스위치2 스팀 블랙 미스 우콩 한정판",
+          "price": 115000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/gehccLDYCSPgdRajgexrDYn1CEQLffk7WyEVXKtBjsXNm7ttWEXH6IAoCeN7fe7u9KFgBsGvWZilSeXdDHsBNMoLSwLUV7QMHboP20BBZ9LrUDFi8u-lLTHbCc306grxCVB-jKJGIuWOSuizdj_8R5fAQMUD3YJI5qQcKy8o7aa_O84hS233XChkyu8IWR5sjrevOQk1dVRybCx0Ik_Vce0gluZcG8lMVDpxbvH8N4GxnzuSVrbKs7erdiRHqb6mNvCD1pDR_ft9flUQ4oHJVQR5ovoZjdTnwvu7-jjsZ8vaVfq1IyA6ZOvp3RQoRO9CAn-HgELrlW6ZU3NCLIoHcbiLjIfrpcCyapxPbBDoJu0abA77JmqZOssd_REjeKkk-f1jlzMciZbkOICso-14qgnxIXvbyrHUwo_FqUGxKqUOofRbtfHZeXnW3f_Bs0iW5bZt5qlZlaWs_njutwqE7PFEVaFXWEGiV3vki0stZZ1OKeIRBwx7SiR6xR3p4mB-vie6Wsx7B196LMpTD-GcumESqnNH2-YfDd1RFl4OvA==",
+          "url": "https://www.coupang.com/vp/products/9748846813"
+        }
+      ],
+      "best": {
+        "aliId": "1005006458599504",
+        "coupangId": "9246970822",
+        "aliTotal": 38636,
+        "coupangPrice": 85400,
+        "verdict": "good",
+        "diff": 46764,
+        "pct": 55
+      }
     },
     "8BitDo Ultimate 2C Wireless": {
       "q": "8BitDo Ultimate 2C Wireless",
@@ -3177,15 +3210,24 @@
       "model": "Ultimate 2C",
       "cat": "it",
       "why": "8BitDo 입문형 무선 패드. 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T04:58:27.531Z",
-      "status": "new",
+      "at": "2026-12-07T00:40:05.358Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
+          "id": "1005005470604431",
+          "title": "8BitDo - PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android용 새로운 Ultimate 2C 무선 게임 컨트롤러",
+          "price": 33300,
+          "orders": 14716,
+          "rating": "98.6%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b4c0a84a38942daa3c3131f46def2244.jpg",
+          "url": "https://ko.aliexpress.com/item/1005005470604431.html"
+        },
+        {
           "id": "1005007198176707",
           "title": "8BitDo - PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android용 새로운 Ultimate 2C 무선 게임 컨트롤러",
-          "price": 32800,
-          "orders": 4254,
+          "price": 33400,
+          "orders": 4211,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b4c0a84a38942daa3c3131f46def2244.jpg",
           "url": "https://ko.aliexpress.com/item/1005007198176707.html"
@@ -3193,49 +3235,14 @@
         {
           "id": "1005012013826953",
           "title": "8BitDo Ultimate 2C 블루투스 컨트롤러 무선 게임패드 (홀 이펙트 조이스틱 포함) 닌텐도 스위치 / 스위치 2 / OLED 콘솔용",
-          "price": 29500,
-          "orders": 1845,
+          "price": 27050,
+          "orders": 1802,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34fb1ff5e83486aa61cf72e18359adbT.jpg",
           "url": "https://ko.aliexpress.com/item/1005012013826953.html"
-        },
-        {
-          "id": "1005007506754284",
-          "title": "PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android 게임패드 액세서리용 8BitDo Ultimate 2C 무선 게임 컨트롤러",
-          "price": 28758,
-          "orders": 829,
-          "rating": "96.7%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S768015dd50a4423abb3c1059f6c6597bt.jpg",
-          "url": "https://ko.aliexpress.com/item/1005007506754284.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "9620580492",
-          "name": "[국내정발] 8BitDo Ultimate 2C Bluetooth  얼티밋2C 블루투스 컨트롤러",
-          "price": 33500,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/SQV8w0bBNAB4Uc4ySRXf69KfKDWzMbKy0QfUgiVPQPWLmKXJlWVCwFm_CyFbw6nHv--ixdDG1X0AcYSqef3uJKcMbONWnXGxMvJF8xqoCupzj6EBu-BM1Zt_mlvCXHoOHBnX6Fp1_buUL8iHuSYSlg2Xi6gYzqfkR1yUpdqhNM-Nzqu3f2AUZqQh2MBv7EnJ38UvVvEBuFNYCz9JxjzAPL2e8ncS5GXPBiS4TU0qK3pDWMxWPY5VU32aB8T66Qa2BdTXiihOq6BXCHAs__-7CWnkegDhlzHMQtFbPGytIhnI_r8Ls6C9e4rBng41OpcCXuLrj29zQJFJrL6_q644wFdxZs9M33JNNtH9kjn2DCPueFBXEQHlotJJDEAsnhi5038cZSKx6P6oUSeNn3tDqCTNUaC9kGqpVscKISOlNCgrHKp2uVmySyDyVqiSB5VCpmc2V1BdAxx50GngWmnm5FIfzWaQe0nwPQhjfN06c9u4Fd0WiXevW2wStchkeDFWrqRVhi1_9BDwygRQpHUfw3ZtGII1UVLtpPJWvgG0VFeAnA==",
-          "url": "https://www.coupang.com/vp/products/9620580492"
-        },
-        {
-          "id": "8218410345",
-          "name": "8BitDo Ultimate C/2C 무선 2.4G 게임 컨트롤러 패드 조이스틱 PC Windows 10 11 Steam Deck Raspberry Pi",
-          "price": 46800,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/9UEbistQMTAOJYCx9bj2zXeAWrq8WnaghnyDDGpWZkWrUxESnppUyPa4Q5Ks04Db6JIsIS8-R6TaA2jK5uOO3xtwEpob9ePX59sTLrPqmQiMwxFzkRRPXggcOlbtxqBEDEopo8y28ez5QkgbNcIoE8AosKg8Q6TiGn90c6E8kV33INi3HsefIuv6Tr_3GeEsERpDm_iW587h9ajH85JdYLWYA9je_pwCwPaOgbUIKbSm6ohg4HXdgVtoFt-G_7rS1RMpKPszaFM02urGIkB9rh5dUIJC1wqg5eurT9c1oLMdQhhe0SfGtML9hypPO4E9DJ6AII943CaEEVjQ7-wEoWAOZPDSucZXD9ZnYcXromtL7ZQ6RRgyXOE2brNe3-8Bcrk2ZcyV39P8j-ezFkE11Lxjue2zP4teNSlBO3RCM7ZPEHYa7qf5TFTxiAXh7EPHgOeh2Au5DSVUY_bkbDLCTPrfl3eoee04wJrwr1VZ-fsMUnDv12g2P5S6ONiKgtvKl4iDgny9Y_v4uZt_Fgv8FY0m1S1QA0ZBScnIuLAJ_aDtCQ==",
-          "url": "https://www.coupang.com/vp/products/8218410345"
-        }
-      ],
-      "best": {
-        "aliId": "1005007198176707",
-        "coupangId": "9620580492",
-        "aliTotal": 32800,
-        "coupangPrice": 33500,
-        "verdict": "meh",
-        "diff": 700,
-        "pct": 2
-      }
+      "coupang": []
     },
     "FiiO KA11": {
       "q": "FiiO KA11",
@@ -3243,15 +3250,15 @@
       "model": "KA11",
       "cat": "audio",
       "why": "FiiO 휴대용 USB DAC 동글 인기 모델, 국내 정식 유통 + 알리 FiiO 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T04:58:31.307Z",
+      "at": "2026-12-07T00:40:09.411Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012492464615",
           "title": "FiiO KA11 휴대용 USB DAC 헤드폰 앰프 HiFi 오디오 어댑터 Type-C/Lightning 지원 iPhone Android용 DSD256 PCM384kHz",
-          "price": 59300,
-          "orders": 5,
+          "price": 64700,
+          "orders": 6,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfda84c6a1dbb4fe893564a57034381d6v.jpg",
           "url": "https://ko.aliexpress.com/item/1005012492464615.html"
@@ -3259,48 +3266,56 @@
         {
           "id": "1005013390398760",
           "title": "FiiO KA11 오디오 어댑터, USB-C to 3.5mm, 32bit/384KHz, 안드로이드/iOS/윈도우용 HiFi DAC 앰프, 선물용",
-          "price": 48000,
-          "orders": 2,
+          "price": 47100,
+          "orders": 3,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6c4c57cb3977410395bc9ed65adf392fr.jpg",
           "url": "https://ko.aliexpress.com/item/1005013390398760.html"
         },
         {
-          "id": "1005013317211979",
-          "title": "FiiO KA11 DAC 헤드폰 앰프, USB Type C-라이트닝 어댑터, 고음질 오디오, DSD256 지원, 휴대용 이어폰 디코더, 선물용",
-          "price": 56600,
-          "orders": 0,
+          "id": "1005013553962077",
+          "title": "FiiO KA11 휴대용 USB-C DAC 헤드폰 앰프, HiFi 어댑터, 3.5mm 출력, DSD256 디지털 사운드 카드, 스마트폰, 노트북, 오디오 애호가용.",
+          "price": 47700,
+          "orders": 1,
           "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb21aef4dc5bc41d89e287920495b43e7x.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013317211979.html"
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc189c15d69094ae9aaa1a4a25594eddfP.png",
+          "url": "https://ko.aliexpress.com/item/1005013553962077.html"
         }
       ],
       "coupang": [
+        {
+          "id": "9855951511",
+          "name": "FiiO 피오 KA11 포터블 DAC 꼬다리 앰프",
+          "price": 40900,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/9HYYiWBqlYMWUumz9Cey8FB6rWXmeINmmVInGpVlMs64A4_R5ih8DkHFRy5cBDs966kxtOl6U2CgrhjBP1MV_Xy5lKfPwkOs96vQsz9hCXCpmKvjWF4zkQnuW0kX4EEAKjwzc37V_eULuITyRroVvQKht5txVd--MpSWjWnxYrdOCMx0PNMTBXqkMnKZntlWykNJaxk2_xBJGac-jil_te86ELlRd_98dOz2Ls6G9UbrDf-r1r-82VwlQklNgSypoiMFCEg5SEoec_6S8aBxaBl87Swh5oethBksu0gwD8m_AcPJ7ceNnsOh1qsx03sacuS9gUvrxnQaIbgnx4c_mtnMXcoP2S9FhPzSwWA-nRf8QKvh745dcRBaDSn0AcmtG97G7FqMOT8_Wd-pgqGSMg1tMxqiY2cVZf0jnM0PYp5MxHRZaW5ag33dAG1bvHbdoiA4BzAF28S594pZjPih-NvUQVljJITQbAg8gSb5aw11L-VvXI18DCBW088W1X8eyNuPMTpItBFk1UxdcTOmljkqWgRm99nvfXCMo9-JEw==",
+          "url": "https://www.coupang.com/vp/products/9855951511"
+        },
+        {
+          "id": "9769919042",
+          "name": "FiiO KA11",
+          "price": 42000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/kPkSCG1i0e8dsqdMkPLzDegCOtTJiUo4P0mrUuVW7evVsjYOUG4QtFqGx-4YNrnCUCLmw55o_41QmrvBqUSktAT62JiydrFmr5wxjhLShb0mZJukjrb5nqkDHFE_HEQvQ__N1bIaQQtwtrmKPIYZuGXUZZ8TV9RojXZZPYKmrP7n9hwYfNEdyWic4arlu47anGSetuRPci09l5Nz8XvRFKY-qCqHeD9lRgg5aSdcqnOMmGYjYtHMuqiLwObiD-YeRU4RUcw-10aYv8IQQ_3j7jGv0o7xkzkq4CyErEwdNtK6Ku6kg4qaY_x5t0UBmyWMfZ0GqB6WLKXAGAFxGjoo8NgNFmoQY4HsxfQvQxm5uZ7g5w3vpaVtnknmlOW5E1Z5sWdaIBHdFdF5zwbliVdfjwhhSBZ0xdai60DUkavHRkdtm0j-An4Gvo9He6eLn1DNiu9nA060WASHmRzK8Fmv13fqAXI40XZyjqtAUoTfKVeGWbqgf5UsGqufIBWFdPEO5EzHq4_KR5_S2f6ev_gDdC-nGTjbRX-5lQM9pDJcLuvk",
+          "url": "https://www.coupang.com/vp/products/9769919042"
+        },
         {
           "id": "9830659985",
           "name": "FiiO KA11 포터블 DAC AMP 피오",
           "price": 46500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/S9Xglkm9O3FI-LiUSw6iB6N8g-WJDJ8ne77OpfE89B5NcUQsnKIMxc_2am9P4mT479-Cq5epnZddZQGoHCI_rlTUN6dBrYa4m-8s2clNiRLoLEzi9_cjlp-GSClVUqHE__jcubonGWyo2NI0dxLDK3wnV3Gao_aP-jylomuDDkrsOSlVgK29FCmK9-nRRQgMIHiXZotTohEgrzEan285ebwfVxEenoRXQYC-2hA0LJ5mV_SSwgblfjWbvnq4KgyohzyA8vujQCEWHOjNHcUBpbKPOYIK0uoNFORMv9k_Ku2VmfYN19n0apPXjhUneRwMxozQGB7izCRSkNNme4DKr7ystKGbD4Q1XIdBr0xJXJjN57FcSQmG8f4s0whNyVK4svQR8TCXEZyKDpAKW_9yry2v__geDZgkkS_G5n7XcuJH53foOAea-PD1VksN4NDb7B7SY0m4nJKbP0Jx_hpiwpNd_mg9urECL9idprzDVTPvGq-kfXeQGfPM37zJwBLcCkn1cA_8uxps_1ZkF_Rnc4y-4Ys6tAm5Me37Ny6f0l2-crg=",
+          "image": "https://ads-partners.coupang.com/image1/Rpzlf-8U_5xa-l9oRhEe5jIdRQ73bjb-V-jx0qyK5Tr_LuixaFEkXg7Vqqa0h6W2L7XceBjHlyf8exa8beiv8eiMIGZd7PBplfDk8fEEkOMw42JJ-4i65EQWy8tCKrSL_4YEe9EHB2au_NsMhVXWQTSwX1gMH0d7fvi2YeNGCFrKtukUXMVEjO1FvLVJqpn1rN6gu5mbTjDAXVTHNE96cg5hxhT9-VlkGX8HvRQYiK4CZKNPg7CQ64XNHuX-QKojvs1a7sVrjDC-xHPN1tb7hQFmiLWnGY_SXZMeB8x0CHBQDYhc5IOCHkjRorye5ucFDHZ_0JbRKxNSMkT8gk_h4jdHBwfsek3Ly2pcw6lWOhJoVvAfV8qrk_knUnomlNlpU6QnHY0o4U1B_2mkh_negDkpLlUAYHTfhyOtXSEMgmF0X8kCeWX2WkYU4Paud5X8q3M0snMXQJutzAvUIOt0c-D-ixSx_qx6Qqu2TmYISEN7YRneeL4GR2mvzCQ7Snu31bNZFphFEwOxOv6Lnwz_jQQAVNRJopgCr3-kMsk-TjY=",
           "url": "https://www.coupang.com/vp/products/9830659985"
-        },
-        {
-          "id": "8863345031",
-          "name": "FiiO KA11 휴대용디코딩 DAC 헤드폰 앰프 DSD256 안드로이드 아이폰용, 티타늄",
-          "price": 47990,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/sghiDJqSzlOE7afAsrDRafKOkZs8A4qa2ro6gWLBa0zyiMUnnFk_57HTR4UUTkxmSHk1gF73B80Wjd9wTT00tl-N9tCMtSke3DQWEPSQy5kyJYfBCeEbtoXMODrAlgy-4DELdJycCuRgWCOGbcMupyWa2UA_LUWtbxNeXup1OCX2LC4pK7HNskXlIm-8j6G4gWoTjXORng8I58H1owGIVkqhOwWa1EgovTxxGywH_Hlprl2xhkoiL9kJ6_HuUw7S5YhRm3eD937eGkQzDM7ug6fuZqRjQdbSJMd5nQlLFzjf0wyU3wxHdbz5brsYeBkj-1LuEQFawmZrSaFwkrOLmmIEpxCOfmNa6ULTJC4kUyGyg-hgRHjzsjtZ2R2364c83JRTGyuzy_Lb-csjOig5NoSmGY2mf8IAOwnAmQeBVxAtrpVrMR2K7PuFmGZhRAiCfgwPtNvGuN_zuwCOWSlxuTR2np5nCopGHzn2GS0b7jsNZnT9b7WQ1fTpM-w0IamE29ZqxKKC12qGOtaNqiiYKLPc8R_Y3CVW1MBiAe84A9Dn4Q==",
-          "url": "https://www.coupang.com/vp/products/8863345031"
         }
       ],
       "best": {
         "aliId": "1005012492464615",
-        "coupangId": "9830659985",
-        "aliTotal": 59300,
-        "coupangPrice": 46500,
+        "coupangId": "9855951511",
+        "aliTotal": 64700,
+        "coupangPrice": 40900,
         "verdict": "bad",
-        "diff": -12800,
-        "pct": -28
+        "diff": -23800,
+        "pct": -58
       }
     },
     "FiiO KA13": {
@@ -3309,14 +3324,14 @@
       "model": "KA13",
       "cat": "audio",
       "why": "FiiO 데스크형 DAC/앰프 신제품, 국내 정식 유통 + 알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:31:41.185Z",
+      "at": "2026-12-07T00:40:13.463Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013071837607",
           "title": "FiiO KA13 USB DAC 헤드폰 앰프 듀얼 CS43131 HiFi 무손실 550mW 3.5mm 4.4mm 출력 PC 안드로이드 IOS 데스크탑 여행용 선물",
-          "price": 87000,
+          "price": 85200,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf01a7c7941b24e84954ec2f18075a63bY.jpg",
@@ -3325,7 +3340,7 @@
         {
           "id": "1005013522697934",
           "title": "FiiO KA13 CNC 알루미늄 휴대용 DAC 앰프, RGB 색상 표시, 다양한 샘플링 레이트 지원, 4.4mm 밸런스 출력, 3.5mm 데스크톱 모드, 이어폰 액세서리, 선물용",
-          "price": 87600,
+          "price": 86000,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9861f892d2074116b79311686fe349dcY.jpg",
@@ -3334,7 +3349,7 @@
         {
           "id": "1005013255706094",
           "title": "FiiO KA13 헤드폰 앰프, USB DAC, 젬스톤 사운드, 듀얼 CS43131, 하이파이 무손실 오디오, 550mW, 3.5mm+4.4mm 출력, 384kHz/32bit, DSD256 지원",
-          "price": 86000,
+          "price": 84400,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S648b91bfb7e14857b8c8a2a6556e4cc3n.jpg",
@@ -3347,34 +3362,34 @@
           "name": "Fiio KA13 DAC 디코딩 헤드폰 앰프",
           "price": 56900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/qa2PEgtpnL_bKTROqQK9ip42qcuXrvXrBjRxjaPooB-vcmSSz-e9fwyB9xmzDnb7xs1zK-48vNCMidJlSnNLM00IMw1iQu4pVCltFaJKNh7KHCj4hJOq5GU-1BUJxdbB9GSP5gFafQhF998C5vGu1o60UAPGxF99nkSlmzj14eh32xkQFBkp6oC2XaSLca9GYv_mJg5zh8rbhe1ux2mg9pUPVtZaGf7luCtiZhiLSgNe5Ma_PPsFFUMrzlewWVoeJrC7cbDSiPPWoZvxcljU2mmq_MD3Id7R2Xk_BWksjBlzqMyFP5tog5TU22Kg6zy0IMkWzbo_Vhkt834TtZwvsOYnZTq96R83FSaRHg4v-DBdwBDdO-deUc_KQqClelqdtv2qew4vbpiqHYL06AZqrlCTW-s1MdXF9AklLVbB4aobrSjIgQZJUsnvE1PHOOjQ0rduqezzBVBFohh47e_GEIJuga25k3dzSun_NiOqktqm6ly_VCJIO9OgejXIH4njcE78LnTCsy-NEUJybHa-NTeZOCQ_cr5iF5MjFAB4iHZqaxs=",
+          "image": "https://ads-partners.coupang.com/image1/JOgUUFb0pcur8vrbJLkpa8XZPbpZrZih8j7MhEbQzeDi5vxy0woM-S5R7DTApOEaB4qBSMgUF5TARWFXhm9QbAizGoQTiyL0ya9hKmqaucFLoJN24r2KZmNFvbLPKadIjrCeQwuyRIonOAl1v7kpBPSL8o_TAFSM_kZERHrumT509URpOnNlWEbHBujKD_bMjHazW8xmhF1_OLtEAAXY3rWImJF2qEtjSD7Uepnyj5g2asOLd_YuQ5QOdjzACu0rVe_vZ_uA-8pmBd216rCI4Vd9iwxFRN9o5MLL4SVEgxbVSjwxBmdWqqx0h5zD3vp3Y1xUmSfqRk9RaFcT4JLqfx7OxOieLwp1emWr4_uI3qRzuOQRD_uyWti-y7QjEV-m0liaAcBVigPPsfbBWS8PY0Mn1PUkRD2b1fTcRqJ_sKdaz5c2Niz3e_RdZSpLI7Bl_Cvt7helzlad677zB74sBx8kqDM7dhoqEjzk__RqJLfpJsEwk_S-2GujSA9sV7JRcuOzf1RDncarxvKEDUn3s50z_U1NXRDjJkK_151zjg-XxMp7",
           "url": "https://www.coupang.com/vp/products/9412890672"
         },
         {
           "id": "8105969083",
           "name": "Fiio KA13 디코딩 헤드폰 앰프",
-          "price": 75200,
+          "price": 66250,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Tv8yx_N4dUS8e_jkTgv1nJOP5tfXvObiTXX_7cuR6VAy3QBK853KhkdVxFz0wn3EDtIK8JhoD4e4flrDjvbZN3vN8HhzPu84JFPKr7XwgZhaK9peeKs33m8taZ1za5ysQrcLixuSr1-ZOG8DxooF2qcIYN3cYbka0HQrEsMGQag3yfQ4a9Q9v3cMtK8lDzDWVVxQLBGYTGsLgwnsXEMt8g4wawXtnymhCd-8U8B4fS4qoEJQZb9MAFe8JqF0l3t7SqcDsEEbqQFNB3qnNT9TWUzSlyWaGyQEDhKvI9InqlEw6oOwNFKjrugouHuj2zl73y-lpRgnFg30ehQP8jNp6SMxw-BbzyKCFAoSrehAB_qFXKRhOoNPc7v0Umap1WHKe5a3c32lljRFj9x2Mgt5YYVsbrAiHhToFlGrGVj8Hgv08bQV7wOD-N9bye66sTGhESuksFvCtXZrrEAdmM9nTyxwYetwiVwdeM2EigQeMnjFtfO850nnNLBGldQmZlCy-vXiB4Q0-CXynlGKMEOXH-XHviMGVIMjeMCM3BvpfzS4DW6b",
+          "image": "https://ads-partners.coupang.com/image1/n8quoziShkIdZUGInyDDnLdTMWnnQf5gwuRD5xRkzpsuJT0KNv59__FBTiJ5LGRMfrMCZK-g1mQoMgwbv9Faqb53VlkvoOjHTTzjALlrHooflWskyqUYbwG72SME8rbUPAp7OTsuKTnqO4_bdII__GvDkRMlvXyMfFcftjR5qHHgXIS8kHm6z7jXpm7N98AlWKGtiC_a6ZVc4-QQzNijXT42m_t33cA6gQisGE8wZj0VwWO3E9w6pWKP0_4ZIYHW9_Qkb5eNsjKN3G3Aclvp3Y4GRSS6HXZeOFKhts53ImDxjR0WfVpfzH-pqpw61umKDGQQ_0nmanUvieEGAQ6jlNShOOfz5S2ML1ka9gpWbpWVp6O06UnCbEPmPBZCPa149t1El-GrtH5W0TV7GAGbPPgme-woDeHMlENMucsmJZtNN9cIThfG8_Gow97eRO1prFJWrzuL7qGKAmQ5Huc6KnP0BqOYstpX12-3NMIEUAjsZx1iE2rty5kgNYv-8ax4N4v-N8GuNdib0YFZ7MpfSGdO0T7XjotXHloHYogjV-eObFA=",
           "url": "https://www.coupang.com/vp/products/8105969083"
         },
         {
           "id": "8825750612",
           "name": "FiiO KA13 휴대용 디코딩 헤드폰 앰프",
-          "price": 75200,
+          "price": 73800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/WE8kOVRxfMDaOsdWWPmzrAz9ytgMCkvR-W-T1-QOyxaYNlFyyuMdFtZGtxuxX3vDWBYUwHLnxr3wP7LE1GJgIBxgZF5AfmggGlZ4GQnXnMZtyeaUdYxc_8abFuKpA1UCFGCoCg8ewy63X-V-D0jOQSkcoiKQYHHCyV9zEyY_Wxwe_2OFAcyXvTtyj9hbXjNtHJuo6RZBwOAyrlCHSSmcHruZXSyZ7OZFN03TyCQedIen0oOsEpVXAPBep74BzpusRQBv2VGg1xyUUr7K-YkJrgCoffLWI4GJz63sw_dNZqV3AsTHuDNGO-rOx3Qr3MH92FzHB5M41s_dkyzAUKG7fAa0MegNOwA_B9-ve5yOFaYeWwgV1nXkxeoShM7dHGQbGkr-HBGTDb62nm11zQ395CpYvGRUfJcMtXfsD_Z0SCnA2jkkwTCYLUsHbrVbeWfoR9qbWAgboEom1PrY-Xu2quNUxiDnjQDegv6liV7MbnDYNfVKlpbNsBmO3TF1SdOJ6ecgyGGVqmQCERWsROMP1fIpjatJ7-76qEbZqbJ0muP_-SE=",
+          "image": "https://ads-partners.coupang.com/image1/REiOV835A8sR03v7RDs57yogwdbie18R8NEBwNU6jN2OAZj06Gl21HuG9vk4gwJ6lYR2nREIxsoZ4VvP7z7qxlVBlIf0M0_-NcophQL4xUNkXJb_Mn-EBamsOZaaj7mwVeLJYgoPR3vAQ-SZ6AUDlvQnSb5br2N1eCGYzK_D8UVPqubqT210PG2ZsAvTyM7aEC-QVhTHqBEEOBEfKSwYxF3Z9oHvBKASHn18Pf9OObwKoGz6lpWcSvz-q6Uyxvf1XH6uwIqhhb8Z2Q2KLQ3izcVz0xgA1LdyHYp2MhH42SRO9vLDv9qJokFQWf_nOhpaK0rHXFYbLQfI7XDJVouUNWmjSfNPSm1sq5Q1WQM27Yf-g6WrAbt4WwYXMl4obpggEUki-f9CimzZKofi-zvyFUh7cKSXpJ9pERpRH7DULiElNrUMZPPxPJinfqNGOOfz8YR7aE99oXY4XO8GNKmL7RLnIiGq3XZjkiQSKKcHx9wXJUBbsYC3a0WnvUxrQ8Qj9ipgtfcVJ0L5DncyYp-T_oHXtT0_LZPnS-zpcpOVNOS06g==",
           "url": "https://www.coupang.com/vp/products/8825750612"
         }
       ],
       "best": {
         "aliId": "1005013071837607",
         "coupangId": "9412890672",
-        "aliTotal": 87000,
+        "aliTotal": 85200,
         "coupangPrice": 56900,
         "verdict": "bad",
-        "diff": -30100,
-        "pct": -53
+        "diff": -28300,
+        "pct": -50
       }
     },
     "1MORE SonoFlow": {
@@ -3383,7 +3398,7 @@
       "model": "SonoFlow",
       "cat": "audio",
       "why": "1MORE 가성비 ANC 헤드폰, 국내 공식몰 유통 + 알리 1MORE 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:31:45.126Z",
+      "at": "2026-12-07T00:40:17.340Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3395,14 +3410,14 @@
       "model": "R1280DB",
       "cat": "audio",
       "why": "에디파이어 대표 북쉘프 블루투스 스피커(국내 정발 유통). [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-11-28T14:31:49.209Z",
+      "at": "2026-12-07T00:40:21.390Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006148604843",
           "title": "Edifier R1280DB 전원 블루투스 책장 스피커, RCA AUX 광학 동축 입력 리모컨, 2.0 스피커, 42W RMS PC 스피커",
-          "price": 117600,
+          "price": 119200,
           "orders": 38,
           "rating": "91.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S15987fd03eec4551b2d708ab4cda967ci.jpg",
@@ -3415,15 +3430,15 @@
           "name": "에디파이어 2.0 스테리오 시스템 북쉘프 스피커리모컨포함,R1280DB",
           "price": 125910,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/C-AAGJqk5SV-QX_CC7Ql6kkCRvKFGux6RbkU8eeKdfCGdClgm1fDBOqF-tcMxh8KuoGXl1gjcV48wAuSM4u9LQobiRNTe-JXRXav2l0LVCpDK4YTa-i_n5C4MDdvmFNac4RgsOIKRT5T6WHDVnsunU9kH5HSMHeL2inT5oEhiyUuixFs8tMV8ddA8fNU9_OppuGdkBE18pbTAN3zpPcRc10SxHr69ByPSBeasNnQxbvFHtTuhLY_y7MGWZ1Uk7sP4lUb7fwfnjeB8erB_H6TBlZOcuapaaBpiXipm9L0ajQBCf7lMpelmLXxcj3w70qJM7dEzN2Uhbzn4kKNrQ9cXjSU7jbrKYLJVqk6Ru3yUGY8n-bnfy4lKmRUbnBHHNMHCRNx93u4mUpcUxYIHIOMZrGzAKRyarFpQU77GTzZ8PSfCovbAEjSBQoi9T7ctQkkCEX5koZ7Jm4Ws2U0A-OIuBhuJ1wK-d-2W6AWu-86mNU89MQQNcSFDWNb4YM5m0ESD5UO8P2MnhEnv-aQ7M_KFQoHcTDDBDok2J6RpyNBgTKE",
+          "image": "https://ads-partners.coupang.com/image1/sAKpyynV1FdWGrKVsCJ02taimLjql2XDYH_oOjAuktgT6aIPA2SHPp3CtASAqs6sdDCocXu_bCWMr2PwyaDw10gHsT1Ijuzmez8GIvYhh39k0x2fwV1lqcfTmzadjtSOELnBHS-45CsGON4mKw1rbD8iq-Hr-gXZhvkt7B9s5E-piue_4legRP4gLABL43df-Opt5LtWt0vV3AywBIOWayTdrwd3Ddq-Wd2p-2_svIQEuXqQSa8wMS0QPWt_cWa-ZuCX-xOD5cLJYRJyb9hn4XkYim3bj-EkozHsBZWA1lvAuLxnA0O_uAxBMhfzAJVebuj6oPdLfDymqyopT5HSL_hCpetfjTehsmILnrSFp112WKPjTBc-G1I-5k0JmEqQ1FFFYvgiyhgkIrM9xK80Rwau2ywvfPbAKRF1vhUNR_G1Ag-ZzVvYVscwUBVfIi2DV7rupIOBT66niir3Yb1UZJ93_KioS922zzIZOlY-BqhdHl8x2L08ex96N2FgrSSh_kfyZVeiXS84J3n_zznkomCrsEdKCoS34n4DEU25OE9u",
           "url": "https://www.coupang.com/vp/products/8505774458"
         },
         {
           "id": "8505774458",
           "name": "에디파이어 2.0 스테리오 시스템 북쉘프 스피커리모컨포함,R1280DB",
-          "price": 136810,
+          "price": 126810,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/11wCdUxeeS6DHe1g10-d-67UH5AHZ0x0xv3EGZ1Wz__SOItMuaL-5rSo4mMM3p_B5GXjGJZ1oF7RjLUGRmhwDC2FLTx1P7FDgsvYmFZJgsLeieRHwGthSYdpPJLQp0tz-SLMxpLgQ3xb65tOJwM5Lbt2lG5jOIkNy5z-hOZNrnK4_U9GR4DzfGm-8mksIc--6IEM4TJFuo5eRHtSbmhecfhkzEO3D3ER7V-FVJn_33nZs5ywY6eURxbZJ5q7usWlHL9PvgsdFpi_qG-9HSzLBbgw14FvvQ3ZN-J1lFNZq9C3LTTSgsz6yhFwlNJuM97ig5lfI0t77GoSstRTdf77yjOE1qWKFN2T002UYWNVdPMaw_TYRTu3XEFqRp5qpyzaguesUEBNctGTuwDgijnxFbA3G5gGzO2sx_wcgCVuUObES53aMOjuYwc35NC-4b5mcr7zVDYHlaqM9C0JY69mzSW3le-2BnAmEMk4Z3_ZvjB5d877-l69tTo51UpL4DtD07YUvsqKMXB-JrmR42U-VLOkLaG77DcQqGS_F3dqQSGJwQ0=",
+          "image": "https://ads-partners.coupang.com/image1/cHa1VKqjpXgojXV7cP2fcCxvtxlOUMlUA_f19IODxzTfbVzbIZsxG7dxVJN0g4-F54kvtdXZ_iSwWJ07okl_R-XeyGJL8pdQ7lfc0EMr3w8pXe_orNTUF-rfbWkTk2D3gaMpwZMX0yhOhk498BY0FjGdvwHqyJ4LAo0PYMS09gcFTgXRPWH4jYshx-B20elXRd5dJo5N-M__V9YUOSTixZlRA5bcGSgsqP86b6KlsptMGJjSTlOdOSfvMthYiNteulWGd4c8OHoZHU0GksyMSV_tqkt090mP6fUvNYCyE3uqATxCnpPK0S8vE8EFxfeQsWSbfpVUenicXpOC98TAK4g0tQzQIOAVdHd6378gDMt8Nyk4DLFQr240PKudr7bQRVmXyFItyD55ksuhpqC63bowbMRjs50BJMw5UyfcWNY021M8H0GtMjuyWrQ8lMDKFy_e5qT0loE5HNF6T9JlZ57GYOHAPoP3fondgbyU05BtsgwaevzE5Cvp5TKlGzqCK1JemrEH0-Ao3Bsahex5Y9-rmMI6pZGO7IKAF-kTpHIKoiS7",
           "url": "https://www.coupang.com/vp/products/8505774458"
         },
         {
@@ -3431,18 +3446,18 @@
           "name": "Edifier 에디파이어 R1280DB 블루투스 책장 스피커 AUX 리모컨 42W PC",
           "price": 194000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/JgiFObuv3LKBlKLCJpwuD7QTm3DOwzIYK_3mgx3QgB8rKPLhrcPUJyRFRycZPf9PEXEylOXd7o5Rp5EYsbA68IAq3-vI-GMK63F7iVG8-laUdlbwEdDU-N44roSJzRSyGpSt0qY1mVVJvHedtSZSpJDIzpnSyVBc7-tWN24nzWt2G3yitrNBD8wyGtxKe6XnRW1Ode3GnCeFFfNAd-p5RsXJdBkR1U3KVpxr6t1Po2giO_rHYCIU8_wJ11a2RBlfCJUcFxd1JyYsImw5HbJAPdSt7Nc7SE6GpSk074UeECiKGuS5tqWCA8OUTinUMvQBnrMMk2PYFO89BS1ograEkN23g2bJA-QvYxhrp6ittOEJtd694FiUDvVM0j_bgN4kpMGK08RlIBj6KKleh5OKsJ2AKniYTIdEK1QDYlQ_e7S411QpXCsYhIIoiXwLCHVdZsVDFW8ZIssCxY-gcjzHMfP38LEUP4qdk-dtb1R53dKQMo9U05WUW14FIzNNQoWZyVhBSghw3JWyAjjHO3055t0PXiPvYD_pZnyzh5vmwKfAh50y",
+          "image": "https://ads-partners.coupang.com/image1/YTE4PimLhzc0uHkQYVUxVPlPLno_qtqFz3E4XX1zfHG3oEutzrv8OsCuCtfhHIae-Hj_nsTm6Yfzkebeq4AJDV_C2MzOHrlnp60leCFIlgqqtoZgcDZHpqDkWBMPxQiJ-2ZD-J1_8OcPTLBawNhnLpcnFMpV95Xku1XQRQ_8gCgvoKuMGy6fky4KRKKF_eJSf_gaD0qaVTpLviINLQHhWBynwk15w63SLbq48kdPuhGP3Vh5WPWiE88iEUKk9ou6qjjocSNDsaqKB6w6itiUm9UdWOOLBYXDW26vKzBdYxiwpSWCvc7vt6h6L0IvBrs9xmpKf75DfPtSmvCaTEii1u3GenU4duGNQkdLEZLWycCIBZ69uUvPiii7VVqjQ6JsRy_fsW61vn52MC5cSuwujEjuK5JosdMch5du-wnNF_HLTubDXwDS4bSyCHvkssTiMhigfHhvd319zQfZivz6K_KvqJNrzDnqDOMyaj936w3yd0zz5b4afqRqOxwc4WLSi1kJD9V2-XQ9YZOGpgAnotHJuRJ1zCsnd_ivRiUmVSL5sg==",
           "url": "https://www.coupang.com/vp/products/7906595021"
         }
       ],
       "best": {
         "aliId": "1005006148604843",
         "coupangId": "8505774458",
-        "aliTotal": 117600,
+        "aliTotal": 119200,
         "coupangPrice": 125910,
         "verdict": "meh",
-        "diff": 8310,
-        "pct": 7
+        "diff": 6710,
+        "pct": 5
       }
     },
     "Edifier NeoBuds Pro 2": {
@@ -7199,5 +7214,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-06T18:16:54.542Z"
+  "updatedAt": "2026-12-07T00:40:25.313Z"
 }
