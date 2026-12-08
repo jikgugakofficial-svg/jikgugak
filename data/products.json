@@ -301,7 +301,7 @@
     "domesticUrl": "",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-lactobif-30-probiotics-60-veggie-capsules/64009",
     "sample": false,
-    "checkedAt": "2026.11.24 오전",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "iherb-cgn-lactobif-30-60",
     "name": "캘리포니아골드뉴트리션 락토비프 30 유산균 60캡슐",
     "priceKrw": 24878,
@@ -3739,7 +3739,7 @@
     "domesticUrl": "https://link.coupang.com/a/ib10yTQTrU",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-coq10-usp-grade-ubiquinone-100-mg-360-veggie-capsules/95215",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "iherb-cgn-coq10-100-360",
     "name": "캘리포니아골드뉴트리션 CoQ10 유비퀴논 100mg 360캡슐",
     "priceKrw": 59046,
@@ -4017,7 +4017,7 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "iherb-cgn-marine-collagen-500g",
     "name": "캘리포니아골드뉴트리션 가수분해 해양 콜라겐 펩타이드 무맛 500g",
     "priceKrw": 58380,
@@ -4585,11 +4585,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYcmusu",
     "sample": false,
-    "checkedAt": "2026.11.09 쿠팡 API 매니저",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "amazon-lego-10359-fountain-garden",
     "name": "레고 아이콘 분수 정원 10359",
     "category": "toy",
-    "domesticKrw": 109350,
+    "domesticKrw": 110700,
     "domesticSource": "쿠팡 판매자 상품",
     "buyUrl": "https://www.amazon.com/dp/B0DJ1BM44M",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8776305217",
@@ -4612,7 +4612,15 @@
       "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 세트 번호 같음",
       "checkedAt": "2026.11.09"
     },
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    "priceLog": [
+      {
+        "at": "2026.12.08",
+        "field": "domesticKrw",
+        "from": 109350,
+        "to": 110700,
+        "source": "쿠팡"
+      }
+    ]
   },
   {
     "store": "amazon",
@@ -4735,7 +4743,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYnpceO",
     "sample": false,
-    "checkedAt": "2026.11.09 쿠팡 API 매니저",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "amazon-osprey-farpoint-40",
     "name": "오스프리 파포인트 40 여행 배낭(남성)",
     "category": "home",
@@ -4762,8 +4770,7 @@
       "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저)",
       "checkedAt": "2026.11.09"
     },
-    "image": "https://ads-partners.coupang.com/image1/601rkyHehIyFm1GW67mijNFMDq-syhpdKlTnpA3bNLUxjrfTaa8NWVaGjhYpSLv5-ql5cREbcLE6BJWicK5sowqXbohZJXnRyj68h3I5WGbfMWHRnfxb9b8kXVOS0M0ro7AlFiXNbNF_RcH7n25ij8ovXXbZw-tDO3UXv0zEfgtfJghrzUFtFYFVjwUVwOxVl4ejxi1eVinDLx6nZofZT7b2b2HkmC-CNrZ08eOIOeofydGVT27fTGsmn8D0iNcRRngmk7S0ff7loKzU6MkuFje50wKpb61lez96ptU-hb1qAsslOQuHjFoHL6Q7f1AgaJ_nrQ6md_fu8XtvUrP8XKbXApwoFXIr-bouBHl9X19ADANM3Ejt9QVgT-yKVWmQHJvQq31OjKgb17t_7xX2AqtbnPxSbXvX4qqTK_AcPiB2R5kKJX0rQS4D-CQs3TTPMtaJbMdgyIaMGXdJC6AbyqjlHa4J0YNos-waUONXxxl0Cs4cWSbBBy0O0zijT4npO4x01r509k4mcMRXEqe6cLjsWPUQRzHmZDzhSQCUQA==",
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    "image": "https://ads-partners.coupang.com/image1/601rkyHehIyFm1GW67mijNFMDq-syhpdKlTnpA3bNLUxjrfTaa8NWVaGjhYpSLv5-ql5cREbcLE6BJWicK5sowqXbohZJXnRyj68h3I5WGbfMWHRnfxb9b8kXVOS0M0ro7AlFiXNbNF_RcH7n25ij8ovXXbZw-tDO3UXv0zEfgtfJghrzUFtFYFVjwUVwOxVl4ejxi1eVinDLx6nZofZT7b2b2HkmC-CNrZ08eOIOeofydGVT27fTGsmn8D0iNcRRngmk7S0ff7loKzU6MkuFje50wKpb61lez96ptU-hb1qAsslOQuHjFoHL6Q7f1AgaJ_nrQ6md_fu8XtvUrP8XKbXApwoFXIr-bouBHl9X19ADANM3Ejt9QVgT-yKVWmQHJvQq31OjKgb17t_7xX2AqtbnPxSbXvX4qqTK_AcPiB2R5kKJX0rQS4D-CQs3TTPMtaJbMdgyIaMGXdJC6AbyqjlHa4J0YNos-waUONXxxl0Cs4cWSbBBy0O0zijT4npO4x01r509k4mcMRXEqe6cLjsWPUQRzHmZDzhSQCUQA=="
   },
   {
     "store": "amazon",
@@ -7591,7 +7598,7 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "iherb-doctors-best-ala-600-180",
     "name": "닥터스베스트 알파리포산 600mg 180정",
     "priceKrw": 45359,
@@ -8109,7 +8116,7 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.25 쿠팡 API 매니저",
+    "checkedAt": "2026.12.08 저녁",
     "slug": "iherb-now-rhodiola-500-120",
     "name": "나우푸드 로디올라(홍경천) 500mg 베지캡슐 120정",
     "priceKrw": 38982,
@@ -8543,13 +8550,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.12.08 저녁",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 41505,
+    "priceKrw": 49300,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8573,7 +8580,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5zZIrZkZg",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnbuSz30j83PUnoytYFHHDAZsSF3cFgukkFuVg82Od6hUtHicRW14BG5RT5jMbP1JresxcQrz60WtxO86pZbkaEUdYi7zerJyJdIDRRMr03k7wQhG0LPWcaxdl7KKCBN1SFP5b9pgzKGN8WBDjncv0sPWPCwmzu6hbgz0TTcRxXafNlxUmPvC9shp842tdOXe4osOjUvHIN5U9yBQBPViShw25GebvG7t2sscyNPBz30qQvrIMmTtqPY2TIzYktQLV7bFyf4NAIZFhZA6kcbYRmDn3AwIqcpkmyLXJ8eXdrsascrsifvfrCoSfawKKbuKbVZhY9GppPh8PiVoizcRiVSfipjzIW8LMfW5MNyFGvqZGKjPasuZYSsxfiowltNurN1fZQt1vkaF6pJuy1nEGbyPRpc1GyXhtPEdwO07vToplgPc7xYRR8bbCHH0V8NsWLiWzAnYqQvmPpmB9JykWxEtZP2MmkzhMNAEvud9shnBmsmfDlfhDtb9DgzGfdaoUuqxFxtBC03C0ELR7BXRkfSw7YmQeWnsiK6Oxv5DDPs0frSOx28d0tm3hBJZhwxlK2o5kHJksjkyTmqIvjJDpiSFWkAtPpRbL73c1Zpd45uHXHj5bZ1S5cYuDAZhNHpz1kbIMki9mlLwshC6AUo02NGEKa3OYXVYpvszW27hU844wJOv6j1gugAAmB3dCxqW9YL9y23vGE3Ra",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdcf8971cc5a54fc9919f890beb9bd8abZ.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdcf8971cc5a54fc9919f890beb9bd8abZ.jpg",
+    "priceLog": [
+      {
+        "at": "2026.12.08",
+        "field": "priceKrw",
+        "from": 41505,
+        "to": 49300,
+        "source": "알리"
+      }
+    ]
   },
   {
     "store": "aliexpress",
@@ -8594,7 +8610,7 @@
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
       "배송 1~3주",
-      "색(블랙·화이트)에 따라 알리 가격이 달라요(11/30 화면 화이트 22,577원). 쿠팡 판매자 상품도 색을 고르는 화면에서 확인하세요",
+      "색(블랙·화이트)에 따라 알리 가격이 달라요(화이트가 더 쌀 때가 있어요). 쿠팡 판매자 상품도 색을 고르는 화면에서 확인하세요",
       "쿠팡 국내 정식 판매(HL-MPBK) 상품은 158,450원으로 더 비싸요",
       "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
       "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
