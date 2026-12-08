@@ -196,6 +196,11 @@ function applyPrice(p, field, newKrw, source, allowPct) {
     alerts.items[`${p.slug}:verdict`] = { at: new Date().toISOString(), slug: p.slug, field, recorded: old, api: newKrw, from: V3[before], to: V3[after], source, reason: '반영하면 판정이 바뀌어요. 실물 확인 후 가격과 요약 문장을 같이 고쳐 주세요(자동 반영 안 함)' };
     return 'held';
   }
+  // 배송비를 더해 반영했으면 출처 문장의 상품가 숫자도 같이 고쳐요(12/8: D3·K2가 국내가 13,800인데 문장은 '10,440 + 배송비 ₩2,500'으로 남아 있던 문제).
+  if (shipM) {
+    const item = (newKrw - Number(shipM[1].replace(/,/g, ''))).toLocaleString('ko-KR');
+    p.domesticSource = String(p.domesticSource).replace(/\d{1,3}(?:,\d{3})+(\s*\+\s*배송비\s*₩)/, `${item}$1`);
+  }
   p.checkedAt = `${kstStamp()} ${source} 자동`;
   (p.priceLog ||= []).push({ at: kstStamp(), field, from: old, to: newKrw, source });
   p.priceLog = p.priceLog.slice(-10);
