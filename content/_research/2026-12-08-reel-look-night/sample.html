@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>직구각 릴스 '밤 무대' 시안 (12/8, 소리 없음)</title>
+<style>
+  @font-face{font-family:D;src:url("../../../tools/tvc/fonts/Freesentation-9Black.ttf")}
+  @font-face{font-family:P;src:url("../../../tools/cards/fonts/PretendardVariable.ttf");font-weight:100 900}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A1024;font-family:P;color:#fff}
+  #stage{position:absolute;inset:0;overflow:hidden}
+  .abs{position:absolute}
+  #bg{inset:0;background:radial-gradient(900px 760px at 50% 36%,#2B418A 0%,#162352 42%,#0A1024 78%)}
+  #glow{left:140px;top:1020px;width:800px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(210,58,16,.34),rgba(210,58,16,0));filter:blur(10px)}
+  #grid{inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1.6px,transparent 1.8px);background-size:54px 54px;-webkit-mask-image:radial-gradient(760px 900px at 50% 42%,#000 20%,transparent 80%)}
+  #vig{inset:0;background:radial-gradient(1100px 1500px at 50% 45%,transparent 55%,rgba(4,7,18,.78) 100%)}
+  .chip{display:flex;align-items:center;gap:12px;height:56px;padding:0 22px;border-radius:28px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);font-weight:700;font-size:28px;letter-spacing:-.3px;white-space:nowrap}
+  #logo .sq{width:30px;height:30px;border-radius:8px;background:#D23A10;box-shadow:0 0 18px rgba(210,58,16,.9)}
+  #logo{font-family:D;font-size:32px}
+  .seg{height:8px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}
+  .seg i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FFB08A,#FF7A45);border-radius:4px}
+  #card{left:90px;top:410px;width:900px;height:770px;border-radius:44px;background:linear-gradient(180deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1.5px solid rgba(255,255,255,.2);box-shadow:0 50px 90px rgba(2,5,16,.62),inset 0 1.5px 0 rgba(255,255,255,.3);transform-origin:50% 60%}
+  .lbl{font-size:26px;font-weight:700;color:#9FB0DE;letter-spacing:3px}
+  #num{left:60px;top:104px;height:230px;display:flex;align-items:flex-end;font-family:D;line-height:1}
+  #num .cur{font-size:120px;margin:0 8px 26px 0;color:#C9D4F5}
+  .dg{position:relative;width:128px;height:230px;overflow:hidden}
+  .dg span{position:absolute;left:0;top:0;width:100%;height:230px;font-size:230px;line-height:230px;text-align:center}
+  #unit{left:566px;top:232px;font-size:44px;font-weight:800;color:#C9D4F5;white-space:nowrap}
+  #track{left:60px;top:376px;width:780px;height:26px;border-radius:13px;background:rgba(255,255,255,.1);box-shadow:inset 0 2px 6px rgba(0,0,0,.4)}
+  #fill{left:0;top:0;height:26px;border-radius:13px}
+  .tick{top:362px;width:0;height:54px;border-left:3px dashed rgba(255,255,255,.55)}
+  .tickl{top:424px;font-size:24px;font-weight:700;color:#9FB0DE;transform:translateX(-50%);white-space:nowrap}
+  .row{left:44px;width:812px;height:84px;border-radius:24px;display:flex;align-items:center;padding:0 22px;box-sizing:border-box;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.1)}
+  .row .ic{width:44px;height:44px;border-radius:14px;margin-right:18px;display:flex;align-items:center;justify-content:center;background:rgba(159,176,222,.18);font-size:24px;font-weight:800;color:#C9D4F5}
+  .row .nm{font-size:36px;font-weight:800;letter-spacing:-.5px;flex:1}
+  .row .vl{position:relative;width:150px;height:52px;border-radius:26px;background:rgba(255,255,255,.09);font-family:D;font-size:34px;overflow:hidden}
+  .row .vl b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:400}
+  #sel{left:40px;width:820px;height:92px;border-radius:28px;border:3px solid #FF7A45;box-shadow:0 0 34px rgba(255,122,69,.55),inset 0 0 22px rgba(255,122,69,.18);box-sizing:border-box}
+  #pill{right:44px;top:44px}
+  .fch{top:690px;height:58px;border-radius:18px;padding:0 20px;display:flex;align-items:center;font-size:30px;font-weight:800;white-space:nowrap;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.16)}
+  .fop{top:690px;height:58px;line-height:58px;font-family:D;font-size:40px;color:#FFB08A}
+  #stamp{left:524px;top:86px;width:340px;height:112px;border-radius:22px;border:6px solid #FF7A45;color:#FF7A45;font-family:D;font-size:58px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 44px rgba(255,122,69,.5),inset 0 0 26px rgba(255,122,69,.22);background:rgba(20,10,8,.35);text-shadow:0 0 22px rgba(255,122,69,.7)}
+  #ring{left:140px;top:120px;width:300px;height:300px;border-radius:50%;border:4px solid #FF7A45}
+  .cap{left:0;width:1080px;text-align:center;font-weight:800;letter-spacing:-1.5px;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.65)}
+  .cap span{display:inline-block;margin:0 9px}
+  .cap.l1{top:1232px;font-size:70px;color:#fff}
+  .cap.l2{top:1326px;font-size:78px;color:#FF8A5C;font-family:D;letter-spacing:-.5px}
+</style></head>
+<body>
+<div id="stage">
+  <div id="bg" class="abs"></div><div id="grid" class="abs"></div><div id="glow" class="abs"></div>
+  <div id="cam" class="abs" style="inset:0;transform-origin:50% 42%">
+    <div id="logo" class="abs chip" style="left:70px;top:262px"><i class="sq"></i>직구각</div>
+    <div id="tag" class="abs chip" style="right:70px;top:262px;color:#C9D4F5">관세 상식</div>
+    <div id="segs" class="abs" style="left:70px;top:346px;width:940px;display:flex;gap:14px"><div class="seg" style="flex:1"><i></i></div><div class="seg" style="flex:1"><i></i></div><div class="seg" style="flex:1"><i></i></div></div>
+    <div id="card" class="abs">
+      <div class="abs lbl" style="left:60px;top:58px">면세 한도</div>
+      <div id="pill" class="abs chip" style="height:50px;font-size:26px"><span id="pillT">미국 직구 · 특송</span></div>
+      <div id="ring" class="abs"></div>
+      <div id="num" class="abs"><span class="cur">$</span><div class="dg" id="d0"></div><div class="dg" id="d1"></div><div class="dg" id="d2"></div></div>
+      <div id="unit" class="abs">까지 면세</div>
+      <div id="track" class="abs"><div id="fill" class="abs"></div></div>
+      <div class="abs tick" id="t150"></div><div class="abs tickl" id="l150">150</div>
+      <div class="abs tick" id="t200"></div><div class="abs tickl" id="l200">200</div>
+      <div id="sel" class="abs"></div>
+      <div class="abs row" id="r0" style="top:468px"><div class="ic">A</div><div class="nm">일반 물품</div><div class="vl"><b>$200</b></div></div>
+      <div class="abs row" id="r1" style="top:562px"><div class="ic">B</div><div class="nm">영양제 · 건강기능식품</div><div class="vl"><b class="q">?</b><b class="a">$150</b></div></div>
+      <div class="abs row" id="r2" style="top:656px"><div class="ic">C</div><div class="nm">식품</div><div class="vl"><b class="q">?</b><b class="a">$150</b></div></div>
+      <div class="abs fch" id="f0" style="left:60px">물품 가격</div><div class="abs fop" id="o0" style="left:236px">+</div>
+      <div class="abs fch" id="f1" style="left:276px">국제 배송비</div><div class="abs fop" id="o1" style="left:478px">=</div>
+      <div class="abs fch" id="f2" style="left:520px;border-color:#FF7A45;color:#FFB08A;box-shadow:0 0 26px rgba(255,122,69,.4)">이 금액이 150달러 이하</div>
+      <div id="stamp" class="abs">배송비 포함</div>
+    </div>
+    <div class="abs cap l1" id="c1"></div><div class="abs cap l2" id="c2"></div>
+  </div>
+  <div id="vig" class="abs"></div>
+</div>
+<script>
+// 12/8 매니저: 운영자가 보낸 참고 릴스(lazy_owen 12/8, https://www.instagram.com/reel/DgrqqcazDWO/)의 '고퀄' 요소를
+// 직구각 규칙 안에서 옮긴 시안. 어두운 남색 무대 + 유리 카드 + 작은 꼬리표 + 아래 두 줄 자막(둘째 줄 강조) + 한 카드가 계속 변신.
+// 내용은 확정 규칙만: 미국 특송 $200, 건강기능식품·식품은 어디서든 $150, 그 판단은 배송비를 합친 금액(CLAUDE.md 판정 규칙, 관세청 FAQ).
+// 사람·AI 영상·남의 로고 없음. 소리 없음(시안). window.seek(t) 순수 함수.
+document.fonts.load('900 100px D'); document.fonts.load('800 40px P');
+window.DURATION = 8.8;
+const $ = (id) => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ex = (x) => { x = cl(x); return x >= 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+const bk = (x, s = 1.9) => { x = cl(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+const eio = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const pr = (t, s, d = 0.42) => cl((t - s) / d);
+const lerp = (a, b, p) => a + (b - a) * p;
+const mix = (a, b, p) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = h(a), B = h(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, B[i], p))).join(',')})`; };
+// 자막: [줄, 단어, 찍히는 시각, 사라지는 시각]
+const CAPS = [
+  [1, '미국 직구', 0.35, 2.75], [1, '면세 한도,', 0.6, 2.75], [2, '전부', 1.35, 2.75], [2, '200달러일까요?', 1.6, 2.75],
+  [1, '영양제와', 3.3, 5.75], [1, '식품은', 3.55, 5.75], [2, '어디서 사도', 4.05, 5.75], [2, '150달러', 4.3, 5.75],
+  [1, '그 150달러는', 6.0, 99], [2, '배송비까지', 6.5, 99], [2, '합친 금액', 6.75, 99],
+];
+const capEls = CAPS.map(([l, w]) => { const s = document.createElement('span'); s.textContent = w; $(l === 1 ? 'c1' : 'c2').appendChild(s); return s; });
+['d0', 'd1', 'd2'].forEach((id) => { $(id).innerHTML = '<span class="o"></span><span class="n"></span>'; });
+const setDigit = (id, a, b, p) => { const [o, n] = $(id).children; o.textContent = a; n.textContent = b; o.style.transform = `translateY(${-230 * p}px)`; n.style.transform = `translateY(${230 * (1 - p)}px)`; o.style.opacity = 1 - p * 0.6; };
+const X = (v) => 60 + 780 * v / 200; // 계기판 눈금(0~200달러)
+window.seek = (t) => {
+  // 카메라: 끝까지 아주 천천히 다가가기만
+  $('cam').style.transform = `scale(${1 + 0.035 * t / window.DURATION})`;
+  $('glow').style.opacity = 0.55 + 0.45 * ex(pr(t, 3.3, 0.6));
+  // 위쪽 틀
+  [['logo', 0.05], ['tag', 0.13]].forEach(([id, s]) => { const p = ex(pr(t, s)); $(id).style.opacity = p; $(id).style.transform = `translateY(${(1 - p) * -24}px)`; });
+  const segT = [[0.2, 2.9], [3.1, 5.8], [5.9, 8.8]];
+  [...$('segs').children].forEach((s, i) => { s.style.opacity = ex(pr(t, 0.2 + i * 0.06)); s.firstChild.style.width = cl((t - segT[i][0]) / (segT[i][1] - segT[i][0])) * 100 + '%'; });
+  // 카드 등장: 아래에서 빠르게 올라와 살짝 넘쳤다 멈춤
+  const pc = pr(t, 0.15, 0.5);
+  $('card').style.opacity = cl(pc * 3);
+  $('card').style.transform = `translateY(${(1 - bk(pc, 1.4)) * 150}px) scale(${lerp(0.94, 1, ex(pc))})`;
+  // 숫자: 0 → 200 세기, 3.3초에 200 → 150으로 자릿수가 굴러감
+  const up = ex(pr(t, 0.45, 0.6)), v0 = Math.round(200 * up), roll = eio(pr(t, 3.3, 0.5));
+  const s0 = String(v0).padStart(3, ' ');
+  if (t < 3.3) { ['d0', 'd1', 'd2'].forEach((id, i) => setDigit(id, s0[i], '', 0)); }
+  else { setDigit('d0', '2', '1', roll); setDigit('d1', '0', '5', cl(roll * 1.15 - 0.08)); setDigit('d2', '0', '0', 0); }
+  const hot = ex(pr(t, 3.3, 0.35));
+  $('num').style.color = mix('#FFFFFF', '#FFB08A', hot * 0.0);
+  $('num').style.textShadow = `0 0 ${40 * hot}px rgba(255,122,69,${0.55 * hot})`;
+  $('num').style.transform = `scale(${1 + 0.06 * Math.sin(Math.PI * cl((t - 3.3) / 0.45))})`; $('num').style.transformOrigin = '30% 70%';
+  $('unit').style.opacity = ex(pr(t, 0.8));
+  // 고리 한 번(정답 순간에만)
+  const rg = pr(t, 3.4, 0.7); $('ring').style.opacity = rg > 0 && rg < 1 ? (1 - rg) * 0.9 : 0; $('ring').style.transform = `scale(${0.5 + 1.5 * ex(rg)})`;
+  // 계기판
+  const val = t < 3.3 ? 200 * up : lerp(200, 150, roll);
+  $('fill').style.width = 780 * val / 200 + 'px';
+  $('fill').style.background = `linear-gradient(90deg, ${mix('#5B78D6', '#D23A10', hot)}, ${mix('#A9BBF5', '#FF8A5C', hot)})`;
+  $('fill').style.boxShadow = `0 0 ${18 + 22 * hot}px ${mix('#7C96EA', '#FF7A45', hot)}`;
+  [['t150', 'l150', 150, 3.0], ['t200', 'l200', 200, 0.9]].forEach(([a, b, v, s]) => { const p = ex(pr(t, s, 0.3)); $(a).style.left = X(v) + 'px'; $(b).style.left = X(v) + 'px'; $(a).style.opacity = p; $(b).style.opacity = p; $(a).style.transform = `scaleY(${p})`; });
+  $('l150').style.color = mix('#9FB0DE', '#FFB08A', hot); $('t150').style.borderColor = mix('#C9D4F5', '#FF7A45', hot);
+  // 줄 세 개: 0.1초씩 어긋나게
+  ['r0', 'r1', 'r2'].forEach((id, i) => { const p = pr(t, 0.75 + i * 0.1, 0.4), e = $(id); e.style.opacity = cl(p * 2.5) * (i === 0 ? lerp(1, 0.42, hot) : 1); e.style.transform = `translateX(${(1 - bk(p, 1.2)) * 70}px)`;
+    const q = e.querySelector('.q'), a = e.querySelector('.a'); if (q) { const f = eio(pr(t, 3.42 + (i - 1) * 0.12, 0.34)); q.style.transform = `translateY(${-52 * f}px)`; a.style.transform = `translateY(${52 * (1 - f)}px)`; a.style.color = '#FFB08A'; e.querySelector('.vl').style.background = `rgba(255,122,69,${0.22 * f})`; e.style.borderColor = `rgba(255,${lerp(255, 122, f)},${lerp(255, 69, f)},${lerp(0.1, 0.55, f)})`; } });
+  // 선택 테두리: 2.75초부터 줄을 훑고 B·C에서 멈춤(두 줄을 감쌈)
+  const scan = [[2.75, 468, 84], [3.0, 562, 84], [3.25, 562, 178]]; let sy = 468, sh = 84;
+  scan.forEach(([s, y, h], i) => { const p = ex(pr(t, s, 0.22)); sy = lerp(sy, y, p); sh = lerp(sh, h, p); });
+  const so = ex(pr(t, 2.7, 0.2)) * (1 - ex(pr(t, 5.8, 0.3)));
+  $('sel').style.top = sy - 4 + 'px'; $('sel').style.height = sh + 8 + 'px'; $('sel').style.opacity = so;
+  // 꼬리표 글자 바뀜
+  $('pillT').textContent = t < 3.35 ? '미국 직구 · 특송' : '영양제 · 식품'; const pp = pr(t, 3.35, 0.3); $('pill').style.transform = `scale(${1 + 0.12 * Math.sin(Math.PI * pp)})`; $('pill').style.borderColor = t < 3.35 ? 'rgba(255,255,255,.16)' : 'rgba(255,122,69,.7)'; $('pill').style.color = t < 3.35 ? '#fff' : '#FFB08A';
+  $('pill').style.opacity = ex(pr(t, 0.6)) * (1 - ex(pr(t, 5.85, 0.2)));
+  // 셋째 장면: 줄 세 개가 위로 빠지고 그 자리에 계산식 조각이 0.15초 간격으로, 도장이 쿵
+  const out3 = ex(pr(t, 5.8, 0.25));
+  if (t >= 5.8) ['r0', 'r1', 'r2'].forEach((id, i) => { const e = $(id); e.style.opacity = (1 - out3) * (i === 0 ? 0.42 : 1); e.style.transform = `translateY(${-30 * out3}px)`; });
+  const fy = 540;
+  [['f0', 5.95], ['o0', 6.05], ['f1', 6.15], ['o1', 6.3], ['f2', 6.45]].forEach(([id, s]) => { const p = pr(t, s, 0.38), e = $(id); e.style.top = fy + 'px'; e.style.opacity = cl(p * 3); e.style.transform = `translateY(${(1 - bk(p, 2)) * 46}px) scale(${lerp(0.9, 1, ex(p))})`; });
+  const st = pr(t, 6.75, 0.3), se = bk(st, 2.4);
+  $('stamp').style.opacity = cl(st * 4); $('stamp').style.transform = `translate(0px, ${lerp(560, 566, se)}px) rotate(-7deg) scale(${lerp(2.2, 1, se)})`;
+  const hit = cl((t - 6.95) / 0.35); $('card').style.transform += ` translateY(${t > 6.95 ? Math.sin(hit * Math.PI) * 7 * (1 - hit) : 0}px)`;
+  // 자막: 반 박마다 한 단어씩 아래에서 찍힘, 나갈 땐 0.2초로 위로
+  CAPS.forEach(([l, w, s, e], i) => { const p = pr(t, s, 0.3), o = pr(t, e - 0.2, 0.2), el = capEls[i]; const show = t >= s - 0.01 && t < e + 0.02; el.style.display = (t < e + 0.02 && CAPS.some(([l2, , s2, e2]) => l2 === l && e2 === e && t >= s2 - 0.01)) ? 'inline-block' : 'none';
+    el.style.opacity = show ? cl(p * 3) * (1 - o) : 0; el.style.transform = `translateY(${(1 - bk(p, 2.2)) * 44 - o * 30}px)`; });
+};
+window.seek(0);
+</script>
+</body></html>
