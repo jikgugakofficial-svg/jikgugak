@@ -6491,12 +6491,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.29 쿠팡 자동",
+    "checkedAt": "2026.12.09 쿠팡 자동",
     "slug": "amazon-marshall-emberton-3",
     "domesticUrl": "https://link.coupang.com/a/iDBoEc0TRI",
     "name": "마샬 엠버튼 3 블루투스 스피커 (블랙 앤 브라스)",
     "category": "audio",
-    "domesticKrw": 260240,
+    "domesticKrw": 249640,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://www.amazon.com/dp/B0DDCJMDJC",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9225565449",
@@ -6533,6 +6533,13 @@
         "field": "domesticKrw",
         "from": 264860,
         "to": 260240,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "domesticKrw",
+        "from": 260240,
+        "to": 249640,
         "source": "쿠팡"
       }
     ]
@@ -8739,13 +8746,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 알리 자동",
+    "checkedAt": "2026.12.09 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9161742336",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009390995992.html",
     "slug": "ali-haylou-s40-anc",
     "name": "하이루 S40 ANC 무선 헤드폰",
     "category": "audio",
-    "priceKrw": 55359,
+    "priceKrw": 57405,
     "domesticKrw": 73240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8778,6 +8785,13 @@
         "from": 55506,
         "to": 55359,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "priceKrw",
+        "from": 55359,
+        "to": 57405,
+        "source": "알리"
       }
     ]
   },
@@ -8789,13 +8803,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 알리 자동",
+    "checkedAt": "2026.12.09 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
     "slug": "ali-xppen-star-g640",
     "name": "XPPen 스타 G640 펜 태블릿",
     "category": "it",
-    "priceKrw": 29287,
+    "priceKrw": 31138,
     "domesticKrw": 44870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8826,6 +8840,13 @@
         "field": "priceKrw",
         "from": 29365,
         "to": 29287,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "priceKrw",
+        "from": 29287,
+        "to": 31138,
         "source": "알리"
       }
     ]

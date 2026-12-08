@@ -5533,39 +5533,11 @@
       "model": "Space Travel",
       "cat": "audio",
       "why": "아카라이브 핫딜 후기 채널 수월우 Space Travel 후기(글 날짜 확인 못 함). 색 옵션 맞출 것",
-      "at": "2026-11-29T12:35:57.945Z",
-      "status": "new",
+      "at": "2026-12-08T20:52:44.466Z",
+      "status": "none",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005005881308243",
-          "title": "Moondrop Space Travel TWS Bluetooth 5.3 이어버드 13mm 향상된 다이나믹 드라이버 IEM 이어폰형 이어폰 소음 제거 헤드셋 SBC AAC",
-          "price": 36000,
-          "orders": 13,
-          "rating": "72.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0bc3e8041d9b451f98868ddd785b0ab4y.jpg",
-          "url": "https://ko.aliexpress.com/item/1005005881308243.html"
-        }
-      ],
-      "coupang": [
-        {
-          "id": "8706204612",
-          "name": "일본 MoonDrop Space Travel Bluetooth 5.3 무선이어폰 화이트",
-          "price": 43200,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/CVrsRGXart3ZzW8fCbTbCplT83GQAyTo83jbAL_44OI5OoljduFfOU4llf3nqlCvSyBlPHq6DUaMRkoJMXrnWEr_-C6V_vhe13ztV124kSNlizKKz2xna3TjqAEwlnIq0pyvyXCn-2H2lkRYxi4qq22hQIdUlPdMT5MEBkVgE81OnHlYE28gNq2HelQyFKIfljtYIkTMR8Uu5NShl5ivxpdN8uCj5CBro3CgH2gL93gdfVybwCvoXhW8yhEGig2riV13ObtxLaPRbbo3BSWUs0tM0wvj76W_5IJyjEAZSm2VK4D6AQMOcCI8gvEOoohUDWwzJSrJ55lFH314lGcLrm0Wqq5JVS2J2F0Yi7wxJoznvijYGgP8jX10q66WC-6e-LuGd3V_56OHwmBVd6DioSFxN-Jl-wkzymVrX9e6KdZLZvDBmM7XjDnZQCAVPbfdMlfI1-d4tqEsC-buPI_994CcF5eyn_pW-zDRni8IInq4plWObrc7Um-2aoiY-cgIOwNn7aavhbMn1mDGaLFqiQXqacYS0ACiRarLALMcg0gcd7MF",
-          "url": "https://www.coupang.com/vp/products/8706204612"
-        }
-      ],
-      "best": {
-        "aliId": "1005005881308243",
-        "coupangId": "8706204612",
-        "aliTotal": 36000,
-        "coupangPrice": 43200,
-        "verdict": "meh",
-        "diff": 7200,
-        "pct": 17
-      }
+      "ali": [],
+      "coupang": []
     },
     "Moondrop Starfield 2": {
       "q": "Moondrop Starfield 2",
@@ -5573,23 +5545,23 @@
       "model": "Starfield 2",
       "cat": "audio",
       "why": "아카라이브 핫딜 채널 수월우 스타필드2 알리 핫딜 글(글 날짜 확인 못 함, 가격은 날짜 미확인이라 생략). 후속 Starfield III와 구분",
-      "at": "2026-11-29T12:36:01.731Z",
+      "at": "2026-12-08T20:52:48.428Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005008697151932",
           "title": "MoonDrop KATO/Starfield 2/Blessing 3 업그레이드 케이블 - 4.4/2.5mm 밸런스드 플러그가 포함된 8가닥 고충실도 0.78mm 2핀 와이어",
-          "price": 24350,
-          "orders": 41,
-          "rating": "95.7%",
+          "price": 23800,
+          "orders": 36,
+          "rating": "95.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S17ba79075c274dd9bb64e40c2b315efb4.jpg",
           "url": "https://ko.aliexpress.com/item/1005008697151932.html"
         },
         {
           "id": "1005012535983400",
           "title": "SIRINLABS CONE MK2 MoonDrop aria2 Starfield 2 CHU II용 이어폰 노즐",
-          "price": 35300,
+          "price": 34500,
           "orders": 6,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S59bd10abc9504365beadc4a67f1e21cew.jpg",
@@ -5598,8 +5570,8 @@
         {
           "id": "1005009624610028",
           "title": "Moondrop Aria 2 KATO Blessing 3 Starfield 업그레이드 IEM 케이블, 8코어 은도금 OCC, 0.78mm 2핀, 2.5/3.5/4.4mm 플러그",
-          "price": 24350,
-          "orders": 6,
+          "price": 23800,
+          "orders": 5,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S701e23004c5e42f28e47fe59d7538358w.jpg",
           "url": "https://ko.aliexpress.com/item/1005009624610028.html"
@@ -5670,7 +5642,7 @@
       "model": "Capsule3 Pro+",
       "cat": "audio",
       "why": "클리앙 체험단 사용기(24.07.30, 본문에 쿠팡 링크 있음)와 루리웹 알리 이어폰 모음(26.07.01)에 Capsule3 Pro+ 언급",
-      "at": "2026-11-29T12:36:05.794Z",
+      "at": "2026-12-08T20:52:52.836Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -5682,7 +5654,7 @@
       "model": "Air4 Pro",
       "cat": "audio",
       "why": "아카라이브 핫딜 채널 사운드피츠 Air4 Pro 핫딜 글(글 날짜 확인 못 함, 가격 생략). Air4·Air4 Lite와 구분",
-      "at": "2026-11-29T12:36:10.161Z",
+      "at": "2026-12-08T20:52:56.450Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -5694,7 +5666,7 @@
       "model": "Air4 Lite",
       "cat": "audio",
       "why": "루리웹 쿠팡 Soundpeats Air4 Lite 26,250원(무배, 24.03.16) → 쿠팡 판매 확인",
-      "at": "2026-11-29T12:36:13.893Z",
+      "at": "2026-12-08T20:53:00.416Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -5704,7 +5676,7 @@
           "name": "SoundPEATS Air4 Lite 블루투스 5.3 무선 이어폰, 고음질 오디오, AI 통화, 소음 감소 이어버드, 다지점 연결 지원",
           "price": 59800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Et7JmQcAGVZthtZmEvVrGscPK9uqW1oDp-RAACBs1vQ6yys5z2QM9gqLr1GxTctTvLLlap1HeWjaSnZAhUDHUn7MMHyUR7v4zqbyvqywhi1tzt6TAyozPtFbSlfHdLMQ4tU_fEuQGOJ-KVUbqWkrqPDWVRCb3BsfAG0V8sMDKy3tJlzCitof_D7hQF7BGaomCScXArDsH5MiOHA8Jgr9JU0lxr9inHvRe5XEIR-f7NqO0nOyMLivXFkPF897ujfplGJe5HohuZqzDKCMSdRRDwrlcKuSR2urB-tZtb7J_yIn_8mEQhed00u95P-QT9G0YQXsCDB_qAPYXAye7v_OGLdG0wQBBdnijve1RgS5coE7w9n8-i21pzRprcNVTCsWEdSJLCzQCSyrcsEA-VLqoTd_j5eNwnv0oKSm5euggxlwg5HDdmCK6PSX1-S0ocl96ROmiPUzMvvn0f7P7TQM9NUEHke-2AFpA9leouROSFvZw_w-v457EQ_EDXGuZWTdIGUhs4fGcf9NCBo-bmztI79OrTj9mLsclomczBuwdak1uEU=",
+          "image": "https://ads-partners.coupang.com/image1/Q92zntYkwWhVSM3fQzapEBdu3RxOkvt7HQO0VcSRGTGDcsqc1hmL18kRqUhOv2RU4XvKhtK2hrxDedYd29VQYHL6ryFesvMvWFS9VBqwWLZ0xtvutMuStEgtHSVEhdcKGmrxgIt4JB4A0RMloph4FNkyU98ahzR5pT5iUnpcOSafUjI75PZZNYFcQjTx9kaatA1XNaSwh_9PSltjZQSnAAZS8bgQiUuHZRSRxgBDPET9Owdv1QTgsyMNtkgPwm9mSLILoGA-46OgMeG3E_bE2Qub_dPhegKq-fvRfyg0gqGu0oOcDzC8Q60EF1yiRbgunjYhPUxkUkz_WE9m7aSXQ2I98VtFrECONhEt8Qs8_c0qVQLAkOcv2XPlRADqyNRYXdUqTppHAJvtt_TNTEW2yWJyFiWDNl3H9qw23QIahlB5hi2P1y7vDm3BVPONBztPq6aZZ9GxVzaNdqUBJkMAUYCIb1HNfALKoGIXd7LkcoZKQ0pbQg_AYh8AVQ3Aj5vtO_2hqRnLUrC9J_oZG3vubymA5e5jcryJnS-4mReqS6yyrWZJiw==",
           "url": "https://www.coupang.com/vp/products/7559391067"
         },
         {
@@ -5712,7 +5684,7 @@
           "name": "사운드피츠 SoundPEATS Air4 Lite 블루투스 이어폰",
           "price": 110300,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/neOSUYrk9vDa4F6knWHFLKcicV_QCT8EmsgmTYVlK5vNCwhuPPqDrj781rChfVdrPjoYWjVFlULeKJ2n2lDmmaG7xAtUkr7PlKtHutxcSitzU4ZRJd-oZ_lmo7UiF10ORtt42p8tEEIF0JzoJZg1ikmz9cR-8mjhEDCawkYr2jRsaWmvHZKUIOXLgmKbblCHeMi1xnbJVSZ9Xp_wH2xcMO9gIJscfTKkacBD_rJtCLbEe6a-EEmK7r1T4fjUiqQnVuSIvtyVbElvOmHSMw4cl6U1iiQIgqfBCjWxLe_5UN1nrxj7jav16fEqtqC2gJ9tFf8qzMgPVjlKKInqrWJMH7U37cHkTLl7ixeXF9ouibdjiUPNHhFw0X1S5lP6P33p7zfi456OWHeK9xXMs2-jO65q0Hs65cCFMqY7NYLfRkMnCQccFzqOQv5Oc-IEDL3qyDKytaeFbd16z3APokHk34IH-b7gl_zY4VYhInETEuTKkRAp_7ALY_W2tbUZFBzUTiWs_j_YZT4is5mYbnYMB0XpQDHQusCZuC1tceIxjz6LvlMQ",
+          "image": "https://ads-partners.coupang.com/image1/hEZKbWSr1aXDNGuJhLizTkVr9MT7tkjbCsswGUrY9KywVQaAOJUqrYJ2ZRB70W0hMsAwZomEAaiEYosm4v05M3YixGJ6A_BmpoUhrI_k2P6DDGj6IGDDGZ-BUr95P8w0gk2WFqxYUm5H1FupVemrVmcn5Q8JwH9OaCCcUQyD8chRTORgXNS2yAQx9QyOek7cQBbY_Uzzc_TnOCQjQlIYp4cGCgAGnPMRAK5PkC2hoP7ViBk25uLu0M8PrdC2fU40rFB0_UL15-Wzn78asyURqixIUshNoJynfg_Sghwvdwp2kznFLUxzExBAkubK4162ckmrt1Zk0HF-v0h5QHSbO_k5gIpw-97k4UGJB8fs3h-f2CZ_hfuWADMy_XXZ_JCFM9kzMA6ien3vd1_U6xI5dHlk68wIRAbKYBFAuPGgOC2R5FoXUf5SJHlOCFMHg6PZthnFmBvnMPqptxlSrkFx3A3Bw5rtUUdTD-90WeyTbonDxTQHfskKc-NB7SpWCj8ALOPA7FoGcl808FcPgXK-hint4AIKCj1W-0Zmdb_aQGp58g==",
           "url": "https://www.coupang.com/vp/products/8712278170"
         }
       ]
@@ -5723,7 +5695,7 @@
       "model": "PearlClip Pro",
       "cat": "audio",
       "why": "아카라이브 핫딜 채널 사운드피츠 펄클립 프로 핫딜 글(글 날짜 확인 못 함, 가격 생략)",
-      "at": "2026-11-29T20:54:58.621Z",
+      "at": "2026-12-08T20:53:04.447Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -5733,15 +5705,7 @@
           "name": "사운드피츠 CC 펄클립 Pro 오픈타입 이어클립형 무선 블루투스 이어폰 CC Pearlclip Pro",
           "price": 40480,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/i0oTfK8CKX2-WoOqi1-u2xllvJzXerL4J47h9B49gb2eL7RuB5owDWz9JU0J9IPo5CU2qExC3spiQyHTXRlP9O3Q4Rj62MD58tC8q608U93bNRjkYLBFFdIxcRb7bMlIR13p3u1kuRRmYBlVBE1QdhD13GjVqGRXD_TM8gjU4sFuMCkmfP6PXCNLT69RBzDbKiDHnPr99kY8Rew8UZj-cQ9axyDfTK6mNQjg3vMXygPgHxVglSOCKWP-74YhXNwKe8q6cR2dgiltfnV5OJ1q5S53VZO38g3kkPq_XssRRFxAQk4gBtF6n0qN893w9cebiW12PUu2KrLFySBjjogePsrLR6T1ROzv8U9kv28HQZUUEmKULZvdDL7qxptZNY_iCJMQpDkMXsRy6omV9AMv75Bad6xw9k4QniZTHtrrhfODVRXGpo-IAnPXnj5B3lrZRbQReqIL5WbJyOmYXp9q4ZTNi20MpaMXRNhEnraFmSTpKog3EidRBHVGGCm__fpb4xVlpcfP9l-l8NcC2_osm6IZF9SZzVmEGG0uB9Qv",
-          "url": "https://www.coupang.com/vp/products/8523086443"
-        },
-        {
-          "id": "8523086443",
-          "name": "사운드피츠 CC 펄클립 Pro 오픈타입 이어클립형 무선 블루투스 이어폰 CC Pearlclip Pro",
-          "price": 46000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/RgnbtV8rjE7e14TDRhtQ32zkg_HhinfKnJzwjFPUKrD2poMp8XWNiSxulH_m7JAs5CetHGu1IR5S8HObmjU7L0kaL5kRK6t_Sy0XMqMX-GtufH-ZNAzLG9idRNtHtgEXcYcVlXIrFAwmGiPnFmta6Z85A9WQ61-NNExd6W6PZSaBAMyFCuOpM3H_89autt9zu5wmVlt2UXusWKrzf0U43YIca-UOa1QmTcLccXAR4TLNw6FMHELg-QJkV8dnhxII4OLSPZnH3mZDoBFG5n_f4_4Q6TV40qu-KYTVArZQ30sd--qd0fdIbiVKwNF0oitfWIMDdcxyRBbul0dydj2e1vcLN8OUE5Atjs4_PwHToJK0BNnt5a56WRg0abBUUKCDE6NEOPHRClRYt03WswnYndRB6z1jtlEZs7M6ILEpE_TBr0867y1sJt9eaWPJy-OG5Jil8038SmBX8sscGRUkBPAGrjVaTouPCaDgetCg3JSLJ-_OwaD-dC6LJPx0ZoKKxB_yfCSusdVsKsen7d5vuUhBDVh4qwLd6gvtxD3HCg6-",
+          "image": "https://ads-partners.coupang.com/image1/AjCqxj2hFdOYXWjJAjn3-qHUHHM7o64Ha7FO2ovDkD0fwvCtEQLohOTfkKwV6GzO2ySDD79WxxhHvGRFERPRmjPOjEbuEykU3mPtl4Wy3FbOZTyvNl-Cx1jkGcj9SPV2n_4WAKywTR1EuPS-oCf_ToK11fZyfsTHyf7A4NHjEdDeE85eTLghdgwDelK6Dgw4PY9MGL4UHJy5sKg4L5g0NrVNPcZEBkUkDalola1hel9ls8m_MO6XhWDL-qN4IpFcKkMWZvQfgu4nuEYYtnzF3g_PgogGTt0mzxiQ5x23KD9IUENUss_tk6i3N5J2J46Y-2xCQxBuXiMnaimXWQXanT4T8Llq71pdGd7-joAuIaPC5APZVRvS0qwTaY3nBOMW71MPy5Wy2JzoL1fUQ1inSYhZ_ud0VDPnjUFHnEjIQwKnYKZ6nYPiDrXZ51oSgNXF10c32qEC814fdmD0RhI40H4RJSOEMJMiUtP1b1XYuRkAt_EYeBChHn-5aTL0IoxG5kweeZF0enNGb7mWLUjPtJeNHo2uQKZW1Rssyh0=",
           "url": "https://www.coupang.com/vp/products/8523086443"
         },
         {
@@ -5749,7 +5713,15 @@
           "name": "사운드피츠 CC 펄클립 Pro 오픈타입 이어클립형 무선 블루투스 이어폰 CC Pearlclip Pro",
           "price": 46000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/qJ9XpJeldIx112_YqDbyZMNIv_bKSmZgcAHg8JJfqhbG7xXx25hFfZ5dMZqt_nkKzmWs5z4ONHgJHb5eeZXFHk3dhbl8duwwQKmPngTjHxVIukm6tvbBAkJtH45NxuPN99ongNJVeYqJcJVSlCJyYSydbzaloiEC-igCRMdeFDbLVnqXP6kIAmgwL7yrcbVAzwqrg4en5y-nuNaQBJI3A9pU_dEiWCzVrJHEglEwWNNQLG-GX8Z18EjsNzzE9kQvBcqxFbfnkUiA96RFEApHYAq4lRhVrlzB_0Rzdj8t9gchKd3cICCqZhROPeBk5ntqfzeFwsZhMoF2jClzT0HpEPVSwtgaZ8umP86glNR2_osx6vbFffDb8tVM8wfdlpGjg00VwiENQOWYF9IiMdGOiUKXuPM5xBWLG7QcqAdQXL3Jlmj9jXY-fEenb8QpXf5o_iznjhoHXbFwewgbEd-O_qB4LRWfPvkR-ptt8G9TUXlfSrU0TzqhlU4HUfUCmCXoi6Ptd-Sb28OiAjykXnm0EkGH9bzpPuB5YzUpGoqrpPU=",
+          "image": "https://ads-partners.coupang.com/image1/kvcS5bDC6RRR7QWGkoGXOi7kwxF1INHr9OTVkjyoOY9D7NbxJXm7rdcCx2sNPlvubtrHlGnoA1pdnLdeJ-G5cn6e49pq3pWf1sQJBjGWjCOSEy8YxPBi0kjFIeuFE32aPebXl6FCzbFsnRPSqtv2-A3S2lfEDR2hFJ9_irs_8N7fRSZn9zRGMty7lSq3s-AZtitbSO5x4jGIRBpns7K2ko44p_3lJydCpiTtWgtEWbajTUe5IbQ4T_tuX0Eu_xUZgInPj4sGTt_oltySF5q9vrIOgVQqocrOPyohfQbHOAtiZAY2gFUtQxSgc5_NmYcrWE2RtxJVuZh_8P8E5fVMyPH5BJDW68mn_LgBrZr6PL-ZXDvXWKINBrwVtqF8fna4vguI96uPnNYRjhTFoKLkmRMVozRkdx79VcBnUO7V92BUUm4pJOvK-kduRbDmDrO_Y4L1m5NowpEqiJgqkvq8UHVBVUQr6EHNGSBgq0xig3jx0K_DM9Z8hqzY08uirtQA45pYFAKG4H0Kg6ZNQsuIvi_QUgvgW5drRlkyqr_vJlU=",
+          "url": "https://www.coupang.com/vp/products/8523086443"
+        },
+        {
+          "id": "8523086443",
+          "name": "사운드피츠 CC 펄클립 Pro 오픈타입 이어클립형 무선 블루투스 이어폰 CC Pearlclip Pro",
+          "price": 46000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/geuV8IjrQoI84fV4gVjxhGf0m7fQvJU10X6XAgqQkrsTQYS9PQHK-gPrWdgNR6tMHQbDPe61Dgt580l35ot4TnCso9ZgFwcnhDfgwDZ5IS627B7_poZJ6v0DfVJDn7jhwzG-m8XoMaVlwD8M6-qXH63jdhKAECh7SvBvGO2P9eh7oLBeK1Rd66LlRLSqxdGXvm_3Kkx-X7oqv8tp17AnQcW-V6nBu1HGpRNjNGoAbHNDyZBgewjly1qfUCXSN6WFCzDTPWUoqd0vfWfO96OEk-C66XCtVznxK6DkHXV4TmjOv_8Z7lMgTPrQKq4PmdXEk3iGzMfOxjrxq3VOi_BhRHLNL4dVVKMsbz8NCDdFcOS6xbZb-TL0X_T-ELgM9PEQ7SfjHrWLDPntzY4Z1MIhwCFsmOpjrbsIXbOJg8y9qha1NnnzmBYc_1Yy6fN-v2uvv1gk_dZoubDoSPnqAhiVDW79-z6ndy9SVWyCoNRduDBS1Ke4OeCnCMcuD5k0zHV-kVFY4p1XhdSOm1-HlIsYNX-PzhEQp9T1TNDGEFHKIQ==",
           "url": "https://www.coupang.com/vp/products/8523086443"
         }
       ]
@@ -5760,7 +5732,7 @@
       "model": "P20i",
       "cat": "audio",
       "why": "뽐뿌 알리뽐뿌 '사운드코어 Anker P20i' 특가 글 2건(글 날짜 확인 못 함, 가격 생략). 색 옵션 맞출 것",
-      "at": "2026-11-29T20:55:02.636Z",
+      "at": "2026-12-08T20:53:08.378Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -5770,24 +5742,8 @@
           "name": "P20i 트루 와이어리스 사운드코어 10mm 드라이버와 강력한 베이스 블루투스 53 30시간 긴 시간 방수 AI 클리어 콜을 위한 2 마이크 22 프리셋 EQ 앱을 통한",
           "price": 54250,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/cdUmxEKLMAs9esj-cQ1dmi00hvAULBx7wrFadbUZyAt4zqvrMrUckFf8ZhBGvRLAA71eCYuJsKLqtfRkoLbGkCmP6HhS5oD-Nh_F4nVS3yhw7ub9ylOY5UWs1Bqpz3tq7kcj9deblqzIUGHm9xbXaeEgqiruJl5saMsEL-Be-P9Pm7iG_NHw3n8RvW3cpjARTpy2MP80fCj14LtYkEF-s5XZt7I97hpBhFL7-0y883cLcXS-mwqFtH_7q1HLOy7Ouz6bW0uryWJPfJf8TZ6R-5PLUszdgZmdyMaYGzOo0mBI-eO0hHy16VqGSqbMy5xdrAWtvRPQpUCvyNs4hMdzbYhTyZ-L_z3vawDO989LERPOPItf8HaHXzoO6VnBM5-XwKanN8Bei-6BC_cr9aYUtwAyslJnAfFYsRcfI1EasqV6HVK-CCfuLRuHQt_5rlHtwVddicS4-flLfXC0J_m3R7rZKtT8DMwIBv-hLpoS6cbD8l1VvSItHoLbkBMWUimfpiQFRfeMJr5bwENJxl6Oq-G9sPR6ikSlt0erBSmEECCNU0c=",
+          "image": "https://ads-partners.coupang.com/image1/WRFK7lEyKcZw_h3kWaI6KNGABzP--PZs8SCMGO4NEJv5_xKMDyISH-KL4u1wHG7k8Y2fgQcbcG39IEycwZOqK8D72G9pBv1_mdlFZPvV9MrScFV4cpCpYc278UW5z3j7imdAEQOWO9mrN-ptISAO5T5IILgrVeQ3KUMR-Y7cZiubTdMIjeSGdF5naUP9Ry-u-zznJyy9YAuJ8NWZBQZm1tBecTJWganbdQsMV2BKK2lziLXWkKJsW-_U1k92xskxiKaCKvz7IO3CC13wC0WVBekp_KNjOBo8snv1A8a2XbTBuX5LBukJ8gLwbQ2Bu1jx6XDlGbvWW5Ln3-3y84B_99vkN83mh6zt_TKa9t6fyX2WXKjSv4om13dFXD_AQh4a1FwBSewSmFHpP5Zh7NHFNVdEzP3FQfGaNqq5pe-9BaVbr0LKxIWNxjrGNj1ls8sm5ABT9_8ryMeljdhhMRmhjjFO6Rnf8L2UiNO4DDVa4BvBybpsomeBdojinjU_5oaqJmfWslZo6ukdfclJXKUvPxNv6XCt6hQ0VkdbsGKtS-usPBRr",
           "url": "https://www.coupang.com/vp/products/9749791031"
-        },
-        {
-          "id": "8325204668",
-          "name": "사운드코어 P20i 30시간 재생 10mm 중저음 블루투스5.3 무선 이어폰",
-          "price": 59000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/XfzS6fkW4z48wL4VXSy4dPrM2-B4R16cCJiII49uz7hbNIaiH0Mt3Kf0Tp8fT4ir65pdb9pF5z2coPHsmPmU773TOoGmoPCu3HE6hz1qbTvkR2iAML-itRkqEjt7uEHDhAHd8rO7IYtqKFKytQ88nbBTGXHCYNT-_c3aM3J9W-BCIgZcNot7-I9UiuYSSriWXhqCoRoVv0aqS8iUdOANRaSCetupNjixDyb8Qqle8iW2zzxOj2IuSx_3UsxQWgU4NQMq_Qk4zof2SOZmVNrzCs9u7g1qPCO75ZM_KI-1uQ3JFY9cxxygGsFcq0i5VdVe2FE222u75LZ2J-Bjhv5BPZQlGhhyfXJj2kCKl3WGjgqJCAJ-5MXPBPHNcjpSxET53jq5X-rmp-sbVOOVzT__QQb7tW5x-bu79EGtBdc-0wkBPj3D_fZhhhdzfG3snAinmneeZSzBEnkRY0yoluZJ1cwPEhaDqlv4lQzgIiBWja6-miGNwOlSh_nIFf4TFqILMCfc1Jp5_Gfga5cfw4UHbynXlFLaj2q_llsMIrdr4Tm-vOf9",
-          "url": "https://www.coupang.com/vp/products/8325204668"
-        },
-        {
-          "id": "7604854269",
-          "name": "앤커 사운드코어 P20i True Wireless 이어폰 10mm 드라이버 블루투스 5.3 30시간 재생 방수",
-          "price": 69020,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/0UhnPWX4Yw6w-jzQ0UlA_asrFeNkdPuZiNeg-CPnXW572T5AELV2PdqyTJ8llWTZ3ua0u-6a2yIQdI4YYtxgVgv5RjwzSOk6nJDx0DISvOr1i4Z7J84K52AVjVlgkSCsevUZS8IdyAZ_AomatEiIgnZOHNkSYH_CaOJ_MLRpz5shf60UPU-Y5-cs8PG0h69ZxKpCl9IuzbxnWHrVYjne_hvPFKndjG9Ikp9UiYCx8YOKgmCI6rJNx3j3LtMCs9_OUVWOhk0AWsHppHt0k5Pcj1cfaCSBT-JyyZhCVXvmKDYvJCVfQGEF2XPG3hcU7vGPqNlszPLmO6Ti482TMf69vqQ9bll-r83dA8EiwfM5iOt_6-a7qCgtzxm7_bz7ZF24EcPfU9laLGZhugl4tFy0sCJ-3gsWbN5nhRNIaqn2pCKccsdUnkPlcuD02EexroZ9c255rRT_ydI7JmlkU1RT3GYuXVrENHxKl_lBZh-1oUitSOiGIusnMsHJy-dfb0dvJcKggjiNiQRsVcQkbI5yBW88n7HzIpGO70vDc7fOO_iwl-0=",
-          "url": "https://www.coupang.com/vp/products/7604854269"
         }
       ]
     },
@@ -5797,11 +5753,28 @@
       "model": "Liberty 5 Pro",
       "cat": "audio",
       "why": "클리앙 리버티 5 프로 사용기(26.10.18), 댓글에 네이버 약 23만 원 구매 언급. 국내가가 높아 직구 차이 클 수 있음",
-      "at": "2026-11-29T20:55:06.680Z",
-      "status": "none",
+      "at": "2026-12-08T20:53:12.390Z",
+      "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9572809856",
+          "name": "Anker Soundcore Liberty 5 Pro(Bluetooth 6.1) 4.03D [완전 무선 이어폰울트라 노이즈",
+          "price": 253830,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/0-NJuC-B3-_l139B08USLmymAcL8FSi2goTjFlbEy4G3biRJnPkNuHt-ZcYL0M6VsDGRRfho7H1AE-wCRocQR8XxXO9BY6C-vvbazq4eITn1trOtgnFjU4Tvka2NpHwVL--ycfR17M2Qv-U0zSJ8K9Z5dxUVc2hbU9RWRAcbpvTcZ6jr42l4oB0JTu9VRe0OhZA1wC7FL08yJGYLq_aUcwGOS1uxGiAKATr6w4-ujtY79AeCQvzX9zeiu4y1-Z2ywNesfIQ9GBjX69u67AmphVwlbl9BrXhy63OZpU5qfJUo1Sd-DUH16FnQGYzZ6lMdDtVE-iXzn8SXfBRqtytGBQOXmq4Kx_ajDfcwcb37x1EbsHYTSCcQSc6HcIqfRRDypZToyhYmj8e0bYJ3946t5qGFYYfIkw0CB0fq9FWdAxgvwiPLa4xTwxQ_9bwQ4zztPtVL-HwUBXnjGnZOrdunz6PKaozlQFYhNmSjjcp31LIRjB1tFevhHy-Ctuzy-ePgVu2thcUDB04L7Iu-xU_DO9A8_w2qbaBAAg963QPlBXAKbDU=",
+          "url": "https://www.coupang.com/vp/products/9572809856"
+        },
+        {
+          "id": "9792216735",
+          "name": "Anker Soundcore Liberty 5 Pro(Bluetooth 6.1) 4.03D [완전 무선 이어폰울트라 노이즈",
+          "price": 278170,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/8WVm-F23mzdXuGa-8XbQw3ZU9tvRRSPEgeoaQgVrt8Z5TVwFWNCWlFIKX3MhRPB-Kya0q3nkgH3WZCbm_GeytJhX9-SesLZ55WvgpnFw9Yhuc6jYn-LE1d9tCS5aqkC5ByHY4OgTaSUcBqpgKDwWc0RHc5LpzeJBCD1s9vL0A4MDmRSJLJW5te07C1r6l7TrCkElmxE1SHnvh-91aJPI65c-9RnhL2ywqpKOXG66AB467WgzTBri3pCwWsRIIaoS-drPo_JnXw1iKmTBZnCgTfZkOk7fzAExybPPlgZ-xphslKv4LVe_Ix_NtShpfnM1DxdZ80Xd50Mr8B3zrC2gmf0AptnjpKDc4jaQrin743UUPtAczdL6jFtrDVF2c67wfajS9wkxRsHX1t3T2B8j83Cbp4sjb18Yjr6OV-91-Tq-zoEyHftqFxWYnNCYiml41Wl5bNzZUiEOSTH6j9UzkN8ytDI2bwQLJi7zbO8-H6YT0OnRZvc48sn7DYS9mEmRkqxJfpAlqMya6UUm8VBpA_ACQvEDIzbwIVB0zipJ9m0jV_Nd",
+          "url": "https://www.coupang.com/vp/products/9792216735"
+        }
+      ]
     },
     "Soundcore Space Q45": {
       "q": "Soundcore Space Q45",
@@ -7225,5 +7198,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-08T08:36:30.201Z"
+  "updatedAt": "2026-12-08T20:53:16.416Z"
 }
