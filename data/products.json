@@ -8866,13 +8866,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 알리 자동",
+    "checkedAt": "2026.12.09 알리 API 매니저 저녁",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
     "slug": "ali-fnirsi-lpm-10a",
     "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
     "category": "it",
-    "priceKrw": 55241,
+    "priceKrw": 65090,
     "domesticKrw": 87500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8905,6 +8905,13 @@
         "field": "priceKrw",
         "from": 55831,
         "to": 55241,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "priceKrw",
+        "from": 55241,
+        "to": 65090,
         "source": "알리"
       }
     ]

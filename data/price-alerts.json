@@ -20,26 +20,6 @@
       "change": "16%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
-    },
-    "ali-fnirsi-lpm-10a:priceKrw": {
-      "at": "2026-12-09T06:11:10.514Z",
-      "slug": "ali-fnirsi-lpm-10a",
-      "field": "priceKrw",
-      "recorded": 55241,
-      "api": 65090,
-      "change": "18%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "알리"
-    },
-    "ali-redragon-k530-pro:priceKrw": {
-      "at": "2026-12-09T06:11:11.328Z",
-      "slug": "ali-redragon-k530-pro",
-      "field": "priceKrw",
-      "recorded": 28936,
-      "api": 136936,
-      "change": "373%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "알리"
     }
   },
   "updatedAt": "2026-12-09T06:11:12.004Z"
