@@ -2,7 +2,7 @@
 title: 직구 반품하면 관세 돌려받나요? 납부한 관세 환급 조건 (2026)
 question: 직구 반품하면 관세 돌려받나요?
 description: 해외직구 반품 시 납부한 관세는 조건을 맞추면 환급 대상이에요. 수입신고 수리일부터 6개월 기한과 부가세 확인 방법을 정리했어요.
-updated: 2026.10.28
+updated: 2026.12.09
 order: 12
 cta: /calculator
 status: live

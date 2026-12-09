@@ -2,7 +2,7 @@
 title: 미국 직구 200달러 넘으면 세금 얼마? 200달러({krw200}원) 기준 (2026)
 question: 미국 직구 200달러 넘으면 세금 얼마?
 description: 미국발 직구는 물품가격 200달러({krw200}원) 이하면 면세예요. 넘으면 배송비까지 합친 전체에 관세와 부가세가 붙는 이유와 계산 예시를 정리했어요.
-updated: 2026.10.28
+updated: 2026.12.09
 order: 7
 cta: /calculator
 status: live

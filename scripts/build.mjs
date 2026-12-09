@@ -788,6 +788,8 @@ function pasteBar(id = 'paste-q') {
 
 // 공개 전 딜 페이지(publishFrom이 아직 안 온 것)는 만들되 noindex·사이트맵·띠·llms.txt에서 빼요
 const dealLive = (d) => !d.publishFrom || d.publishFrom <= kstToday();
+// 행사가 끝난 딜 페이지(12/9 검색 점검): 페이지는 남기되 사이트맵 날짜를 '오늘'로 붙이지 않고, llms.txt에서는 '지난 행사'로 뒤에 둬요
+const dealEnded = (d) => { const e = events.find((ev) => ev.id === d.event); return !!e && (e.end || e.date) < kstToday(); };
 // 블프 페이지(아마존): 아마존 가격은 쓰지 않고 목표가(손익분기)만. 한국 배송은 확인하지 않고 결제 전 확인 안내를 붙여요(11/6 운영자, 아마존이 AI 접속을 막아서)
 function pageDealsAmazon(d) {
   const ev = events.find((e) => e.id === d.event);
@@ -1136,7 +1138,7 @@ function pageGuideArticle(g) {
   const related = guidesFor(guideTopic(g.slug), 4, g.slug);
   const body = `
 <nav class="crumbs small muted" aria-label="위치"><a href="/guide">직구 가이드</a> › <span>${esc(g.question || g.title)}</span></nav>
-<div class="page-head"><h1 class="display guide-h1">${esc(guideTokens(g.title))}</h1>${g.updated ? `<p class="muted small">내용 확인 ${esc(g.updated)} · 숫자는 ${esc(FX_LABEL)} 기준</p>` : ''}</div>
+<div class="page-head"><h1 class="display guide-h1">${esc(guideTokens(g.title))}</h1>${g.updated ? `<p class="muted small">규정 확인 ${esc(g.updated)}${FX_WEEK_START ? ` · 숫자 갱신 ${esc(FX_WEEK_START.replace(/-/g, '.'))}` : ''} · ${esc(FX_LABEL)} 기준</p>` : ''}</div>
 <article class="prose guide-article">
 ${mdToHtml(guideTokens(g.body))}
 <div class="guide-cta"><b>내 상품으로 바로 계산해 보세요</b><span>가입 없이 무료예요. 관세·부가세·배송비를 더한 최종가와 국내 최저가를 비교해 직구각인지 판정해요.</span><a class="btn btn-point" href="${esc(cta)}">${esc(ctaLabel)}</a></div>
@@ -1305,7 +1307,7 @@ if (FIXED_SUMMARIES.length) console.warn(`⚠ 판정이 바뀌어 요약 문장 
 
 // lastmod는 내용이 실제로 바뀌는 날만: 상품은 가격 확인일, 홈·세일·캘린더는 매일(환율·D-day), 나머지는 생략
 const ckDate = (c) => { const m = String(c || '').match(/(\d{4})\.(\d{1,2})\.(\d{1,2})/); return m ? `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}` : ''; };
-const smap = [['/', kstToday()], ['/sale', kstToday()], ['/calendar', kstToday()], ['/domestic', ''], ['/calculator', ''], ['/guide', ''], ...GUIDES.map((g) => [`/guide/${g.slug}`, guideDate(g)]), ...DEALS.filter(dealLive).map((d) => [`/deals/${d.slug}`, kstToday()]), ...items.map((p) => [`/p/${p.slug}`, ckDate(p.checkedAt)]), ['/disclosure', ''], ['/privacy', '']];
+const smap = [['/', kstToday()], ['/sale', kstToday()], ['/calendar', kstToday()], ['/domestic', kstToday()], ['/calculator', FX_WEEK_START], ['/guide', GUIDES.map(guideDate).sort().pop() || ''], ...GUIDES.map((g) => [`/guide/${g.slug}`, guideDate(g)]), ...DEALS.filter(dealLive).map((d) => [`/deals/${d.slug}`, dealEnded(d) ? '' : kstToday()]), ...items.map((p) => [`/p/${p.slug}`, ckDate(p.checkedAt)]), ['/disclosure', ''], ['/privacy', '']];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smap.map(([u, d]) => `  <url><loc>${absUrl(u)}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`);
 // llms.txt: AI 검색(ChatGPT·Claude·Perplexity 등)이 사이트를 한 번에 이해하게 하는 안내 파일(10/28~). 구글은 필요 없다고 했지만 해롭지 않아요.
 // 판정·날짜만 쓰고 아마존 가격은 쓰지 않아요(손익분기만).
@@ -1330,9 +1332,8 @@ write('llms.txt', `# ${site.siteName}
 ## 주요 페이지
 - [홈: 오늘의 판정·링크 붙여넣기 판정](${absUrl('/')})
 - [관세 계산기: 단품·장바구니 합산](${absUrl('/calculator')})
-${DEALS.filter(dealLive).map((d) => `- [${d.h1}](${absUrl('/deals/' + d.slug)})`).join('\n')}
-- [해외 세일 캘린더](${absUrl('/calendar')})
-- [직구 가이드: 면세 한도·합산과세·통관부호](${absUrl('/guide')})
+${DEALS.filter((d) => dealLive(d) && !dealEnded(d)).map((d) => `- [${d.h1}](${absUrl('/deals/' + d.slug)})\n`).join('')}- [해외 세일 캘린더](${absUrl('/calendar')})
+- [직구 가이드: 면세 한도·합산과세·통관부호](${absUrl('/guide')})${DEALS.filter((d) => dealLive(d) && dealEnded(d)).map((d) => `\n- [지난 행사 기록: ${d.h1}](${absUrl('/deals/' + d.slug)})`).join('')}
 
 ## 질문별 답 (직구 가이드)
 ${GUIDES.map((g) => `- [${guideTokens(g.title)}](${absUrl('/guide/' + g.slug)}): ${guideTokens(g.description || '')}`).join('\n')}
