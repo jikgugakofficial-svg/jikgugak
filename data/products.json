@@ -4421,11 +4421,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.06 쿠팡 자동",
+    "checkedAt": "2026.12.09 쿠팡 자동",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
-    "domesticKrw": 164000,
+    "domesticKrw": 169000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
@@ -4469,6 +4469,13 @@
         "field": "domesticKrw",
         "from": 169000,
         "to": 164000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "domesticKrw",
+        "from": 164000,
+        "to": 169000,
         "source": "쿠팡"
       }
     ],
@@ -4964,11 +4971,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 알리 자동",
+    "checkedAt": "2026.12.09 알리 자동",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 31785,
+    "priceKrw": 34572,
     "domesticKrw": 56070,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -4995,13 +5002,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "priceKrw",
-        "from": 35316,
-        "to": 35115,
-        "source": "알리"
-      },
       {
         "at": "2026.11.12",
         "field": "priceKrw",
@@ -5063,6 +5063,13 @@
         "field": "priceKrw",
         "from": 35336,
         "to": 31785,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.09",
+        "field": "priceKrw",
+        "from": 31785,
+        "to": 34572,
         "source": "알리"
       }
     ]
