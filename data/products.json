@@ -2109,11 +2109,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4M1Kii",
     "buyUrl": "https://kr.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "iherb-sr-omega3-triple-180",
     "name": "스포츠리서치 오메가3 피쉬 오일 트리플 스트렝스 180정",
     "priceKrw": 74720,
-    "domesticKrw": 47350,
+    "domesticKrw": 57010,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2220,6 +2220,13 @@
         "from": 74719,
         "to": 74720,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.10",
+        "field": "domesticKrw",
+        "from": 47350,
+        "to": 57010,
+        "source": "쿠팡"
       }
     ]
   },
@@ -3049,11 +3056,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5CH0OO",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-magnesium-caps-400-mg-180-veg-capsules/662",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "iherb-now-magnesium-caps-400-180",
     "name": "나우푸드 마그네슘 캡 400mg 180캡슐",
     "priceKrw": 18706,
-    "domesticKrw": 15850,
+    "domesticKrw": 17140,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3153,6 +3160,13 @@
         "from": 18584,
         "to": 18706,
         "source": "아이허브 화면(매니저)"
+      },
+      {
+        "at": "2026.12.10",
+        "field": "domesticKrw",
+        "from": 15850,
+        "to": 17140,
+        "source": "쿠팡"
       }
     ]
   },
@@ -4073,7 +4087,7 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.26 오전",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "iherb-jarrow-ultra-boneup-240",
     "name": "자로우 울트라 본업 240정",
     "priceKrw": 55685,
@@ -4343,7 +4357,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2026.12.07 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
@@ -4782,7 +4796,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.11.25 쿠팡 자동",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
@@ -5228,12 +5242,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqpFIgm",
     "sample": false,
-    "checkedAt": "2026.12.04 쿠팡 자동",
+    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
     "slug": "amazon-sennheiser-momentum-4",
     "name": "젠하이저 모멘텀 4 와이어리스 헤드폰",
     "category": "audio",
-    "domesticKrw": 289000,
-    "domesticSource": "쿠팡 로켓배송",
+    "domesticKrw": 320000,
+    "domesticSource": "쿠팡 로켓배송(블랙, 일반판매가)",
     "buyUrl": "https://www.amazon.com/dp/B0B6GHW1SX",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7776776856",
     "risks": [
@@ -5325,6 +5339,13 @@
         "field": "domesticKrw",
         "from": 304300,
         "to": 289000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.10",
+        "field": "domesticKrw",
+        "from": 289000,
+        "to": 320000,
         "source": "쿠팡"
       }
     ]

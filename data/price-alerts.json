@@ -1,16 +1,6 @@
 {
   "note": "자동 가격 반영 중 사람이 볼 것: 판정이 바뀐 상품(요약 문장 확인) · 변화가 커서 반영 안 한 상품(옵션 확인) · 금액을 직접 쓴 문장. 처리하면 지워요.",
   "items": {
-    "amazon-bose-qc-headphones:domesticKrw": {
-      "at": "2026-12-09T06:10:31.682Z",
-      "slug": "amazon-bose-qc-headphones",
-      "field": "domesticKrw",
-      "recorded": 279000,
-      "api": 349000,
-      "change": "25%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
     "amazon-bose-qc-ultra-earbuds-2:domesticKrw": {
       "at": "2026-12-09T06:10:39.742Z",
       "slug": "amazon-bose-qc-ultra-earbuds-2",
@@ -19,17 +9,8 @@
       "api": 359000,
       "change": "16%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
-    "amazon-sennheiser-momentum-4:domesticKrw": {
-      "at": "2026-12-09T21:44:31.566Z",
-      "slug": "amazon-sennheiser-momentum-4",
-      "field": "domesticKrw",
-      "recorded": 289000,
-      "api": 351800,
-      "change": "22%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
+      "source": "쿠팡",
+      "managerNote": "12/10 오전 쿠팡 화면: 블랙 옵션이 없음(딥 플럼·미드나잇바이올렛 299,000·화이트만). 색을 다시 맞출지 판단 필요, 기록 309,000 유지"
     }
   },
   "updatedAt": "2026-12-09T21:45:26.837Z"
