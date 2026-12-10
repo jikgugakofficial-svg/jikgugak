@@ -4,7 +4,7 @@
     "iherb-cgn-omega3-premium-100": {
       "productId": "9228033952",
       "keyword": "캘리포니아골드뉴트리션 오메가3 프리미엄 피쉬 오일 100정",
-      "at": "2026-12-07T00:40:33.336Z",
+      "at": "2026-12-10T10:50:26.906Z",
       "recordedKrw": 31170,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -12,7 +12,7 @@
     "iherb-doctors-best-magnesium-240": {
       "productId": "8321734081",
       "keyword": "닥터스베스트 고흡수 마그네슘 240정",
-      "at": "2026-12-07T00:40:57.403Z",
+      "at": "2026-12-10T10:50:50.910Z",
       "recordedKrw": 18790,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -300,26 +300,26 @@
     "iherb-now-magnesium-caps-400-180": {
       "productId": "26208",
       "keyword": "나우푸드 마그네슘 캡 400mg 180캡슐",
-      "at": "2026-12-06T18:17:30.323Z",
-      "recordedKrw": 15850,
+      "at": "2026-12-10T10:49:54.840Z",
+      "recordedKrw": 17140,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-on-micronized-creatine-caps-100": {
       "productId": "65105319",
       "keyword": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
-      "at": "2026-12-06T18:17:34.295Z",
-      "recordedKrw": 35840,
+      "at": "2026-12-10T10:49:58.890Z",
+      "recordedKrw": 32690,
       "found": true,
-      "apiPrice": 35700,
+      "apiPrice": 35570,
       "isRocket": false,
-      "diff": -140,
-      "result": "held"
+      "diff": 2880,
+      "result": "applied"
     },
     "ali-qcy-melobuds-n70": {
       "productId": "8974456611",
       "keyword": "QCY 멜로버즈 N70 노이즈캔슬링 이어폰",
-      "at": "2026-12-06T18:17:42.500Z",
+      "at": "2026-12-10T10:50:06.970Z",
       "recordedKrw": 58180,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -327,40 +327,40 @@
     "ali-edifier-m90-speaker": {
       "productId": "9481089707",
       "keyword": "에디파이어 M90 블루투스 스피커",
-      "at": "2026-12-06T18:17:46.455Z",
-      "recordedKrw": 209000,
+      "at": "2026-12-10T10:50:11.065Z",
+      "recordedKrw": 259000,
       "found": true,
       "apiPrice": 259000,
       "isRocket": false,
-      "diff": 50000,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "ali-soundcore-liberty-4-pro": {
       "productId": "8502414141",
       "keyword": "앤커 사운드코어 리버티 4 프로",
-      "at": "2026-12-06T18:17:50.345Z",
+      "at": "2026-12-10T10:50:14.973Z",
       "recordedKrw": 117900,
       "found": true,
-      "apiPrice": 117900,
+      "apiPrice": 125900,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": 8000,
+      "result": "applied"
     },
     "ali-edifier-evobuds-pro": {
       "productId": "9340326719",
       "keyword": "EDIFIER EvoBuds Pro",
-      "at": "2026-12-07T00:40:25.318Z",
-      "recordedKrw": 74440,
+      "at": "2026-12-10T10:50:18.900Z",
+      "recordedKrw": 74300,
       "found": true,
-      "apiPrice": 74300,
+      "apiPrice": 106740,
       "isRocket": false,
-      "diff": -140,
-      "result": "applied"
+      "diff": 32440,
+      "result": "held"
     },
     "iherb-cgn-coq10-100-360": {
       "productId": "9294384581",
       "keyword": "캘리포니아 골드 뉴트리션 CoQ10 USP 등급 유비퀴논 100mg 360정",
-      "at": "2026-12-07T00:40:29.410Z",
+      "at": "2026-12-10T10:50:22.913Z",
       "recordedKrw": 113400,
       "found": true,
       "apiPrice": 113400,
@@ -591,29 +591,29 @@
     "amazon-apple-pencil-pro": {
       "productId": "8106270209",
       "keyword": "애플 펜슬 프로",
-      "at": "2026-12-07T00:40:37.465Z",
-      "recordedKrw": 161770,
+      "at": "2026-12-10T10:50:30.910Z",
+      "recordedKrw": 160910,
       "found": true,
-      "apiPrice": 160910,
+      "apiPrice": 162640,
       "isRocket": true,
-      "diff": -860,
+      "diff": 1730,
       "result": "applied"
     },
     "amazon-elgato-stream-deck-mk2": {
       "productId": "8518179410",
       "keyword": "엘가토 스트림 덱 MK.2",
-      "at": "2026-12-07T00:40:41.357Z",
+      "at": "2026-12-10T10:50:34.911Z",
       "recordedKrw": 210900,
       "found": true,
-      "apiPrice": 210900,
+      "apiPrice": 222000,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": 11100,
+      "result": "applied"
     },
     "ali-baseus-bowie-mh1": {
       "productId": "9257308613",
       "keyword": "베이스어스 보위 MH1 노이즈캔슬링 헤드폰",
-      "at": "2026-12-07T00:40:45.575Z",
+      "at": "2026-12-10T10:50:38.930Z",
       "recordedKrw": 176600,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -621,18 +621,15 @@
     "ali-moondrop-chu2": {
       "productId": "9725175748",
       "keyword": "문드롭 츄2 유선 인이어 이어폰",
-      "at": "2026-12-07T00:40:49.325Z",
+      "at": "2026-12-10T10:50:42.865Z",
       "recordedKrw": 98800,
-      "found": true,
-      "apiPrice": 98800,
-      "isRocket": false,
-      "diff": 0,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-fosi-q4": {
       "productId": "7401672495",
       "keyword": "포시오디오 Q4 USB DAC 헤드폰 앰프",
-      "at": "2026-12-07T00:40:53.394Z",
+      "at": "2026-12-10T10:50:46.901Z",
       "recordedKrw": 102760,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -981,13 +978,10 @@
     "iherb-gol-mykind-mens-once-daily-60": {
       "productId": "6079323575",
       "keyword": "가든오브라이프 마이카인드 남성 원스데일리 60",
-      "at": "2026-12-06T18:17:38.410Z",
+      "at": "2026-12-10T10:50:02.909Z",
       "recordedKrw": 93410,
-      "found": true,
-      "apiPrice": 93410,
-      "isRocket": false,
-      "diff": 0,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "productId": "9340458647",
@@ -1052,5 +1046,5 @@
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-09T21:45:23.814Z"
+  "updatedAt": "2026-12-10T10:50:54.938Z"
 }
