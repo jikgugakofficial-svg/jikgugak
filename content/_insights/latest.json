@@ -1,354 +1,18 @@
 {
-  "at": "2026-12-09T00:38:17.333Z",
+  "at": "2026-12-10T04:59:40.802Z",
   "window": "최근 7일",
   "instagram": {
     "profile": {
-      "user_id": "17841415545240133",
-      "username": "jikgugak.official",
-      "name": "직구각 | 해외직구 관세 계산",
-      "biography": "직구, 관세까지 넣어도 진짜 쌀까?\n링크 붙이고 국내 최저가만 넣으면 바로 판정!\n가입 없이 무료 · 국내가 나으면 그렇다고 말해요",
-      "website": "https://www.jikgugak.com/calculator?utm_source=instagram",
-      "followers_count": 7,
-      "follows_count": 6,
-      "media_count": 25,
-      "account_type": "BUSINESS",
-      "id": "28724042543919894"
+      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGxkNARfRXhak5quek3t6NI\"}"
     },
     "account7d": {
-      "reach": 19,
-      "views": 38,
-      "profile_views": 8,
-      "website_clicks": 0,
-      "accounts_engaged": 0,
-      "total_interactions": 0,
-      "profile_links_taps": 0
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A6UacU6kD9XVgnuJDwqXFsP\"}"
     },
-    "media": [
-      {
-        "permalink": "https://www.instagram.com/reel/DgrDrdjBOJX/",
-        "timestamp": "2026-12-08T03:39:10+0000",
-        "type": "VIDEO",
-        "firstLine": "반품 관세 환급, 6개월은 어느 날부터? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 10,
-          "views": 12,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18151014574570428/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A5mkF_tBlSQMvkYwiJn5O_q\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DgZCbPLKwkj/",
-        "timestamp": "2026-12-01T03:41:56+0000",
-        "type": "VIDEO",
-        "firstLine": "일본 직구 면세 한도, 몇 달러일까요? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 95,
-          "views": 104,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/17952256641068500/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AL9ypwr8CUtWEUfYexCghrD\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DgMI4oltYyq/",
-        "timestamp": "2026-11-26T03:28:19+0000",
-        "type": "VIDEO",
-        "firstLine": "200달러 넘으면 포기할까요? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 3,
-          "views": 6,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18088234316711196/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"APNGcMq5q617D95YnA1vRaf\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DgJkGW5Af5j/",
-        "timestamp": "2026-11-25T03:28:14+0000",
-        "type": "VIDEO",
-        "firstLine": "마우스 9만 1천 원, 아마존은 얼마면? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 136,
-          "views": 147,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18125873261077242/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AWeHmdML024uc0OeXM38UFG\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DgHH13ZJz3_/",
-        "timestamp": "2026-11-24T04:42:54+0000",
-        "type": "VIDEO",
-        "firstLine": "아마존 블프 위크, 마지막 날은 언제일까요? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 112,
-          "views": 128,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18135911422789030/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AaVSQ9u49kgErR8bbKoMYnJ\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/Df6Ka69hhWr/",
-        "timestamp": "2026-11-19T03:55:25+0000",
-        "type": "VIDEO",
-        "firstLine": "200달러 넘으면, 직구는 끝일까요? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 3,
-          "views": 2,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18196596010403906/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AKf-60vaxcPg7FXg_m6S7JS\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/Df3j_BovesU/",
-        "timestamp": "2026-11-18T03:41:06+0000",
-        "type": "VIDEO",
-        "firstLine": "국내 29만 6천 원, 아마존은 얼마면? #광고",
-        "likes": 1,
-        "comments": 0,
-        "insights": {
-          "reach": 3,
-          "views": 3,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 1
-        },
-        "insightsFullError": "/17967246426228495/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AqZgG5Ng6LKR4In064qy-mZ\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/Df1Ag0VQgWP/",
-        "timestamp": "2026-11-17T03:52:38+0000",
-        "type": "VIDEO",
-        "firstLine": "아마존 블프 시작, 한국은 몇 시일까요? #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 103,
-          "views": 115,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18389555341229757/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AdI5xFFUdeEAOyrtFfM4WQo\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfoIhGRBW1U/",
-        "timestamp": "2026-11-12T03:52:27+0000",
-        "type": "VIDEO",
-        "firstLine": "15달러 더 담으면, 세금은 얼마? #광고",
-        "likes": 1,
-        "comments": 0,
-        "insights": {
-          "reach": 49,
-          "views": 53,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 1
-        },
-        "insightsFullError": "/17956729410035623/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Aq42xbsQQt62V0738iAIg7k\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/Dfljru2Br22/",
-        "timestamp": "2026-11-11T03:52:07+0000",
-        "type": "VIDEO",
-        "firstLine": "광군제 3개, 관문 두 개 넘을까? #광고",
-        "likes": 1,
-        "comments": 2,
-        "insights": {
-          "reach": 131,
-          "views": 145,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 3
-        },
-        "insightsFullError": "/18137770828658952/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Ad8Q5DGwqB7T3DbN0gglMex\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/Dfi-etIKe9A/",
-        "timestamp": "2026-11-10T03:48:40+0000",
-        "type": "VIDEO",
-        "firstLine": "광군제 면세 한도, 원화로 얼마? #광고",
-        "likes": 1,
-        "comments": 0,
-        "insights": {
-          "reach": 106,
-          "views": 119,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 1
-        },
-        "insightsFullError": "/17931263616181914/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A2LkLcg7nGCKBDbyXoTzzxz\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfWG_VZj_4O/",
-        "timestamp": "2026-11-05T03:52:47+0000",
-        "type": "VIDEO",
-        "firstLine": "알리 그 가격, 나한테도? #광고",
-        "likes": 2,
-        "comments": 0,
-        "insights": {
-          "reach": 104,
-          "views": 125,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 2
-        },
-        "insightsFullError": "/18156367858542262/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AATDFSfB7lB_59gkrSVZGm1\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfTgaAnnRGX/",
-        "timestamp": "2026-11-04T03:37:09+0000",
-        "type": "VIDEO",
-        "firstLine": "광군제 장바구니, 다 더하면? #광고",
-        "likes": 1,
-        "comments": 0,
-        "insights": {
-          "reach": 82,
-          "views": 87,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 1
-        },
-        "insightsFullError": "/18126832249914634/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A5yS1HJ9TLPH0XeSzrkXpEB\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfQ7nJXE-kS/",
-        "timestamp": "2026-11-03T03:37:09+0000",
-        "type": "VIDEO",
-        "firstLine": "150달러, 이거 헷갈리죠?",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 98,
-          "views": 109,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18123815069294191/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Ap9Wx6PrESrb7XgG10Gi601\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfGpRqHCeZC/",
-        "timestamp": "2026-10-30T03:44:30+0000",
-        "type": "VIDEO",
-        "firstLine": "해외몰이 늘 더 쌀까요?",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 69,
-          "views": 77,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18020773703943693/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AeSeIos3olGEMEvVWHcPp_z\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfEpwoaggnv/",
-        "timestamp": "2026-10-29T09:10:35+0000",
-        "type": "VIDEO",
-        "firstLine": "해외 결제 버튼 누르기 전, 5가지만 30초 보세요 #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 28,
-          "views": 30,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18083534270341051/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AgAv9FFrVJmDnuuwkSPE0HX\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/p/DfEpuzgm7ST/",
-        "timestamp": "2026-10-29T09:09:40+0000",
-        "type": "CAROUSEL_ALBUM",
-        "firstLine": "해외 결제 버튼 누르기 전, 5가지만 30초 보세요 #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 5,
-          "views": 19,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0,
-          "profile_visits": 1,
-          "profile_activity": 0,
-          "follows": 0
-        }
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfEDlUugnIj/",
-        "timestamp": "2026-10-29T03:36:38+0000",
-        "type": "VIDEO",
-        "firstLine": "직구가 진짜 더 쌀까요? 다 더해 보면 달라져요.",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 1067,
-          "views": 1231,
-          "saved": 1,
-          "shares": 0,
-          "total_interactions": 1
-        },
-        "insightsFullError": "/17926364058439477/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AShnn3ErVL4_pUz7NgUqHyv\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/reel/DfCHjGEjoVA/",
-        "timestamp": "2026-10-28T09:32:50+0000",
-        "type": "VIDEO",
-        "firstLine": "광군제 장바구니 속 샤오미 밴드, 이틀 만에 뒤집혔어요. 2,615원 차이예요 #광고",
-        "likes": 0,
-        "comments": 0,
-        "insights": {
-          "reach": 37,
-          "views": 39,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 0
-        },
-        "insightsFullError": "/18147210499530555/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AYonrGKG6sO_Tpvf1UUzsAC\"}"
-      },
-      {
-        "permalink": "https://www.instagram.com/p/DfCHhPYlfxC/",
-        "timestamp": "2026-10-28T09:32:14+0000",
-        "type": "CAROUSEL_ALBUM",
-        "firstLine": "광군제 장바구니 속 샤오미 밴드, 이틀 만에 뒤집혔어요. 2,615원 차이예요 #광고",
-        "likes": 0,
-        "comments": 1,
-        "insights": {
-          "reach": 6,
-          "views": 16,
-          "saved": 0,
-          "shares": 0,
-          "total_interactions": 1,
-          "profile_visits": 0,
-          "profile_activity": 1,
-          "follows": 0
-        }
-      }
-    ]
+    "account7dBasic": {
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgU5YgB35x-1yET6VTXLfDH\"}"
+    },
+    "media": [],
+    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aqy5Ob_ImpsH0JfLGnuLN0l\"}"
   },
   "threads": {
     "profile": {
@@ -359,7 +23,7 @@
       "username": "jikgugak.official"
     },
     "account7d": {
-      "views": 75,
+      "views": 13,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -369,13 +33,43 @@
     },
     "posts": [
       {
+        "permalink": "https://www.threads.com/@jikgugak.official/post/DgwHA2hjBvL",
+        "timestamp": "2026-12-10T02:44:16+0000",
+        "topicTag": "해외직구",
+        "hasLink": false,
+        "firstLine": "(광고) 우체국으로 온 직구에 '통관절차 수수료' 안내가 왔다면, 그건 관세가 아니에요.",
+        "insights": {
+          "views": 4,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        }
+      },
+      {
+        "permalink": "https://www.threads.com/@jikgugak.official/post/DgtgMUilCMH",
+        "timestamp": "2026-12-09T02:26:33+0000",
+        "topicTag": "해외직구",
+        "hasLink": false,
+        "firstLine": "(광고) 라쿠텐 슈퍼세일에서 일본 영양제를 담는다면, 배송비도 한도에 들어갈까요?",
+        "insights": {
+          "views": 35,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        }
+      },
+      {
         "permalink": "https://www.threads.com/@jikgugak.official/post/Dgq9YFdjCi3",
         "timestamp": "2026-12-08T02:43:51+0000",
         "topicTag": "해외직구",
         "hasLink": false,
         "firstLine": "(광고) 직구각에 올린 알리·아이허브 상품, 쇼핑몰별로 나눠 보니 결과가 반대였어요(12.3 기준).",
         "insights": {
-          "views": 31,
+          "views": 34,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -450,7 +144,7 @@
         "hasLink": false,
         "firstLine": "(광고) 아이허브 상품 23개를 쿠팡이랑 비교했어요. 쿠팡이 더 싼 건 몇 개였을까요?",
         "insights": {
-          "views": 44,
+          "views": 45,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -510,7 +204,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프에 영양제 담을 때, 200달러까지 괜찮을까요?",
         "insights": {
-          "views": 44,
+          "views": 45,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -555,7 +249,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구각에 올린 아이허브 상품 20개 중 13개는 쿠팡이 더 쌌어요(11.16 기준).",
         "insights": {
-          "views": 96,
+          "views": 97,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -712,36 +406,6 @@
           "quotes": 0,
           "shares": 0
         }
-      },
-      {
-        "permalink": "https://www.threads.com/@jikgugak.official/post/DfOYexTF86w",
-        "timestamp": "2026-11-02T03:51:20+0000",
-        "topicTag": "해외직구",
-        "hasLink": false,
-        "firstLine": "(광고) 아이허브에서 영양제 한 통만 사면 배송비 6,000원이 판정을 바꿀 수 있어요.",
-        "insights": {
-          "views": 174,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        }
-      },
-      {
-        "permalink": "https://www.threads.com/@jikgugak.official/post/DfEp3ejm9SG",
-        "timestamp": "2026-10-29T09:10:51+0000",
-        "topicTag": "해외직구",
-        "hasLink": false,
-        "firstLine": "(광고) 같은 판매자에게서 같은 날 산 물건은 나눠서 받아도 합쳐서 면세 한도를 따져요.",
-        "insights": {
-          "views": 55,
-          "likes": 0,
-          "replies": 1,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        }
       }
     ],
     "replies": [
@@ -848,14 +512,19 @@
   },
   "site": {
     "window": "최근 30일(방문은 11/19부터 셈)",
-    "visits30": 221,
-    "pageviews30": 271,
-    "visits7": 45,
+    "visits30": 233,
+    "pageviews30": 284,
+    "visits7": 54,
     "daily": [
       {
-        "day": "20261209",
+        "day": "20261210",
         "visit": 2,
-        "pv": 5
+        "pv": 2
+      },
+      {
+        "day": "20261209",
+        "visit": 12,
+        "pv": 16
       },
       {
         "day": "20261208",
@@ -916,16 +585,11 @@
         "day": "20261127",
         "visit": 2,
         "pv": 2
-      },
-      {
-        "day": "20261126",
-        "visit": 7,
-        "pv": 35
       }
     ],
     "visitsBySource": {
-      "direct": 184,
-      "naver_blog": 15,
+      "direct": 195,
+      "naver_blog": 16,
       "chatgpt.com": 12,
       "naver": 5,
       "instagram": 4,
@@ -933,27 +597,27 @@
     },
     "landing": {
       "/": 97,
-      "/p": 72,
-      "/calculator": 20,
+      "/p": 81,
+      "/calculator": 22,
       "/calendar": 6,
       "/deals/1111": 5,
       "/deals/blackfriday": 5,
       "/guide/black-friday-direct-duty": 4,
       "/guide/duty-vat-formula": 4,
+      "/sale": 3,
       "/guide/us-direct-200-dollar-limit": 3,
-      "/sale": 2,
       "/guide/same-seller-same-day-combined": 1,
       "/guide/customs-vs-payment-rate": 1,
       "/guide/overseas-return-duty-refund": 1
     },
-    "clicks30": 17,
+    "clicks30": 18,
     "clicksBySource": {
-      "direct": 15,
+      "direct": 16,
       "naver": 1,
       "google": 1
     },
     "clicksByStore": {
-      "coupang": 13,
+      "coupang": 14,
       "aliexpress": 2,
       "amazon": 2
     }
