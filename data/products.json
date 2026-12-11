@@ -1089,7 +1089,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Vmedg",
     "sample": false,
-    "checkedAt": "2026.11.28 쿠팡 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
     "slug": "amazon-crocs-classic-clog",
     "name": "크록스 클래식 클로그 10001",
     "category": "apparel",
@@ -4565,12 +4565,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX1PGlU",
     "sample": false,
-    "checkedAt": "2026.12.07 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
     "slug": "amazon-bose-qc-ultra-earbuds-2",
     "name": "보스 QC 울트라 이어버드 2세대",
     "category": "audio",
-    "domesticKrw": 309000,
-    "domesticSource": "쿠팡 판매자(디에스샵), 블랙, 무료배송",
+    "domesticKrw": 299000,
+    "domesticSource": "쿠팡 판매자(디에스샵), 미드나잇바이올렛(블랙 옵션 없음), 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0F7M3HPBD",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8903883649",
     "risks": [
@@ -4580,17 +4580,17 @@
       "국내 정식 A/S 불가"
     ],
     "summary": [
-      "보스 QC 울트라 이어버드 2세대(블랙)끼리 비교했어요. 울트라 오픈 이어버드는 다른 제품이에요.",
+      "보스 QC 울트라 이어버드 2세대끼리 비교했어요. 쿠팡엔 블랙이 없어 같은 상품의 다른 색(미드나잇바이올렛) 값이에요. 울트라 오픈 이어버드는 다른 제품이에요.",
       "아마존가가 {be} 이하일 때 직구각이에요.",
       "쿠팡은 한정 색(데저트 골드)이 더 쌀 때가 있어요."
     ],
     "match": {
-      "method": "model",
+      "method": "variant",
       "domestic": "",
       "overseas": "ASIN B0F7M3HPBD",
       "model": "Bose QuietComfort Ultra Earbuds (2nd Gen) 블랙",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저)",
-      "checkedAt": "2026.11.09"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저) / 12/11 저녁 매니저: 쿠팡 같은 상품 번호에 블랙 옵션 없음(딥 플럼·미드나잇바이올렛 299,000·화이트). 색만 다른 같은 모델이라 최저 색으로 비교(국내가가 낮아져 손익분기가 더 엄격해지는 쪽)",
+      "checkedAt": "2026.12.11"
     },
     "image": "https://ads-partners.coupang.com/image1/ZEbH3GiajaJOUG46ZH5RF5hecfpiVyyCbHJT1w44CQH7LwRBANmWmrRVviHs10zIzLY0Plgs0-aUlMLJLRjNv5h0BJnxlZX7cG-pasBzhKVJ2qpfyI_YQzuxvfxNzlo7offmY7symiZZ6ZTHLpJ4Q2eILoC84nvCD78fDPofmVIQ_Rj4dyy_VEH9rmsoQOzeqwpmLeaSwHogzktoLFre8647_hU43oM3EvcdsDe0m8GVpal4W8R0G_MOXxhiRhga4aMRyyKlFDsfmS3N0UQSkfiZRUSYhdlMJL6WkwmLGqNX2GZhJiVJnVw1ENXdGldzdX9i7Yx4LSNwovZrqQNjOELbPy-UecQPEfsHlVojL4OFFWplC1ycJOqXbGFDDKTXQS3dgAD-RdjDDlRTlswn6Qlow3Qk1sYrw84OMagEbyqPdv4D9_yiJOgYALIaWK153VlhHA-iBgo6mQpnnkr7HvI1C-wSMglXYVXPxhbIwThApx0caVEkOwmFa6gfSroixZvZc8cBd3HpGz7pH3Ec32j6wHJa0tsQv88h8ApZp3-iiIIolaQQNXMFqLyZK0o4rwn7UVwa7HdYgxV-oWpGsfILBx2oowjm0Zz5",
     "priceLog": [
@@ -4614,6 +4614,13 @@
         "from": 359000,
         "to": 309000,
         "source": "쿠팡 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 309000,
+        "to": 299000,
+        "source": "쿠팡"
       }
     ]
   },
@@ -4654,7 +4661,8 @@
       "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 색 옵션 미확인",
       "checkedAt": "2026.11.09"
     },
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요",
+    "hidden": "2026-12-11 숨김: 쿠팡 상품 번호 9444695999가 이름 없는 다른 무선 마우스(45,650) 화면으로 바뀜(12/11 저녁 매니저 확인). 쿠팡 공식 API 검색에도 같은 상품 번호 없음. 데스애더 V3 프로 국내 상품을 다시 찾을 때까지 숨김"
   },
   {
     "store": "amazon",
@@ -4939,12 +4947,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFWMgns",
     "sample": false,
-    "checkedAt": "2026.11.09 쿠팡 API 매니저",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
     "slug": "amazon-sony-wf-1000xm5",
     "name": "소니 WF-1000XM5 노이즈캔슬링 이어폰",
     "category": "audio",
-    "domesticKrw": 256810,
-    "domesticSource": "쿠팡 판매자 상품",
+    "domesticKrw": 230120,
+    "domesticSource": "쿠팡 판매자 상품, 실버(블랙 옵션 없음)",
     "buyUrl": "https://www.amazon.com/dp/B0C33XXS56",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8051760807",
     "risks": [
@@ -4954,19 +4962,27 @@
       "국내 정식 A/S 불가"
     ],
     "summary": [
-      "소니 WF-1000XM5 이어폰(블랙, WF1000XM5/B)끼리 비교했어요. 국내 최저가는 쿠팡 판매자 상품이에요.",
+      "소니 WF-1000XM5 이어폰끼리 비교했어요. 쿠팡엔 블랙이 없어 같은 상품의 실버 값이에요(색만 달라요). 국내 최저가는 쿠팡 판매자 상품이에요.",
       "아마존가가 {be} 이하일 때 직구각이에요.",
       "쿠팡 로켓배송 정품은 이보다 비싸요."
     ],
     "match": {
-      "method": "model",
+      "method": "variant",
       "domestic": "",
       "overseas": "ASIN B0C33XXS56",
       "model": "Sony WF-1000XM5 블랙(WF1000XM5/B)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 색 옵션 미확인",
-      "checkedAt": "2026.11.09"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 색 옵션 미확인 / 12/11 저녁 매니저: 쿠팡 같은 상품 번호 8051760807에 실버만 남음(230,120). 색만 다른 같은 모델이라 실버로 비교(손익분기가 더 엄격해지는 쪽)",
+      "checkedAt": "2026.12.11"
     },
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    "priceLog": [
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 256810,
+        "to": 230120,
+        "source": "쿠팡"
+      }
+    ]
   },
   {
     "store": "amazon",
@@ -5270,12 +5286,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqi3BWS",
     "sample": false,
-    "checkedAt": "2026.11.10 쿠팡 API 매니저",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
     "slug": "amazon-sony-wh-1000xm5",
     "name": "소니 WH-1000XM5 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 327720,
-    "domesticSource": "쿠팡 판매자 상품",
+    "domesticKrw": 307670,
+    "domesticSource": "쿠팡 판매자 상품, 스모키핑크(블랙 옵션 없음)",
     "buyUrl": "https://www.amazon.com/dp/B09XS7JWHH",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8879659697",
     "risks": [
@@ -5285,19 +5301,27 @@
       "국내 정식 A/S 불가"
     ],
     "summary": [
-      "소니 WH-1000XM5 헤드폰(블랙, XM5BK)끼리 비교했어요. 국내 최저가는 쿠팡 판매자 상품이에요.",
+      "소니 WH-1000XM5 헤드폰끼리 비교했어요. 쿠팡엔 블랙이 없어 같은 상품의 스모키핑크 값이에요(색만 달라요). 국내 최저가는 쿠팡 판매자 상품이에요.",
       "아마존가가 {be} 이하일 때 직구각이에요.",
       "쿠팡 로켓배송(실버·핑크)은 이보다 비싸요."
     ],
     "match": {
-      "method": "model",
+      "method": "variant",
       "domestic": "",
       "overseas": "ASIN B09XS7JWHH",
       "model": "Sony WH-1000XM5 블랙(WH1000XM5/B, XM5BK)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색: camelcamelcamel·uniquephoto·슬릭딜에서 블랙 확인, 아마존 화면은 열지 않음)으로 맞춤(11/10 매니저). 쿠팡 판매자 상품 색 옵션 미확인",
-      "checkedAt": "2026.11.10"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색: camelcamelcamel·uniquephoto·슬릭딜에서 블랙 확인, 아마존 화면은 열지 않음)으로 맞춤(11/10 매니저). 쿠팡 판매자 상품 색 옵션 미확인 / 12/11 저녁 매니저: 쿠팡 같은 상품 번호 8879659697에 스모키핑크(PM)만 보임(307,670, 다른 판매자 13곳). 색만 다른 같은 모델이라 그 값으로 비교(손익분기가 더 엄격해지는 쪽)",
+      "checkedAt": "2026.12.11"
     },
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    "priceLog": [
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 327720,
+        "to": 307670,
+        "source": "쿠팡"
+      }
+    ]
   },
   {
     "store": "amazon",
@@ -6641,7 +6665,7 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.20 쿠팡 API 매니저",
+    "checkedAt": "2026.12.11 쿠팡 API 자동(같음)",
     "slug": "amazon-razer-huntsman-v3-pro-tkl",
     "domesticUrl": "https://link.coupang.com/a/iIA5cMwriD",
     "name": "레이저 헌츠맨 V3 프로 TKL 게이밍 키보드 (US 배열)",
@@ -8318,15 +8342,15 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.10 알리 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면·알리 API 매니저 저녁",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9553969101",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009135052399.html",
     "slug": "ali-ravemen-fr500",
     "name": "레이브맨 FR500 자전거 전조등(가민·와후 마운트 호환)",
     "category": "home",
-    "priceKrw": 66509,
-    "domesticKrw": 68210,
-    "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
+    "priceKrw": 67274,
+    "domesticKrw": 96630,
+    "domesticSource": "쿠팡 판매자 상품(로켓 아님, 다른 판매자 2곳 중 최저)",
     "risks": [
       "배송 1~3주",
       "배터리 내장(리튬) 제품이라 배송이 늦거나 막힐 수 있어요",
@@ -8369,6 +8393,20 @@
         "field": "priceKrw",
         "from": 66465,
         "to": 66509,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 68210,
+        "to": 96630,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 66509,
+        "to": 67274,
         "source": "알리"
       }
     ]
