@@ -14,7 +14,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | mixkit-1147.mp3 | Midnight Funk · Michael Ramir C. | Funk · Pop · Motivating | 1:47 | 118 BPM | 조용한 도입(0~16.2초) 뒤 **16.27초에 베이스가 들어옴** → 정답·판정 순간에 맞추기 좋음 | 12/1 일본 한도 퀴즈(곡의 12.2~29.5초) |
 | mixkit-474.mp3 | What About Action? · Diego Nava | House · Dance-Pop | 1:57 | 121 BPM | 처음부터 센 박, 가운데 조용한 구간 뒤 다시 커짐(**63.69초, 128번째 박**) → 조용한 훅 뒤 정답에 맞추기 좋음 | 12/8 반품 환급 퀴즈(곡의 59.72~76.6초) |
-| mixkit-729.mp3 | Pop Track 03 · Lily J | Electronic | 1:37 | 약 109 BPM | 2마디째부터 고르게 센 박 | 아직 안 씀 |
+| mixkit-729.mp3 | Pop Track 03 · Lily J | Electronic | 1:37 | 109.05 BPM(12/11 다시 잼, 첫 박 0.065초) | 첫 두 마디는 조용하고 **3번째 마디(4.47초)부터 곡 전체가 들어옴** → 조용한 훅 뒤 "다 더해 볼게요"에 맞추기 좋음 | 12/15 사이트 소개 1/4 허브(곡의 2.27~19.9초, `tools/tvc/intro_ad.py`) |
 | mixkit-1167.mp3 | Close Up · Michael Ramir C. | Corporate Music | 1:35 | 105 BPM | 차분한 박, 뒤로 갈수록 커짐 | 아직 안 씀 |
 
 받는 주소: `https://assets.mixkit.co/music/<번호>/<번호>.mp3` (예: 1147). 곡 목록 https://mixkit.co/free-stock-music/
