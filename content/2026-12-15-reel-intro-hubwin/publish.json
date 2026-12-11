@@ -1,0 +1,41 @@
+{
+  "approved": false,
+  "approvedBy": "운영자 \"게시해\" 2026-12-11 10:52(미리보기 https://claude.ai/artifact/RbrEDPwMvPY9JtGgdu2yjN 에서 영상·캡션을 보여 준 뒤, 팀장 검수 조건부 게시 가능). 미리보기에 적은 조건: 화면 금액은 게시 날(12/15) 아침 값으로 바꿔 올리고, 그날 판정이 직구각이 아니면 올리지 않음.",
+  "pendingCheck": "운영자 승인은 받았어요. 다만 12/15 아침 조건 확인과 다시 굽기가 끝나기 전에는 자동으로 올라가지 않게 approved를 false로 둬요. 12/15 11:40 전에 매니저(12/15 10:30 아침 점검 세션, docs/status.md 맨 위에 순서 있음)가 livecheck 3개를 확인하고 DATE=12.15로 다시 구운 뒤에만 true로 바꿔 push해요. 하나라도 틀리거나 11:55를 넘기면 false 그대로 두고 그날 릴스는 쉬어요(오후 보충 게시 안 함).",
+  "schedule": "2026-12-15T03:25:00Z",
+  "series": "2026-12-14-week-sns (사이트 소개 릴스 1/4 주 · 박싱데이 앞)",
+  "note": "12/15(화) 12:25 릴스(주 1편) · 사이트 소개 1/4 \"다 더해도 직구각\". 유그린 7in1 USB-C 허브 CM512(ali-ugreen-7in1-usbc-hub), 17.6초(109.05 BPM 32박), 밤 무대(docs/marketing/motion-reference.md 4-2). 음악은 Mixkit 무료 곡 \"Pop Track 03\"(Lily J, Mixkit Stock Music Free License, tools/tvc/music/README.md). 화면 금액은 전부 그날 빌드 값(timeline.js). 12/11 값: 알리 API 일반가 34,501 · 배송 0 · 세금 0 · 쿠팡 59,900 · 25,399원 쌈. 장면표·금액 출처 storyboard.md, 굽기 tools/tvc/intro_ad.py.",
+  "livecheck": {
+    "checkBy": "2026-12-15 11:40 KST 전",
+    "items": [
+      {
+        "what": "그날 빌드 판정",
+        "url": "npm run build → dist/live.json ali-ugreen-7in1-usbc-hub (tools/tvc/intro_ad.py가 스스로 확인하고 아니면 멈춤)",
+        "expect": "verdict good(국내보다 20% 이상 그리고 1만 원 이상 쌈) · 배송비 0 · 세금 0 · 합계가 150달러 아래",
+        "inText": "화면 \"직구각\" 도장 · \"쿠팡보다 ○원 쌈\" · 캡션 \"다 더해도 쿠팡보다 싸게 나왔어요\""
+      },
+      {
+        "what": "알리 무료 배송·가격",
+        "url": "products.json overseasCheckUrl(일반 주소) 또는 우리 /api/item",
+        "expect": "무료 배송 그대로, 일반가(제휴 API 값)가 기록과 크게 다르지 않음",
+        "inText": "화면 \"+ 배송비 0원 · 무료 배송\" · 캡션 \"알리는 무료 배송이고\""
+      },
+      {
+        "what": "쿠팡 상품이 CM512 단품인지",
+        "url": "products.json domesticCheckUrl(일반 주소, 15초 간격). 화면이 막히면 https://www.jikgugak.com/api/coupang 의 상품명으로 확인하고 그 사실을 기록(productUrl은 열지 않음)",
+        "expect": "유그린 7in1 CM512 한 개(묶음·다른 구성 아님), 가격이 기록과 같음",
+        "inText": "화면 \"모델명 CM512 · 구성 7in1 · 모델·옵션 일치\" · 캡션 \"같은 모델로 비교했어요\""
+      }
+    ],
+    "note": "12/11엔 쿠팡 화면이 403이라 공식 API 값으로만 확인. 인스타 프로필 링크가 홈으로 바뀌었는지는 운영자 몫(영상 끝 \"프로필 링크에서\").",
+    "ifChanged": "셋 다 맞으면 DATE=12.15 python -I tools/tvc/intro_ad.py 로 다시 구워(금액·막대·\"가격 12.15 기준\") sync_check 뒤 approved true. 하나라도 틀리면 올리지 않음."
+  },
+  "channels": {
+    "reels": {
+      "video": "publish/reel-intro-hubwin.mp4",
+      "text": "알리 USB-C 허브, 세금 더해도 쌀까? #광고\n\n유그린 USB-C 허브 7in1을 알리와 쿠팡에서 같은 모델로 비교했어요.\n알리는 무료 배송이고, 물건값이 150달러 아래라 관세·부가세도 붙지 않아요.\n그래서 다 더해도 쿠팡보다 싸게 나왔어요. 금액은 영상 끝에 적힌 날짜 기준이에요.\n\n알리 가격표를 볼 때 배송비와 세금까지 더한 값으로 쿠팡과 견줘 보세요.\n\n① 모델명 CM512, 구성 7in1이 같은지 먼저 봤어요\n② 알리 가격은 신규 회원가가 아니라 일반가예요\n③ 알리 배송은 1~2주예요. 급하면 쿠팡이 나아요\n\n💡 가격표 말고 배송비·세금까지 더한 최종가로 비교해요.\n📌 결제 전에 꺼내 보게 저장해 두세요.\n\n직구각 링크로 구매하면 수수료를 받을 수 있어요(구매가는 같아요).\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#알리익스프레스 #USBC허브 #해외직구 #관세계산 #직구각",
+      "shareToFeed": true
+    }
+  },
+  "autoFix": "운영자 12/8 \"금액 넣어\" · 12/11 미리보기: 화면 금액은 게시 날 값으로 다시 구워 게시. 판정이 직구각이 아니면 쉼."
+}
