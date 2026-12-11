@@ -823,11 +823,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.12.05 쿠팡 자동",
+    "checkedAt": "2026.12.12 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 59730,
+    "domesticKrw": 67960,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -884,6 +884,13 @@
         "field": "domesticKrw",
         "from": 69900,
         "to": 59730,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "domesticKrw",
+        "from": 59730,
+        "to": 67960,
         "source": "쿠팡"
       }
     ]
@@ -8468,13 +8475,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.12 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9835304316",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005292253988.html",
     "slug": "ali-fnirsi-dso-tc3",
     "name": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터(3in1)",
     "category": "it",
-    "priceKrw": 62468,
+    "priceKrw": 63236,
     "domesticKrw": 93400,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8507,6 +8514,13 @@
         "from": 47805,
         "to": 62468,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "priceKrw",
+        "from": 62468,
+        "to": 63236,
+        "source": "알리"
       }
     ]
   },
@@ -8518,13 +8532,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 알리 API 매니저 오전",
+    "checkedAt": "2026.12.12 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9836959193",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008545098725.html",
     "slug": "ali-fnirsi-dso152",
     "name": "FNIRSI DSO152 미니 오실로스코프",
     "category": "it",
-    "priceKrw": 33844,
+    "priceKrw": 34260,
     "domesticKrw": 48600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8556,6 +8570,13 @@
         "from": 29106,
         "to": 33844,
         "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "priceKrw",
+        "from": 33844,
+        "to": 34260,
+        "source": "알리"
       }
     ]
   },
