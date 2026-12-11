@@ -3199,10 +3199,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 자동",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
-    "priceKrw": 29735,
+    "priceKrw": 29135,
     "domesticKrw": 35570,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -3212,8 +3212,8 @@
     ],
     "summary": [
       "옵티멈뉴트리션 미분화 크레아틴 캡슐 100정(1정당 1.25g, 2정 2.5g)끼리 비교했어요. 국내는 쿠팡 로켓직구예요.",
-      "하나만 사면 배송비 ₩6,000이 붙어 아이허브가 쿠팡보다 {diff}({pct}) 비싸요.",
-      "다른 영양제와 ₩40,000 이상 담아 배송비가 없어지면 아이허브가 조금 싸지만, 차이가 작아 쿠팡 로켓직구를 먼저 보세요."
+      "하나만 사면 배송비 ₩6,000이 붙어서, 다 더하면 쿠팡과 차이가 {diff}({pct})뿐이에요. 두 곳 가격이 자주 바뀌니 살 때 같이 보세요.",
+      "다른 영양제와 ₩40,000 이상 담으면 배송비가 없어져 아이허브 쪽이 더 싸져요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/65105319?itemId=18840511862&vendorItemId=3531655111",
     "overseasCheckUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
@@ -3296,6 +3296,13 @@
         "from": 32690,
         "to": 35570,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 29735,
+        "to": 29135,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -8162,10 +8169,10 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.08 저녁",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-now-rhodiola-500-120",
     "name": "나우푸드 로디올라(홍경천) 500mg 베지캡슐 120정",
-    "priceKrw": 38982,
+    "priceKrw": 38196,
     "domesticKrw": 77600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-rhodiola-500-mg-120-veg-capsules/123463",
@@ -8193,7 +8200,17 @@
       "checkedAt": "2026.11.25"
     },
     "domesticUrl": "https://link.coupang.com/a/iXvkJ6zcoC",
-    "image": "https://ads-partners.coupang.com/image1/95UooRyKh39WTa7N95crGiURUQUSHShtpTCZZ9oKmQYvXJNrDrteW5zAzmSyQ15EQd7ahS2GV9XYIOIHlkGpOKVM-5XTbrwDEu4fgwDzIQwDllj0lSHq3FxRjPh7LOfTAOOnoaWGDJy5_5On6dabv-2A-ELoi5RVyodpIOcVTTVc-GwUI_JZf_yz48NIsRNknF9FfJniR2XT8r-P1di0lBqgl8U575blkKo06AJWYSHUcFz35QVNhdwW66XA-ygb5oaFJeoE3KqNjNEcNp4oZqxQD-5Pq_nZ0WhiX-99vZRQ8tC0S3vywh9_4yHbTVplmlzKIqaHprxVPVGlKI0tVkg0gwBcODmqkQQhy1GByYilE3OFnYkjlJC9XndYlhbuF_D5XI88Tb8zr1qCt5Irj9ZkCaxVDKn1zaV-FXqy1PjSMqYhYWnXuwKjVd3BzspFcH-6CwbfCQdYtR3C_tK6keY8l_arsFOZHqRVhuHqaMR9qWhArX5XuyP9LgObNrPgNuEzfagfpmpDQaP6PGVxIb6MD2GpC6_v8vbn"
+    "priceLog": [
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 38982,
+        "to": 38196,
+        "source": "아이허브 화면(매니저 오전)"
+      }
+    ],
+    "imageSkip": "12/11 매니저: 쿠팡 제공 사진이 120정 2병 묶음 사진('2' 표시)이라 1병 비교와 안 맞아 안 씀",
+    "hidden": "2026-12-11 숨김: 쿠팡 77,600원이 120정 2병 묶음 값으로 보여요(쿠팡 제공 사진이 2병 + '2' 표시, 같은 상품 번호 356512에 '3개' 126,500원 줄도 있음). 1병 값이면 판정이 직구각이 아니라서, 쿠팡 일반 주소 화면에서 수량 옵션을 확인한 뒤 고쳐서 해제"
   },
   {
     "store": "aliexpress",
