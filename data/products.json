@@ -10,10 +10,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynB86MpNI",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-omega-3-premium-fish-oil-100-fish-gelatin-softgels-1-100-mg-per-softgel/62118",
     "sample": false,
-    "checkedAt": "2026.12.01 오전",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-omega3-premium-100",
     "name": "캘리포니아골드뉴트리션 오메가3 프리미엄 피쉬 오일 100정",
-    "priceKrw": 16579,
+    "priceKrw": 16244,
     "domesticKrw": 31170,
     "domesticSource": "쿠팡 1개, 무료배송",
     "risks": [
@@ -58,6 +58,13 @@
         "from": 16471,
         "to": 16579,
         "source": "매니저 브라우저 확인"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 16579,
+        "to": 16244,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -72,10 +79,10 @@
     "domesticUrl": "https://link.coupang.com/a/ibpAfOIwSW",
     "buyUrl": "https://kr.iherb.com/pr/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-tablets-100-mg-per-tablet/16567",
     "sample": false,
-    "checkedAt": "2026.12.01 오전",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-doctors-best-magnesium-240",
     "name": "닥터스베스트 고흡수 마그네슘 240정 (1정당 100mg)",
-    "priceKrw": 28026,
+    "priceKrw": 27460,
     "domesticKrw": 18790,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(무료배송)",
     "risks": [
@@ -176,6 +183,13 @@
         "from": 27844,
         "to": 28026,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 28026,
+        "to": 27460,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -540,7 +554,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9njDsi",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "slug": "ali-aula-f75-keyboard",
     "name": "AULA F75 무선 기계식 키보드 (씨솔트블루·회목축)",
     "priceKrw": 53100,
@@ -1614,13 +1628,13 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 쿠팡 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 54000,
-    "domesticSource": "쿠팡 일반판매가(와우 49,780), 로켓배송",
+    "domesticKrw": 56400,
+    "domesticSource": "쿠팡 일반할인가(와우 47,600), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
     "risks": [
@@ -1671,6 +1685,13 @@
         "from": 54400,
         "to": 54000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 54000,
+        "to": 56400,
+        "source": "쿠팡 화면(매니저 오전, 일반할인가)"
       }
     ],
     "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
@@ -2259,10 +2280,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4TgU9I",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-jarro-dophilus-eps-120-veggie-caps-5-billion-cfu-per-capsule/7006",
     "sample": false,
-    "checkedAt": "2026.12.01 오전",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-dophilus-eps-120",
     "name": "자로우 도피러스 EPS 유산균 100억 CFU 120캡슐",
-    "priceKrw": 52270,
+    "priceKrw": 43530,
     "domesticKrw": 31880,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2364,6 +2385,13 @@
         "from": 51931,
         "to": 52270,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 52270,
+        "to": 43530,
+        "source": "아이허브 화면(매니저 오전, 할인가)"
       }
     ]
   },
@@ -3650,12 +3678,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.10 알리 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
     "priceKrw": 66627,
-    "domesticKrw": 74300,
-    "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 최저가, 쿠팡 API 기준·색 미확인), 국내 정식 판매 없음",
+    "domesticKrw": 96840,
+    "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
     "risks": [
       "배송 1~2주",
@@ -3665,7 +3693,7 @@
     ],
     "summary": [
       "에디파이어 공식 스토어의 에보버즈 프로와 쿠팡 같은 상품 번호를 비교했어요.",
-      "알리가 {diff}({pct}) 싸지만 기준(20%·₩10,000)에 못 미쳐 애매해요. 쿠팡에 더 싼 판매자가 다시 들어왔어요.",
+      "알리가 {diff}({pct}) 싸서 직구각이에요. 12월 들어 쿠팡 해외 판매자 가격이 올랐어요.",
       "쿠팡엔 국내 정식판이 없고 해외 판매자 상품만 있어요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340326719?itemId=27699634076",
@@ -3750,6 +3778,13 @@
         "from": 65547,
         "to": 66627,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 74300,
+        "to": 96840,
+        "source": "쿠팡 화면(매니저 오전, 다른 판매자 16곳 중 최저)"
       }
     ]
   },
@@ -4171,14 +4206,14 @@
     "category": "supplement",
     "origin": "us",
     "method": "express",
-    "shipKrw": 0,
-    "shipNote": "₩40,000 이상이라 배송비 없음",
+    "shipKrw": 6000,
+    "shipNote": "₩40,000 미만이라 배송비 ₩6,000",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.01 오전",
+    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-organic-spirulina-720",
     "name": "캘리포니아골드뉴트리션 유기농 스피룰리나 500mg 720정",
-    "priceKrw": 41759,
+    "priceKrw": 30687,
     "domesticKrw": 56400,
     "domesticUrl": "https://link.coupang.com/a/ic5kAVDfDE",
     "domesticSource": "쿠팡 ₩49,700 + 배송비 ₩6,700",
@@ -4193,7 +4228,7 @@
     ],
     "summary": [
       "캘리포니아골드뉴트리션 유기농 스피룰리나 500mg 720정끼리 비교했어요.",
-      "쿠팡은 배송비 6,700원이 따로 붙어요. 아이허브가 {diff}({pct}) 싸고, 4만 원이 넘어 배송비도 없어요.",
+      "쿠팡은 배송비 6,700원이 따로 붙어요. 아이허브는 할인으로 4만 원 아래라 배송비 6,000원이 붙지만, 그래도 {diff}({pct}) 싸요.",
       "아이허브 화면의 할인 코드는 빼고 1회 구매가로 비교했어요."
     ],
     "match": {
@@ -4226,6 +4261,20 @@
         "from": 41488,
         "to": 41759,
         "source": "매니저 브라우저 확인"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "priceKrw",
+        "from": 41759,
+        "to": 30687,
+        "source": "아이허브 화면(매니저 오전, 할인가)"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "shipKrw",
+        "from": 0,
+        "to": 6000,
+        "source": "4만 원 미만이라 배송비"
       }
     ]
   },
@@ -4327,12 +4376,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXNeD8u",
     "sample": false,
-    "checkedAt": "2026.11.26 쿠팡 자동",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "slug": "amazon-beats-solo-4",
     "name": "비츠 솔로 4 무선 헤드폰",
     "category": "audio",
-    "domesticKrw": 201750,
-    "domesticSource": "쿠팡, 로켓배송",
+    "domesticKrw": 188300,
+    "domesticSource": "쿠팡, 로켓배송(매트 블랙 옵션)",
     "buyUrl": "https://www.amazon.com/dp/B0CZPLV566",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8163708318",
     "risks": [
@@ -4362,6 +4411,13 @@
         "from": 179000,
         "to": 201750,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.11",
+        "field": "domesticKrw",
+        "from": 201750,
+        "to": 188300,
+        "source": "쿠팡 화면(매니저 오전, 매트 블랙)"
       }
     ]
   },
@@ -6639,7 +6695,7 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.16 쿠팡 API 매니저",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "slug": "amazon-shure-mv7-plus-white",
     "domesticUrl": "https://link.coupang.com/a/iIA5cQylyK",
     "name": "슈어 MV7+ 팟캐스트 마이크 (화이트)",
@@ -8210,7 +8266,7 @@
       }
     ],
     "imageSkip": "12/11 매니저: 쿠팡 제공 사진이 120정 2병 묶음 사진('2' 표시)이라 1병 비교와 안 맞아 안 씀",
-    "hidden": "2026-12-11 숨김: 쿠팡 77,600원이 120정 2병 묶음 값으로 보여요(쿠팡 제공 사진이 2병 + '2' 표시, 같은 상품 번호 356512에 '3개' 126,500원 줄도 있음). 1병 값이면 판정이 직구각이 아니라서, 쿠팡 일반 주소 화면에서 수량 옵션을 확인한 뒤 고쳐서 해제"
+    "hidden": "2026-12-11 숨김: 쿠팡 77,600원은 120정 2개 값(+ 배송비 18,800 = 96,400, 판매자 스토리밸리). 12/11 오전 매니저 쿠팡 화면 확인: 같은 상품 번호 356512의 120정에는 2개 옵션뿐(1개 옵션 없음, 60정 1개 63,400). 1병 값이 없어 같은 구성 비교가 안 되니 120정 1개 쿠팡 상품을 찾을 때까지 숨김"
   },
   {
     "store": "aliexpress",
@@ -8726,7 +8782,7 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 쿠팡 API 매니저",
+    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
