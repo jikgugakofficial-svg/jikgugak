@@ -11,18 +11,19 @@
     },
     "ali-aula-f75-keyboard": {
       "itemId": "1005007099240050",
-      "at": "2026-12-03T21:51:29.307Z",
+      "at": "2026-12-11T04:47:26.974Z",
       "recordedKrw": 53100,
       "found": true,
-      "apiPrice": 91315,
+      "apiPrice": 91419,
       "result": "held"
     },
     "ali-qcy-t13-earbuds": {
       "itemId": "1005005042789596",
-      "at": "2026-12-03T21:51:31.748Z",
-      "recordedKrw": 24412,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-11T04:47:28.611Z",
+      "recordedKrw": 28225,
+      "found": true,
+      "apiPrice": 28531,
+      "result": "applied"
     },
     "ali-qcy-h3-anc-headphones": {
       "itemId": "1005012204345276",
@@ -122,11 +123,11 @@
     },
     "ali-ugreen-nexode-air-65w": {
       "itemId": "1005012274502051",
-      "at": "2026-12-03T21:51:32.061Z",
-      "recordedKrw": 33045,
+      "at": "2026-12-11T04:47:29.321Z",
+      "recordedKrw": 42140,
       "found": true,
-      "apiPrice": 42140,
-      "result": "held"
+      "apiPrice": 36154,
+      "result": "applied"
     },
     "ali-baseus-bowie-mc2-air": {
       "itemId": "1005010724623265",
@@ -404,5 +405,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-12-10T10:50:58.012Z"
+  "updatedAt": "2026-12-11T04:47:30.114Z"
 }
