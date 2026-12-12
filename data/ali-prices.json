@@ -99,11 +99,11 @@
     },
     "ali-baseus-bowie-mh1": {
       "itemId": "1005007015955340",
-      "at": "2026-12-04T19:55:39.971Z",
-      "recordedKrw": 86753,
+      "at": "2026-12-12T12:00:54.395Z",
+      "recordedKrw": 95731,
       "found": true,
-      "apiPrice": 95731,
-      "result": "applied"
+      "apiPrice": 79255,
+      "result": "held"
     },
     "ali-moondrop-chu2": {
       "itemId": "1005006499470555",
@@ -131,10 +131,10 @@
     },
     "ali-baseus-bowie-mc2-air": {
       "itemId": "1005010724623265",
-      "at": "2026-12-04T19:55:39.242Z",
-      "recordedKrw": 37884,
+      "at": "2026-12-12T12:00:53.665Z",
+      "recordedKrw": 40914,
       "found": true,
-      "apiPrice": 40914,
+      "apiPrice": 45969,
       "result": "applied"
     },
     "ali-simgot-ew300": {
@@ -343,11 +343,11 @@
     },
     "ali-nitecore-ap01": {
       "itemId": "1005012029682239",
-      "at": "2026-12-04T19:55:37.076Z",
-      "recordedKrw": 26896,
+      "at": "2026-12-12T12:00:51.634Z",
+      "recordedKrw": 31078,
       "found": true,
-      "apiPrice": 35187,
-      "result": "held"
+      "apiPrice": 31461,
+      "result": "applied"
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "itemId": "1005010586936330",
@@ -404,5 +404,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-12-11T22:27:07.058Z"
+  "updatedAt": "2026-12-12T12:00:55.244Z"
 }

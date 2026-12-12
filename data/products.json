@@ -905,11 +905,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Iw36i",
     "sample": false,
-    "checkedAt": "2026.12.05 쿠팡 자동",
+    "checkedAt": "2026.12.12 쿠팡 자동",
     "slug": "amazon-sony-wh-1000xm6",
     "name": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 462800,
+    "domesticKrw": 449000,
     "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 459,750~), 무료배송 · 내일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0F3QJLD3B",
     "risks": [
@@ -973,6 +973,13 @@
         "field": "domesticKrw",
         "from": 468000,
         "to": 462800,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "domesticKrw",
+        "from": 462800,
+        "to": 449000,
         "source": "쿠팡"
       }
     ]
@@ -6097,14 +6104,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.05 알리 자동",
+    "checkedAt": "2026.12.12 알리 자동",
     "slug": "ali-baseus-bowie-mc2-air",
     "domesticUrl": "https://link.coupang.com/a/iBYTJ0WdY4",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cmw60uOJpAqeUVXDbUeL1qHvdQeWl41L7J9jgxvoVM1R9UKRrh8QGFfHBBqdQtmWnpeCj02R0JNpBCr6mKkuXcVeuBmi1rMXY9U5GAcz8p08Y6tvms82Cp3rHA4q0Vx8lnVkZxGZwPX4iJ7W10HgPTHacHe1T4qgHwWblWy2ThjzG5we4U5aiTuHGQVUWxQb851chv3mHlQL6AP3H8cXYZozm6moOB8oW4AhYbkjbDV2Nj9AiBeaQLHahtIvOJNcCPp9THhjE0GUAKatsELtE00p4kCCRi73cJbHeOvT6HusBsZdK8ArShAvvIb99V4W2knlVNf4B6TNLfsnI5PwdDD3E8D9PcevmKVwOAOauwBUfl6BVkaZbuAvIULL456jZAusoeT0U5m6SCjXfhXK9Y358giPjm65fOoo6ZXvxlOuqSvCbyiDtKfExVWiNFfGU4ooK89yOL2ijSfDZ3cJOjjeBmPU4GihTz3357D0VYLV9xMP580h6FDEt9waUSfwEx7szJWLGepq4kmqjwnIoqwxKKPjRIfR0xtGVdV5tNQXXEffjmSKl9H7b5o1jbUlQFtM3o04vpSpu5yEnwddKaZYkpwCJcISk9DkXdARAvsSgsWWDnqqpmKyCOsRFtMJC2Q5LvNC5J2pCeev0I74qlJjkx0tB1tDj5ny3OEMdW9RrhSbA7IdfGafvkyW8vPHxdXLXHUEebxIQ8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb361503483724ba6af2f43c65fc618ccy.png",
     "name": "베이스어스 보위 MC2 에어 오픈형 이어클립 이어폰",
     "category": "audio",
-    "priceKrw": 40914,
+    "priceKrw": 45969,
     "domesticKrw": 68900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9685144131",
@@ -6129,13 +6136,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 41212,
-        "to": 41106,
-        "source": "알리"
-      },
       {
         "at": "2026.11.14",
         "field": "priceKrw",
@@ -6197,6 +6197,13 @@
         "field": "priceKrw",
         "from": 37884,
         "to": 40914,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "priceKrw",
+        "from": 40914,
+        "to": 45969,
         "source": "알리"
       }
     ]
@@ -7774,11 +7781,11 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.08 쿠팡 자동",
+    "checkedAt": "2026.12.12 쿠팡 자동",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
     "priceKrw": 25267,
-    "domesticKrw": 43540,
+    "domesticKrw": 42610,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-sunflower-lecithin-pure-powder-1-lb-454-g/59514",
@@ -7862,6 +7869,13 @@
         "from": 43810,
         "to": 43540,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "domesticKrw",
+        "from": 43540,
+        "to": 42610,
+        "source": "쿠팡"
       }
     ]
   },
@@ -7873,14 +7887,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.08 쿠팡 자동",
+    "checkedAt": "2026.12.12 쿠팡 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9780240425",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007443357573.html",
     "slug": "ali-ugreen-nexode-mini-100w-12000",
     "name": "유그린 넥소드 미니 100W 보조배터리 12000mAh",
     "category": "it",
     "priceKrw": 75918,
-    "domesticKrw": 105000,
+    "domesticKrw": 111900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
       "배송 2~3주 (11/23 화면 기준 12/8~18 도착)",
@@ -7933,6 +7947,13 @@
         "field": "domesticKrw",
         "from": 103700,
         "to": 105000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "domesticKrw",
+        "from": 105000,
+        "to": 111900,
         "source": "쿠팡"
       }
     ]
@@ -8637,13 +8658,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 알리 API 매니저 오전",
+    "checkedAt": "2026.12.12 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 31078,
+    "priceKrw": 31461,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8675,6 +8696,13 @@
         "from": 26896,
         "to": 31078,
         "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.12",
+        "field": "priceKrw",
+        "from": 31078,
+        "to": 31461,
+        "source": "알리"
       }
     ]
   },
