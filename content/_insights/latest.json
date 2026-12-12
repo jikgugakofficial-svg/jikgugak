@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-11T07:04:08.729Z",
+  "at": "2026-12-12T07:00:51.244Z",
   "window": "최근 7일",
   "instagram": {
     "profile": {
-      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AA4Xj2nes0asdqcIevJrou9\"}"
+      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARlSsMkc-HlPER5QZLF4f5X\"}"
     },
     "account7d": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A1oQ5ObPd8Nd38ES5iOsJfI\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AecBqXwfUSLvV56owmOojF4\"}"
     },
     "account7dBasic": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AEV3Qrd34hp0nNn5VRfJJMO\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMERnURF6ZFAOf9i69zCO4_\"}"
     },
     "media": [],
-    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AH05i9XcYfbnj_aBUlPGm4m\"}"
+    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ASdO2ytO-e87BXEXlr_kjhc\"}"
   },
   "threads": {
     "profile": {
@@ -23,13 +23,13 @@
       "username": "jikgugak.official"
     },
     "account7d": {
-      "views": 19,
+      "views": 4,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "clicks": null,
-      "followers_count": 101
+      "followers_count": 100
     },
     "posts": [
       {
@@ -39,7 +39,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 장바구니를 같은 판매자에게서 같은 날 여러 번 결제했다면, 금액을 합쳐서 계산해 보세요.",
         "insights": {
-          "views": 21,
+          "views": 24,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -54,7 +54,7 @@
         "hasLink": false,
         "firstLine": "(광고) 우체국으로 온 직구에 '통관절차 수수료' 안내가 왔다면, 그건 관세가 아니에요.",
         "insights": {
-          "views": 11,
+          "views": 14,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -84,7 +84,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구각에 올린 알리·아이허브 상품, 쇼핑몰별로 나눠 보니 결과가 반대였어요(12.3 기준).",
         "insights": {
-          "views": 36,
+          "views": 39,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -159,7 +159,7 @@
         "hasLink": false,
         "firstLine": "(광고) 아이허브 상품 23개를 쿠팡이랑 비교했어요. 쿠팡이 더 싼 건 몇 개였을까요?",
         "insights": {
-          "views": 46,
+          "views": 47,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -219,7 +219,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프에 영양제 담을 때, 200달러까지 괜찮을까요?",
         "insights": {
-          "views": 46,
+          "views": 47,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -512,14 +512,19 @@
   },
   "site": {
     "window": "최근 30일(방문은 11/19부터 셈)",
-    "visits30": 241,
-    "pageviews30": 292,
-    "visits7": 51,
+    "visits30": 250,
+    "pageviews30": 304,
+    "visits7": 47,
     "daily": [
       {
-        "day": "20261211",
+        "day": "20261212",
         "visit": 6,
-        "pv": 6
+        "pv": 8
+      },
+      {
+        "day": "20261211",
+        "visit": 9,
+        "pv": 10
       },
       {
         "day": "20261210",
@@ -580,29 +585,24 @@
         "day": "20261129",
         "visit": 5,
         "pv": 5
-      },
-      {
-        "day": "20261128",
-        "visit": 3,
-        "pv": 3
       }
     ],
     "visitsBySource": {
-      "direct": 201,
+      "direct": 207,
       "naver_blog": 16,
-      "chatgpt.com": 14,
+      "chatgpt.com": 16,
+      "instagram": 5,
       "naver": 5,
-      "instagram": 4,
       "gemini": 1
     },
     "landing": {
-      "/": 98,
-      "/p": 87,
-      "/calculator": 23,
+      "/": 100,
+      "/p": 92,
+      "/calculator": 24,
       "/calendar": 6,
+      "/guide/duty-vat-formula": 5,
       "/deals/1111": 5,
       "/deals/blackfriday": 5,
-      "/guide/duty-vat-formula": 4,
       "/guide/black-friday-direct-duty": 4,
       "/sale": 3,
       "/guide/us-direct-200-dollar-limit": 3,
@@ -610,17 +610,16 @@
       "/guide/customs-vs-payment-rate": 1,
       "/guide/overseas-return-duty-refund": 1
     },
-    "clicks30": 19,
+    "clicks30": 21,
     "clicksBySource": {
-      "direct": 16,
-      "chatgpt.com": 1,
-      "naver": 1,
-      "google": 1
+      "direct": 17,
+      "chatgpt.com": 3,
+      "naver": 1
     },
     "clicksByStore": {
-      "coupang": 14,
+      "coupang": 17,
       "aliexpress": 3,
-      "amazon": 2
+      "amazon": 1
     }
   }
 }
