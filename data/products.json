@@ -3882,11 +3882,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/icLoGHV3gy",
     "sample": false,
-    "checkedAt": "2026.12.07 알리 API 매니저 오전",
+    "checkedAt": "2026.12.13 쿠팡 자동",
     "slug": "ali-baseus-inspire-xh1",
     "name": "베이스어스 인스파이어 XH1 노이즈캔슬링 헤드폰 (Sound by Bose)",
     "priceKrw": 196595,
-    "domesticKrw": 326900,
+    "domesticKrw": 316300,
     "domesticSource": "쿠팡 해외 판매자, 코스믹 블랙, 무료배송(국내 정식 판매 없음)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C27y349f6dLxpGxw0ruz6J5gZhLNS4iyjYDmpb5aNOZEzWD8P54TQMFzGcsDGcyHAym9Rwk7L6Z3lmA7sM4hBsWvgt6f3mrBU2JTj9hcpwGwStMNKP8cZ7Af2tGgWGYloaYuu0LjBOznWf7tunuIZwE5eEhfrxG9cBcmKSSZHPw9pAN5AC104xN2Sl7vqDPpLn9OaqAb2ctuz2WjOe15tCnywLcIA6NlutrPLwrDthkNnJ348grTpjjsHq8yBbfHFiZBGIxI6kVSMI4AXGWS0sc3X7SX0EDwFfPPXlm8KpLkdZg4ojJXEonur2j3erkTyYTyBzQwrbG73MsZ52HpF8drVI4ni6PIC9kn6obSk24JQpbBt5Fsf7VV3i2q82Yz5JmMc8MkI1OVH6ZjDR6870m8rqkdAP5bZFmHUwIx0FMgJ4kc27qryAQARZtxDfr3vck38E4lAWZHHHszQwsOQ9ufLtLnezIAdXCSdGODxRxmSbgs3Qu87GLXd1JAYEUKU7SXlEyOAzZgVyYh5NUhKqFcAgt82TCE32yPh1ZMTrSsDWOeg7LiriTpID11nYLQq2KMWDsRH9IMPNCwONZPheyO8Q2PiFwty2m6D5vURCMwCoy7Ui4uOTNeBao2qHN71iXyDu7Tw8vXJhI4lBEcYx2dw1brmmFXvooYMN8bVScrdgIIk6Qz6rwQNQ7M2ZGgB6YWF354d81lfp",
     "risks": [
@@ -3912,20 +3912,6 @@
       "checkedAt": "2026.10.28"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 179541,
-        "to": 179103,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 179103,
-        "to": 178638,
-        "source": "알리"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -3988,6 +3974,13 @@
         "from": 175539,
         "to": 196595,
         "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.13",
+        "field": "domesticKrw",
+        "from": 326900,
+        "to": 316300,
+        "source": "쿠팡"
       }
     ]
   },
@@ -5810,14 +5803,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.05 알리 자동",
+    "checkedAt": "2026.12.13 알리 자동",
     "slug": "ali-moondrop-chu2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVuRlEi",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CogRJU9pVzmRNozV57SjUb6HvXXuvLYXy1ujDWvXn9OHhrHTTaPMZbocE9o4j3zfdDLP5MclN9nwQ6u1Sc3zFGwDzw7RlANvhZY34q4oqn3SO0CupnZQ15xSTqZYFzKIDanIZIdzY4nKYcaSkZ3GzDEVarMMVFD7evrX5YRBEku9A4VWgMbjAEGhUhLzl1uBnnR4gUM6USijvpyV9Ih8qPVYDJhMuQ9mCfdkvUm3e2Qas4Zjy68uhwPmkwHXrBWnd6qzoaQJtKLq84Z5V7cIySkmKY5Zl6Nnf86tplRSJ6revVTWNM5YtOLetZXnkbqXljuG21YxDg6LI5WXWwLLd119a0SEolIDHG72wbwVPYcUOBonOsXSXAgOAS7kk05H0v5oO5BclK6a7RrdgztNo8ZZR5wWixwwRFYGDLg7gDDSnBJotIiZSgZohDwtbFsOecvCEFwBUImpqN7Ke5MHXJCnXfN1LbrPAd7ml2dgyNkemlpSV2o5lGohdbIwHD2XmFreaJjRmeAxVVjJrS7lNQo2IcZkyiFPjjXH1AL45th2TLXJrIrpnjl47skmnbet8Fm9qb8I1DuPvCrTI0sY4u3P8Twe118PLScG6EDU3cP4PcSU5ftt4YLSquEiFTCcvT9LPPxFTxu5wtyTw36vPWGda0TYiuYGchCpWNOLcE4KbUlkPEMQXu5zC3pDFJEdFoE8UINkH3Lbvm",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71478de1cc0042f1b3e41ec3f5d2177dg.jpg",
     "name": "문드롭 츄2 (CHU II) 유선 인이어 이어폰",
     "category": "audio",
-    "priceKrw": 31173,
+    "priceKrw": 31557,
     "domesticKrw": 98800,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9725175748",
@@ -5868,6 +5861,13 @@
         "field": "priceKrw",
         "from": 32773,
         "to": 31173,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.13",
+        "field": "priceKrw",
+        "from": 31173,
+        "to": 31557,
         "source": "알리"
       }
     ]
@@ -6617,12 +6617,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 자동",
+    "checkedAt": "2026.12.13 쿠팡 자동",
     "slug": "amazon-marshall-emberton-3",
     "domesticUrl": "https://link.coupang.com/a/iDBoEc0TRI",
     "name": "마샬 엠버튼 3 블루투스 스피커 (블랙 앤 브라스)",
     "category": "audio",
-    "domesticKrw": 249640,
+    "domesticKrw": 232960,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://www.amazon.com/dp/B0DDCJMDJC",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9225565449",
@@ -6666,6 +6666,13 @@
         "field": "domesticKrw",
         "from": 260240,
         "to": 249640,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.13",
+        "field": "domesticKrw",
+        "from": 249640,
+        "to": 232960,
         "source": "쿠팡"
       }
     ]
@@ -7202,14 +7209,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.13 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9719002042",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009920180201.html",
     "slug": "ali-baseus-bowie-mp1",
     "domesticUrl": "https://link.coupang.com/a/iKe171rCO4",
     "name": "베이스어스 보위 MP1 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 49668,
+    "priceKrw": 50279,
     "domesticKrw": 135900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7275,6 +7282,13 @@
         "from": 45628,
         "to": 49668,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.13",
+        "field": "priceKrw",
+        "from": 49668,
+        "to": 50279,
+        "source": "알리"
       }
     ]
   },
@@ -7286,14 +7300,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.13 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9498763335",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005589751589.html",
     "slug": "ali-truthear-zero-red",
     "domesticUrl": "https://link.coupang.com/a/iKe175DaRo",
     "name": "트루히어 x 크리나클 제로:레드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 74901,
+    "priceKrw": 75824,
     "domesticKrw": 126870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7346,6 +7360,13 @@
         "from": 76092,
         "to": 74901,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.13",
+        "field": "priceKrw",
+        "from": 74901,
+        "to": 75824,
+        "source": "알리"
       }
     ]
   },
