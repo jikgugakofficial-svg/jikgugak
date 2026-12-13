@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-12T07:00:51.244Z",
+  "at": "2026-12-13T05:34:53.219Z",
   "window": "최근 7일",
   "instagram": {
     "profile": {
-      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARlSsMkc-HlPER5QZLF4f5X\"}"
+      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Asn13Hh_LN28VRb8ggo3Nop\"}"
     },
     "account7d": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AecBqXwfUSLvV56owmOojF4\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALSHHojLnkX1QvaFqZIaepM\"}"
     },
     "account7dBasic": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMERnURF6ZFAOf9i69zCO4_\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9tSTIfrHvTRqJCBF1iRRjf\"}"
     },
     "media": [],
-    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ASdO2ytO-e87BXEXlr_kjhc\"}"
+    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A2-ft2E6pdjnDRFe5775N9q\"}"
   },
   "threads": {
     "profile": {
@@ -23,7 +23,7 @@
       "username": "jikgugak.official"
     },
     "account7d": {
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
@@ -512,14 +512,19 @@
   },
   "site": {
     "window": "최근 30일(방문은 11/19부터 셈)",
-    "visits30": 250,
-    "pageviews30": 304,
-    "visits7": 47,
+    "visits30": 257,
+    "pageviews30": 311,
+    "visits7": 49,
     "daily": [
       {
+        "day": "20261213",
+        "visit": 2,
+        "pv": 2
+      },
+      {
         "day": "20261212",
-        "visit": 6,
-        "pv": 8
+        "visit": 11,
+        "pv": 13
       },
       {
         "day": "20261211",
@@ -580,24 +585,19 @@
         "day": "20261130",
         "visit": 8,
         "pv": 8
-      },
-      {
-        "day": "20261129",
-        "visit": 5,
-        "pv": 5
       }
     ],
     "visitsBySource": {
-      "direct": 207,
+      "direct": 213,
+      "chatgpt.com": 17,
       "naver_blog": 16,
-      "chatgpt.com": 16,
       "instagram": 5,
       "naver": 5,
       "gemini": 1
     },
     "landing": {
-      "/": 100,
-      "/p": 92,
+      "/": 102,
+      "/p": 97,
       "/calculator": 24,
       "/calendar": 6,
       "/guide/duty-vat-formula": 5,
@@ -610,14 +610,14 @@
       "/guide/customs-vs-payment-rate": 1,
       "/guide/overseas-return-duty-refund": 1
     },
-    "clicks30": 21,
+    "clicks30": 17,
     "clicksBySource": {
-      "direct": 17,
+      "direct": 13,
       "chatgpt.com": 3,
       "naver": 1
     },
     "clicksByStore": {
-      "coupang": 17,
+      "coupang": 13,
       "aliexpress": 3,
       "amazon": 1
     }
