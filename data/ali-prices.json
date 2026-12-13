@@ -115,11 +115,10 @@
     },
     "ali-fosi-q4": {
       "itemId": "1005002448803062",
-      "at": "2026-12-05T11:15:02.907Z",
-      "recordedKrw": 47434,
-      "found": true,
-      "apiPrice": 52867,
-      "result": "applied"
+      "at": "2026-12-13T20:24:23.672Z",
+      "recordedKrw": 52867,
+      "found": false,
+      "note": "not_found"
     },
     "ali-ugreen-nexode-air-65w": {
       "itemId": "1005012274502051",
@@ -218,19 +217,19 @@
     },
     "ali-tangzu-waner-sg2-red-lion": {
       "itemId": "1005011615420740",
-      "at": "2026-12-05T11:14:59.889Z",
-      "recordedKrw": 24382,
+      "at": "2026-12-13T20:24:20.434Z",
+      "recordedKrw": 29153,
       "found": true,
-      "apiPrice": 29480,
-      "result": "held"
+      "apiPrice": 29769,
+      "result": "applied"
     },
     "ali-sonoff-minir4": {
       "itemId": "1005005260044338",
-      "at": "2026-12-05T11:15:02.488Z",
-      "recordedKrw": 11378,
+      "at": "2026-12-13T20:24:22.843Z",
+      "recordedKrw": 12881,
       "found": true,
-      "apiPrice": 13423,
-      "result": "held"
+      "apiPrice": 13589,
+      "result": "applied"
     },
     "ali-redragon-k530-pro": {
       "itemId": "1005004887739101",
@@ -404,5 +403,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-12-13T04:56:30.579Z"
+  "updatedAt": "2026-12-13T20:24:24.326Z"
 }

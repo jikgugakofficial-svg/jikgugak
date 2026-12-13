@@ -707,7 +707,7 @@
       "model": "W820NB Plus",
       "cat": "audio",
       "why": "퀘이사존 2026 알리 핫딜 $34.54, 코인샵 $28 댓글(앤커 Q45와 비교 질문)",
-      "at": "2026-12-04T11:17:24.097Z",
+      "at": "2026-12-13T20:22:48.497Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -719,7 +719,7 @@
       "model": "26250mAh",
       "cat": "it",
       "why": "퀘이사존 2026.04 병행 14.8만 원 vs 앤커코리아 정발 20만 원대 글(국내 정발과 가격 차 큼)",
-      "at": "2026-12-04T11:17:28.308Z",
+      "at": "2026-12-13T20:22:52.419Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -729,7 +729,7 @@
           "name": "앤커 프라임 파워뱅크 26250mAh 300W 보조배터리 고속충전 대용량 노트북 기내용 여행용 맥북 갤럭시탭 PPS, 블랙, A110A",
           "price": 219900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/h__EDDqEtdctUVEjh6xRrPwvcqc5paykkK5L7Y37pi58eqokXVndhJNRMKuq0j6FqalrABHziELjaH1I51G9oEo-zywi1jgx3C790R_2LBL3XsjsXgm2YqcsLmlY4HiDFqDI8DVxuaoSYTrKcDBL974xk0NMS9dHMlOST4NZkdd4zLu5-m0lPFWm3KsMS4uKN99inB-25--6AZ1HhJDGehVa7taVE98VWv15xJVsKNSs4bz7zVbLkiLXEyoW17rgXs_DBK52W5zcWztK3zgYGYK0cso4vRx7EM9gHMECjNGkMjpgX6kGxyOJ3WJTqwn-p3KdDMC0XWC3iFE0VymMRUrgfe9mNTWXh8huOUtdXDFQNRYDuIu-N0xVx1myjCFXtzlDpsJNp2ooWIbh6j-lgRvV92ZaD_tfKIxfsqRR7pnkQxXDaQRbBxACdnXDuGW0KwJmbBzofm1NOHdGHufVSjsO3rwlIM1CWESvhLSQo5ZdFRNFvLmE2Qsj4oBYT347hfjNE5YuHDmHLWpWuaCOmsVrCDe1Dbs=",
+          "image": "https://ads-partners.coupang.com/image1/Le-Oka_qF51SIddfLRwT32z5PtAsP-S3PIcKj4TpevO8GPn9eJLi5-I8zKqiyrjiKoPcS5HwE3GolFXvVG526BV4ElD6oyGo5GSezcA_h7WnzdZXaw4uj4AJnRieIbFDP9a-QEsjXeB_vZ0dd3UcZHhrqiyT79iMTz21D4eTkH2iuhVVJxAwq0NMnqXe_b5HDUBi0UyZzDmO_OxGphYRdBosEkwY5ERRwQjIqjcdk3Tmk8-M_MjVKu9CYveE6bspwXVv1fEqyPbX-wIGna8VRmRy-HGqq8_dnMlRO0PRe1uCCWYmFSoyFFJwYzG5h_jBez8Q52Vlqjo4QEFQNXLsdxGTcrEcKB8kJTa6q888RkRaS9h3twJ4bGbrHrbRW0HiHvBA0mxd23aZzlajnWLw4950UI_Bu6SrOVH5nLxZB5ZH4bBRUeSqhN-468SSw9RUn4YZlFUFJ1V-eR_jiyJKxGtwIRCtPx_UbwR22diYfQOnF84imgtp54M6qcY9Z_YUz2zZ6nnYlSsz9M4fzWitK2qmFYYetXx6tNdIrdz96pwa2kr70tua6UcYOoqaLSKOevL9EhOOXsgdj9qcv7mJKCpd-A==",
           "url": "https://www.coupang.com/vp/products/9246902602"
         }
       ]
@@ -740,11 +740,20 @@
       "model": "Nexode 100W",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 4포트 디스플레이 100W 약 5만 원, 네이버 유그린몰 넾다세일과 비교 언급",
-      "at": "2026-12-04T11:17:32.155Z",
-      "status": "none",
-      "coupangTop": 7,
+      "at": "2026-12-13T20:22:56.408Z",
+      "status": "no_ali",
+      "coupangTop": 9,
       "ali": [],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "8547069870",
+          "name": "UGREEN Nexode 100W 4포트 충전기 UGREEN Nexode 100W 4-Port Charger",
+          "price": 80500,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/x0egiVdhHMjOBDwTx7KPJ1NYitw3nFE6odGYlwsmkxDWl3I0xtTCiWGKOvVc7DjAZAuRrGkd1fLJArSL-vdGCNlJVavO9ERKb63pcifFrPzDnyOqeJHffDRdxzgIkOeN8YZc80C49RIgsSnEPd5BfaToYJV3ekzbKJphwJgBTsWflrVRHlSb6ixfXVTuKHNsaVc30gmYIuk6BPHhN2LFc6dw5so87s6zcjdDGvyc7DnvJ1rJ4k4HeneGsp9p8GOl5Ezcrn6lOLnhCKjGtRrI9BqfALoma1fMmnb8JzPMnNBfaB0IC71rIT2nuJO5BhyT_R7os_iRJ9ewR3l5a16_DW-pIXYDuegxRWansnuvdhnbuF__p9wKmK5zpsf5oz21HUK22iKbpOEcptEva9K4QdB5CXbj2AftvR3P6QkOydPJiw8Ao_ElzHRLlCGDqQo981eTe0_NpHySYs6NmDWyInPn3TJyKQBmtP5PNqsqyRMGteMlSsBzsD-cLfwf0RwfSIhIHP_RXZzhPIDLaFGurLj3ZyIX4DeqBHIc0kTik-wh-w==",
+          "url": "https://www.coupang.com/vp/products/8547069870"
+        }
+      ]
     },
     "Baseus Bowie MH1": {
       "q": "Baseus Bowie MH1",
@@ -752,14 +761,14 @@
       "model": "Bowie MH1",
       "cat": "audio",
       "why": "퀘이사존 2026.03 알리 핫딜 $32.24(ANC·LDAC 헤드폰), 조회 3천",
-      "at": "2026-12-04T11:17:36.074Z",
+      "at": "2026-12-13T20:23:00.341Z",
       "status": "no_coupang",
-      "coupangTop": 2,
+      "coupangTop": 10,
       "ali": [
         {
           "id": "1005010733599925",
           "title": "Baseus Bowie MH1 헤드폰 무선 블루투스 6.0 이어폰 HiFi 플래그십 능동형 소음 제거 이어버드 Hi-Res LDAC 헤드셋",
-          "price": 109400,
+          "price": 110400,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4da85d73a54b4b9e931243a16cf17f3cc.png",
@@ -774,36 +783,36 @@
       "model": "F108 Pro",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 목록 $33.82, 풀배열 입문 키보드로 반복 언급",
-      "at": "2026-12-04T11:17:40.097Z",
+      "at": "2026-12-13T20:23:04.317Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005009384271028",
-          "title": "AULA F108 PRO 기계식 키보드 커스텀 100% 레이아웃 RGB 백라이트 무선 블루투스 하이파이 스위치 게이밍 키보드",
-          "price": 57119,
-          "orders": 1885,
-          "rating": "98.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5383646c4ed04d9089802c42f5b60e3cF.jpg",
-          "url": "https://ko.aliexpress.com/item/1005009384271028.html"
-        },
-        {
           "id": "1005012474825722",
           "title": "AULA F108 PRO V2 풀사이즈 ANSI US 레이아웃 유선/블루투스/무선 기계식 키보드 (픽셀 화면 및 RGB 백라이트 지원, 사무용 및 게임용)",
-          "price": 74300,
-          "orders": 1814,
+          "price": 80700,
+          "orders": 1806,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se8208628c5aa4dbf815d060ef19d4deb2.jpg",
           "url": "https://ko.aliexpress.com/item/1005012474825722.html"
         },
         {
-          "id": "1005010037011336",
-          "title": "AULA F108 Pro 게이밍 기계식 키보드 트라이 모드 커스텀 멀티 노브 스크린 RGB e스포츠 무선 키보드 TFT 스마트 디스플레이 탑재",
-          "price": 76200,
-          "orders": 1279,
+          "id": "1005009384271028",
+          "title": "AULA F108 PRO 기계식 키보드 커스텀 100% 레이아웃 RGB 백라이트 무선 블루투스 하이파이 스위치 게이밍 키보드",
+          "price": 67300,
+          "orders": 1790,
           "rating": "98.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa562d274062f4f6aa4530a30197c3887h.jpg",
-          "url": "https://ko.aliexpress.com/item/1005010037011336.html"
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5383646c4ed04d9089802c42f5b60e3cF.jpg",
+          "url": "https://ko.aliexpress.com/item/1005009384271028.html"
+        },
+        {
+          "id": "1005013410741499",
+          "title": "AULA F108 Pro V2 기계식 키보드 트라이 모드 100% 레이아웃 RGB 백라이트 핫스왑 게이밍 키보드 (e스포츠 PC 컴퓨터 게이머용)",
+          "price": 83400,
+          "orders": 1334,
+          "rating": "98.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S96a61f5dd25441ac869bc64be19e4ca6k.png",
+          "url": "https://ko.aliexpress.com/item/1005013410741499.html"
         }
       ],
       "coupang": []
@@ -814,7 +823,7 @@
       "model": "Active 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글에서 Bip 6와 비교 고민 댓글(둥근 화면 선호), 알리 공식 스토어 판매",
-      "at": "2026-12-04T19:54:04.358Z",
+      "at": "2026-12-13T20:23:08.437Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -824,7 +833,7 @@
           "name": "Amazfit Active 2 Smart Watch 어메이즈핏 액티브 2 스마트 워치 44mm 레드 실리콘",
           "price": 195100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/L4IPGtS-Anhb-S14Lxm0auTR4O9IQEoYEMsDRG5UvU3GOH0klAtxyls6cJKerFnuKkBdghXcJFRZLAQ7tNsbfFUeLVOoP8uoja7bW5_g5c8I6hmt91-Y8o29V1tad3mCZWteHOoTttwmQWTN0ilhHm_dYruzNcmQMw1jNenFz-qVcJP1k0HKAH_WNtDA3COGf200elctMmrfSfbY2qfbYBBzlyLG4HpcN-a9C0vIt1Etyag440WiXJbJdYgfbdWpuW3egn6qdo5HZVi2FK-Z1qCkyChahs-uofkI927ru3dPWuclOWgn482n12yxDblJaYpycFle5W4Opqo4dE7aqRJl_lhD2WAa1rrZ9sKesO3iJIMPFBe4q53YMt_W4EYiZ2jv1LpTOnZl0D55OHhpLuFNEaMJVQPb841tB6w5v0JJjdCHVfyQ1YInuGeRuynpEFOwn9mMwlG4YLANHK_5swz2lllULXX8MAGzMoGiuX_Ps1bnGvjiMNp6468ue97mprVlYCyoMNajBfWiTlSXSzoUscSwnJ1un1Ij6jFegxCCisA=",
+          "image": "https://ads-partners.coupang.com/image1/ttYWttYC-Y0Ouq8ltjWra3-IqtgdmWHlfJ5WkfetC1mryKVTc9PJzoWxbt4feftU1wHHQ0LouKkjXokT9lnWd3LSuom3Rk4JiGhQlieDcmOcrX8H9ZaU_RQo9PlD9VW_EW6NGUFiJ-BJ7aBhOZiurOAl9rKWzDIbbp6T8uqPPbear3bdjTEZZDn_msRV0OOorvZdCaTsSikr3uBiGCyE1K_dGnASYboCi_ByTWmjdhnAz5WbdUV10gJ-UxoEo3-oQTtwJDDPXZuqz75sSC-rdfKpB8vqhWGkIilevAGfG9lQoH2a0XKa0or3FGb51TMel38W-F3iDyrIp5J6e-929ErMB61yZNFW2xTiuRZCTX6YuKAG-4p98hC0Ftidd6-fT7XiaImbSQ6vQhGvgn30sc0v42si0aeD46p4RvNNUFEkgmZeYbLvGhwotSR-rGprMo0FWjOuFSDheG7bkEELGU5tCBgKLVO8po1q9UqTpfUGk5PD4_LUWozZY_2ihTlfdxgPZdPSS0IOsS44e3alWK5UQG0NGxL9pauc1Msaait3xtck",
           "url": "https://www.coupang.com/vp/products/9439766520"
         }
       ]
@@ -835,9 +844,9 @@
       "model": "Nano 3",
       "cat": "it",
       "why": "운영자 예시 모델, 앤커 공식 스토어 알리 상시 판매·국내 정발 있음(웹 근거 약함)",
-      "at": "2026-12-04T19:54:09.415Z",
+      "at": "2026-12-13T20:23:12.396Z",
       "status": "none",
-      "coupangTop": 5,
+      "coupangTop": 2,
       "ali": [],
       "coupang": []
     },
@@ -847,7 +856,7 @@
       "model": "Space A40",
       "cat": "audio",
       "why": "퀘이사존 알리 코인샵 정발판 4.9만 원 핫딜 댓글에서 가성비·국내 AS 호평",
-      "at": "2026-12-04T19:54:13.155Z",
+      "at": "2026-12-13T20:23:16.336Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -7189,5 +7198,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-13T04:55:27.719Z"
+  "updatedAt": "2026-12-13T20:23:20.405Z"
 }
