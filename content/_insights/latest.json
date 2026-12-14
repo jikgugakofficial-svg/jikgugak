@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T08:16:23.982Z",
+  "at": "2026-12-14T08:18:13.149Z",
   "window": "최근 7일",
   "instagram": {
     "profile": {
@@ -38,7 +38,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18151014574570428/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AcH96L194oRX6uoN5NyJ4li\"}"
+        "insightsFullError": "/18151014574570428/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AyzwF1O1kF5TwPT-c3rKwo2\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DgZCbPLKwkj/",
@@ -54,7 +54,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/17952256641068500/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AT2flHGHfNHPQRL0EAnLX0V\"}"
+        "insightsFullError": "/17952256641068500/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A6j0KiXNO1qILBfab63p6hm\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DgMI4oltYyq/",
@@ -70,7 +70,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18088234316711196/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Ak7sXQaGEnzwsRucYbKPpee\"}"
+        "insightsFullError": "/18088234316711196/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AtCnlFDvzkKzKeqDNqW0nOX\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DgJkGW5Af5j/",
@@ -86,7 +86,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18125873261077242/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AQ8HyLG85M3Hh6NkGPYyl3g\"}"
+        "insightsFullError": "/18125873261077242/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AuwBIpuB57U49jgfs8XBjBt\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DgHH13ZJz3_/",
@@ -102,7 +102,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18135911422789030/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"ANFUIpKZsr2XaUpGlAVn8m4\"}"
+        "insightsFullError": "/18135911422789030/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AjRwHlzeknKV41zBltWpthN\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/Df6Ka69hhWr/",
@@ -118,7 +118,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18196596010403906/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Adr9wH1UY2wJDX2eUQBM_97\"}"
+        "insightsFullError": "/18196596010403906/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AmbNksM0_NZBqTWQblULHuP\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/Df3j_BovesU/",
@@ -134,7 +134,7 @@
           "shares": 0,
           "total_interactions": 1
         },
-        "insightsFullError": "/17967246426228495/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A4SJNxjnsIOa1HWMb82Ap1v\"}"
+        "insightsFullError": "/17967246426228495/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Al8i9eASlMV_wfFSOzFnINx\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/Df1Ag0VQgWP/",
@@ -150,7 +150,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18389555341229757/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"ABnerSPgmLwlKJFJvpPdMP9\"}"
+        "insightsFullError": "/18389555341229757/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"ASRQ94j0WQSb3YQT3J_qfQC\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfoIhGRBW1U/",
@@ -166,7 +166,7 @@
           "shares": 0,
           "total_interactions": 1
         },
-        "insightsFullError": "/17956729410035623/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"As_It6D7ge_-D-csFROoQsf\"}"
+        "insightsFullError": "/17956729410035623/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AsQUqexH3Lqqz05MEQORUJ1\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/Dfljru2Br22/",
@@ -182,7 +182,7 @@
           "shares": 0,
           "total_interactions": 3
         },
-        "insightsFullError": "/18137770828658952/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AohMBJTrEeVW8nLAEgnUk43\"}"
+        "insightsFullError": "/18137770828658952/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AuAXllBGHEU_Th275BKHWVK\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/Dfi-etIKe9A/",
@@ -198,7 +198,7 @@
           "shares": 0,
           "total_interactions": 1
         },
-        "insightsFullError": "/17931263616181914/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AMvQ8GiWWTdtrfr3GPhMAqb\"}"
+        "insightsFullError": "/17931263616181914/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AOfpmaHPI7dOEu2xuCXLK5X\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfWG_VZj_4O/",
@@ -214,7 +214,7 @@
           "shares": 0,
           "total_interactions": 2
         },
-        "insightsFullError": "/18156367858542262/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AfMzbMwmk--eEi5zfx9_OlU\"}"
+        "insightsFullError": "/18156367858542262/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AXhC9gfdNyrsDH9O6XYFkOM\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfTgaAnnRGX/",
@@ -230,7 +230,7 @@
           "shares": 0,
           "total_interactions": 1
         },
-        "insightsFullError": "/18126832249914634/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AYSaKS9tsh76T90ZqlDregA\"}"
+        "insightsFullError": "/18126832249914634/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AxrFAYHzOsUQqDDCDfoSu2T\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfQ7nJXE-kS/",
@@ -246,7 +246,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18123815069294191/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Au6i0acjhaLDLrmdHfhgeQx\"}"
+        "insightsFullError": "/18123815069294191/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AyPzVtcgyrCSA5dNeCq8D3l\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfGpRqHCeZC/",
@@ -262,7 +262,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18020773703943693/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Aac4Z9bFEz0vByzoygbnKWb\"}"
+        "insightsFullError": "/18020773703943693/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AkBcpLzAFctkhRNrG6TLKb_\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfEpwoaggnv/",
@@ -278,7 +278,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18083534270341051/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AZGtr2wCyryG8szpObjnQ_2\"}"
+        "insightsFullError": "/18083534270341051/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"A8ZsUgPEFZyUdCTH5sloll_\"}"
       },
       {
         "permalink": "https://www.instagram.com/p/DfEpuzgm7ST/",
@@ -312,7 +312,7 @@
           "shares": 0,
           "total_interactions": 1
         },
-        "insightsFullError": "/17926364058439477/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AbF7Tnnk6Zsi2Rs6M7AuktM\"}"
+        "insightsFullError": "/17926364058439477/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AwLsAQvrI9IuaHOfMXHB-fy\"}"
       },
       {
         "permalink": "https://www.instagram.com/reel/DfCHjGEjoVA/",
@@ -328,7 +328,7 @@
           "shares": 0,
           "total_interactions": 0
         },
-        "insightsFullError": "/18147210499530555/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"AhxU0KUVjU-Z2hiNypIYaG1\"}"
+        "insightsFullError": "/18147210499530555/insights: {\"message\":\"The Media Insights API does not support the profile_visits, profile_activity, follows metric for this media product type.\",\"type\":\"IGApiException\",\"code\":100,\"fbtrace_id\":\"Axxee-i_c0x9u-gKaMmg3rZ\"}"
       },
       {
         "permalink": "https://www.instagram.com/p/DfCHhPYlfxC/",
@@ -959,30 +959,85 @@
     }
   },
   "aliOrders": {
-    "error": "not ok",
-    "http": 200,
-    "errors": [
-      {
-        "status": "Payment Completed",
-        "code": 405,
-        "msg": "The result is empty"
+    "days30": {
+      "range": {
+        "start": "2026-11-14 00:18:30",
+        "end": "2026-12-14 00:18:30",
+        "tz": "PST"
       },
-      {
-        "status": "Buyer Confirmed Receipt",
-        "code": 405,
-        "msg": "The result is empty"
+      "byStatus": {
+        "Payment Completed": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        },
+        "Buyer Confirmed Receipt": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        },
+        "Completed Settlement": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        },
+        "Invalid": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        }
       },
-      {
-        "status": "Completed Settlement",
-        "code": 405,
-        "msg": "The result is empty"
+      "byProduct": {},
+      "errors": []
+    },
+    "days90": {
+      "range": {
+        "start": "2026-09-15 00:18:33",
+        "end": "2026-12-14 00:18:33",
+        "tz": "PST"
       },
-      {
-        "status": "Invalid",
-        "code": 405,
-        "msg": "The result is empty"
-      }
-    ],
-    "detail": ""
+      "byStatus": {
+        "Payment Completed": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        },
+        "Buyer Confirmed Receipt": {
+          "orders": 1,
+          "paid": 1884,
+          "estPaidCommission": 56,
+          "estFinishedCommission": 56,
+          "total": 1
+        },
+        "Completed Settlement": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        },
+        "Invalid": {
+          "orders": 0,
+          "paid": 0,
+          "estPaidCommission": 0,
+          "estFinishedCommission": 0,
+          "total": 0
+        }
+      },
+      "byProduct": {
+        "1005007678500795": 1
+      },
+      "errors": []
+    }
   }
 }
