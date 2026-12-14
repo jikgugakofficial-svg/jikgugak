@@ -1,18 +1,18 @@
 {
-  "at": "2026-12-13T05:34:53.219Z",
+  "at": "2026-12-14T04:58:20.023Z",
   "window": "최근 7일",
   "instagram": {
     "profile": {
-      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Asn13Hh_LN28VRb8ggo3Nop\"}"
+      "error": "/me: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUQxFGynyLioRhNgSoAmAVi\"}"
     },
     "account7d": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ALSHHojLnkX1QvaFqZIaepM\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AqaMlq1RErnYvCpp3vGM2cm\"}"
     },
     "account7dBasic": {
-      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9tSTIfrHvTRqJCBF1iRRjf\"}"
+      "error": "/me/insights: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGP_RoenQSVKCVnih-218Rn\"}"
     },
     "media": [],
-    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A2-ft2E6pdjnDRFe5775N9q\"}"
+    "mediaError": "/me/media: {\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AeC78oz3GIF-fMWEWP_mZy2\"}"
   },
   "threads": {
     "profile": {
@@ -23,15 +23,30 @@
       "username": "jikgugak.official"
     },
     "account7d": {
-      "views": 3,
+      "error": "/me/threads_insights: {\"message\":\"An unexpected error has occurred. Please retry your request later.\",\"type\":\"OAuthException\",\"is_transient\":true,\"code\":2,\"fbtrace_id\":\"AG22tr3nkVFY_NC8DEJYsQZ\"}"
+    },
+    "account7dBasic": {
+      "views": 48,
       "likes": 0,
       "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "clicks": null,
-      "followers_count": 100
+      "followers_count": 99
     },
     "posts": [
+      {
+        "permalink": "https://www.threads.com/@jikgugak.official/post/Dg6Y55YoNQ8",
+        "timestamp": "2026-12-14T02:33:01+0000",
+        "topicTag": "해외직구",
+        "hasLink": false,
+        "firstLine": "(광고) 이름이 같아도 용량이 다르면, 직구각은 비교하지 않아요.",
+        "insights": {
+          "views": 0,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0,
+          "quotes": 0,
+          "shares": 0
+        }
+      },
       {
         "permalink": "https://www.threads.com/@jikgugak.official/post/DgyrviKF9GP",
         "timestamp": "2026-12-11T02:43:42+0000",
@@ -39,7 +54,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 장바구니를 같은 판매자에게서 같은 날 여러 번 결제했다면, 금액을 합쳐서 계산해 보세요.",
         "insights": {
-          "views": 24,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -54,7 +69,7 @@
         "hasLink": false,
         "firstLine": "(광고) 우체국으로 온 직구에 '통관절차 수수료' 안내가 왔다면, 그건 관세가 아니에요.",
         "insights": {
-          "views": 14,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -69,7 +84,7 @@
         "hasLink": false,
         "firstLine": "(광고) 라쿠텐 슈퍼세일에서 일본 영양제를 담는다면, 배송비도 한도에 들어갈까요?",
         "insights": {
-          "views": 35,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -84,7 +99,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구각에 올린 알리·아이허브 상품, 쇼핑몰별로 나눠 보니 결과가 반대였어요(12.3 기준).",
         "insights": {
-          "views": 39,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -99,7 +114,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구 택배가 통관에서 며칠째 그대로라면, 관세청이 꼽는 이유는 두 가지예요.",
         "insights": {
-          "views": 51,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -114,7 +129,7 @@
         "hasLink": false,
         "firstLine": "(광고) 카드엔 결제 환율, 관세엔 다른 환율. 직구 한 번에 환율이 두 개예요.",
         "insights": {
-          "views": 18,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -129,7 +144,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구가 15% 싼데, 직구각은 왜 '애매'라고 할까요?",
         "insights": {
-          "views": 11,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -144,7 +159,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 장바구니 20만 원, 이번 주는 면세일까요?",
         "insights": {
-          "views": 66,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -159,7 +174,7 @@
         "hasLink": false,
         "firstLine": "(광고) 아이허브 상품 23개를 쿠팡이랑 비교했어요. 쿠팡이 더 싼 건 몇 개였을까요?",
         "insights": {
-          "views": 47,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -174,7 +189,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프에 산 거 반품하면, 낸 관세도 돌려받을 수 있을까요?",
         "insights": {
-          "views": 164,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -189,7 +204,7 @@
         "hasLink": false,
         "firstLine": "(광고) 오늘 블프예요. 아마존 결제 버튼 누르기 전에 세 가지만 볼게요.",
         "insights": {
-          "views": 48,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -204,7 +219,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 무선 이어폰 8개, 직구각 판정은 몇 개일까요?",
         "insights": {
-          "views": 23,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -219,7 +234,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프에 영양제 담을 때, 200달러까지 괜찮을까요?",
         "insights": {
-          "views": 47,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -234,7 +249,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프에 아마존에서 두 번 나눠 사면, 세금도 따로일까요?",
         "insights": {
-          "views": 191,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -249,7 +264,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프 직구, 면세 한도를 10달러 넘기면 세금은 그 10달러에만 붙을까요?",
         "insights": {
-          "views": 120,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -264,7 +279,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구각에 올린 아이허브 상품 20개 중 13개는 쿠팡이 더 쌌어요(11.16 기준).",
         "insights": {
-          "views": 97,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -279,7 +294,7 @@
         "hasLink": false,
         "firstLine": "(광고) 아마존 블프 위크가 오늘 오후 5시 1분에 시작해요. 결제 화면에서 원화로 낼지 물어보면 뭘 고르세",
         "insights": {
-          "views": 341,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -294,7 +309,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 광군제 세일이 오늘 밤 끝나요. 직구각에 올린 알리 상품 29개 중 21개는 관세까지 더해도 ",
         "insights": {
-          "views": 73,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -309,7 +324,7 @@
         "hasLink": false,
         "firstLine": "(광고) 블프 장바구니 200달러, 배송비도 넣고 세야 할까요?",
         "insights": {
-          "views": 162,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -324,7 +339,7 @@
         "hasLink": false,
         "firstLine": "(광고) 미국 쇼핑몰이라고 다 200달러까지 면세는 아니에요.",
         "insights": {
-          "views": 136,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -339,7 +354,7 @@
         "hasLink": false,
         "firstLine": "(광고) 알리 광군제 세일은 18일까지예요. 결제 전에 장바구니 합계 하나만 보세요.",
         "insights": {
-          "views": 38,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -354,7 +369,7 @@
         "hasLink": false,
         "firstLine": "(광고) 오늘 11월 11일, 광군제 장바구니 최종가 확인하셨어요?",
         "insights": {
-          "views": 29,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -369,7 +384,7 @@
         "hasLink": false,
         "firstLine": "(광고) 직구각이 판정한 아이허브 영양제·보충제 20개 중 직구각은 5개였어요(11.6 기준).",
         "insights": {
-          "views": 18,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -384,22 +399,7 @@
         "hasLink": false,
         "firstLine": "(광고) QCY T13 이어폰, 알리에서 사면 5,493원을 더 내요(쿠팡 11.3·알리 11.5 기준).",
         "insights": {
-          "views": 15,
-          "likes": 0,
-          "replies": 0,
-          "reposts": 0,
-          "quotes": 0,
-          "shares": 0
-        }
-      },
-      {
-        "permalink": "https://www.threads.com/@jikgugak.official/post/DfTMYVGkfwl",
-        "timestamp": "2026-11-04T00:41:47+0000",
-        "topicTag": "아이허브",
-        "hasLink": false,
-        "firstLine": "(광고) 아이허브 장바구니에 유산균을 담았다면, 결제 전에 쿠팡을 한 번 보세요.",
-        "insights": {
-          "views": 42,
+          "views": 0,
           "likes": 0,
           "replies": 0,
           "reposts": 0,
@@ -415,7 +415,7 @@
         "hasLink": false,
         "firstLine": "통관부호도 하나 챙기세요.",
         "insights": {
-          "views": 1,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -426,7 +426,7 @@
         "hasLink": false,
         "firstLine": "(광고) 글 올린 뒤 가격이 또 바뀌었어요. 10.29 오전 기준 쿠팡 89,620원, 알리 일반가 103,",
         "insights": {
-          "views": 6,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -437,7 +437,7 @@
         "hasLink": false,
         "firstLine": "결제 전에 이것만 다시 보세요.",
         "insights": {
-          "views": 3,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -448,7 +448,7 @@
         "hasLink": false,
         "firstLine": "반대로 아이허브가 나은 경우도 있어요.",
         "insights": {
-          "views": 4,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -459,7 +459,7 @@
         "hasLink": false,
         "firstLine": "반대로 아이허브가 나은 경우도 있어요.",
         "insights": {
-          "views": 3,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -470,7 +470,7 @@
         "hasLink": false,
         "firstLine": "한도와 함께 볼 게 배송비예요. 아이허브는 ₩40,000 미만 주문에 배송비 ₩6,000이 붙어서, 살 게 ",
         "insights": {
-          "views": 2,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -481,7 +481,7 @@
         "hasLink": false,
         "firstLine": "세일이어도 판정 기준은 그대로예요. 국내보다 20% 이상 싸고 그 차이가 ₩10,000 이상이어야 직구각이에",
         "insights": {
-          "views": 3,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -492,7 +492,7 @@
         "hasLink": true,
         "firstLine": "계산에 들어가는 건 상품가, 국제 배송비, 관세·부가세예요. 직구각이 이걸 다 더해서 보여 주니까 계산식을 ",
         "insights": {
-          "views": 1,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -503,7 +503,7 @@
         "hasLink": true,
         "firstLine": "결제 전에 가격 비교, 몇 군데나 해 보세요?",
         "insights": {
-          "views": 2,
+          "views": 0,
           "likes": 0,
           "replies": 0
         }
@@ -512,14 +512,19 @@
   },
   "site": {
     "window": "최근 30일(방문은 11/19부터 셈)",
-    "visits30": 257,
-    "pageviews30": 311,
-    "visits7": 49,
+    "visits30": 266,
+    "pageviews30": 320,
+    "visits7": 54,
     "daily": [
       {
+        "day": "20261214",
+        "visit": 3,
+        "pv": 3
+      },
+      {
         "day": "20261213",
-        "visit": 2,
-        "pv": 2
+        "visit": 8,
+        "pv": 8
       },
       {
         "day": "20261212",
@@ -580,25 +585,20 @@
         "day": "20261201",
         "visit": 4,
         "pv": 5
-      },
-      {
-        "day": "20261130",
-        "visit": 8,
-        "pv": 8
       }
     ],
     "visitsBySource": {
-      "direct": 213,
-      "chatgpt.com": 17,
+      "direct": 219,
+      "chatgpt.com": 20,
       "naver_blog": 16,
       "instagram": 5,
       "naver": 5,
       "gemini": 1
     },
     "landing": {
+      "/p": 105,
       "/": 102,
-      "/p": 97,
-      "/calculator": 24,
+      "/calculator": 25,
       "/calendar": 6,
       "/guide/duty-vat-formula": 5,
       "/deals/1111": 5,
