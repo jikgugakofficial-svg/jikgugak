@@ -88,10 +88,13 @@ async function aliOrders() {
   const key = process.env.ADMIN_KEY;
   if (!key) return { skipped: 'ADMIN_KEY 없음' };
   try {
-    const r = await fetch('https://www.jikgugak.com/api/ali-orders?days=30', { headers: { 'x-admin-key': key } });
-    const d = await r.json().catch(() => ({}));
-    if (!d.ok) return { error: d.reason || 'not ok', http: r.status, errors: d.errors || [], detail: d.detail || '' };
-    return { window: '최근 30일', range: d.window, byStatus: d.byStatus, byProduct: d.byProduct, errors: d.errors };
+    const read = async (days) => {
+      const r = await fetch('https://www.jikgugak.com/api/ali-orders?days=' + days, { headers: { 'x-admin-key': key } });
+      const d = await r.json().catch(() => ({}));
+      if (!d.ok) return { error: d.reason || 'not ok', http: r.status, errors: d.errors || [], detail: d.detail || '' };
+      return { range: d.window, byStatus: d.byStatus, byProduct: d.byProduct, errors: d.errors };
+    };
+    return { days30: await read(30), days90: await read(90) };
   } catch (e) { return { error: String(e.message || e) }; }
 }
 

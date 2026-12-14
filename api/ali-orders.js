@@ -26,6 +26,8 @@ export default async function handler(req, res) {
       for (let page = 1; page <= 5; page++) {
         const data = await aliCall('aliexpress.affiliate.order.list', { start_time: pst(start), end_time: pst(end), status, page_no: String(page), page_size: '50' }, keys);
         const rr = data && data.aliexpress_affiliate_order_list_response && data.aliexpress_affiliate_order_list_response.resp_result;
+        // 405 'The result is empty' = 그 기간·상태의 주문이 없음(오류 아님)
+        if (rr && Number(rr.resp_code) === 405) { if (agg.total === null) agg.total = 0; break; }
         if (!rr || (rr.resp_code && Number(rr.resp_code) !== 200)) {
           const er = (data && data.error_response) || {};
           out.errors.push({ status, code: er.code || (rr && rr.resp_code) || '', msg: String(er.msg || er.sub_msg || (rr && rr.resp_msg) || 'no_result').slice(0, 200) });
