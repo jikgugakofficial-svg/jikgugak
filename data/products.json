@@ -1720,10 +1720,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4fhASy",
     "sample": false,
-    "checkedAt": "2026.12.14 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.14 알리 자동",
     "slug": "ali-qcy-h3-anc-headphones",
     "name": "QCY H3 ANC 노이즈캔슬링 헤드폰",
-    "priceKrw": 48247,
+    "priceKrw": 47736,
     "domesticKrw": 40870,
     "domesticSource": "쿠팡 로켓배송 화이트 일반판매가 · 11/23 확인",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EydPsOg4Uc4qLmGyI22dVeyiRAGQdhn97ikfmRL8tCkQDasFnWX7stpAXWtLzOa0br0xccZYUZagKETm0o3ZCTR9H8NF1junybBgi4C85g9Lsmrl8TJssO58E3IWPx9oCcQoDSyuvNoYioaYb46pzUx97vgGu0RqIIpFnXhsE6shbjp05jQomWWzAaufzwbnqjkbm23nRakjJH68rfB6YCxEgyTse2diDoKpkCl2kyDVYlbDKDnKukKpSbHMqOzrs8NEm4RA2U5iB4ghrMGkxIV3mrSbZ2bRPcgjeLQjtltiAjlJsJ01eDyaIEnvJ9WBPoFNAUvbLV6cjnKaWNKJCxAclbo0OcnkXYG4uIKQAXeW8CqiDQJvL50HH8ZSrgTWse8zNCV4WpanUqPCMG7IDuGYoZoPFcDvgGZL14Pvu5ldQGU9pkiHDVtfW1A63XjSfKOPX59fJEfpUopwLThnvTVpfeB3xfg91wTPHKZKFDNFhepq5cOkx5m9KgajG5TW8HL8k7rD4uoD7Eua7lYSyiVe9stO2NZzUVwpKuVpSP7vdl5xNxzwNzHF4cdjahxE4df0FxYoVP5zXZDr5XRTq0EIYWofUZ3RWTzGsWV2eoPzQSBhUA8zHlAo8eOJX9pYP37anAAspnN4m717V2hh8A84mLPBOxudjsrGuVvzNG7BuQzCkk6mWzjJfa1iZd7k3VtStmwCC83l2",
@@ -1749,13 +1749,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 42558,
-        "to": 42832,
-        "source": "알리"
-      },
       {
         "at": "2026.11.18",
         "field": "priceKrw",
@@ -1818,6 +1811,13 @@
         "from": 41760,
         "to": 47778,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "priceKrw",
+        "from": 48247,
+        "to": 47736,
+        "source": "알리"
       }
     ]
   },
@@ -1831,10 +1831,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2026.12.14 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.14 알리 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
-    "priceKrw": 113063,
+    "priceKrw": 111919,
     "domesticKrw": 99600,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(쿠폰 없음)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
@@ -1860,13 +1860,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.16",
-        "field": "priceKrw",
-        "from": 112901,
-        "to": 113215,
-        "source": "알리"
-      },
       {
         "at": "2026.11.17",
         "field": "priceKrw",
@@ -1928,6 +1921,13 @@
         "field": "priceKrw",
         "from": 102718,
         "to": 111688,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "priceKrw",
+        "from": 113063,
+        "to": 111919,
         "source": "알리"
       }
     ]
@@ -2678,11 +2678,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5dJ9Ai",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 자동",
+    "checkedAt": "2026.12.14 쿠팡 자동",
     "slug": "iherb-now-l-arginine-1000-120",
     "name": "나우푸드 L-아르기닌 1000mg 120정",
     "priceKrw": 23386,
-    "domesticKrw": 18780,
+    "domesticKrw": 18190,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2706,13 +2706,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 21780,
-        "to": 19290,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.14",
         "field": "domesticKrw",
@@ -2774,6 +2767,13 @@
         "field": "domesticKrw",
         "from": 20520,
         "to": 18780,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "domesticKrw",
+        "from": 18780,
+        "to": 18190,
         "source": "쿠팡"
       }
     ]
@@ -3379,10 +3379,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau66YgbCe",
     "sample": false,
-    "checkedAt": "2026.12.14 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.14 알리 자동",
     "slug": "ali-qcy-melobuds-n70",
     "name": "QCY 멜로버즈 N70 (HT18) 노이즈캔슬링 이어폰",
-    "priceKrw": 74589,
+    "priceKrw": 73833,
     "domesticKrw": 58180,
     "domesticSource": "쿠팡 로켓직구, 미드나이트 블랙",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3M0mIEYOGmw2TZYQnYSn2Bwn9PEriM7h8ZXNSqc0KHmzoH2Tl1waUMm6FZtUoFyKfpknF8cUC7KUX86k1C8ATybmKpD06eENjAXBJ3ou1eQdz44U1rLXWOuY8uMwEk7lIJ5zaqk4vFOg3JCUDEa0WZ8hsoyfmcSRYA1rIERb9jBjgP5PH45u8pI15qzvUCmeCzcaQG0mxH8OFmHbBj9GsVYdttkaldhALcVMHGpPflAgH4sxnNz3LnkVhcJr6sSOst2TrkYad0JFCZUbVSXflBBpEBivO8mXwHWqFjOMCwVzIF8b5lg0c0kiAho0RAv5bc9N8R74oRhDgtdHvw26eWbAVhYCNUSQT2VmlBk7ZOQhWebaJ4KWRemInxKXtXKBXofzDrsc86rWFb1p5iVemXYbu0AnA6c7VaiOkiOMp3p5B01PSwmdoWcyJSJZtKcm156LIZRzI0WKWxplzl4d36pFWRFlFRBDu8NB5rzeXC87E6WTHqQHnTnYA7LU3L2UC0H3qFJ7gwNvukgrStT8b9tuNYWl4xgdpzH0oF1EfprDtwSvgLlWzIu6qDmcnIq3MQF0SBBd42O1xhM5MaiWIq0k7ZX748cwXVnKT1W4Gm2hIhsr1wCeOsbIsVc7XJxNSSRBOz7RYkGZyKsZeNDOridKcmhN5Rc4Wpppq8a6g1oPARRZffjmW9Aq0SeDL2bH6s2xC0EBrC2g",
@@ -3408,13 +3408,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.14",
-        "field": "domesticKrw",
-        "from": 61880,
-        "to": 58730,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "priceKrw",
@@ -3476,6 +3469,13 @@
         "field": "priceKrw",
         "from": 72002,
         "to": 73681,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "priceKrw",
+        "from": 74589,
+        "to": 73833,
         "source": "알리"
       }
     ]
@@ -4763,11 +4763,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYhYh77",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 자동",
+    "checkedAt": "2026.12.14 쿠팡 자동",
     "slug": "amazon-lego-10328-bouquet-of-roses",
     "name": "레고 보태니컬 장미 꽃다발 10328",
     "category": "toy",
-    "domesticKrw": 67420,
+    "domesticKrw": 68800,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0CGY4X222",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7792209105",
@@ -4792,13 +4792,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/B2EkeAR_gz5tkXYNB05zuKfZf1I6LZs_lqxn9Jzd5RKGuWK3R1-vz-FIlOF-_vUQNOzmYbk76vvlZjRZGq9nG247iqWCQLVaZ042GfmadckBS4d8w0odhS18Hro9EcH3iJNvUzNDRRdtHsPeQSW77D5sgzwOh5tA8o0o4gMjx_cKcnJOmUAjEzRcE6OzFym2znTCBRVxr0ge7btz17iJO9ER709wJLc86vLHO9RBEUXi-uOOgJnf2u5XkXBbvKtunNlxAjYmv0T-bpyTH6_sHCiMpA6e0YI9yueCDOHBNAX6zA4tj7sy38ecZFtbyPXBeA00S5pEF9FeTpdzDf5Jp3IdxOSxPUC5jbtCFmB_mK1cDv9iDXeJgZU7-JQcItVVW9uSed_uDPwPHoVx7mdpWVcNolJxRlAftPlGQQu0Ge0pe3p548LVsP_PQG0oSGMMNPkBCrw_t1ebjJLZ0GPKYGMyuUTZ6AJTvWOhSSSUx4v_NzuyaINDFdBwR2p0_AmYVxMawvbVd_K5gT932Czsj8MdMAnWvhBd8Bw6HFx7OHsHrbc_OiH3Pfh8y-POYdHLLwdcKouXl-LA5vln",
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "domesticKrw",
-        "from": 62670,
-        "to": 70100,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.18",
         "field": "domesticKrw",
@@ -4860,6 +4853,13 @@
         "field": "domesticKrw",
         "from": 61120,
         "to": 67420,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "domesticKrw",
+        "from": 67420,
+        "to": 68800,
         "source": "쿠팡"
       }
     ]
@@ -5375,11 +5375,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqpFIgm",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.14 쿠팡 자동",
     "slug": "amazon-sennheiser-momentum-4",
     "name": "젠하이저 모멘텀 4 와이어리스 헤드폰",
     "category": "audio",
-    "domesticKrw": 320000,
+    "domesticKrw": 300000,
     "domesticSource": "쿠팡 로켓배송(블랙, 일반판매가)",
     "buyUrl": "https://www.amazon.com/dp/B0B6GHW1SX",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7776776856",
@@ -5404,20 +5404,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/ZlOp5aSGn_KJNEzSZu2YPOlTQJTvobXGXAcWj2taA6wHKSL2onnOCw7NJeiBgnSd29XXau6pdrW_gGNOOqyuCVAMgsPv-pjof3Dosrl81HiXRlAiVcTnIa6KpdtTxnL2AToFBt2Aa2q0bQVrKzMs-Amu6XEOwKtyU17-b8zysmgoQD-UfIuL0NRj2iJ2_sTo0Qiyb0rnY_WjpBqqHDtjMmr4gD4idMZoj2vAf7xev0ZCA-z1Q5VOWLbQ4AEgQEoG0vZtr6qWK69HzYXZd8psxxmF0b-9rzDpWa5lDrIBdxJgn3Z4SqSWNu3kSsfDL-0vmm0wwI49Wy92GvWnXPjRZGCMkOBBsdXU_3pEmnhU01BxpcAQ8CNTsa23HOFXawbty2Ndt654YF91kjKrbGZWX4sYL4c78IdWJjcvYtUa_yZj64ruWGQJ_P0TD4kQpttws-gzZKvFYj0IsBmPs_dVxaxdxpEV0PQRCe4HYd1SNr5UDexvbe6aaZXvCTv0VV4dEd79RQii8FE-V-IJPo1GxpYyroKWHUVIn_Ad47fHo6ympwRZF52A-J482VLD0WnoNdv3hbhMavz_Ipg=",
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 322710,
-        "to": 293660,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 293660,
-        "to": 322710,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.13",
         "field": "domesticKrw",
@@ -5479,6 +5465,13 @@
         "field": "domesticKrw",
         "from": 289000,
         "to": 320000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.14",
+        "field": "domesticKrw",
+        "from": 320000,
+        "to": 300000,
         "source": "쿠팡"
       }
     ]
