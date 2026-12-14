@@ -83,7 +83,19 @@ async function site() {
   } catch (e) { return { error: String(e.message || e) }; }
 }
 
-const report = { at: new Date().toISOString(), window: '최근 7일', instagram: await instagram(), threads: await threads(), site: await site() };
+// 알리 제휴 주문 합계(12/14): 사이트 /api/ali-orders(알리 제휴 공식 API, ADMIN_KEY)에서 최근 30일 상태별 건수·금액만 읽어요. 금액 단위는 알리가 준 값 그대로예요.
+async function aliOrders() {
+  const key = process.env.ADMIN_KEY;
+  if (!key) return { skipped: 'ADMIN_KEY 없음' };
+  try {
+    const r = await fetch('https://www.jikgugak.com/api/ali-orders?days=30', { headers: { 'x-admin-key': key } });
+    const d = await r.json().catch(() => ({}));
+    if (!d.ok) return { error: d.reason || 'not ok', http: r.status, errors: d.errors || [], detail: d.detail || '' };
+    return { window: '최근 30일', range: d.window, byStatus: d.byStatus, byProduct: d.byProduct, errors: d.errors };
+  } catch (e) { return { error: String(e.message || e) }; }
+}
+
+const report = { at: new Date().toISOString(), window: '최근 7일', instagram: await instagram(), threads: await threads(), site: await site(), aliOrders: await aliOrders() };
 mkdirSync('content/_insights', { recursive: true });
 writeFileSync('content/_insights/latest.json', JSON.stringify(report, null, 2) + '\n');
 writeFileSync(`content/_insights/${report.at.slice(0, 10)}.json`, JSON.stringify(report, null, 2) + '\n');
