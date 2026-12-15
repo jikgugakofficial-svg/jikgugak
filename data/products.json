@@ -444,10 +444,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9hkMSa",
     "sample": false,
-    "checkedAt": "2026.12.10 알리 자동",
+    "checkedAt": "2026.12.15 쿠팡·알리 화면 매니저 오전",
     "slug": "ali-ugreen-7in1-usbc-hub",
     "name": "유그린 7in1 USB-C 허브 (HDMI 4K60·기가 랜·PD 100W)",
-    "priceKrw": 34501,
+    "priceKrw": 37270,
     "domesticKrw": 59900,
     "domesticSource": "쿠팡 CM512, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c3gfgUZT",
@@ -541,6 +541,13 @@
         "from": 34945,
         "to": 34501,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 34501,
+        "to": 37270,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -1831,12 +1838,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2026.12.14 알리 자동",
+    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
     "priceKrw": 111919,
-    "domesticKrw": 99600,
-    "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(쿠폰 없음)",
+    "domesticKrw": 84600,
+    "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
     "risks": [
       "알리 판매자는 공식 스토어가 아니에요",
@@ -1845,7 +1852,7 @@
     ],
     "summary": [
       "쿠팡은 국내 정식발매(KC 인증), 알리는 글로벌 버전이라 같은 모델·같은 글레이셔 실버의 판매 지역판끼리 비교했어요.",
-      "10.28 쿠팡 쿠폰이 끝났지만 알리 일반가가 더 비싸서 지금도 쿠팡이 {diff}({pct}) 더 싸요. 차이가 작아서 쿠폰에 따라 판정이 또 바뀔 수 있어요.",
+      "알리 일반가가 더 비싸서 쿠팡이 {diff}({pct}) 더 싸요. 쿠팡은 내일 도착하는 로켓배송이고요.",
       "알리가 {beKrw} 아래로 내려가면 직구각이에요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9644182900",
@@ -1929,6 +1936,13 @@
         "from": 113063,
         "to": 111919,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "domesticKrw",
+        "from": 99600,
+        "to": 84600,
+        "source": "쿠팡 화면(매니저 아침)"
       }
     ]
   },
@@ -3490,10 +3504,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau662nWai",
     "sample": false,
-    "checkedAt": "2026.12.08 알리 자동",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "slug": "ali-edifier-m90-speaker",
     "name": "에디파이어 M90 블루투스 스피커 (블랙)",
-    "priceKrw": 287529,
+    "priceKrw": 288717,
     "domesticKrw": 259000,
     "domesticSource": "쿠팡, 한국 정발 블랙, 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dqtHwHUNvoNtEzQGMfrvzRbufrwqXTbeQ1kju0nMKIMZ8VlgA1MUzhJpkE9B3OlKxCSdVypmqfxCo7GaDyl9I3dIYqB3VolglpYSMPPSNXh01oNgrs6NmHnK0DxlkvANTtQZvGuzfgrC6BoR4nnsui8CxFa5AjN2nt2Qgnc9mMkYcsst4DVWMdzCkG19uVBmkFpCFp2lD2x6sG4XNWp5lHGLk0tj0Y5nty9X67l65e7r5XMKxhjBxVSalcCG4ofW8oDQdfW4rgb1iyeuGaZZowV1hA0Au93itWziAhFu88XI0UkNj32bIN3PeudS2EYC7T7BDN1YTu3HtHvsbDqG7YSzWw7Ls6QOQZKisnQjGehbB4dZex5Nxu0IIQAGq5TlLFSH5S3EJfApYSUbTyCROZHtB9iFDaW9Fi33INvDupzSCu8tnh73jih1PZS7gjqLlBQeNPlnd0dy3jgSWuWTQbjVOSBUCyBfsqLZ89Q6iHfOpfJIs4JwMUUozlTBU1UKNJp7eVGKMK8nl2nSmq9LpobgyxCy4WotKbEqzWqU5ibQJ3bmrxPEwNYSLDzNHHve3sDBTbFv632Jw7cPSuPcNuSo1JXIgLlxkt3ItA7ZnxLSlCg1kZPXZZdaStc52PmqxZuQtEGeDWx0DhqPrQeliYeNFPLeRFPrA2qb0s6zHShJ2j9iiogzOPvCoWjIPkK5dK24xJYbSJoT",
@@ -3589,6 +3603,13 @@
         "from": 290314,
         "to": 287529,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 287529,
+        "to": 288717,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -4466,7 +4487,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
@@ -4524,8 +4545,7 @@
         "to": 279000,
         "source": "쿠팡 화면(매니저 오전)"
       }
-    ],
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    ]
   },
   {
     "store": "amazon",
@@ -4537,12 +4557,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 자동",
+    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
     "domesticKrw": 169000,
-    "domesticSource": "쿠팡, 로켓배송",
+    "domesticSource": "쿠팡 판매자(엑스나인), 화이트 스모크, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
     "risks": [
@@ -4594,8 +4614,7 @@
         "to": 169000,
         "source": "쿠팡"
       }
-    ],
-    "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요"
+    ]
   },
   {
     "store": "amazon",
@@ -4607,11 +4626,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX1PGlU",
     "sample": false,
-    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-ultra-earbuds-2",
     "name": "보스 QC 울트라 이어버드 2세대",
     "category": "audio",
-    "domesticKrw": 299000,
+    "domesticKrw": 309000,
     "domesticSource": "쿠팡 판매자(디에스샵), 미드나잇바이올렛(블랙 옵션 없음), 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0F7M3HPBD",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8903883649",
@@ -4624,7 +4643,7 @@
     "summary": [
       "보스 QC 울트라 이어버드 2세대끼리 비교했어요. 쿠팡엔 블랙이 없어 같은 상품의 다른 색(미드나잇바이올렛) 값이에요. 울트라 오픈 이어버드는 다른 제품이에요.",
       "아마존가가 {be} 이하일 때 직구각이에요.",
-      "쿠팡은 한정 색(데저트 골드)이 더 쌀 때가 있어요."
+      "쿠팡에서 색은 달라도 세대는 같은지, 결제 전에 2세대인지 꼭 확인하세요."
     ],
     "match": {
       "method": "variant",
@@ -4663,6 +4682,13 @@
         "from": 309000,
         "to": 299000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "domesticKrw",
+        "from": 299000,
+        "to": 309000,
+        "source": "쿠팡 화면(매니저 아침)"
       }
     ]
   },
@@ -5103,11 +5129,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.09 알리 자동",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 34572,
+    "priceKrw": 40748,
     "domesticKrw": 56070,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -5203,6 +5229,13 @@
         "from": 31785,
         "to": 34572,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 34572,
+        "to": 40748,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -6545,12 +6578,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "slug": "ali-kz-zsn-pro-2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD7XW8W",
     "name": "KZ ZSN Pro 2 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 20251,
+    "priceKrw": 22358,
     "domesticKrw": 30000,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8502968328",
@@ -6640,6 +6673,13 @@
         "from": 18225,
         "to": 20251,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 20251,
+        "to": 22358,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -7728,13 +7768,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 알리 API 매니저 오전",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 12244,
+    "priceKrw": 12270,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7789,6 +7829,13 @@
         "from": 10177,
         "to": 12244,
         "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 12244,
+        "to": 12270,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -8156,13 +8203,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁 매니저",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9552899870",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012825291018.html",
     "slug": "ali-soundpeats-pop-clip2",
     "name": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 62231,
+    "priceKrw": 67923,
     "domesticKrw": 82900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8194,6 +8241,13 @@
         "from": 51432,
         "to": 51293,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 62231,
+        "to": 67923,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -8517,13 +8571,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.07 저녁",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9816361107",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004995165695.html",
     "slug": "ali-magene-s3plus",
     "name": "마진 S3+ 자전거 속도·케이던스 센서(1개)",
     "category": "it",
-    "priceKrw": 20528,
+    "priceKrw": 20722,
     "domesticKrw": 46200,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8555,6 +8609,13 @@
         "from": 17833,
         "to": 20528,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 20528,
+        "to": 20722,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -8826,13 +8887,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.08 저녁",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 49300,
+    "priceKrw": 54336,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8864,6 +8925,13 @@
         "from": 41505,
         "to": 49300,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 49300,
+        "to": 54336,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -8875,13 +8943,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.08 알리 자동",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 27200,
+    "priceKrw": 27582,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8914,6 +8982,13 @@
         "from": 25390,
         "to": 27200,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 27200,
+        "to": 27582,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
@@ -8966,13 +9041,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.11.30 알리 자동",
+    "checkedAt": "2026.12.15 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 33078,
+    "priceKrw": 37908,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9004,6 +9079,13 @@
         "from": 33166,
         "to": 33078,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.15",
+        "field": "priceKrw",
+        "from": 33078,
+        "to": 37908,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
