@@ -1,10 +1,10 @@
 {
   "note": "쿠팡 파트너스 실적 날짜별 합계(주문 상세는 저장 안 함)",
-  "at": "2026-12-14T14:08:29.188Z",
+  "at": "2026-12-15T19:33:45.495Z",
   "lastWindow": {
-    "startDate": "20261207",
-    "endDate": "20261213",
-    "clicks": 5,
+    "startDate": "20261209",
+    "endDate": "20261215",
+    "clicks": 6,
     "orders": 1,
     "gmv": 24590,
     "commission": 738
@@ -144,6 +144,12 @@
     },
     "20261213": {
       "clicks": 2,
+      "orders": 0,
+      "gmv": 0,
+      "commission": 0
+    },
+    "20261214": {
+      "clicks": 1,
       "orders": 0,
       "gmv": 0,
       "commission": 0
