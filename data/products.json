@@ -211,12 +211,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.16 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 9798,
-    "domesticKrw": 13930,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 11,430 + 배송비 ₩2,500",
+    "domesticKrw": 14820,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,320 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -239,20 +239,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 13220,
-        "to": 13130,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.16",
-        "field": "domesticKrw",
-        "from": 13130,
-        "to": 14930,
-        "source": "매니저 브라우저 확인(쿠팡)"
-      },
       {
         "at": "2026.11.19",
         "field": "domesticKrw",
@@ -315,6 +301,13 @@
         "from": 11680,
         "to": 9798,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "domesticKrw",
+        "from": 13930,
+        "to": 14820,
+        "source": "쿠팡"
       }
     ]
   },
@@ -5169,11 +5162,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.16 쿠팡 자동",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
-    "domesticKrw": 296000,
+    "domesticKrw": 291500,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0FQFB8FMG",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9024163013",
@@ -5231,6 +5224,13 @@
         "field": "domesticKrw",
         "from": 299900,
         "to": 296000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "domesticKrw",
+        "from": 296000,
+        "to": 291500,
         "source": "쿠팡"
       }
     ]

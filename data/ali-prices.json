@@ -138,26 +138,25 @@
     },
     "ali-simgot-ew300": {
       "itemId": "1005007543694300",
-      "at": "2026-12-06T18:17:54.748Z",
-      "recordedKrw": 84059,
-      "found": true,
-      "apiPrice": 96637,
-      "result": "applied"
-    },
-    "ali-kz-pr3": {
-      "itemId": "1005007805659342",
-      "at": "2026-12-06T18:17:56.664Z",
-      "recordedKrw": 36814,
+      "at": "2026-12-16T14:53:53.214Z",
+      "recordedKrw": 100489,
       "found": false,
       "note": "not_found"
     },
+    "ali-kz-pr3": {
+      "itemId": "1005007805659342",
+      "at": "2026-12-16T14:53:54.873Z",
+      "recordedKrw": 45118,
+      "found": true,
+      "apiPrice": 45118,
+      "result": "same"
+    },
     "ali-truthear-zero-blue2": {
       "itemId": "1005008606126729",
-      "at": "2026-12-06T18:17:57.006Z",
-      "recordedKrw": 76370,
-      "found": true,
-      "apiPrice": 74901,
-      "result": "applied"
+      "at": "2026-12-16T14:53:55.712Z",
+      "recordedKrw": 90718,
+      "found": false,
+      "note": "not_found"
     },
     "ali-kz-zsn-pro-2": {
       "itemId": "1005006997565403",
@@ -402,5 +401,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-12-16T03:14:08.098Z"
+  "updatedAt": "2026-12-16T14:53:56.014Z"
 }
