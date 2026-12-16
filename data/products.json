@@ -86,10 +86,10 @@
     "domesticUrl": "https://link.coupang.com/a/ibpAfOIwSW",
     "buyUrl": "https://kr.iherb.com/pr/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-tablets-100-mg-per-tablet/16567",
     "sample": false,
-    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-doctors-best-magnesium-240",
     "name": "닥터스베스트 고흡수 마그네슘 240정 (1정당 100mg)",
-    "priceKrw": 27460,
+    "priceKrw": 27659,
     "domesticKrw": 18790,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(무료배송)",
     "risks": [
@@ -114,13 +114,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 20840,
-        "to": 23560,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.12",
         "field": "domesticKrw",
@@ -196,6 +189,13 @@
         "field": "priceKrw",
         "from": 28026,
         "to": 27460,
+        "source": "아이허브 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "priceKrw",
+        "from": 27460,
+        "to": 27659,
         "source": "아이허브 화면(매니저 오전)"
       }
     ]
@@ -1338,7 +1338,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynCah38Cq",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-gold-standard-100-whey-protein-double-rich-chocolate-5-05-lb-2-29-kg/27509",
     "sample": false,
-    "checkedAt": "2026.12.14 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-on-gold-standard-whey-5lb",
     "name": "옵티멈 골드 스탠다드 100% 웨이 프로틴 2.27kg",
     "priceKrw": 162442,
@@ -2100,7 +2100,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4E65Iq",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
     "sample": false,
-    "checkedAt": "2026.12.14 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-now-magnesium-glycinate-180",
     "name": "나우푸드 마그네슘 글리시네이트 180정 (1정당 100mg)",
     "priceKrw": 24619,
@@ -2225,14 +2225,14 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4M1Kii",
     "buyUrl": "https://kr.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871",
     "sample": false,
-    "checkedAt": "2026.12.15 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-sr-omega3-triple-180",
     "name": "스포츠리서치 오메가3 피쉬 오일 트리플 스트렝스 180정",
     "priceKrw": 73742,
     "domesticKrw": 57010,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
-      "12.15 기준 아이허브 품절이에요(재입고 날짜 미정)",
+      "12.16 기준 아이허브 품절이에요(재입고 날짜 미정)",
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
       "₩40,000 이상이라 배송비 없음"
@@ -2365,10 +2365,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4TgU9I",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-jarro-dophilus-eps-120-veggie-caps-5-billion-cfu-per-capsule/7006",
     "sample": false,
-    "checkedAt": "2026.12.11 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-dophilus-eps-120",
     "name": "자로우 도피러스 EPS 유산균 100억 CFU 120캡슐",
-    "priceKrw": 43530,
+    "priceKrw": 43845,
     "domesticKrw": 31880,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2394,13 +2394,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "domesticKrw",
-        "from": 32540,
-        "to": 37240,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.11",
         "field": "domesticKrw",
@@ -2477,6 +2470,13 @@
         "from": 52270,
         "to": 43530,
         "source": "아이허브 화면(매니저 오전, 할인가)"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "priceKrw",
+        "from": 43530,
+        "to": 43845,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2491,7 +2491,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4ZOXZY",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-1-billion-cfu-60-veggie-capsules/68259",
     "sample": false,
-    "checkedAt": "2026.12.14 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-fem-dophilus-1b-60",
     "name": "자로우 펨도필러스 10억 CFU 60캡슐",
     "priceKrw": 38123,
@@ -2617,7 +2617,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD45qsuq",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-milk-thistle-extract-300-mg-200-veg-capsules/13870",
     "sample": false,
-    "checkedAt": "2026.12.14 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-now-silymarin-300-200",
     "name": "나우푸드 밀크시슬 추출물 300mg 200캡슐",
     "priceKrw": 32976,
@@ -2979,7 +2979,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5pzYI0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-zinc-50-mg-250-tablets/883",
     "sample": false,
-    "checkedAt": "2026.12.14 오전",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-now-zinc-50-250",
     "name": "나우푸드 아연 50mg 250정",
     "priceKrw": 11764,
@@ -3833,7 +3833,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.16 알리 API 매니저 오전",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
     "priceKrw": 67164,
@@ -8427,13 +8427,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.14 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.16 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 55423,
+    "priceKrw": 54814,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8480,6 +8480,13 @@
         "from": 54223,
         "to": 54112,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "priceKrw",
+        "from": 55423,
+        "to": 54814,
+        "source": "알리 제휴 API(매니저 오전)"
       }
     ]
   },
@@ -9021,13 +9028,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.12 알리 자동",
+    "checkedAt": "2026.12.16 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9836959193",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008545098725.html",
     "slug": "ali-fnirsi-dso152",
     "name": "FNIRSI DSO152 미니 오실로스코프",
     "category": "it",
-    "priceKrw": 34260,
+    "priceKrw": 32365,
     "domesticKrw": 48600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9066,6 +9073,13 @@
         "from": 33844,
         "to": 34260,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.16",
+        "field": "priceKrw",
+        "from": 34260,
+        "to": 32365,
+        "source": "알리 제휴 API(매니저 오전)"
       }
     ]
   },
@@ -9197,7 +9211,7 @@
     "shipNote": "₩40,000 이상 주문이라 무료 배송",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
     "slug": "iherb-gol-mykind-mens-once-daily-60",
     "name": "가든오브라이프 마이카인드 오가닉 남성용 원스데일리 멀티비타민 60정",
     "priceKrw": 52881,
@@ -9208,7 +9222,7 @@
     "overseasCheckUrl": "https://kr.iherb.com/pr/garden-of-life-organics-men-s-once-daily-60-vegan-tablets/58123",
     "coupangKeyword": "가든오브라이프 마이카인드 남성 원스데일리 60",
     "risks": [
-      "12.15 기준 아이허브 일시 품절이에요(재입고 예정 2027.1.3). 주문 전에 재고를 확인하세요",
+      "12.16 기준 아이허브 일시 품절이에요(재입고 예정 2027.1.3). 주문 전에 재고를 확인하세요",
       "건강기능식품: 미국발도 $150 기준(배송비 포함)",
       "6병까지 자가사용 인정",
       "30정짜리는 다른 상품이에요. 60정끼리 비교했어요",
