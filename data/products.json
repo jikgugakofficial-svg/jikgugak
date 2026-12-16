@@ -1528,12 +1528,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.17 쿠팡 자동",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
-    "domesticKrw": 482700,
+    "domesticKrw": 519000,
     "domesticSource": "쿠팡, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
@@ -1550,20 +1550,6 @@
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9153372586",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9251/b5b67e869837e0a35a1adf7e04e0640bc455b92c9d48463d3b8348dff49a.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 519000,
-        "to": 482700,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 482700,
-        "to": 467700,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.13",
         "field": "domesticKrw",
@@ -1626,6 +1612,13 @@
         "from": 519000,
         "to": 482700,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 482700,
+        "to": 519000,
+        "source": "쿠팡"
       }
     ],
     "match": {
@@ -8374,11 +8367,11 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.17 쿠팡 자동",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
     "priceKrw": 24936,
-    "domesticKrw": 42610,
+    "domesticKrw": 45020,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-sunflower-lecithin-pure-powder-1-lb-454-g/59514",
@@ -8407,13 +8400,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/9mhO8jRIoNCacUaJ9hY1qDdB1KrSSp5Slza7FlsB9sFqCHM0K9MKloQXgkRmdoCJpZNcI4NKPkOM1j5VAh68dZyvW3euwZu_ceM9lqzh0i3W-c1mV9IV5h-4PdPZpGZ7k_p6U7g5KU3N4guPD53i8UuXIHvcQmewl1nKREuvuNRD4oV_WWp27cLOHj4cazr8tiYNCy93EXJkaPCrQvusweeCN36oC4R6zjnEnAztkIzrHoyqiSGb5CQdEmznnv1qO0puxzn-ZpJ5iHLVUwlufiOMksnBd6AbtfdY2-785oIApMf9ScehpUxiUTZ9RU3XaRBTVa1JPzHQlOYrwINhaehTnbM_3ugDW8BtTW6jawilHZ0-H1_n07koNh7gr_ZpnehoWnVYxEvm--GbwUAel9LX9jFfcKGfgiDYQwJuY5163IFrT2MFBz90kPfmuArOHSkCaxllPSB_P12OHGLkzLzidpXxSmCT-IG02ADp_YBMNt28Uo4ahRjmJ_7Yseqd8fWPz421Qvp5kv6qd6-A3UpXhVhR7Zmf8E5GVQAM",
     "priceLog": [
-      {
-        "at": "2026.11.22",
-        "field": "domesticKrw",
-        "from": 43110,
-        "to": 43040,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.23",
         "field": "domesticKrw",
@@ -8476,6 +8462,13 @@
         "from": 25267,
         "to": 24936,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 42610,
+        "to": 45020,
+        "source": "쿠팡"
       }
     ]
   },
@@ -8580,13 +8573,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9543665355",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008524813010.html",
     "slug": "ali-edifier-x3-pro",
     "name": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
     "category": "audio",
-    "priceKrw": 32883,
+    "priceKrw": 33487,
     "domesticKrw": 69950,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8632,6 +8625,13 @@
         "from": 32597,
         "to": 32883,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 32883,
+        "to": 33487,
+        "source": "알리"
       }
     ]
   },

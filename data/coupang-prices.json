@@ -50,7 +50,7 @@
     "ali-qcy-t13-earbuds": {
       "productId": "6572373138",
       "keyword": "QCY T13 무선 블루투스 이어폰",
-      "at": "2026-12-11T22:26:47.579Z",
+      "at": "2026-12-16T22:47:19.820Z",
       "recordedKrw": 22660,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -58,40 +58,34 @@
     "amazon-lego-10309-succulents": {
       "productId": "6498210958",
       "keyword": "레고 보태니컬 다육식물 10309",
-      "at": "2026-12-11T22:26:51.537Z",
+      "at": "2026-12-16T22:47:23.800Z",
       "recordedKrw": 64080,
-      "found": true,
-      "apiPrice": 54080,
-      "isRocket": false,
-      "diff": -10000,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-lego-10280-flower-bouquet": {
       "productId": "4899605928",
       "keyword": "레고 보태니컬 플라워 부케 10280",
-      "at": "2026-12-11T22:26:55.527Z",
-      "recordedKrw": 59730,
+      "at": "2026-12-16T22:47:27.801Z",
+      "recordedKrw": 67960,
       "found": true,
       "apiPrice": 67960,
       "isRocket": false,
-      "diff": 8230,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-sony-wh-1000xm6": {
       "productId": "8832674019",
       "keyword": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
-      "at": "2026-12-12T11:59:59.606Z",
-      "recordedKrw": 462800,
-      "found": true,
-      "apiPrice": 449000,
-      "isRocket": true,
-      "diff": -13800,
-      "result": "applied"
+      "at": "2026-12-16T22:47:43.814Z",
+      "recordedKrw": 449000,
+      "found": false,
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-logitech-mx-master-3s": {
       "productId": "7242698793",
       "keyword": "로지텍 MX Master 3S 무선 마우스",
-      "at": "2026-12-12T12:00:03.473Z",
+      "at": "2026-12-16T22:47:47.766Z",
       "recordedKrw": 93840,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -99,7 +93,7 @@
     "amazon-crocs-classic-clog": {
       "productId": "7320672616",
       "keyword": "크록스 클래식 클로그 10001",
-      "at": "2026-12-12T12:00:07.511Z",
+      "at": "2026-12-16T22:47:51.793Z",
       "recordedKrw": 55640,
       "found": true,
       "apiPrice": 55640,
@@ -110,7 +104,7 @@
     "amazon-stanley-quencher-40oz": {
       "productId": "6792297030",
       "keyword": "스탠리 퀜처 H2.0 텀블러 1.18L",
-      "at": "2026-12-12T12:00:11.561Z",
+      "at": "2026-12-16T22:47:55.834Z",
       "recordedKrw": 48000,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -118,18 +112,15 @@
     "amazon-timemore-c3s-grinder": {
       "productId": "7320682315",
       "keyword": "타임모어 C3S 핸드 커피 그라인더",
-      "at": "2026-12-12T12:00:15.485Z",
+      "at": "2026-12-16T22:47:59.821Z",
       "recordedKrw": 48360,
-      "found": true,
-      "apiPrice": 48360,
-      "isRocket": false,
-      "diff": 0,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-on-gold-standard-whey-5lb": {
       "productId": "6714215076",
       "keyword": "옵티멈 골드 스탠다드 100% 웨이 프로틴 2.27kg",
-      "at": "2026-12-12T12:00:19.546Z",
+      "at": "2026-12-16T22:48:03.944Z",
       "recordedKrw": 137500,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -137,10 +128,10 @@
     "amazon-sennheiser-hd600": {
       "productId": "8542629824",
       "keyword": "젠하이저 HD 600 오픈형 헤드폰",
-      "at": "2026-12-12T12:00:23.536Z",
-      "recordedKrw": 323000,
+      "at": "2026-12-16T22:48:07.902Z",
+      "recordedKrw": 325300,
       "found": true,
-      "apiPrice": 323000,
+      "apiPrice": 325300,
       "isRocket": true,
       "diff": 0,
       "result": "same"
@@ -148,13 +139,13 @@
     "amazon-bose-qc-ultra-headphones-2": {
       "productId": "9153372586",
       "keyword": "보스 QC 울트라 헤드폰 2세대",
-      "at": "2026-12-12T12:00:31.552Z",
-      "recordedKrw": 519000,
+      "at": "2026-12-16T22:48:15.802Z",
+      "recordedKrw": 482700,
       "found": true,
       "apiPrice": 519000,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": 36300,
+      "result": "applied"
     },
     "amazon-audio-technica-ath-m50x": {
       "productId": "301650987",
@@ -818,43 +809,40 @@
     "ali-sonoff-zbminir2": {
       "productId": "9319489567",
       "keyword": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
-      "at": "2026-12-12T12:00:27.701Z",
+      "at": "2026-12-16T22:48:11.838Z",
       "recordedKrw": 29100,
       "found": false,
-      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-doctors-best-ala-600-180": {
       "productId": "8460206154",
       "keyword": "닥터스베스트 알파리포산 600",
-      "at": "2026-12-11T22:26:59.559Z",
+      "at": "2026-12-16T22:47:31.806Z",
       "recordedKrw": 82680,
-      "found": true,
-      "apiPrice": 82680,
-      "isRocket": false,
-      "diff": 0,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-now-sunflower-lecithin-powder-454g": {
       "productId": "823789",
       "keyword": "나우푸드 선플라워 레시틴 파우더",
-      "at": "2026-12-12T11:59:51.464Z",
-      "recordedKrw": 43540,
+      "at": "2026-12-16T22:47:35.882Z",
+      "recordedKrw": 42610,
       "found": true,
-      "apiPrice": 42610,
+      "apiPrice": 45020,
       "isRocket": false,
-      "diff": -930,
+      "diff": 2410,
       "result": "applied"
     },
     "ali-ugreen-nexode-mini-100w-12000": {
       "productId": "9780240425",
       "keyword": "유그린 넥소드 미니 100W 보조배터리 12000mAh",
-      "at": "2026-12-12T11:59:55.517Z",
-      "recordedKrw": 105000,
+      "at": "2026-12-16T22:47:39.790Z",
+      "recordedKrw": 111900,
       "found": true,
       "apiPrice": 111900,
       "isRocket": false,
-      "diff": 6900,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "ali-edifier-x3-pro": {
       "productId": "9543665355",
@@ -1043,5 +1031,5 @@
       "note": "검색 상위 3개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-16T14:53:53.213Z"
+  "updatedAt": "2026-12-16T22:48:19.774Z"
 }
