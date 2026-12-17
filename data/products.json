@@ -1916,11 +1916,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 쿠팡 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
     "priceKrw": 114978,
-    "domesticKrw": 84600,
+    "domesticKrw": 89600,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
     "risks": [
@@ -1945,34 +1945,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 113215,
-        "to": 102007,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "domesticKrw",
-        "from": 97800,
-        "to": 99600,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 102007,
-        "to": 102345,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 102345,
-        "to": 101624,
-        "source": "알리"
-      },
       {
         "at": "2026.11.20",
         "field": "priceKrw",
@@ -2035,6 +2007,13 @@
         "from": 112904,
         "to": 114978,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 84600,
+        "to": 89600,
+        "source": "쿠팡"
       }
     ]
   },
@@ -8678,13 +8657,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 오전",
+    "checkedAt": "2026.12.17 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 55821,
+    "priceKrw": 55657,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8745,6 +8724,13 @@
         "from": 54814,
         "to": 55821,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 55821,
+        "to": 55657,
+        "source": "알리"
       }
     ]
   },
@@ -8756,13 +8742,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9552899870",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012825291018.html",
     "slug": "ali-soundpeats-pop-clip2",
     "name": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 69780,
+    "priceKrw": 69574,
     "domesticKrw": 82900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8815,6 +8801,13 @@
         "from": 68521,
         "to": 69780,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 69780,
+        "to": 69574,
+        "source": "알리"
       }
     ]
   },
@@ -8826,13 +8819,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9709885359",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012286582196.html",
     "slug": "ali-sharge-icemag-3",
     "name": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh (Qi2.2 25W)",
     "category": "it",
-    "priceKrw": 107290,
+    "priceKrw": 106925,
     "domesticKrw": 146000,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8893,6 +8886,13 @@
         "from": 105606,
         "to": 107290,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 107290,
+        "to": 106925,
+        "source": "알리"
       }
     ]
   },
