@@ -947,12 +947,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Iw36i",
     "sample": false,
-    "checkedAt": "2026.12.12 쿠팡 자동",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-sony-wh-1000xm6",
     "name": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 449000,
-    "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 459,750~), 무료배송 · 내일 도착",
+    "domesticKrw": 461900,
+    "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 439,070), 무료배송 · 내일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0F3QJLD3B",
     "risks": [
       "$200 넘으면 관세 8% + 부가세 10%",
@@ -1023,6 +1023,13 @@
         "from": 462800,
         "to": 449000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 449000,
+        "to": 461900,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ]
   },
@@ -1528,12 +1535,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 자동",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
-    "domesticKrw": 519000,
+    "domesticKrw": 482700,
     "domesticSource": "쿠팡, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
@@ -1619,6 +1626,13 @@
         "from": 482700,
         "to": 519000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 519000,
+        "to": 482700,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ],
     "match": {
@@ -1638,12 +1652,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.10 저녁",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-audio-technica-ath-m50x",
     "name": "오디오테크니카 ATH-M50x 모니터 헤드폰",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(10.26 확인)",
-    "domesticKrw": 217000,
+    "domesticKrw": 213000,
     "domesticSource": "쿠팡 할인가, 로켓배송 블랙",
     "domesticUrl": "https://link.coupang.com/a/iynCawRorI",
     "buyUrl": "https://www.amazon.com/dp/B00HVLUR86",
@@ -1681,6 +1695,13 @@
         "from": 209280,
         "to": 217000,
         "source": "매니저 브라우저(12/10 저녁, 블랙, 쿠팡상품번호 301650987-949202799)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 217000,
+        "to": 213000,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ]
   },
@@ -2089,7 +2110,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4xEb0K",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-samsung-t7-shield-1tb",
     "name": "삼성 T7 Shield 포터블 SSD 1TB (블랙)",
     "category": "it",
@@ -5777,7 +5798,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqzhXCC",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-garmin-forerunner-265",
     "name": "가민 포러너 265 러닝 스마트워치 (46mm)",
     "category": "it",
@@ -6220,23 +6241,22 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "slug": "ali-fosi-q4",
     "domesticUrl": "https://link.coupang.com/a/iAjCVAb6hU",
-    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmjFQcc9fZcBZyKU6KI0fH7mquEK3lHeqFaaesEXTPKQawzRS89FVZXoHbCU8UhGXfvw67PMJMSV3lZuR3kRS6GEeB0msB53fiQTum5n77aV1TAzGw8kaWsQGaKEzsAbWaV2cSE29BIYdv0DmKBimhAbBQw6uMqXepl1R4pfcvgvQdMKpgj72F1ZAHkdQZUWjHIM9d9FUvvrYtssgeGQMfhGNIWYDBbuuO1CNbIrbs2YyiFIehdJXLcGaEz8l0X1nA34GT0ys7D380lAClKeIQFZsdLmmiVAtdNRQQEsQUbysgxq5OGrUQowbcxiGLWS9IgD7LxNb0h5YKsKXLE0G8jxQZAhlaS4UFSTTfdDmnGXAy2S00Dp3LDZdod9hPKeOnTefEpJToIy4FIKojVmPYvZC8NueLbitSJ1bavvjsivVhK4rmeVd4tfOYPWQPNylC1tH34NZI7GWWm32Yn5QyxJDnp5tiyFZ7iy4RggECaryqLJoiMGrYjCN1Klo7hFtBmqC0GloZkLUt2gmPTwEAwZ7RF4C0ddGGuFkhJKRUTwZ6ld4J1iXHpWll0USkzud4koVWrOt5bx9mSjbjlQeVl4AHft7oETaOQE4rJirIK4oRy1TWJjvOZhGekuarqiXSvmQ1YhN0wF0FVFv7qmCKCykKqks8mYb7yBpzmNTrqOMPK6e4vLPk4NPmdsEyeKs2sakIGwj2oDi0",
+    "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C25gFDXYL6ljijDBbo9YLnP8Zedx0BUO6Hd0LuW9qzi2rFcT9ASelqGLbR1bg7dJhBaJWzUendfUhbw1JY0q0FQhkyYJ2fZF2zDZIwfidqg0MT4dngRJXXg8mWKwt45wQGdxmM947wbrXktav56KaM09p00d7zspcjjlfBx8jNpUjt8CeDH7I5iQBGV63waRCeRMLUCvjxUPDtdKZ4dFYdfXdPMhF3tT8rMzdJgqZC9vtrGIF6Axdgu2VxozjX6XT3zjaMRTitqBapkZwDw8Na6FJGJXmeUj6yQazEpC4uAZlLCBadZ97lnryW32K9T7UCB0YerGCAw6X98kAuj9hBBi3tl7KyGi7MPppqNU06fMwzs94VuqgpsqqPGDZqDCjt8IOPNNVhDhUtadYErCXOcYRbNvbgf4PPUQcG4ynWnjQ6O1ICW3SUWY2ZMhP09nSnxazAueBX09gd4I7CssWdcK5BLPaKiAmsKsjVCv17VjWHziH1czM2CFgRxHOk2cLloh170MxXuwHHI9UyjoSpp8hYTUbPDUl5TGK2ueih4iO85gUmQoyd4SzACGN2tKQ6ZKAqvWKRt6b5YQxZgIj9U3U9ISgyzgMOJ0gUk9LpBf1DL0GM1NsToPXz2jwawc5332eXaSGZAP3Kh62oPTFGe5HyyZD4gXqSnLPYxvzJqAvRPvdyZGUlPxaxxZm9vgaHxreUJ1TihbC8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/A5b901685149643f1a661b7d54a26db6f6.jpg",
     "name": "포시오디오 Q4 USB DAC 헤드폰 앰프",
     "category": "audio",
-    "priceKrw": 52867,
+    "priceKrw": 62801,
     "domesticKrw": 99690,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7401672495",
-    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005002448803062.html",
+    "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007950469791.html",
     "risks": [
-      "12.16 기준 알리 상품 정보가 조회되지 않아요. 알리 가격은 12.5 값이니 주문 전에 판매 중인지 확인하세요",
+      "알리 배송비와 옵션은 결제 화면에서 확인하세요(가격은 12.17 알리 API 기준)",
       "배송 1~2주",
       "국내 A/S 받기 어려워요",
-      "알리 판매자는 포시 공식 스토어가 아니에요(공식 스토어도 비슷한 가격)",
       "Q5s·K5 Pro 등 다른 포시 DAC와 헷갈리지 않기"
     ],
     "summary": [
@@ -6249,8 +6269,8 @@
       "domestic": "",
       "overseas": "",
       "model": "Fosi Audio Q4 (USB 전원 DAC·헤드폰 앰프)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(포시 오디오 Q4 DAC 헤드폰 앰프)과 알리 제휴 API 제목(HIFI MADE FUN Store)으로 맞춤(11/11 매니저)",
-      "checkedAt": "2026.11.11"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(포시 오디오 Q4 DAC 헤드폰 앰프)과 알리 제휴 API 제목(HIFI MADE FUN Store)으로 맞춤(11/11 매니저) / 12/17 전 알리 상품(1005002448803062)이 API에서 조회되지 않아 포시 공식 스토어 Q4(1005007950469791)로 바꿈. 알리 화면은 안 열려 API 제목으로 확인(매니저)",
+      "checkedAt": "2026.12.17"
     },
     "priceLog": [
       {
@@ -6329,6 +6349,13 @@
         "from": 102760,
         "to": 99690,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 52867,
+        "to": 62801,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7540,7 +7567,7 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 자동",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "slug": "ali-qcy-crossky-c30s",
     "domesticUrl": "https://link.coupang.com/a/iIA5dcg3wa",
     "name": "QCY 크로스키 C30S 오픈형 클립 이어폰",
@@ -7653,7 +7680,7 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-beats-pill-2024-matte-black",
     "domesticUrl": "https://link.coupang.com/a/iKe17WEOES",
     "name": "비츠 필 블루투스 스피커 2024 (매트 블랙)",
@@ -7880,14 +7907,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9691700942",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005011615420740.html",
     "slug": "ali-tangzu-waner-sg2-red-lion",
     "domesticUrl": "https://link.coupang.com/a/iKe18cEths",
     "name": "탕주 완얼 S.G II 레드 라이온 유선 이어폰",
     "category": "audio",
-    "priceKrw": 29333,
+    "priceKrw": 29801,
     "domesticKrw": 58500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7981,6 +8008,13 @@
         "from": 29769,
         "to": 29333,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 29333,
+        "to": 29801,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8105,7 +8139,7 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.09 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
     "slug": "amazon-shure-sm7b",
     "name": "슈어 SM7B 다이내믹 보컬 마이크",
     "category": "audio",
@@ -8206,7 +8240,8 @@
         "to": 28936,
         "source": "알리"
       }
-    ]
+    ],
+    "hidden": "2026-12-17 숨김: 쿠팡 상품 9774599606이 품절(현재 판매 중이 아님, 12/17 오전 매니저 화면 확인), 알리 기록 28,936원도 지금 API 값(약 14만 원)과 크게 달라 확인이 안 됨. 같은 축·색으로 국내·해외 가격을 다시 맞출 때까지 숨김"
   },
   {
     "store": "aliexpress",
@@ -8643,13 +8678,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 API 매니저 오전",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 54814,
+    "priceKrw": 55821,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8703,6 +8738,13 @@
         "from": 55423,
         "to": 54814,
         "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 54814,
+        "to": 55821,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9229,13 +9271,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9835304316",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005292253988.html",
     "slug": "ali-fnirsi-dso-tc3",
     "name": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터(3in1)",
     "category": "it",
-    "priceKrw": 65779,
+    "priceKrw": 66988,
     "domesticKrw": 93400,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9282,6 +9324,13 @@
         "from": 63236,
         "to": 65779,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 65779,
+        "to": 66988,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9363,13 +9412,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8499922883",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007519615764.html",
     "slug": "ali-ulanzi-ua20",
     "name": "울란지 UA20 20W 에어 튜브 라이트",
     "category": "it",
-    "priceKrw": 61352,
+    "priceKrw": 62480,
     "domesticKrw": 90100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9408,6 +9457,13 @@
         "from": 64513,
         "to": 61352,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 61352,
+        "to": 62480,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9419,13 +9475,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35570,
+    "priceKrw": 36223,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9471,6 +9527,13 @@
         "from": 31461,
         "to": 35570,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 35570,
+        "to": 36223,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9604,13 +9667,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.15 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 26322,
+    "priceKrw": 26806,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9657,6 +9720,13 @@
         "from": 27582,
         "to": 26322,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 26322,
+        "to": 26806,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9668,25 +9738,25 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.17 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
     "name": "후이온 인스피로이 2 M H951P 펜 태블릿",
     "category": "it",
-    "priceKrw": 73410,
+    "priceKrw": 96986,
     "domesticKrw": 110010,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
       "배송 1~3주",
-      "알리 배송비 15,028원이 따로 붙어요(11/30 화면). 행사가로 사면 직구각이 될 수 있어요(11/30 화면가 57,374원)",
+      "알리 배송비 15,028원이 따로 붙어요(11/30 화면). 행사 때는 알리가 더 쌀 수 있으니 결제 화면의 합계를 보세요",
       "색(블랙·그린) 옵션이 있어요",
       "알리 화면 가격은 행사 기간에 따라 API 일반가와 몇천 원 다를 수 있어요",
       "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
     ],
     "summary": [
       "후이온 인스피로이 2 M H951P 펜 태블릿을 알리 후이온 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
-      "알리 배송비를 더하면 쿠팡보다 {diff}({pct}) 싸요.",
+      "알리 배송비를 더하면 지금은 쿠팡이 더 싸요.",
       "알리가 {beKrw} 이하면 직구각이에요."
     ],
     "match": {
@@ -9699,7 +9769,16 @@
     },
     "domesticUrl": "https://link.coupang.com/a/i5zZIBbBdY",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4kBnc8yr5mEVLMLr5eYslYJsUty1KI11GU32Sgedf0f04WZgxqnuAPNr93FsKGvMeLbSZwixNp57yxTtvuxMqgaBbetHvbbfgLfy8k4y6dKoDjdLX0I45ZxXY25U6rvFSUiO64aW2cY1qgWIUzAulpCS1OlBkuFwD3zTlpzDJDefIJyFXuLy4VIvr9CLxRVDk7an1vTVSSNdcckCMvMzTJWTNBSOuh57roeJCtjKnp9ESfcwgAeGbX2YAGwmCW7fczoeeUtWQLSz2dAZLFUxPrZmNwZK38NbFcoorCffqHr3oQ7cZJ5oyxs0M3TKGHLmiMhsFIxbKhY1XRXoNjgBfDZmYGBZ8jfYzL14C1IencPllpZJSZVt8CP5syfPffR8v1zvrQ3Q0NjoMO6gjHlDlud3fGAkSAT0qYgLMV1xEqqb2DsefHFWPvbJRDSf4tCgdVe5TPKPQtwD05DoEQXrvUbDKgJIUxMx6UVEXtkmVMKU1Khw9t5tTKngSQPNPxAvopJaSeCI6uZa1dCPZ6ZTp7HfAjgIQgywLABcXb8aATziIIOXe7yu4vtAonxGvOG5PwmXiw1PgDZDJkmEqvLtuorWdDr42XQxcGirkai6stYpYxENMsafPrHiwU4uTOq3pSc47dMxYzioFnHQO5d2PHbFaWoG59MJttMGJJgadQFcEIW8GaUXONed4KE24S5rhDAblq0qfiZ8u",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S099b39cda09e4b789b608930a4217b66j.jpg"
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S099b39cda09e4b789b608930a4217b66j.jpg",
+    "priceLog": [
+      {
+        "at": "2026.12.17",
+        "field": "priceKrw",
+        "from": 73410,
+        "to": 96986,
+        "source": "알리 API(매니저 오전)"
+      }
+    ]
   },
   {
     "store": "aliexpress",
