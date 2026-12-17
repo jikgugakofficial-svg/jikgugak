@@ -4612,11 +4612,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXCff0C",
     "sample": false,
-    "checkedAt": "2026.12.14 쿠팡 자동",
+    "checkedAt": "2026.12.17 쿠팡 자동",
     "slug": "amazon-beats-studio-pro",
     "name": "비츠 스튜디오 프로 무선 헤드폰",
     "category": "audio",
-    "domesticKrw": 380160,
+    "domesticKrw": 349000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0C8PR4W22",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7568571509",
@@ -4654,6 +4654,13 @@
         "field": "domesticKrw",
         "from": 384740,
         "to": 380160,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 380160,
+        "to": 349000,
         "source": "쿠팡"
       }
     ]
@@ -7223,12 +7230,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.13 쿠팡 자동",
+    "checkedAt": "2026.12.17 쿠팡 자동",
     "slug": "amazon-marshall-emberton-3",
     "domesticUrl": "https://link.coupang.com/a/iDBoEc0TRI",
     "name": "마샬 엠버튼 3 블루투스 스피커 (블랙 앤 브라스)",
     "category": "audio",
-    "domesticKrw": 232960,
+    "domesticKrw": 232700,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://www.amazon.com/dp/B0DDCJMDJC",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9225565449",
@@ -7279,6 +7286,13 @@
         "field": "domesticKrw",
         "from": 249640,
         "to": 232960,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.17",
+        "field": "domesticKrw",
+        "from": 232960,
+        "to": 232700,
         "source": "쿠팡"
       }
     ]

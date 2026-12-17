@@ -2549,55 +2549,36 @@
       "model": "25000mAh 145W",
       "cat": "it",
       "why": "유그린 대용량 고출력 보조배터리, 퀘이사존 알리 충전기·보조배터리 공구 단골 브랜드. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-06T18:16:34.219Z",
-      "status": "new",
+      "at": "2026-12-17T10:34:04.676Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005010578415882",
-          "title": "100% 정품 유그린 넥소드 PD 100W 145W 165W 20000mAh 25000mAh 파워뱅크 타입-C 모바일폰 파워뱅크 3C 인증",
-          "price": 40800,
-          "orders": 79,
-          "rating": "92.7%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8d6fedffe09743a887e521aa070217bci.jpg",
-          "url": "https://ko.aliexpress.com/item/1005010578415882.html"
-        }
-      ],
+      "ali": [],
       "coupang": [
+        {
+          "id": "8722406371",
+          "name": "UGREEN 휴대용 충전기 USB C 3 포트 PD3.0 배터리 팩 디지털 디스플레이 65W 고속 충전 145W 보조배터리 25000mAh",
+          "price": 70800,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/13aJIfTf1K_Bk4eI13Kk0fybgNBa-Uro6eTES135t2eCiMDoCgTfffttl6omOw7BDLCRndijVl9n39K-ICiG_ABLAi2UOHxa9hoaZekUxPGLE-HtQwYd3KARyIVqGuksrd4DKD2KB3YF13YMlqylcFGfNV_S90k33H7oiuv5idNaaVfxjnWSrTQzvmqfy__jUbc_-0ArkC2jBZiRl0rixHlj3zP_DBWyasGxoFD_yCVzTXf_r4JRVFIIrbuduBPUAODeiB_hZk8BQydZKrSTykNBdL6Zw7N8Hn8qi-hmf0ALE1rOOUhsiUe-WYY_ZyLtH_Z0Xvzp2MLiQkaZ8-b9ZbtOsga2TlQYf2-4VTfEgvvSNYwOMwaBaO0BwvAJbWUcEXbmSAQVPm1HMc1L1SvF7FraAB8_lQdlrpF51GUgAcTLMSZ_atnAAmYiWI5Hl1-rPgXh6V1-5pCpZO87JUIioUdVZHZifMS0QBlPa4REMzopE4ZulXA2GxwWC5bdrGVKa7W2Pi4qiX8R-7KeDav-1rgR63qoOFmXBrOcIbsFQaAu_mQf5A==",
+          "url": "https://www.coupang.com/vp/products/8722406371"
+        },
         {
           "id": "9269144269",
           "name": "UGREEN 145W 보조베터리 25000mAh 대용량 LED 디지털 디스플레이 고속 충전 기존",
           "price": 71000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/pfCLLQFGGZbWF_UppQIarTwcjtdOhAtgjwKjX5q9RflxI1jzfYdeofyCKG7-5DAAlNESUsq1-XhcacU_yvOCWirO31lBwnNoRTzawU_8YWy01i2fbgTdBBU9sU__xbRsDQ4EhJFnUH-P1ZhrGUaoX-sUCRv-CC9jW49wm-1gPQRRLvizS-ntZSv0PEiFy9NwaP3v4qoacGtacI9EGsLX9PtQu_7hmW8vPxyAEGI9Sj5IGWubo2dwln2CFB5ER1zVUpa62xVJNf5yi7rkSSiUup4xT-3U51AvQLYQbiFI1FiWy9O-CLBCvyF2CJ6ieS-U0rjr17pSnRFS23L-1vFyrNvEJzsXx-JVSkhTeewFRZ60XfuQ9l7VoAWu_jrvCzE4hznIUQ3vZhUutlJtNv85-eZTouAHbeT78qOcWSGgNrajdfm_sZNBunYPQ9lXXkitAdaVbJT-3FE_CQdIdNVr5PayGSdbp9hilg7GIGiRDz40pQHUGMg_7QQ6xPRGxIJUn_iC5g_ieZW7T6oKAYEjOP5qQDWkQUElvIZhUZb2iXQ=",
+          "image": "https://ads-partners.coupang.com/image1/LjRG4N5t9amnQkJnLtKdBDq2Oy2ynpjVg4iQVrSMmmBRbF234BZkSxH6LZ5J8WghMDe40oNJGI9MJeX47ZyZPktZ0jjzqXnI4aktkC_juBFpLDbKC_2__xKQUa79FrGAzD6DHLUOuzU6JibLzPDM-JjBn1v3KE7UkbnCe28rGMIsiOppMGc9ucQN_6j_CkMOH544g56kCPGSQJ-afgdcA44nTiG2B6SeU1aEgEG78-dPHckNuXqFaObDGUZ3jUPLjrGmMTSxYQNKZKVqM_xpEM6RYvA62vnQv7D9wlXn-49YSu9Y2SCb-E1H_IjpVUUwV39jDSh9MedhEg73OCY7dGc4Kykn-_NHfnR-oZBYXckLc7rqV9j6Vn_5yIXeVspCNR1M6x9gwsePCaVIzzehhqjOWBAn4X69OiHyZ24Oh2GWtky1ND0IiepHwE8QkBtFJyRuUuBz73qtPYdG3xRwJrgoLeVYxa0aOS9QiYuf5xcv7sGSBmfk5bFrb3COFb9Focl-IronJy6fQQgJmME8sjV-3ZVINFmG0rGcia_Km90P6SI=",
           "url": "https://www.coupang.com/vp/products/9269144269"
         },
         {
-          "id": "8722406371",
-          "name": "UGREEN 휴대용 충전기 USB C 3 포트 PD3.0 배터리 팩 디지털 디스플레이 65W 고속 충전 145W 보조배터리 25000mAh",
-          "price": 101440,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/HeXcBfO-8kq0apSNHZn848RPu7QdfIj_OuM0v3sv-i_DH9MzQva6Wfek-LrXb4zpwYMK94QiixglSXpuxJFdZ3eKWSTH_gRoS9CaYpMTr69x8AVCV1MFdpgtCRObmLTm76eT0fxWsB-vqwCrC7QPixrsDMvdlgdsH7M0n66jJ9e26_pnrXppZy20KJ-d0xOjOjcGcz3eKY8OrOtARNWoQOUcKSL8_IViDw5Z1u_N9iNXeisntRRpxQhi5rz_W3TgUL8Dwi3N7Fi8LWkL2VuZct3CnSuQ1G7ocNDkmrdllww9mYwPe2iLnbyZvOHgfi76ccuQl4EOzxGOC4GtULRMD8bq6D8hp5BlqiOIonttetSJKkpbWCmG5Yy4qV5GuER3mKH9QeveGDzpbARDy3Q6k_wtegaEup0FkSKaqDi83i85R-RDpsVNCCYc0O6XrTrX27u_i-iUQWBYcRnW2rrmIaFP-T8R7zR508029-brSGIOywOSg9j34TsBKt5gCkyWgGwnHn1c1POh_9JVp6RFLM-npfWUQ4UtkQNkUpQhrQ==",
-          "url": "https://www.coupang.com/vp/products/8722406371"
-        },
-        {
-          "id": "8885907206",
-          "name": "유그린 145W 25000mAh PD PPS 잔량표시 고속충전 보조배터리 U-90597",
-          "price": 124000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/asicsqHox8Tgpc5qauiiETRptEn8nmy1c2TN_UW0p2VfV8901B5zPcGjfYITqmqsW2aLQIxqQiN6VKwTt1j-Q7EYtqq5bDG08RHmAkkulUGFIirR9ficlJYJoaUtPtb4XB-0SLegQ0eYWjg0cqqNhryWHwivwgNde5Eod4bXA_kYO0UljdHtq1no62Cj-bhlBYYNIWm1BewdNwEW2PYta4fPKVlNCvPivy3p4R2kSf1PFSnqdJxli75Sb7qIQFUM1PNFCaXNt4aggvJqTGhvFidZevVBs9sBkW6RoJIJIqUKWCYCLB-xRjyViFySiDnkH6U_2RiamIMtoQ3DxzbpYn8Nka_HOJaj2yDkOAPyHR4jNYm1rpvnmHuZEg4oyXiOdlNKpDmLQgGyyJBTYPfKF60pTxjbkLXTCqw82rbQLP6NWahSpUvOwWythgBJD9hLvZg599NP_brC9DQUGKLZh68qwC919NAheKxDQa54n47c3eEUcoJGxzGWAdTxe2rqm6A5rBDUNO63mFIJ75BV3vp36hftyVGeXDaoimml3g==",
-          "url": "https://www.coupang.com/vp/products/8885907206"
+          "id": "7940170364",
+          "name": "유그린 25000mAh 145W 보조배터리 PD PPS, 90597A, 그레이",
+          "price": 89520,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/0I1YHVaMsKPMM-IX0MBVjRGvLXmYeNafiUOsjQAB3R0dK8lhYNMVlAmYKMBebNygEj9SUACtxB6TbwYspHtHZsU9nKBX1xb7IZr8DQ3z5_UAObWa-tjUcKAfOWnALtvD6ztKqzMmlT-mmE8UY1Yt-8vSbinZoneCksB-1T2vMFTM_IkqUzoA1mch2AzM8ohB-vDT2vPIkoQHgPpA9YYjsBVWytKU7hLg7RALPXr8GeZNKE8hPQ9ilh-oic8sxD5_8XcPZ-Pktsx6FGVMvqV040jwl_W0aSMFlv5aBM_atlDUQBpLvTOfqrqSMt34xBskb_UOEj1nPARsPaWRBbm7-oXVws8iZZMRHWmIBCnorUq7dxIsfRI-eq4jTgcNNcGieko3CIrC1vdjYO9pQnjwg_ZMb3Tm0HCT_4GaAFNO6kTgHl1RuwDyIw2fU9LC619wVlbyu_V3GS3ybAlhXFdGBLSZ9yzk5dRM6jSf1xCvf5BRrZl4pTtoTIx12r665qmbKl_ZXrfnuBw=",
+          "url": "https://www.coupang.com/vp/products/7940170364"
         }
-      ],
-      "best": {
-        "aliId": "1005010578415882",
-        "coupangId": "9269144269",
-        "aliTotal": 40800,
-        "coupangPrice": 71000,
-        "verdict": "good",
-        "diff": 30200,
-        "pct": 43
-      }
+      ]
     },
     "UGREEN NASync DXP2800": {
       "q": "UGREEN NASync DXP2800",
@@ -2605,23 +2586,14 @@
       "model": "DXP2800",
       "cat": "it",
       "why": "유그린 2베이 NAS, 가격대 높아 20%·1만 원 조건 넘기 쉬움. 국내 정발(쿠팡) 판매 여부 불확실. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-06T18:16:38.589Z",
+      "at": "2026-12-17T10:34:09.192Z",
       "status": "new",
-      "coupangTop": 5,
+      "coupangTop": 10,
       "ali": [
-        {
-          "id": "1005010412722704",
-          "title": "UGREEN NASync DXP2800 2베이 데스크탑 NAS N100 쿼드 코어 CPU 네트워킹 연결 스토리지(디스크 미포함) 4K 8GB DDR5 RAM",
-          "price": 782800,
-          "orders": 2,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S613b13c3a56548b28a2903e4654178997.jpg",
-          "url": "https://ko.aliexpress.com/item/1005010412722704.html"
-        },
         {
           "id": "1005012362427429",
           "title": "UGREEN NASync DXP2800 2베이 데스크탑 NAS N100 쿼드 코어 CPU 네트워킹 연결 스토리지(디스크 없음) 4K HDMI 8GB DDR5 RAM",
-          "price": 850600,
+          "price": 866600,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S989b99c77c6a44f6a9591408044dc113p.jpg",
@@ -2630,39 +2602,56 @@
         {
           "id": "1005012976859281",
           "title": "UGREEN NASync DXP2800 2베이 데스크탑 NAS, N100 쿼드코어 CPU 네트워크 연결 스토리지 (디스크리스)",
-          "price": 763400,
+          "price": 777800,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/See506b937b144a1e92e2de62e44eff9c3.jpg",
           "url": "https://ko.aliexpress.com/item/1005012976859281.html"
+        },
+        {
+          "id": "1005012202285022",
+          "title": "HT UGREEN NASync DXP2800 2베이 데스크탑 NAS N100 쿼드 코어 CPU 네트워킹 연결 스토리지(디스크 없음) 4K 8GB DDR5 RAM",
+          "price": 763000,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S928bba6c1fe049009b2c4560fcb76c11g.jpg",
+          "url": "https://ko.aliexpress.com/item/1005012202285022.html"
         }
       ],
       "coupang": [
         {
           "id": "8894406605",
           "name": "UGREEN NASync DXP2800 2베이 데스크톱 NAS 인텔 N100 쿼드코어 CPU 8GB DDR5 RAM 2.5GbE M.2 NVMe 슬롯 2",
-          "price": 457630,
+          "price": 518180,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/1TYf8We8H_6g9Gmw1RIX47WHg4tSY_quH8ccwjJv19GCXrT1_S2BzwA-_xvZFCWldoCTbwK6NHXcWuZFYCC1olonT8AJUfWIpuGrJkZs11IcFiT0QO4SMxxo7h401NEch3evyH0sl0VF8UJvpXQ693xRIR7Mw_CjqcOlCrHi21mJ4d083RuMm3vte1yKthmnUTAImk4lv2ZOWGDMTl7Ldxa3gxHdDSd0xtvfT0O_5-hKs4-HeBj9PdLHEOkjWDKifOnwQRpb2IxJ9TY1zXympT9D9Q19suUqK0D9bgEkFJnfCslK3rvihB4gZgWKvPzfjOh_4AiIOJPKHI9tTlHMuEf7NQ5ILWYgMo78FI7-5onxZxI5nYC5c4T-MWEQU363nbvgjSbhnSrMfWHD5IHo1fcOLcm4MHXJ9_SWcHwEWUanSaToMbOCQd-gNilwuXSzY1PCBIkfK8Xt6vdzrlGcYl8rN2--rzamMnhSnsdSlIFPVJx-cQnzXTM8TRCDRujqhUaPQCw3zT_nC8sbuSW5WQK1aWQ18o1H20WRZbihA8E=",
+          "image": "https://ads-partners.coupang.com/image1/HQWBcjot6ljv4GMuHZefdXV5U5WgkRliwUstvJmhtVFEPm90c1feBGnEe-GrDOn_eT_wUwlredhQ8sYq7JX2XhBJL9nm22XifFpcBevm575Wi5F3d8EQMUigGlyi41FdOkT0rALB_BHl41Or3X3QW3niCr-6gn9hR98nCHbedAxPb2i1NVx9Gp4NoJNqcQUAevytpixWVK4g7n5jMxkeBnCb0-EsaXulFe3NM0mcA1-yf-2Z9Mj_ivz3iRXgYB5jWRaXuEuKazT3DQJgktt9xyFSM3BnQlC0rpj-nh3IZIUbccMplrVkeFi833g9BmIOzAr-7KA67kpE5g303WvaU1kFK87hTBQrXiAWUVnZ4WE_XAXGYNNuOvtXGeQWnv72ULiCdTDpBMLVlfZ2qVN6dOLMNRQYJTdvY6rpJVV985ArogmFrsGJxQA4_uCrvG8YErJLXtrf0oNEFvHHMP0DwgE6BHRYMAFm9xQq6zsmBegtRVd4LV4Yy9bllvi3lsxxCesuXLsZtWO6XkY28ty6jrYjWpY4Kj-ZqA16c0N-BevmY2Y=",
           "url": "https://www.coupang.com/vp/products/8894406605"
         },
         {
-          "id": "9865230644",
-          "name": "UGREEN NASync DXP2800 2 베이 데스크탑 nas 키트",
-          "price": 498420,
+          "id": "9875843226",
+          "name": "UGREEN NASync DXP2800 GT NAS AMD Ryzen R2514",
+          "price": 606930,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/4zt8cM2aXwLIxac2451-BujWvxhgtOZWX5n4XngYYpUPLScaTtUK-Stjn8dpyhx7mjM6brc_dnPlof9HzRRcHsm3JYTv1EVlcwFT5vgJzSCg2HU5KiIlVWjFKofURkGlFeLAI_s4QVCeomt7CO1tXCVFZyvzRMlY9qCsDjnOfGLCqsBiYu0qDWCCBJi7KhD8GZ-ktVVR48E2-1V3QzT0c0Vgc2J57qOD0GJf4dLhoZgE7wVDGdTlX4WpmFbF1lMhjqhbT3rmk-BMHUGGRF9X6y3YACGp-kU_SE24N2Zdw-qIuUXgDAg0X10dthTAw_x8Pio9Bsk3SQZVmWoocPikRgweMf2e6ZFBIpk2sBBaNIvJ5ecpTRbMvA5lkCl_2mjq1d48xwRNpIk4RIquJ47OlG0jN3YCdKqzE9jpSggtKyv8Oys7PYwaY0DuNscRtckBHFGU_G5igjunllGwkVHI_e2yf_6MvLMsqW5F5ye2P7p5GSWoI-pdQyhHrzFYWZ0ezgfyH-F63gtq9-q4M9McTlNHvt6ClNxln0K41nMVCIuf",
-          "url": "https://www.coupang.com/vp/products/9865230644"
+          "image": "https://ads-partners.coupang.com/image1/2kV6nghnqlj8cSpn2tCtRCW1b2x7Kqxntanejyw5m2GPCoqmGZxyYjO-a6VGbCx63oqwV3WyKUXIX4Se19UkRGoaACuv-SnGmrK20S3HO5LknmDksnfpk_ZwmG5p913s8Tv9DFRIfZPgsD2lZOIWVhxZaa2svYCgSuaOyhqtBP1JO1KFkOyKEIZDA2WSpMCtIcG-QcBKhLpTZJvQNYArvplcOvvKoA2iWG5nUceps5Z7yv349YmEunuNvZ-ROJFKsHobBJyPwDIq33_-Zjodt-baKMngnKC5DWxlJVs4AE0sDWsW973WISlEs_lUu-RCl51n3Ia-pnPJ_KFkzBYWuYt2ifiOXbdzV1SAvqVFR3Kb4X5GXiogoyz40XPFdOGPaEBfqZp10O67NbGwUmPxwWiflfLrhqV886d-L-m2J7SsfqNPlupU61ocj2VhIV49nAK4FQ744DNJPOLoWPwRm6WZqusJrI8fBjAbOyHsLmwLtd8lFu9t-YmMSh1N8uwxco-kVph4bqsT3wskomXh3-LpgrK3nwGyKTwoDZoigIlh0A==",
+          "url": "https://www.coupang.com/vp/products/9875843226"
+        },
+        {
+          "id": "9333858747",
+          "name": "유그린 고성능 나스 DXP 시리즈 NAS 2베이, DXP2800",
+          "price": 654130,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/BWJVO0kekdT058j-BfJ7UaCrKCb8xuwvvMwibQ6JzpuYnv005SpYn-7iEm2ajhDeJlBovCB5O2vojfpOKQP_gd9q7D89O72xrwGIcHbpiihij5YNhjxdRhYPo6WehYOQqkUjbe-MUlSmQcMg_Kq0qeipkHrKAsW273i6mMozhQivnEygOYiv3b1cDzouGorSo5E3nKYv2EHRGKUowShUtAc9aqSqT2VWBeGTCE8xAkaI63bACaCGxtik0fW1eXP5pWHl4AYiW9SCz7EKAY5BUQCbe3lkDEOht4NKsZ4_Xe2us5aQsQu__OlICisStO3T3fRuaOMW-wxWS-5_bNt1JP2ipzHd-BEf0E7ViOvCH3CITZnMCCFXJUMwrQZSXjTbK2oLIN8lzA-XVanzXDlTPDeTWlhZ7mTG7EJQpBV1yFO2iO72L9xbKGfgxb59AuCa8LZls9xXYXMmFblP4otnfwRVb6RHTxwFTrgpyti68caJLy0tAj2f2oWdzCPBRZHO-8HFAt2dXg==",
+          "url": "https://www.coupang.com/vp/products/9333858747"
         }
       ],
       "best": {
-        "aliId": "1005010412722704",
+        "aliId": "1005012362427429",
         "coupangId": "8894406605",
-        "aliTotal": 861080,
-        "coupangPrice": 457630,
+        "aliTotal": 953260,
+        "coupangPrice": 518180,
         "verdict": "bad",
-        "diff": -403450,
-        "pct": -88
+        "diff": -435080,
+        "pct": -84
       }
     },
     "Edifier Comfo Base": {
@@ -3007,14 +2996,14 @@
       "model": "Osmo Mobile 7",
       "cat": "it",
       "why": "DJI 스마트폰 짐벌 인기 모델, 국내 정발가 대비 알리 DJI 스토어 차이 확인. 7P·SE와 구분. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-06T18:16:42.243Z",
+      "at": "2026-12-17T10:34:13.105Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013474248215",
           "title": "DJI Osmo Mobile 8/7P/7 짐벌 안정화 장치용 OM 자석 마운트, 양면 자석으로 제작되어 MagSafe 휴대폰에 빠르게 장착 가능",
-          "price": 27100,
+          "price": 27600,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7ea9a02dbef04d35b626a5865eee6d5ct.jpg",
@@ -3027,18 +3016,18 @@
           "name": "DJI Osmo Mobile 7 짐벌",
           "price": 71500,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/TJUi07fJAOtmwAQETFF8yX6eUCMo0gmNbk16Eb1ul3nlafi12taH0gXZzLJoRt0BadXLXynv8vbKj3BkofF0h5rAm6VHmBvbaqKXi1PIzT86WzK93_7VCZDbHW3W3Wqh34Omhlq8j3YKfuYHNTxDD4YP5rbmf2MEG0GCjXxFsUjMgNb9PbproV5a-F8p38Pnbze69noYOlFsmCadXHdwdrX1sM9n51IMTM47XGNfPVYD58EPUMT_UT7Q6XiTzv4q0UWalGs0pE6Wsn2qP8LLBol6dIXqhx9WTNQNwzxiuX8JqSzNh5FadhihBDkhFfCGfi56zSH-H3L8h1Jtmai95iqVIf6WL9LC1Ilp0Pj3AqfqDGyWDeiS7E65oHQePTiCJ97WfbXx7zqZw1O6lbVT3BWPZYyImFxGTARksSQUzdLwbjeKgOnNUcKyhZTjpZKPF9Kok4K_9_aGKxzDiXzosocGpQ75XFwfqapegTgNdK2G37ZCb1jMo7J1mw3PY0BZ96XJz1wxJee6jYL0gvOjOWjzYDQ=",
+          "image": "https://ads-partners.coupang.com/image1/EdExiBb8tc9vtbcDEW2WfyM008GpVyc6ht3GUdO_1VPjgeXOk2HW5o0uMUdI7-DWvDeoNkCWorDcItycw3RMsGBoppt6hxXFH5tvpawxk38wCL93oTiqS4de3hem1uJMaOokCMJCkbjvLDicpzUbPctUvbt4ZER73EQK-W8UxsBRCDuN9MSADKCfVezC0BRe0VMh8XSqPAdwj49ZWmr8CZnvokdEeXtFBddRMhyHSVa_UXP0QZMRz2RKi4wnJF7XlYQ1-W8Egvh0szSYJijDUiIpYs0QjkFB3Zye6aEzLMCFIZmfVSMYN-vhb-s_nPmR9ME8ns-4PrHS6l0FkP7W-J0ADQ2jm10l2FzC2m3lnW9PQQueagmfGf5TOAcgrCDzlEZvfrIQ1I_YtSm2kbf1vPK4-cUkxy91RxwGdeFXj0HIkTKoUwnnf-XgLuL5CALchlH6rik1MMRoJt6msbG7EtjqNUtGF7-UMHYarPx0IQzru-oIIrQt-pttosk-j2tW-fNnukw2zljQ4Sz8NQgdFv1HDJQ=",
           "url": "https://www.coupang.com/vp/products/9366718078"
         }
       ],
       "best": {
         "aliId": "1005013474248215",
         "coupangId": "9366718078",
-        "aliTotal": 27100,
+        "aliTotal": 27600,
         "coupangPrice": 71500,
         "verdict": "good",
-        "diff": 44400,
-        "pct": 62
+        "diff": 43900,
+        "pct": 61
       }
     },
     "DJI Mic Mini": {
@@ -3047,24 +3036,24 @@
       "model": "Mic Mini",
       "cat": "it",
       "why": "DJI 초소형 무선 마이크 인기 모델, 구성(1TX+1RX / 2TX+1RX + 충전케이스) 맞춰야 함. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-06T18:16:46.267Z",
+      "at": "2026-12-17T10:34:17.317Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013028747657",
           "title": "DJI Mic Mini 2 Mic 3 송신기용 자기 충전 베이스 충전 케이블 어댑터 액세서리",
-          "price": 7570,
-          "orders": 161,
-          "rating": "95.7%",
+          "price": 7970,
+          "orders": 172,
+          "rating": "96.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc1af3de80714b63beac64a00dd3ea4d0.jpg",
           "url": "https://ko.aliexpress.com/item/1005013028747657.html"
         },
         {
           "id": "1005012723760606",
           "title": "DJI Mic Mini 2 Mic 3 송신기용 자기 충전 베이스 충전 케이블 어댑터 액세서리",
-          "price": 7570,
-          "orders": 125,
+          "price": 7700,
+          "orders": 131,
           "rating": "85.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S50a55a47941d491aa14f91dd1f30ebb6e.jpg",
           "url": "https://ko.aliexpress.com/item/1005012723760606.html"
@@ -3072,8 +3061,8 @@
         {
           "id": "1005009817023810",
           "title": "DJI Mic Mini/Mini 2/Mini2S 무선 마이크 수신기용 새로운 Type-C 어댑터, 스마트폰, PC, 태블릿용 USB 액세서리",
-          "price": 18900,
-          "orders": 116,
+          "price": 20350,
+          "orders": 120,
           "rating": "93.7%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Acb46df4c52c04fd5b36f2bb864179ab1A.jpg",
           "url": "https://ko.aliexpress.com/item/1005009817023810.html"
@@ -3087,14 +3076,14 @@
       "model": "X Pro Elite",
       "cat": "home",
       "why": "오클린 전동칫솔 대표 모델, 국내 정식 출시(터치스크린 모델 보도)·알리 공식 스토어 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-06T18:16:50.290Z",
+      "at": "2026-12-17T10:34:21.016Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005010360280779",
           "title": "Oclean X Pro Elite 전동 칫솔 충전기 USB 충전 도크에 적합한 1개",
-          "price": 34600,
+          "price": 35500,
           "orders": 2,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd203ca25bff14c19884d4ca4f884c53cF.jpg",
@@ -3103,7 +3092,7 @@
         {
           "id": "1005010639294062",
           "title": "Oclean X Pro Elite 전동 칫솔 충전기 USB 충전 도크에 적합",
-          "price": 28900,
+          "price": 29400,
           "orders": 2,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfd18111bafe849a58862d99b33cadcdbL.jpg",
@@ -3112,7 +3101,7 @@
         {
           "id": "1005010333278875",
           "title": "Oclean X Pro Elite 전동 칫솔 충전기 USB 충전 도크에 적합",
-          "price": 33300,
+          "price": 33900,
           "orders": 2,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S65d3abdfb4684114a929cb14f89b57a19.jpg",
@@ -3127,7 +3116,7 @@
       "model": "X10",
       "cat": "home",
       "why": "오클린 전동칫솔 상위 모델, 국내 정발·알리 공식 판매. 색상·칫솔모 구성 맞춰야 함. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:39:53.366Z",
+      "at": "2026-12-17T10:34:25.132Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3139,15 +3128,15 @@
       "model": "Ultimate 2",
       "cat": "it",
       "why": "8BitDo 무선 게임패드(국내 유통 + 알리 공식 스토어). Ultimate 2C와 이름 비슷해 구분 필요. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:39:57.364Z",
+      "at": "2026-12-17T10:34:29.333Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005004698856770",
           "title": "TMR 조이스틱, 전환 가능한 트리거, 모션 제어, 8단 속도를 갖춘 PC 및 Android용 8BitDo Ultimate 2 무선 게임 컨트롤러",
-          "price": 67700,
-          "orders": 5370,
+          "price": 69500,
+          "orders": 5069,
           "rating": "97.5%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S42bef25c3a964da3b4074a07d58ac7e4U.jpg",
           "url": "https://ko.aliexpress.com/item/1005004698856770.html"
@@ -3155,8 +3144,8 @@
         {
           "id": "1005012013826953",
           "title": "8BitDo Ultimate 2C 블루투스 컨트롤러 무선 게임패드 (홀 이펙트 조이스틱 포함) 닌텐도 스위치 / 스위치 2 / OLED 콘솔용",
-          "price": 27050,
-          "orders": 1802,
+          "price": 29000,
+          "orders": 1783,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34fb1ff5e83486aa61cf72e18359adbT.jpg",
           "url": "https://ko.aliexpress.com/item/1005012013826953.html"
@@ -3164,47 +3153,47 @@
         {
           "id": "1005009561846505",
           "title": "TMR 조이스틱, 모션 컨트롤을 갖춘 PC 및 Android용 8BitDo Ultimate 2 무선 게임 컨트롤러 - WUCHANG: Fallen Feathers",
-          "price": 70500,
-          "orders": 1168,
-          "rating": "97.5%",
+          "price": 72400,
+          "orders": 1183,
+          "rating": "97.8%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S26f39f65807c45ee83eb1a204c0d5fbaE.jpg",
           "url": "https://ko.aliexpress.com/item/1005009561846505.html"
         }
       ],
       "coupang": [
         {
-          "id": "8940793977",
-          "name": "Nintendo Switch 2용 8BitDo Ultimate Bluetooth 컨트롤러 NS OLED 콘솔용 홀 이펙트 조이스틱이 포함된 무",
-          "price": 37100,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/GkuuLiIX-ChqdKGhGmHY_4zXB9DSH4Lu6gPyMW31JqxwBbHGZYskKQn9TyROhB2QS6mGs3PhsboQxpER4vZooaD0WlJ7ORU-EPrpDx5JO8WqAho2fZt85W6VJwJo9UYk_INT0ERa3-BLrAsSiHruzPhXe09s70LOcIruRp3Z3gJUcKBSta8mSns8yQ893WY2kPm8_sNhKuc13b3E5Jjhr0cNBLcgIhWttQRj2Rid6VCBT-o_zAUB3AoZQ-46MWEbQ2ftKqY6V51LnbAT7H754pfMpWx90jJqGthgwAXtJikHXy6Vipg5gxuh11N20p8hxUJUMU3SW0vjrb7trg08PfhtbJ4E7gQCAo56in5mc0S7SkLhPBG2TkiCiBYjxJuhoYXQdaw22P4rvdoWGl4iQTGpz7TsaKGva7SflonBOpxpvcnWvUnwrD-9Q9ntXmBV1bHXCNJQQX5jymfqUbcMbZB2g234mLVh5hLlXcGmoyP5kBnWe8fEX1w6MDsDP1x7gzeIjBLcBChXUX13BuvNNScZD08htNukWiR48nHToQ==",
-          "url": "https://www.coupang.com/vp/products/8940793977"
-        },
-        {
           "id": "8887608986",
           "name": "국내정발 8BitDo 얼티밋2 2.4G 컨트롤러 Ultimate 2 Wireless Controller",
-          "price": 62980,
+          "price": 66300,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/V1qNkTqm0mNmd3_3V2Ux_qyJtAihXuYgQUhUqDdClQupoXHturzZwtCcxEtH_3b4NW7NAoAFFiTRsdkJGyT7gguc-yq7KbEfAN0K-lKddz-P2z_DEVhrqrE95_P1Bi3v-lf-CJYGSrZ-bn4RsbdLqmC88-VVKkbPxlfvbZ_sPfv8-Q-E9LLudSIKk-B3AJbqrcuVA7F4duHGRggLDlTCcfGy0a43XXE-i-PGwo-eK_NlRUJuZ_5kXNaSF2_f1YUwYQF9kBphJX2UEAwCwgV6rTFyWet8xqKNna3UofmaZT-EXqdEN_7oVoDtpnzKBqoBRXlu5VLRDBv5G6HlsjC_iF81ZPYdN_5hD6MtKVXcMR8pZkiu3riOEZR47Kn4wfyLSUPiFtt8oT5zhAbszyO4dOX3PyH5ZDOYdZNcmbYgGdbLhnzN7Lg2KtfuHRlQT4eIQXv33dGhofiwMhRAF4kd1I-3hBVTzq7fktVctnbA-U_9FinPv3WI4j3XQkz3zDaJlMNv-W80Wwl3fD8F4NYhJva3iTAmQfZM6zIs-uGHIw==",
+          "image": "https://ads-partners.coupang.com/image1/pTy01L_kFf1F3nzapcxuOcnL8nrzVgeQGfkUf37KTNlowE0zJMBL_ari9wjEBXp6SLx5GHHIr9XvwUsngTFvkk3selbCMHKMjED-IQ4h1M4VkwpaX6fn7DxlzliOSMGZslvQc9ZYeONt1JENmW9naL2hp4kJV5Xlx9CFAfCAi0nOTkJD3IuvkxkMsrjDP2fctBXRG0sQRKgEq6XHQu0NzWDE6I9fq0Oyt7-WY7roSB6-1l_ap7yfNYoVQ1Y1SPMAaaqAh--NTBBVm9Ksdejbl5E22QhJcHBhwukc5a0R4sJ5le77ldPzHE9A5ENc9_4n6hV5QQlfpH3WdOHYWPRO15Oux_-c71diHmprVjMBnS-ip7xJnIAHZaO45bPhg_TVTZCS-IhzdAuNvXBjNKfMo0XrYM7NxJdUYrHufunhz_dlYBrbR_-ogn_WpjJ3cZb1zqU6Up54rJPN0MLTWMKriaTfCUkeNwDGBJ1zBb_dP_XYS5ffLI8HiTKvnJwhrdBEMvlnISq1lGL3uhHStoh3cUHzJq-Lcci1yJD61jntE3A=",
           "url": "https://www.coupang.com/vp/products/8887608986"
         },
         {
           "id": "8887608986",
           "name": "국내정발 8BitDo 얼티밋2 2.4G 컨트롤러 Ultimate 2 Wireless Controller",
-          "price": 62980,
+          "price": 66300,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/SU-UyHYHwdGuFN-ISdNWkZgtexX9nPWrRtocd_l-AZ1jLOKxhksXFOkrBq-cc1f6jV6Z5psR4h5QJf4U37mBo6EB-x0DrO2-pGx_RYEXFlQr7v1wUXSgbJ9qF_9JYn1qP024jdDc3NZPjwvidlJMQjX47jpJHiTdzFeh2y_B7Ks2odMVlg_9-rYXwq-zmx7aPvdA7y5Neiyc9KKevtGhl2LjVFjYZ9wIvItO9fUsc6p0kl36B37TQXyI4KIl2Q66QxdGYfhffMNIW_oj_wnNstws8G8l0PP8EeFuwEfGoi5fdyGbBCt3c1RaQ2GMU43hv4CfAfXJo1D_PPEuF6VVTS0SwdIM0nylGa-NZi_LaPqanZYcGVM7DZdBuemmugZusMpLiZl3Bm_5ECsF6XNqLZwhMtOXC8SswA4JgStuyP8LZMLWB4s04Qhu9BvzK1kNBMELw_7dnfT1Aazv5hhfO7lniVGSszvpXfCkKz_06bjzUDCyHyUQqY2YK66vps7N-3BW6zrFLTdisSQ0YO6Cx13l_tUusdRjDPjd6hSgDcs=",
+          "image": "https://ads-partners.coupang.com/image1/IJW0a1aC2B_5MFPVID51i7kwj96SKD9Vlo7vCRr2_ezwLLqTy0iqccKkcJ_IarjMiOaq5XWrCgYWDhrWnHnjH_SibvTt-BD8yWH__hvC1IOzAv8yUUJCZ4Qr0eqRLTpqLPP0qvzdvgDUl2dAvVrbSF9NvoCIbSjM53lnCd4TgjnOZFEWwEp1qRXQPUGFthr80-ovoy14eGZYKfYc7zk_EijcX3imgmFDHm4bPhvgsTNa0jGWltyoMLJqpzkxaMbnAUytqNNK8G9bulhmYROCJH3aGzWb6Dj4L0_7GM23maWJ-glzhdajddFYyAyRJQJ1lxwkUt6lwrZcJL_nMEJAgUi-6kwtqJ3kSfYI-yyajkAaik_x8xLQafonZO-SkqYiphd6yXShq6ijO_FUdeNEvUzVxBl23uj1MY-xUc4zyt9GJmzjYF0MyubkjpE_9WEt4TFUTLFVQfA90hUsjgEW96RzG957o6RpXGK2qeMyrLJyfTwxXPWJMCQEMbok5ybwh5EJJVGYQaFoK9EkwV8Sos749iDiJbzjyoByEyi7Tg==",
+          "url": "https://www.coupang.com/vp/products/8887608986"
+        },
+        {
+          "id": "8887608986",
+          "name": "국내정발 8BitDo 얼티밋2 2.4G 컨트롤러 Ultimate 2 Wireless Controller",
+          "price": 66300,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/zdCs509xNFj0_h-wzYePO_XFRSkRNnyzOv49hZPeH4yQ83mmqzp4_qLix6YqjdOt8QRQwulOFr6Fh6R6l7UUegdsWkARBPv8_LbMswxkLdCxju28D749SkpWxX6YNS5s0Cx2YsABEOueGtonOOxBXKL7721BT9tqK3oq9ehwz0HqCC7WDwdvvME2LvSblhX6sYPiWezYffNyWsJQQteQlxgxniP9fF7YfWRP7IbZpx2pyNPlUavL7U9x7utHPfL86_rT19aa_L7gkF2VV1C0M3IjIHDGxwWgnlOF1PiA9z7RFQCdcgZHTebrcvvWVdKU0C8bJUipyt5KrTY-Uqp7PGQNwkypKsBNM-zILu92n0myTdfjcoF0gkJGbSIGaWTadegg_2e6h0zZ6Ir2ngVw5V01hcGClkCq6nTQ3v-j2z-m2gETROVDpNy-xFRsQ-BZ_y6bA0UERC3XcxmV0cyRj7flYzimrvD535-QkY8kYB-0r1jb9y81fI6vcB3lWVfsHO8nyYFtxFqxxkadBh5SDoJ_s415tJpF2Qs_4JIrFw==",
           "url": "https://www.coupang.com/vp/products/8887608986"
         }
       ],
       "best": {
         "aliId": "1005004698856770",
-        "coupangId": "8940793977",
-        "aliTotal": 67700,
-        "coupangPrice": 37100,
+        "coupangId": "8887608986",
+        "aliTotal": 69500,
+        "coupangPrice": 66300,
         "verdict": "bad",
-        "diff": -30600,
-        "pct": -82
+        "diff": -3200,
+        "pct": -5
       }
     },
     "8BitDo Pro 2": {
@@ -3213,63 +3202,47 @@
       "model": "Pro 2",
       "cat": "it",
       "why": "8BitDo 프로 2 무선 컨트롤러, 알리 공식 스토어 판매·국내 유통. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:01.645Z",
+      "at": "2026-12-17T10:34:33.139Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006458599504",
           "title": "8Bitdo 무선 SN30 Pro 게임 패드 Nintend Switch 2 NS 용 Bluetooth 게임 컨트롤러 조이스틱 MacOS Android Steam Raspberry Pi",
-          "price": 38636,
-          "orders": 1793,
-          "rating": "97.9%",
+          "price": 43700,
+          "orders": 1883,
+          "rating": "98.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se20e59d9c37240efb9788eb010da291eu.jpg",
           "url": "https://ko.aliexpress.com/item/1005006458599504.html"
         },
         {
           "id": "1005006730116622",
           "title": "8Bitdo SN30 Pro 블루투스 게임패드 (닌텐도 스위치 2용) 무선 게임 컨트롤러 조이스틱 (NS, MacOS, 안드로이드, Steam, 라즈베리 파이 지원)",
-          "price": 37582,
-          "orders": 1008,
-          "rating": "97.9%",
+          "price": 43900,
+          "orders": 966,
+          "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3dddf6f7be984038bcc2c44ccb362d98Z.jpg",
           "url": "https://ko.aliexpress.com/item/1005006730116622.html"
         }
       ],
       "coupang": [
         {
-          "id": "9246970822",
-          "name": "8Bitdo Pro 2 홀 이펙트 조이스틱 Bluetooth 컨트롤러 스위치/스위치 PC macOS Android Steam Raspberry Pi",
-          "price": 85400,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/MrmQ4RclWtar-Qj5MkqRueGZl8OusgV5dGbZcRYxW4quObC-5xMa9XXOL9jgqaxe8twF2zq4FyLreKpJcuDPQS82n33fYPkxJPWaB6VH7RkHcHvy6PEXY54MV1zQjZV3JRXGZfGUSgqFFe3U2bAoHACeuS0KI9zPA7HvChstf0G7C4UHsYpOh627_Nac8RLHh2Q9m_7XjijJFGyt7cz06trkKNR69oUwXZPl-ED3Fd7NR124KqFiHeXkwpGXJPlUmPtEiMI8iNvvMENqV3bmtqo9K6wnBoepl46HfsI3t2pwAe0ei99kJmxX6AgPqEpcjLeND8NQV7Eqr8OM4LbGEoPVYjtz37RgBTEPDcsYfp0VGiClfR-hPSuUli3wqjW534ncENtkptdUqKOGscp3x3oTPUVgGKs_lRNTo_5UW30nBlxDNlhmRt6c2aSYDxgrZ1Bw4PulJKM-XsQkHQVNaiVSSW_dUGfzWCREm-OhqHvnFUfPH4JVKFBsqRW_svnIYxNHxfU6HkY2P3JkFfOTkiVOD11aENYBwlTYciYeog==",
-          "url": "https://www.coupang.com/vp/products/9246970822"
-        },
-        {
-          "id": "8249851503",
-          "name": "엑스박스 컨트롤러 8Bitdo Pro 2 홀 이펙트 조이스틱/홀 트리거 유선 백 버튼 포함 3.5mm 오디오 잭 및 마이크 음소거 Xbox Series X S One Windo",
-          "price": 86000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/bnR0IOrxN51U_hSIbm0HHMW_v_VzDMBUQ6kLuYlZ011sQHpUp0mZHZiR505PdeoybdeDDC-cqr9csYTTF_9TYTug22WNrEBc0sZ7h_l2Dpimz_w3qrX3el5vnAwqIi0fg3mWxqgHv4oPfu598ivrZAzrO4m61aYXbixR2ehbX3wetySg42hNNonN5QstjcPA8hLwmTOPHI3dV-YX-wxyjOQuhr4jCUkOjvs59DLsNKBTUAU__ahzCFvbRBvJW4QADpnc0x4LY5Hpe_DR9WTGJ7Xh1GUCPsoVgtUuxJVW2h9_gDaF3R11HXw4EuOv7WMn5xXMus7kP1EcU34g8f01vxVSGp15lyMdF7MN6H0Fb7WPuqgI03KeDwpWHx1HRmLSL_cWqbtmZBBMZTFZCO5hSmkIm-aXVrS9U68MyCGi9sFgik-0vbcIwwFSnnIYQ_l0I2IYciyf-t5el4aM1ERJKZJqqavDZAAhMDqabjh_RxU0UF9THqIEnL0ccPCP-puPqns5MKh_ABPHtrD053jJL6ID7QzDUWsen-hydPNmDYE=",
-          "url": "https://www.coupang.com/vp/products/8249851503"
-        },
-        {
           "id": "9748846813",
           "name": "골든루트 8BitDo 팔비또 Pro 3 무선 게임패드 컨트롤러 조이스틱 PC 충전독포함프로2 스위치2 스팀 블랙 미스 우콩 한정판",
           "price": 115000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/gehccLDYCSPgdRajgexrDYn1CEQLffk7WyEVXKtBjsXNm7ttWEXH6IAoCeN7fe7u9KFgBsGvWZilSeXdDHsBNMoLSwLUV7QMHboP20BBZ9LrUDFi8u-lLTHbCc306grxCVB-jKJGIuWOSuizdj_8R5fAQMUD3YJI5qQcKy8o7aa_O84hS233XChkyu8IWR5sjrevOQk1dVRybCx0Ik_Vce0gluZcG8lMVDpxbvH8N4GxnzuSVrbKs7erdiRHqb6mNvCD1pDR_ft9flUQ4oHJVQR5ovoZjdTnwvu7-jjsZ8vaVfq1IyA6ZOvp3RQoRO9CAn-HgELrlW6ZU3NCLIoHcbiLjIfrpcCyapxPbBDoJu0abA77JmqZOssd_REjeKkk-f1jlzMciZbkOICso-14qgnxIXvbyrHUwo_FqUGxKqUOofRbtfHZeXnW3f_Bs0iW5bZt5qlZlaWs_njutwqE7PFEVaFXWEGiV3vki0stZZ1OKeIRBwx7SiR6xR3p4mB-vie6Wsx7B196LMpTD-GcumESqnNH2-YfDd1RFl4OvA==",
+          "image": "https://ads-partners.coupang.com/image1/NANZodQ7lPFzKno9NLRNovxGrO3J5R93koJTJrYyY9VPxueOxIQWXHJ4s5cFSI0nwz4Thwo84WZbtzWDssHfecK3LC4KgfcWstBVRYAChrC84xDRV97_Qm-_BYygX0eRs2TfSx9xppKeM9t8HEiLpwkboXPPCXrBs5W_x0mQ-ThNMUeqNRF2yT6UCcvleo8e2CZJzj5fYFa-9UirIRnZINaFA_hjXmxUMTQ35JXS4aGrfwnWzc57gwCvIUYtU8vTuyrM2pJ0LYiPU527g068-GjXIqmcofj_krAPfBuMztdXqTNqtsepFNNPNJf_Q3PUQ61Rsr6wqY1VvO7SMjdhdrGHNj_Nj0w1yobJzNw4OcdoR302FKj6nfcCrirfAhspcT_a0xE-zajDg6Mfp8xpfZSA6ryMYATeS22URpt7ImFAfoZUKn63G2D85qv_4vT8NXOCJS67oZoPj87xMab89Q19WVyVme9dfVQ8PV2mKdV4CGtY-3LKEdXtrhB3AI6cpjY6tvcTy6fxJkweLTnV5U-hemGpKYU4f61zrEHPAdT2FzBd",
           "url": "https://www.coupang.com/vp/products/9748846813"
         }
       ],
       "best": {
         "aliId": "1005006458599504",
-        "coupangId": "9246970822",
-        "aliTotal": 38636,
-        "coupangPrice": 85400,
+        "coupangId": "9748846813",
+        "aliTotal": 43700,
+        "coupangPrice": 115000,
         "verdict": "good",
-        "diff": 46764,
-        "pct": 55
+        "diff": 71300,
+        "pct": 62
       }
     },
     "8BitDo Ultimate 2C Wireless": {
@@ -7264,5 +7237,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-17T03:33:29.254Z"
+  "updatedAt": "2026-12-17T10:34:37.096Z"
 }
