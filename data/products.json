@@ -2806,11 +2806,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5dJ9Ai",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-now-l-arginine-1000-120",
     "name": "나우푸드 L-아르기닌 1000mg 120정",
     "priceKrw": 23080,
-    "domesticKrw": 18190,
+    "domesticKrw": 18410,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2834,20 +2834,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.14",
-        "field": "domesticKrw",
-        "from": 19290,
-        "to": 21680,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.14",
-        "field": "domesticKrw",
-        "from": 21680,
-        "to": 20530,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -2910,6 +2896,13 @@
         "from": 23386,
         "to": 23080,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 18190,
+        "to": 18410,
+        "source": "쿠팡"
       }
     ]
   },
@@ -2924,11 +2917,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5jYuey",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-60-veggie-capsules/9346",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-jarrow-fem-dophilus-5b-60",
     "name": "자로우 펨도필러스 50억 CFU 60캡슐",
     "priceKrw": 57431,
-    "domesticKrw": 31850,
+    "domesticKrw": 37480,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2953,20 +2946,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.21",
-        "field": "domesticKrw",
-        "from": 30500,
-        "to": 35770,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.22",
-        "field": "domesticKrw",
-        "from": 35770,
-        "to": 30470,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -3029,6 +3008,13 @@
         "from": 58192,
         "to": 57431,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 31850,
+        "to": 37480,
+        "source": "쿠팡"
       }
     ]
   },
@@ -3168,11 +3154,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5wLhiC",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-fish-softgels/96436",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-now-ultra-omega3-180",
     "name": "나우푸드 울트라 오메가3 (EPA 500·DHA 250) 180정",
     "priceKrw": 46177,
-    "domesticKrw": 38370,
+    "domesticKrw": 38800,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3196,20 +3182,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.20",
-        "field": "domesticKrw",
-        "from": 42640,
-        "to": 37940,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.21",
-        "field": "domesticKrw",
-        "from": 37940,
-        "to": 42640,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.22",
         "field": "domesticKrw",
@@ -3272,6 +3244,13 @@
         "from": 46789,
         "to": 46177,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 38370,
+        "to": 38800,
+        "source": "쿠팡"
       }
     ]
   },
@@ -3425,11 +3404,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
     "priceKrw": 29346,
-    "domesticKrw": 35950,
+    "domesticKrw": 36090,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3453,20 +3432,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.20",
-        "field": "domesticKrw",
-        "from": 37530,
-        "to": 37630,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.21",
-        "field": "domesticKrw",
-        "from": 37630,
-        "to": 37400,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.22",
         "field": "domesticKrw",
@@ -3529,6 +3494,13 @@
         "from": 29135,
         "to": 29346,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 35950,
+        "to": 36090,
+        "source": "쿠팡"
       }
     ]
   },
@@ -3814,11 +3786,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
     "priceKrw": 128937,
-    "domesticKrw": 117900,
+    "domesticKrw": 125900,
     "domesticSource": "쿠팡, 앤커코리아 정식 판매, 로켓 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyL4rsYxgLtV6Ru80gIl84olqj7MqbXORZdtnSCkc1fvhaVYL3WQPOuK6RPBRJpPloZT443BW2P7SVnVyA1hxaTVY0akq9NtinwUFXLh0OfyFvczv4skIoGQyS9ovGW0CLUbRBkiX1Ox100yzPvTwKTLniRvZ87HjEEp3RVOQ3iEldkPHIsJCmqyZKbuEk08kvs131sTMH6aMViXej9ASVt8Fsn7YH65HHIWrjqngwCAdQHj9TLqgHrSskXMYKvHIUmWkZ8EuQkTmUyhrCMVRokKlTg0PEdhtQuyrlpRIwdxCwsDkLp1PFNbXOGPDFl6zE07wTOVfOrgioJKEVmYFIFS4QcFRvcRuIoaAAW4AgXm8okwh7KOOt5g9zPHSXrRSQd9Z6NxRsk7qRRh6K1hOVFoa9fJ39aPlgMstrQIK7tq6xOFbe1lYrjYRbVwjJVQFiHGYlOVmnef9kVdwPiKTAiltxBUTOW7HtysWwBclftGpd1ilJlkjJXIxqslFiTivUAbzP7gwHE5kvjG3JhsIDMZeSO1LcgbPphODoBerRWTd15Lg3Tj7zkmChDZSyKJ03pXFSmsWVD4F2QosZrcpliSlB8eUlDAvdRvqUatPK0uNWpgfXOc7QFIGpaAqaLCJa4Nyd74NK2XnJCgj6br2gV1ocMTtVwvS9aR0CEz5gqdYPQClgv0YYjUyYXHMD1m2Vrr2IljPdxjZ",
     "risks": [
@@ -3843,34 +3815,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "domesticKrw",
-        "from": 117900,
-        "to": 125900,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 128698,
-        "to": 127717,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 127717,
-        "to": 127935,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.21",
-        "field": "priceKrw",
-        "from": 127935,
-        "to": 128361,
-        "source": "알리"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -3933,6 +3877,13 @@
         "from": 129376,
         "to": 128937,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 117900,
+        "to": 125900,
+        "source": "쿠팡"
       }
     ]
   },
@@ -3946,11 +3897,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
     "priceKrw": 68196,
-    "domesticKrw": 99300,
+    "domesticKrw": 92890,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
     "risks": [
@@ -3977,34 +3928,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.25",
-        "field": "priceKrw",
-        "from": 66119,
-        "to": 66540,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.26",
-        "field": "priceKrw",
-        "from": 66540,
-        "to": 66382,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.27",
-        "field": "domesticKrw",
-        "from": 96840,
-        "to": 106150,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.30",
-        "field": "domesticKrw",
-        "from": 106150,
-        "to": 75700,
-        "source": "쿠팡 API(매니저)"
-      },
       {
         "at": "2026.12.03",
         "field": "priceKrw",
@@ -4067,6 +3990,13 @@
         "from": 68398,
         "to": 68196,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 99300,
+        "to": 92890,
+        "source": "쿠팡"
       }
     ]
   },
