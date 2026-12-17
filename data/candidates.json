@@ -3251,24 +3251,15 @@
       "model": "Ultimate 2C",
       "cat": "it",
       "why": "8BitDo 입문형 무선 패드. 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:05.358Z",
+      "at": "2026-12-17T16:56:55.501Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005005470604431",
-          "title": "8BitDo - PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android용 새로운 Ultimate 2C 무선 게임 컨트롤러",
-          "price": 33300,
-          "orders": 14716,
-          "rating": "98.6%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b4c0a84a38942daa3c3131f46def2244.jpg",
-          "url": "https://ko.aliexpress.com/item/1005005470604431.html"
-        },
-        {
           "id": "1005007198176707",
           "title": "8BitDo - PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android용 새로운 Ultimate 2C 무선 게임 컨트롤러",
-          "price": 33400,
-          "orders": 4211,
+          "price": 34300,
+          "orders": 4306,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b4c0a84a38942daa3c3131f46def2244.jpg",
           "url": "https://ko.aliexpress.com/item/1005007198176707.html"
@@ -3276,11 +3267,20 @@
         {
           "id": "1005012013826953",
           "title": "8BitDo Ultimate 2C 블루투스 컨트롤러 무선 게임패드 (홀 이펙트 조이스틱 포함) 닌텐도 스위치 / 스위치 2 / OLED 콘솔용",
-          "price": 27050,
-          "orders": 1802,
+          "price": 29000,
+          "orders": 1783,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc34fb1ff5e83486aa61cf72e18359adbT.jpg",
           "url": "https://ko.aliexpress.com/item/1005012013826953.html"
+        },
+        {
+          "id": "1005007506754284",
+          "title": "PC, Windows 10, 11, Steam Deck, Raspberry Pi, Android 게임패드 액세서리용 8BitDo Ultimate 2C 무선 게임 컨트롤러",
+          "price": 32400,
+          "orders": 738,
+          "rating": "97.1%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S768015dd50a4423abb3c1059f6c6597bt.jpg",
+          "url": "https://ko.aliexpress.com/item/1005007506754284.html"
         }
       ],
       "coupang": []
@@ -3291,36 +3291,36 @@
       "model": "KA11",
       "cat": "audio",
       "why": "FiiO 휴대용 USB DAC 동글 인기 모델, 국내 정식 유통 + 알리 FiiO 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:09.411Z",
+      "at": "2026-12-17T16:56:59.902Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012492464615",
           "title": "FiiO KA11 휴대용 USB DAC 헤드폰 앰프 HiFi 오디오 어댑터 Type-C/Lightning 지원 iPhone Android용 DSD256 PCM384kHz",
-          "price": 64700,
+          "price": 65900,
           "orders": 6,
-          "rating": "",
+          "rating": "0.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfda84c6a1dbb4fe893564a57034381d6v.jpg",
           "url": "https://ko.aliexpress.com/item/1005012492464615.html"
         },
         {
-          "id": "1005013390398760",
-          "title": "FiiO KA11 오디오 어댑터, USB-C to 3.5mm, 32bit/384KHz, 안드로이드/iOS/윈도우용 HiFi DAC 앰프, 선물용",
-          "price": 47100,
-          "orders": 3,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6c4c57cb3977410395bc9ed65adf392fr.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013390398760.html"
-        },
-        {
           "id": "1005013553962077",
           "title": "FiiO KA11 휴대용 USB-C DAC 헤드폰 앰프, HiFi 어댑터, 3.5mm 출력, DSD256 디지털 사운드 카드, 스마트폰, 노트북, 오디오 애호가용.",
-          "price": 47700,
+          "price": 48600,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc189c15d69094ae9aaa1a4a25594eddfP.png",
           "url": "https://ko.aliexpress.com/item/1005013553962077.html"
+        },
+        {
+          "id": "1005013317211979",
+          "title": "FiiO KA11 DAC 헤드폰 앰프, USB Type C-라이트닝 어댑터, 고음질 오디오, DSD256 지원, 휴대용 이어폰 디코더, 선물용",
+          "price": 56500,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb21aef4dc5bc41d89e287920495b43e7x.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013317211979.html"
         }
       ],
       "coupang": [
@@ -3329,7 +3329,7 @@
           "name": "FiiO 피오 KA11 포터블 DAC 꼬다리 앰프",
           "price": 40900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/9HYYiWBqlYMWUumz9Cey8FB6rWXmeINmmVInGpVlMs64A4_R5ih8DkHFRy5cBDs966kxtOl6U2CgrhjBP1MV_Xy5lKfPwkOs96vQsz9hCXCpmKvjWF4zkQnuW0kX4EEAKjwzc37V_eULuITyRroVvQKht5txVd--MpSWjWnxYrdOCMx0PNMTBXqkMnKZntlWykNJaxk2_xBJGac-jil_te86ELlRd_98dOz2Ls6G9UbrDf-r1r-82VwlQklNgSypoiMFCEg5SEoec_6S8aBxaBl87Swh5oethBksu0gwD8m_AcPJ7ceNnsOh1qsx03sacuS9gUvrxnQaIbgnx4c_mtnMXcoP2S9FhPzSwWA-nRf8QKvh745dcRBaDSn0AcmtG97G7FqMOT8_Wd-pgqGSMg1tMxqiY2cVZf0jnM0PYp5MxHRZaW5ag33dAG1bvHbdoiA4BzAF28S594pZjPih-NvUQVljJITQbAg8gSb5aw11L-VvXI18DCBW088W1X8eyNuPMTpItBFk1UxdcTOmljkqWgRm99nvfXCMo9-JEw==",
+          "image": "https://ads-partners.coupang.com/image1/qyQmm1FPFlU2OHP5q7nKw7kDp82VSUtmWsoNX6mnhOOjKLQHw5qC-tu-HaONaYugcwPejRcdsTzXnmFe9EICY2hLUbTC0nq5lbD0z54c6JCv0DVHOMzR52DeIChPmIGCbdgfHEZqzdHUNfbA6rBfgwDS9oc3EdUKQZT0nTXWzDxvsUSODYIGA8xy0uxU_w2F3_grHJlLHfq_b-yd_Aq-a26paribEtrYPp4NWUggvws9gUvX2XgIne9Tp0oNy9bqCgJ7k1Eiy5-uxBqZYMUEsctlTL6AQrHwLnQk_VQ04Do1FzJpqoewLmWajK5PK3a6etWiaq8TEKtcyd5S0ZexsGOhSC5MNM6dPDUcCXD5zZ0P8fLAohaW6shlN7uwhA9Q3F9IWSTZkCc6wMrZ6SI1vzIO9pEX7PlA4aw21wHcMMiSNfhlxk0ThAF-me_bLxZoK9rdHgVF66fVNpLvaAdZT_s3Thnr-7t0AtU-91uBitZCZi8iXgijOkmB-Snmu9ejuwqt88dHu4YG7XwfVmx7V4Dj7iZ6MYsyCMxY4YD6Z0o=",
           "url": "https://www.coupang.com/vp/products/9855951511"
         },
         {
@@ -3337,7 +3337,7 @@
           "name": "FiiO KA11",
           "price": 42000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/kPkSCG1i0e8dsqdMkPLzDegCOtTJiUo4P0mrUuVW7evVsjYOUG4QtFqGx-4YNrnCUCLmw55o_41QmrvBqUSktAT62JiydrFmr5wxjhLShb0mZJukjrb5nqkDHFE_HEQvQ__N1bIaQQtwtrmKPIYZuGXUZZ8TV9RojXZZPYKmrP7n9hwYfNEdyWic4arlu47anGSetuRPci09l5Nz8XvRFKY-qCqHeD9lRgg5aSdcqnOMmGYjYtHMuqiLwObiD-YeRU4RUcw-10aYv8IQQ_3j7jGv0o7xkzkq4CyErEwdNtK6Ku6kg4qaY_x5t0UBmyWMfZ0GqB6WLKXAGAFxGjoo8NgNFmoQY4HsxfQvQxm5uZ7g5w3vpaVtnknmlOW5E1Z5sWdaIBHdFdF5zwbliVdfjwhhSBZ0xdai60DUkavHRkdtm0j-An4Gvo9He6eLn1DNiu9nA060WASHmRzK8Fmv13fqAXI40XZyjqtAUoTfKVeGWbqgf5UsGqufIBWFdPEO5EzHq4_KR5_S2f6ev_gDdC-nGTjbRX-5lQM9pDJcLuvk",
+          "image": "https://ads-partners.coupang.com/image1/-A3nwb2BluEvvxDM-GQMP0rFeg_hxmeeQBbW1HpQJDnsOklH4uRRYgwnhwfHL7Dz2zcCDKn0SEJFjdN6YURk9OeE3aMj6DBfTcn7Zdff7faPeQfJ1wP5TXcLtDZzhGj6aHQlHcZuA3Z626SlvUKEXbPvef7TA6Sk4wcr0h1tCbhIhFKy-P7fStsSBBm3H0C7njc5h3GAIYU0f9LNZYUt048jDpw3cYaf8rvmkFIyAlI0ZLF_bNz3je-RrtMkQEKVAGmpW_zLmu04beLrDl5qJQ6OxZUsxvhcXbQ-EyICwltcCy1pMx4r6L4kSB9S_kCUC_4IHelj-2-wFtuhMTRGyuEwdjum7vFGO1Ymd9AD76gsE1IwTVESo3TLOckSDGx0XNQfFCmE3_BTBc7xBZaqeJB0k8kGyyDK3q4AkpERaRqlZPYpFJrLSf-PR98mxK_ILkJX81kQsS7aRednHxTDwOJtFe2CiBnsFGbs6BJXLWl-bkmPAHyRW9oNYnerqi5fwzf_UR1hfUwwSKDTWQFnEK57wtMaTXg1S1RSdjgclg==",
           "url": "https://www.coupang.com/vp/products/9769919042"
         },
         {
@@ -3345,18 +3345,18 @@
           "name": "FiiO KA11 포터블 DAC AMP 피오",
           "price": 46500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Rpzlf-8U_5xa-l9oRhEe5jIdRQ73bjb-V-jx0qyK5Tr_LuixaFEkXg7Vqqa0h6W2L7XceBjHlyf8exa8beiv8eiMIGZd7PBplfDk8fEEkOMw42JJ-4i65EQWy8tCKrSL_4YEe9EHB2au_NsMhVXWQTSwX1gMH0d7fvi2YeNGCFrKtukUXMVEjO1FvLVJqpn1rN6gu5mbTjDAXVTHNE96cg5hxhT9-VlkGX8HvRQYiK4CZKNPg7CQ64XNHuX-QKojvs1a7sVrjDC-xHPN1tb7hQFmiLWnGY_SXZMeB8x0CHBQDYhc5IOCHkjRorye5ucFDHZ_0JbRKxNSMkT8gk_h4jdHBwfsek3Ly2pcw6lWOhJoVvAfV8qrk_knUnomlNlpU6QnHY0o4U1B_2mkh_negDkpLlUAYHTfhyOtXSEMgmF0X8kCeWX2WkYU4Paud5X8q3M0snMXQJutzAvUIOt0c-D-ixSx_qx6Qqu2TmYISEN7YRneeL4GR2mvzCQ7Snu31bNZFphFEwOxOv6Lnwz_jQQAVNRJopgCr3-kMsk-TjY=",
+          "image": "https://ads-partners.coupang.com/image1/zdX80LAmFaRGC07kzcyvbDQ4ml384LOhcVkZknFLHGl5XOB6VEzxE65klJMSoS3SbKoCwGy6Z74xG5c0hugnbFHLaegn_d33xwG0C2-BkoBkpUCSoxFyYVRGAF4nvSEJmCOZBzepoF871xJw3i0_jNFCMvk9xETsJRz9v_7A8X2tBw446yL-2Hx4A5RnLBojmg3Ilq2pbUOpvBIID-DOJfuD3lOpPD-uS_6Egc5io4LInZUZWIkpnzTvrPQHAkYAFcGXOQdPBJ7wkVBOXOYvJWXN85SGiJdiAd9fyfd0h0rKONQOkVdMcLtQFBQTPLKGxxJhxgFDW4BR5DCpaBkGMwB86YSm4axvtJ0Uxaq0AOgoZRKcDjfGoK6ObRFeJQltt67MgLs0EnNaViQl_b4-q-lbNGnjU8V_ElMUTebWc7e_ck6HL95vI8RSAqMpso1XS1dG3TIITerXQFCroKHhkgs4-utkfMH6YKVMN_6SH77_CXzgK1p3ZnneR1rli1-_XIm1kKLrok4glrTcMX5mQ9Egk76vzGY-cuqY4aFo7g==",
           "url": "https://www.coupang.com/vp/products/9830659985"
         }
       ],
       "best": {
         "aliId": "1005012492464615",
         "coupangId": "9855951511",
-        "aliTotal": 64700,
+        "aliTotal": 65900,
         "coupangPrice": 40900,
         "verdict": "bad",
-        "diff": -23800,
-        "pct": -58
+        "diff": -25000,
+        "pct": -61
       }
     },
     "FiiO KA13": {
@@ -3365,72 +3365,72 @@
       "model": "KA13",
       "cat": "audio",
       "why": "FiiO 데스크형 DAC/앰프 신제품, 국내 정식 유통 + 알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:13.463Z",
+      "at": "2026-12-17T16:57:03.994Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
+          "id": "1005012111921131",
+          "title": "FiiO KA13 DAC 헤드폰 앰프 데스크탑 USB DAC AMP 헤드폰 파워 앰프 휴대용 550mW 고출력 듀얼 CS43131 맞춤형",
+          "price": 77200,
+          "orders": 43,
+          "rating": "92.5%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9cf77d41355d46ef9faf7df9e70799433.png",
+          "url": "https://ko.aliexpress.com/item/1005012111921131.html"
+        },
+        {
+          "id": "1005013560000105",
+          "title": "FiiO KA13 휴대용 USB DAC 앰프 헤드폰 앰프 듀얼 CS43131 3.5mm/4.4mm 밸런스 출력 550mW 데스크톱 모드 PCM 384kHz DSD256",
+          "price": 83200,
+          "orders": 8,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se124075d79a041abb784cc797b7f26610.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013560000105.html"
+        },
+        {
           "id": "1005013071837607",
           "title": "FiiO KA13 USB DAC 헤드폰 앰프 듀얼 CS43131 HiFi 무손실 550mW 3.5mm 4.4mm 출력 PC 안드로이드 IOS 데스크탑 여행용 선물",
-          "price": 85200,
+          "price": 86800,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf01a7c7941b24e84954ec2f18075a63bY.jpg",
           "url": "https://ko.aliexpress.com/item/1005013071837607.html"
-        },
-        {
-          "id": "1005013522697934",
-          "title": "FiiO KA13 CNC 알루미늄 휴대용 DAC 앰프, RGB 색상 표시, 다양한 샘플링 레이트 지원, 4.4mm 밸런스 출력, 3.5mm 데스크톱 모드, 이어폰 액세서리, 선물용",
-          "price": 86000,
-          "orders": 1,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9861f892d2074116b79311686fe349dcY.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013522697934.html"
-        },
-        {
-          "id": "1005013255706094",
-          "title": "FiiO KA13 헤드폰 앰프, USB DAC, 젬스톤 사운드, 듀얼 CS43131, 하이파이 무손실 오디오, 550mW, 3.5mm+4.4mm 출력, 384kHz/32bit, DSD256 지원",
-          "price": 84400,
-          "orders": 1,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S648b91bfb7e14857b8c8a2a6556e4cc3n.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013255706094.html"
         }
       ],
       "coupang": [
+        {
+          "id": "9803020629",
+          "name": "FiiO KA13 듀얼 CS43131 파이 무손실 오디오 550mW 3.5mm 4.4mm USB DAC 헤드폰 앰프 출력 데스크탑 모드",
+          "price": 31100,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/rLt1rXBMydVDO0vyrPBACUPIy6LgyptxdJMigQsnQCf7Sg6piG7-4tivnUZqeGiSI8_TlKsTfgGklzBX7_kJO2YfuEdgLace5n--0Ti7wL99bnSvZZoEj1NQKC4nnSY_wShtDb0eqUeuTNJ04rx_MgomXdSttV_fRJAu_NXL8_D_1bI3w5lsz-sXv4-b7t9KMPuVIDy_LE0Zctv6k4o0U6-m2GxNzmQjto-sAMLqEfuMW_33-4HjGJ1D9KzGeawND4x7f0_yWYR4HEughTr-fBbVL2LGpzvA7AdGHIk9wBud1uGak7RQJeD2Sf333pcCXjUZxROiVr2QwWV-wvRigMf0l6Rs18TfNZFY5OLOOxOz5wiJPe8L5QZKeofFReegPZGvfvjpG0AhWyVpKWsYYsFtZeizmWHtOQNkSR0iR4YSwlsbWO3_6x9e7RDzp3KVEVqW6zKSgMY114mOk7HBVIUZJIl2-gOK56BqYNPVmLlK8xKg9a6ZcM8An-_cS9_UK_g3ZNv9_EK_OFu-i5F0tvYNc0dZxiQzqI9M8byCBmMHlRDj",
+          "url": "https://www.coupang.com/vp/products/9803020629"
+        },
         {
           "id": "9412890672",
           "name": "Fiio KA13 DAC 디코딩 헤드폰 앰프",
           "price": 56900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/JOgUUFb0pcur8vrbJLkpa8XZPbpZrZih8j7MhEbQzeDi5vxy0woM-S5R7DTApOEaB4qBSMgUF5TARWFXhm9QbAizGoQTiyL0ya9hKmqaucFLoJN24r2KZmNFvbLPKadIjrCeQwuyRIonOAl1v7kpBPSL8o_TAFSM_kZERHrumT509URpOnNlWEbHBujKD_bMjHazW8xmhF1_OLtEAAXY3rWImJF2qEtjSD7Uepnyj5g2asOLd_YuQ5QOdjzACu0rVe_vZ_uA-8pmBd216rCI4Vd9iwxFRN9o5MLL4SVEgxbVSjwxBmdWqqx0h5zD3vp3Y1xUmSfqRk9RaFcT4JLqfx7OxOieLwp1emWr4_uI3qRzuOQRD_uyWti-y7QjEV-m0liaAcBVigPPsfbBWS8PY0Mn1PUkRD2b1fTcRqJ_sKdaz5c2Niz3e_RdZSpLI7Bl_Cvt7helzlad677zB74sBx8kqDM7dhoqEjzk__RqJLfpJsEwk_S-2GujSA9sV7JRcuOzf1RDncarxvKEDUn3s50z_U1NXRDjJkK_151zjg-XxMp7",
+          "image": "https://ads-partners.coupang.com/image1/peJUfDqJOWkHxm3kpe_2IKvraecy_D7OR-FB7cb3vMWi-U1wf46r6Mie2yC83g4Lz3iLX0oToWZ3vAspz5K7G7APlFoiYAVql9dgkQfvFnpgcJdHoGfO3G_f-742LzyO5GloQ9eoXlM3Os6te2j4mNrWXXbyPbjsrfbx1e_W-tMAKKwSSeWr8sATNQs_VGuXA6zsBMsXHonEVYj1sqvTwwNdPY1dqsb7KO-Yk-kI7sPMMOYjps08cmr4ZIZdxvMcIAJsetGh8qlMS5MWxj6YBJe2FaXSSuSse27g2Ahhdp4uBsLg82AiuXPRG5McCXyZpAeDuPvcGLLp-Ku2FTYvfH8hdG2OLMRcF3TMG2gdnFOElahPuRO_rR8EI-BQOlQzqHGmeZPIH5ZQxbk0kf8NFITX6xKWi2RXjNaxz3O1-kjDol8qTr9JvVCEBrPCyBd-WNRWOuotAUQkRAfAHIydk1JFm_HXEEyfzY9D9kXPsf1DQB5emcyHrqwAU6N4zNProCfH1giuJyvZoYzizwpQnqaOGlG6C6PncCax54zo5kQrkwlJ",
           "url": "https://www.coupang.com/vp/products/9412890672"
         },
         {
           "id": "8105969083",
           "name": "Fiio KA13 디코딩 헤드폰 앰프",
-          "price": 66250,
+          "price": 65800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/n8quoziShkIdZUGInyDDnLdTMWnnQf5gwuRD5xRkzpsuJT0KNv59__FBTiJ5LGRMfrMCZK-g1mQoMgwbv9Faqb53VlkvoOjHTTzjALlrHooflWskyqUYbwG72SME8rbUPAp7OTsuKTnqO4_bdII__GvDkRMlvXyMfFcftjR5qHHgXIS8kHm6z7jXpm7N98AlWKGtiC_a6ZVc4-QQzNijXT42m_t33cA6gQisGE8wZj0VwWO3E9w6pWKP0_4ZIYHW9_Qkb5eNsjKN3G3Aclvp3Y4GRSS6HXZeOFKhts53ImDxjR0WfVpfzH-pqpw61umKDGQQ_0nmanUvieEGAQ6jlNShOOfz5S2ML1ka9gpWbpWVp6O06UnCbEPmPBZCPa149t1El-GrtH5W0TV7GAGbPPgme-woDeHMlENMucsmJZtNN9cIThfG8_Gow97eRO1prFJWrzuL7qGKAmQ5Huc6KnP0BqOYstpX12-3NMIEUAjsZx1iE2rty5kgNYv-8ax4N4v-N8GuNdib0YFZ7MpfSGdO0T7XjotXHloHYogjV-eObFA=",
+          "image": "https://ads-partners.coupang.com/image1/AIhH5Ks_AXtONsE3AISxL0j2nUT_-RxH-kx9Dgr8B6X2aleretHKT-cq4Rj_NXsNtL0nra27uU0DWZn3cuD3PIAbgUqAQ2nUCtd6e3a-dOatNFWyAsZPkApdnfgMYWrd5eWVq7cZEaHYODe-QCn5V63JH5FHAcNGLujcyX0rYYov_TRsw5tnS1Sf97xricIxS8vbb86BLWdGlqtgJVa3FQJNrVDVAaIqbeQqSUCdyp5o5fNrblLZVpNOd5ulZKbH8SePfjycFolBOivXkynMFc-qGXZ-bWFje0guRBfy8JRsWaxEJuPCPS_HySEAogJU-74Nt57ZgpeUbTznERlN5us0wbADga_xt_vg-Oln13ASkzLqAybS6MEdXML7Jvnxw-uUFH3g5arJvLo38OQdTNmP8ViEOJNxVRD6k8ZeJYJhAexBdZxxMV9-XwdZbyQITrO2JgvJ_YnoHtgwrbMib595aX_etvgpAK7s2SmRNf1QHSywW8C59QNiXKIGG2THev8elPtBJ0whvcql1G08e53dtB-ZFCWafy_kQhCVtYVbww==",
           "url": "https://www.coupang.com/vp/products/8105969083"
-        },
-        {
-          "id": "8825750612",
-          "name": "FiiO KA13 휴대용 디코딩 헤드폰 앰프",
-          "price": 73800,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/REiOV835A8sR03v7RDs57yogwdbie18R8NEBwNU6jN2OAZj06Gl21HuG9vk4gwJ6lYR2nREIxsoZ4VvP7z7qxlVBlIf0M0_-NcophQL4xUNkXJb_Mn-EBamsOZaaj7mwVeLJYgoPR3vAQ-SZ6AUDlvQnSb5br2N1eCGYzK_D8UVPqubqT210PG2ZsAvTyM7aEC-QVhTHqBEEOBEfKSwYxF3Z9oHvBKASHn18Pf9OObwKoGz6lpWcSvz-q6Uyxvf1XH6uwIqhhb8Z2Q2KLQ3izcVz0xgA1LdyHYp2MhH42SRO9vLDv9qJokFQWf_nOhpaK0rHXFYbLQfI7XDJVouUNWmjSfNPSm1sq5Q1WQM27Yf-g6WrAbt4WwYXMl4obpggEUki-f9CimzZKofi-zvyFUh7cKSXpJ9pERpRH7DULiElNrUMZPPxPJinfqNGOOfz8YR7aE99oXY4XO8GNKmL7RLnIiGq3XZjkiQSKKcHx9wXJUBbsYC3a0WnvUxrQ8Qj9ipgtfcVJ0L5DncyYp-T_oHXtT0_LZPnS-zpcpOVNOS06g==",
-          "url": "https://www.coupang.com/vp/products/8825750612"
         }
       ],
       "best": {
-        "aliId": "1005013071837607",
-        "coupangId": "9412890672",
-        "aliTotal": 85200,
-        "coupangPrice": 56900,
+        "aliId": "1005012111921131",
+        "coupangId": "9803020629",
+        "aliTotal": 77200,
+        "coupangPrice": 31100,
         "verdict": "bad",
-        "diff": -28300,
-        "pct": -50
+        "diff": -46100,
+        "pct": -148
       }
     },
     "1MORE SonoFlow": {
@@ -3439,7 +3439,7 @@
       "model": "SonoFlow",
       "cat": "audio",
       "why": "1MORE 가성비 ANC 헤드폰, 국내 공식몰 유통 + 알리 1MORE 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:17.340Z",
+      "at": "2026-12-17T16:57:07.597Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3451,15 +3451,15 @@
       "model": "R1280DB",
       "cat": "audio",
       "why": "에디파이어 대표 북쉘프 블루투스 스피커(국내 정발 유통). [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T00:40:21.390Z",
+      "at": "2026-12-17T16:57:11.854Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006148604843",
           "title": "Edifier R1280DB 전원 블루투스 책장 스피커, RCA AUX 광학 동축 입력 리모컨, 2.0 스피커, 42W RMS PC 스피커",
-          "price": 119200,
-          "orders": 38,
+          "price": 122400,
+          "orders": 36,
           "rating": "91.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S15987fd03eec4551b2d708ab4cda967ci.jpg",
           "url": "https://ko.aliexpress.com/item/1005006148604843.html"
@@ -3469,36 +3469,36 @@
         {
           "id": "8505774458",
           "name": "에디파이어 2.0 스테리오 시스템 북쉘프 스피커리모컨포함,R1280DB",
-          "price": 125910,
+          "price": 136510,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/sAKpyynV1FdWGrKVsCJ02taimLjql2XDYH_oOjAuktgT6aIPA2SHPp3CtASAqs6sdDCocXu_bCWMr2PwyaDw10gHsT1Ijuzmez8GIvYhh39k0x2fwV1lqcfTmzadjtSOELnBHS-45CsGON4mKw1rbD8iq-Hr-gXZhvkt7B9s5E-piue_4legRP4gLABL43df-Opt5LtWt0vV3AywBIOWayTdrwd3Ddq-Wd2p-2_svIQEuXqQSa8wMS0QPWt_cWa-ZuCX-xOD5cLJYRJyb9hn4XkYim3bj-EkozHsBZWA1lvAuLxnA0O_uAxBMhfzAJVebuj6oPdLfDymqyopT5HSL_hCpetfjTehsmILnrSFp112WKPjTBc-G1I-5k0JmEqQ1FFFYvgiyhgkIrM9xK80Rwau2ywvfPbAKRF1vhUNR_G1Ag-ZzVvYVscwUBVfIi2DV7rupIOBT66niir3Yb1UZJ93_KioS922zzIZOlY-BqhdHl8x2L08ex96N2FgrSSh_kfyZVeiXS84J3n_zznkomCrsEdKCoS34n4DEU25OE9u",
+          "image": "https://ads-partners.coupang.com/image1/BfO9sUUukKNxWqykBbz3vsqZB4lnmFkbsndflAQjOaAuLJipZRfb2d2OakH-bvjVQdJ64mbKuurm8KhbJ6CfZuVeQpeRR1Rog9TpmTKrSXDMADMmt4jkmN3_6xRVhG1zn6QFQJt8J7-i6BImfI8Rxz1uZ4xtGDz6cfBM5bI349JQGU8E1GcqnIxtZLom3XwquhYrsc4mbhikzGtqAg1LA9aJCqFqOfRgA3DGXz1VIwtfBp0GZwOdRwR1zELZ-e8MJF6AI6kKcNVDFeGZNRCmn0ijT3eq6une8CeU4zD2uHYonA9ioEb9o_KWkaLn-KX15mLiJIzE4VMg22ioOq1jrcu9NoCJ6R90vAsaWFql-MSS9Xk4dCKodQma0WWBWjcK3JLD9FmW3vjGcCBsVD70m9uEN82nb7ma6VbFj40Isputv7aPdKSVoOPhwYWdP6xmUph_xRjEw480GplHGyCpr4-y3Byoee5qLBBOtKrZvJaHxH7gHihk1FY9Cpi8AOZoE-RAkz5dDLFA5ulzxLOfp1wfaVZNb6ovntiIA71_ZDHy0vdo",
           "url": "https://www.coupang.com/vp/products/8505774458"
         },
         {
           "id": "8505774458",
           "name": "에디파이어 2.0 스테리오 시스템 북쉘프 스피커리모컨포함,R1280DB",
-          "price": 126810,
+          "price": 139900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/cHa1VKqjpXgojXV7cP2fcCxvtxlOUMlUA_f19IODxzTfbVzbIZsxG7dxVJN0g4-F54kvtdXZ_iSwWJ07okl_R-XeyGJL8pdQ7lfc0EMr3w8pXe_orNTUF-rfbWkTk2D3gaMpwZMX0yhOhk498BY0FjGdvwHqyJ4LAo0PYMS09gcFTgXRPWH4jYshx-B20elXRd5dJo5N-M__V9YUOSTixZlRA5bcGSgsqP86b6KlsptMGJjSTlOdOSfvMthYiNteulWGd4c8OHoZHU0GksyMSV_tqkt090mP6fUvNYCyE3uqATxCnpPK0S8vE8EFxfeQsWSbfpVUenicXpOC98TAK4g0tQzQIOAVdHd6378gDMt8Nyk4DLFQr240PKudr7bQRVmXyFItyD55ksuhpqC63bowbMRjs50BJMw5UyfcWNY021M8H0GtMjuyWrQ8lMDKFy_e5qT0loE5HNF6T9JlZ57GYOHAPoP3fondgbyU05BtsgwaevzE5Cvp5TKlGzqCK1JemrEH0-Ao3Bsahex5Y9-rmMI6pZGO7IKAF-kTpHIKoiS7",
+          "image": "https://ads-partners.coupang.com/image1/GF6wrh2nYnu33MG4GBBwlucHS4Fb0S6n6eTg9lsSQRJ5ayVDtWQD67AVJGVnmwiAlmhP_SERssVEofaaK4V8hdnM2dXYt-yWombg_1eeOy0zqpBH67Wlrc1oImpniW46A20fHvA6CTr9Up2lY-PZsCN0reH4qO2zvwIYJJIxUVZVnOw0p5GorWiFBu5tRk86yHwvE1Df3DarwWA_s-rXIw9QJm42CZIO_pq0ePWlhyQdvT_x-TUjOG323z-KEmCP2pkgs-wXEtYZP0nbhfX0dB3p149zec8CQqQjZB0o1BbVw1VatacaTLa7fXvRceddKSbZTOtyI0B2KSq1Q8CJwyhvXhnEEY0GA7CpkmZ9Ukm29BYVjF4x5a91roq0r3tH_eR7XLCI_ZZtjXaTxSwwAx6TCpnaDx3xcAEF_nAISXAe4-lToPCEZuk1Mc7EftLNN9vRkV-nE6QARe9myLOqUw7RrRvzdXcaPgD00x1jjJlP6iVPWBzP0XdnCDeLAqqqgfBFJNIylxht25YMNGqKS533ULYZbHccHVizhgCy-vY=",
           "url": "https://www.coupang.com/vp/products/8505774458"
         },
         {
-          "id": "7906595021",
-          "name": "Edifier 에디파이어 R1280DB 블루투스 책장 스피커 AUX 리모컨 42W PC",
-          "price": 194000,
+          "id": "9691693485",
+          "name": "Edifier R1280DB 전원 블루투스 책장 스피커, RCA AUX 광학 동축 입력 리모컨, 2.0 42W RMS PC",
+          "price": 155400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/YTE4PimLhzc0uHkQYVUxVPlPLno_qtqFz3E4XX1zfHG3oEutzrv8OsCuCtfhHIae-Hj_nsTm6Yfzkebeq4AJDV_C2MzOHrlnp60leCFIlgqqtoZgcDZHpqDkWBMPxQiJ-2ZD-J1_8OcPTLBawNhnLpcnFMpV95Xku1XQRQ_8gCgvoKuMGy6fky4KRKKF_eJSf_gaD0qaVTpLviINLQHhWBynwk15w63SLbq48kdPuhGP3Vh5WPWiE88iEUKk9ou6qjjocSNDsaqKB6w6itiUm9UdWOOLBYXDW26vKzBdYxiwpSWCvc7vt6h6L0IvBrs9xmpKf75DfPtSmvCaTEii1u3GenU4duGNQkdLEZLWycCIBZ69uUvPiii7VVqjQ6JsRy_fsW61vn52MC5cSuwujEjuK5JosdMch5du-wnNF_HLTubDXwDS4bSyCHvkssTiMhigfHhvd319zQfZivz6K_KvqJNrzDnqDOMyaj936w3yd0zz5b4afqRqOxwc4WLSi1kJD9V2-XQ9YZOGpgAnotHJuRJ1zCsnd_ivRiUmVSL5sg==",
-          "url": "https://www.coupang.com/vp/products/7906595021"
+          "image": "https://ads-partners.coupang.com/image1/Hk-azmCp5Gnwun0rHvDCs-ncQOo7iC5cNw2ATXJaH-cTflAVSUAy6Nyn7Kv6uoE_EckadvDk1nA_M1j1uO7AfXWSGFVAuLmE-0JjBsgaU-6Sa64JXLV3fpU5FyGsHUo_JsRy3lgHvI4XkKmDt1ISGxJquiX-mHlSWRwbg4MdK_xCa3X3trzccnt_aQcDmhFvd2wx8CoElIjpU-VWnUnNNxw14SOxTnaxU5UAtT9IlBW8BjMl1hlQnYTmxf6RUBGaSsRDq6Ok9DD_3_rWCf5p_lvYfMjvjXsV0D8mp7VlIKKU2dCzOxEKtn3hi5Fw9_vF0u7tsPK_9mWM8UgHg6M2a7LdloKw5LNGI6eMqsDUJDXi4b0HHdEi1wyffgs6s0F3zBh2koMjBo8PGirxvQieZ3S1DKt3zOd2sta5-wdddG3cNM_NNwV_Xn6KX7SEq245I95BGlwI0CQlGckLuO23UfBfSgsUu775tdAaQgag9eKoB1zyHIUrGJo9rQO_mbrTSJ7GJcJthxhbqjR9gQtJnSdyYI2qaEZV7d4CM_6MUpAjwIk=",
+          "url": "https://www.coupang.com/vp/products/9691693485"
         }
       ],
       "best": {
         "aliId": "1005006148604843",
         "coupangId": "8505774458",
-        "aliTotal": 119200,
-        "coupangPrice": 125910,
+        "aliTotal": 122400,
+        "coupangPrice": 136510,
         "verdict": "meh",
-        "diff": 6710,
-        "pct": 5
+        "diff": 14110,
+        "pct": 10
       }
     },
     "Edifier NeoBuds Pro 2": {
@@ -3507,14 +3507,14 @@
       "model": "NeoBuds Pro 2",
       "cat": "audio",
       "why": "에디파이어 ANC 이어폰 상위 모델, 국내 정발·알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T08:59:57.297Z",
+      "at": "2026-12-17T16:57:15.495Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006075728176",
           "title": "[월드 프리미어] Edifier Neobuds Pro 2 -50dB 능동형 소음 제거 TWS 블루투스 이어폰 LDAC 고해상도 오디오 8-MIC ENC",
-          "price": 276400,
+          "price": 184800,
           "orders": 0,
           "rating": "0.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se9126be1d6c24a04b70c73ea8cf1f8b9Z.jpg",
@@ -3529,7 +3529,7 @@
       "model": "TWS1 Pro 2",
       "cat": "audio",
       "why": "에디파이어 가성비 ANC 이어폰, 국내 정발·알리 공식 스토어. 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T09:00:01.315Z",
+      "at": "2026-12-17T16:57:19.608Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -3541,47 +3541,36 @@
       "model": "NM790",
       "cat": "it",
       "why": "렉사 NVMe SSD 가성비 모델, 용량별(1·2·4TB) 가격이 크게 달라 용량 맞춰야 함. 국내 유통(쿠팡)·알리 공식 스토어. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-07T09:00:05.075Z",
-      "status": "new",
+      "at": "2026-12-17T16:57:23.468Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005006488800821",
-          "title": "렉사 SSD 1TB NM790 내장형 솔리드 스테이트 드라이브 512GB 2TB 4TB ARES M2 2280 PCIe Gen4x4 NVMe 정품 하드 디스크 (데스크탑, PS5용)",
-          "price": 176000,
-          "orders": 10,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S725f8a3be16d4aa1a7b2c3d7ad812695U.jpg",
-          "url": "https://ko.aliexpress.com/item/1005006488800821.html"
-        }
-      ],
+      "ali": [],
       "coupang": [
         {
           "id": "9146073932",
           "name": "렉사 Lexar NM790 SSD 2TB PCIe Gen4 NVMe M.2 2280 내부 솔리드 스테이트 드라이브 (LNM790X002T-RNNNU)",
           "price": 333600,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/jmc9fm_iK2QPukuWjsorh6QoSMLFkdg-Aq7bebqgB5HhrggLfnXcm26WaABGga2sV--OzAv1OiVIc2n0zdq4NIytT-KkbPz-WXZAR8QV4w1IMCvG6cCE-d-f89clL-3lvVFcdzdtoBGf26BroQmuT3UIS507DmVgSsV8lhfQcmM_1xAkcFV4HmlcbaMrk7m195bdKtkyMrin2nRE8InB4PXyBc6zYBwgI9rrNTkeuDCdyZvvkN8XUI2emd1nw5dGlL87GooMT58UErNne9l2_i5-09GUtP_FbAky_nU28JBm36Ms6pP85NEuS7xL1ZnkSdAjtl8x-w1JGTkCTqB7qkSOfEbvAdH6eSWNgt4Pz4QynGgpiwc9EozCmSo47fB-umyWxl1jD8KEXKTdtO38FbljAScE1c1kt4a7Yt7nKX0wat8lcMvG92XvmTW4Mf3Uq-JCwdpEmzf7Mco14twzrf5rNYM20tWHOI8rD6pqZTx4l_yolP98AfGPatSpOByxAx1DjI4a4_6KmgG-0FvkDSJxfV6PUtKSIBf_OEyIBRI=",
+          "image": "https://ads-partners.coupang.com/image1/o4TDPckpz53SqSSWo9Eh4kyh2UKLTDSxLpjuYbAU1iCqxBP7AxfG-Z-ruE5v1Vw6e5VUYSaRvsC1F3VwwEw7mESsSWbeOH6b8MeuCdYS77ENlwhWD5sjEnswhf7valGPA7xx4BD-158gV-GDI_jcBTjUD_Jmxri5SaER0eo9Eozae0rqHrDpFw1LarteUkLSLwQXJmFxkSfnppRHIhFkj2CjxPVZUAE_XP3Xdsz4N9siNgphhZQCTU69N7rqmNrYplQVWRdaqnVHS3pLs6Ivb6ARaMIhnpyeo0W3AyDyvYpO8FKt0tsi-YCcWQW0wdXQ2I8R0G4w1bgc9O2q-diWoKq_3XmwHMzb6_levocpdHkpAM68CUD8MBRdmBWBUk0aY4bvLPyAz4zBzHbgtygWvquw92DMdVoA4SBn5Wz1tINGh8kikvf2XYkttkxptZZv45kctxlolRjuhwGQ1TzWj5htP35OE2SpcFos0Uxr7rIS-Hsd04VhEK0e-AkVWS2kIvtF1EQcaLYo2WEq3o_Z9bbBwzX3HQ9Yo9OVKjt8MBaGI9M=",
           "url": "https://www.coupang.com/vp/products/9146073932"
+        },
+        {
+          "id": "9878248112",
+          "name": "Lexar NM790 M.2 NVMe (1TB)",
+          "price": 351140,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/lUd_gKgZy0NIY8vxlbclHGem3tKabraG2rS0WpwOTt-xztIupgWy6wBn_NeLK2bx2NYG74YDhiDvDv8DhhK5j-W43BzGERa4KY1jnWO4DzHkoaplU8m5SpmUJrFkuGaAUhr5kyPAf5p_DZ-IeCegY-8Ix-mFujVDER1JmSc4KH_OePmXN5gLPF-FVWCRc9G8bkwDnHGYKbl32tXkbHEDqZ4SWFXjAgALdbHMCyZWhe1hqDPpUXvtgdujPijhaaZzMtuugRJc_5B_0KtPIWeiyQ3FK7hl-i8nm7Vz-SG6FqeHEzYBD2wShYXGt0dm9fjdYITkTnrhGvnDcDCdx1ybKUnh1J89NCzUnztMu2L-w7oLsc7l4oBQVFJLJONzYyotfN_8hciHQVGKNWIJJZWBYcWqKy19ejIsaZ4vhAdBVxdB-zj1Rd7QgD5UnfH1aJfkihiQo-iqilG7xWK-GW2GihFwpKyU-FfmNtMv4kIhP-vVB-LB-CbzuLTQ6yAorioPvS1gUJvuY8hdQVt2zDCfyDX2m2RfD_6zGmRF7QGUjBEAtMY=",
+          "url": "https://www.coupang.com/vp/products/9878248112"
         },
         {
           "id": "9831356234",
           "name": "렉사 1TB NM790 NVMe SSD 히트싱크 포함 74006500 MBs M.2 2280 PCIe Gen 4x4",
           "price": 434500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/gjY9sxO_hiGyqXLlgkA5EE-1dwvJoXKKTCNYNNy9syX5CU6MMgzeFV0RdReCr7lWk0brjk8NhVeK821GD3sZ4fiGTWf2zUW6MPAi6S3ARWxT1itJf4wXapcb4qXzbVKjisTloAzxq3MH4lPvXcCTJuIUab65ea1Azc1XVBPBXz4oRiHsrbosj4kxIAf_2F9SaxRA_fXWhqoJpxDPp-qSAphDT-iDY1ZOo8s0lQvTraVwJdJYtCd9l24H4pi7nfKIRDzZG8ZbvQahbVF-BHkeaLOMxONVTYgaY8rUHJN8Qx-i_4jwCUCcKu8K_4a93EdY1AuJSI2djpAja_wc3w3VbY5JieovU_2faHt_SbOQzw23uCWEfougrqpOQQOc6Y3uvY94HwRxvOZe6Sha2XQUD-zKUhTcJHkTImuIAFrbF0IWzRNykv6Y4ATEWYMWAdT88PiT_VIO2YxujKxDQFhb8Sggg-aCv9lacKLq82nZF9FH8nDmnob8PabTNN1QofPZuS8BAUn6mbE_yli1Nn51BOW--QDKaaIqW1Yx3Gpg1DZI",
+          "image": "https://ads-partners.coupang.com/image1/6ASntn_eQIB9OpBy6NzOJqIf2R4D5X9wWCOT0buSQWcELFVSdHGxFLnat-NjocEmnvHlsQbvE2uh8HkC8W-mrTyXDNJMfAj2FvkdOp2DX5nJsAZNbSlrFsES7WbHgdsMIDpsLoB0xuEosNqAr67aYT1WuHDbrY-3U_TMBL6w_pJGpHU128MDI2gVjBE5FbJCHXpUxUvGfvssxGZ2hcxUu658_jH_WIl6iEYHse5CdkEj24Z8_O7YAYuXsslF9GH9vmzvuBBDq6kxp0tbEVc88NYifOtWmmP1Pi7KdeoySmXUHiqm3NEdNV399xkyVK4PB366_8nqn1cZKwnqRQVIANJpduuY2hI9eta7eIq8IsxQFlMaDOUv9q1a3Cy1Hbg3_d0o7Qfu-4iWs1UjGTNGlCajCTjhtEm3kaxOq0V4WzRyJDliFrIyW5BP-gxRyZ4XGKsvduyt95vioWxIKBtMZS3eTD1OJzbeEcwzG0qrDSWToSsiwRaao8OahB49MxRuSi7JAiYgSuhm8I9dnEah-cTXs-0u9W0EJAHR61uCu2d55g==",
           "url": "https://www.coupang.com/vp/products/9831356234"
         }
-      ],
-      "best": {
-        "aliId": "1005006488800821",
-        "coupangId": "9146073932",
-        "aliTotal": 176000,
-        "coupangPrice": 333600,
-        "verdict": "good",
-        "diff": 157600,
-        "pct": 47
-      }
+      ]
     },
     "Bambu Lab A1 mini": {
       "q": "Bambu Lab A1 mini",
@@ -7237,5 +7226,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-17T10:34:37.096Z"
+  "updatedAt": "2026-12-17T16:57:27.634Z"
 }

@@ -346,26 +346,27 @@
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "itemId": "1005010586936330",
-      "at": "2026-12-08T08:37:30.211Z",
-      "recordedKrw": 41505,
+      "at": "2026-12-17T16:58:27.545Z",
+      "recordedKrw": 55657,
       "found": true,
-      "apiPrice": 49300,
-      "result": "held"
+      "apiPrice": 55657,
+      "result": "same"
     },
     "ali-haylou-mori-pro": {
       "itemId": "1005007398627941",
-      "at": "2026-12-08T08:37:32.387Z",
-      "recordedKrw": 25390,
+      "at": "2026-12-17T16:58:29.982Z",
+      "recordedKrw": 26727,
       "found": true,
-      "apiPrice": 27200,
-      "result": "applied"
+      "apiPrice": 26727,
+      "result": "same"
     },
     "ali-huion-inspiroy-2-m-h951p": {
       "itemId": "1005005245280093",
-      "at": "2026-12-08T08:37:32.821Z",
-      "recordedKrw": 73410,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-17T16:58:30.835Z",
+      "recordedKrw": 96699,
+      "found": true,
+      "apiPrice": 96699,
+      "result": "same"
     },
     "ali-xppen-deco-mini7-v2": {
       "itemId": "1005005297758401",
@@ -399,5 +400,5 @@
       "result": "held"
     }
   },
-  "updatedAt": "2026-12-17T10:35:40.955Z"
+  "updatedAt": "2026-12-17T16:58:31.273Z"
 }
