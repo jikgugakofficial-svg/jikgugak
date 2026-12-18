@@ -82,11 +82,11 @@
     },
     "ali-moondrop-space-travel-2": {
       "itemId": "1005009402878815",
-      "at": "2026-12-09T06:11:11.328Z",
-      "recordedKrw": 31785,
+      "at": "2026-12-18T01:01:59.953Z",
+      "recordedKrw": 41739,
       "found": true,
-      "apiPrice": 34572,
-      "result": "applied"
+      "apiPrice": 41739,
+      "result": "same"
     },
     "ali-redragon-k617-fizz": {
       "itemId": "1005006388894172",
@@ -292,11 +292,11 @@
     },
     "ali-nitecore-edc37": {
       "itemId": "1005010375163129",
-      "at": "2026-12-09T21:45:23.815Z",
-      "recordedKrw": 122334,
+      "at": "2026-12-18T01:02:00.841Z",
+      "recordedKrw": 124799,
       "found": true,
-      "apiPrice": 121623,
-      "result": "applied"
+      "apiPrice": 124799,
+      "result": "same"
     },
     "ali-ravemen-fr500": {
       "itemId": "1005009135052399",
@@ -393,12 +393,11 @@
     },
     "ali-fnirsi-lpm-10a": {
       "itemId": "1005010280762138",
-      "at": "2026-12-09T06:11:07.680Z",
-      "recordedKrw": 55241,
-      "found": true,
-      "apiPrice": 65090,
-      "result": "held"
+      "at": "2026-12-18T01:01:57.693Z",
+      "recordedKrw": 62686,
+      "found": false,
+      "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-17T21:31:59.820Z"
+  "updatedAt": "2026-12-18T01:02:01.281Z"
 }
