@@ -4708,11 +4708,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 오전",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
-    "domesticKrw": 279000,
+    "domesticKrw": 269000,
     "domesticSource": "쿠팡 판매자(디에스샵), 화이트스모크, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0CCZ26B5V",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7579231557",
@@ -4733,7 +4733,7 @@
       "domestic": "",
       "overseas": "ASIN B0CCZ26B5V",
       "model": "Bose QuietComfort Headphones(1세대) 블랙",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 같은 상품 번호에 색별 가격이 달라 API 최신값 사용 / 12/3 매니저 쿠팡 화면: 269,000원(쿠폰 80,000원 할인, 할인 전 349,000원, 기본 옵션 화이트스모크) 그대로, API 349,000원은 쿠폰 전 가격",
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명과 아마존 ASIN(웹 검색으로 모델 확인, 아마존 화면은 열지 않음)으로 맞춤(11/9 매니저). 쿠팡 같은 상품 번호에 색별 가격이 달라 API 최신값 사용 / 12/3 매니저 쿠팡 화면: 269,000원(쿠폰 80,000원 할인, 할인 전 349,000원, 기본 옵션 화이트스모크) 그대로, API 349,000원은 쿠폰 전 가격 / 12/18 매니저 쿠팡 화면: 269,000원(쿠폰 80,000원 할인 2일 남음, 기본 옵션 화이트스모크)",
       "checkedAt": "2026.11.09"
     },
     "image": "https://ads-partners.coupang.com/image1/yToGrRHYPIWzKCe_yZJ4xQspO7V-R6Owsj4dCcW9GC-NXZpy4fnm5TrYJg_XjCxx9JQLP5zqakD5TkUvSEEDsk3FErMfU2MFCOlvFGq4Z4Qu1YidQAUeNwcgB0yjEaUu270s6H3n4fA9tFMA_ODa2UXBWbzIPDYsbtGhnv9oFeWFL9E0VuOpkEAtPCdKY85XOqbVLOvt4UqWPUIkLHa5USy-vkeN0nvUHh2T5ml73oTB7mXqJ89lSn5j9iV1W1H_U6VCiz1X7w3xehTFGJYdIiJ46t51Kqp8mz_F-x0JXbCxsMlx2ZiLZGQQBkEwAVz2u0hiP5NYcMoglvkZVkbJJevRoMFX-vx1bK880XOb9wGbqhsZTMPtJBoBpS28I3yrcdO9Fsat1G7vg8Ppy2e-5dwhdPRTaq96dfXta65t8Mc8L3zSV9DDWx0KbFMsoU8LalyeKsellBtl5mEmQy2bXT5-1on1pTWFZbz2-wmM6WKBUHDovqE3M-nfX4EXguVTyOolM17iF3ngkiyai33lh8MRU7UBaER-xLsTKml3H7o=",
@@ -4764,6 +4764,13 @@
         "field": "domesticKrw",
         "from": 269000,
         "to": 279000,
+        "source": "쿠팡 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 279000,
+        "to": 269000,
         "source": "쿠팡 화면(매니저 오전)"
       }
     ]
@@ -8377,13 +8384,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 12604,
+    "priceKrw": 12568,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8459,6 +8466,13 @@
         "from": 12377,
         "to": 12604,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 12604,
+        "to": 12568,
+        "source": "알리 제휴 API(매니저 아침)"
       }
     ]
   },
