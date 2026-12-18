@@ -90,10 +90,10 @@
     },
     "ali-redragon-k617-fizz": {
       "itemId": "1005006388894172",
-      "at": "2026-12-10T10:50:54.939Z",
-      "recordedKrw": 43138,
+      "at": "2026-12-18T07:14:15.916Z",
+      "recordedKrw": 48642,
       "found": true,
-      "apiPrice": 47046,
+      "apiPrice": 48205,
       "result": "applied"
     },
     "ali-baseus-bowie-mh1": {
@@ -300,18 +300,19 @@
     },
     "ali-ravemen-fr500": {
       "itemId": "1005009135052399",
-      "at": "2026-12-09T21:45:25.495Z",
-      "recordedKrw": 66465,
+      "at": "2026-12-18T07:14:12.640Z",
+      "recordedKrw": 67870,
       "found": true,
-      "apiPrice": 66509,
+      "apiPrice": 67274,
       "result": "applied"
     },
     "ali-magene-s3plus": {
       "itemId": "1005004995165695",
-      "at": "2026-12-09T21:45:26.490Z",
-      "recordedKrw": 20528,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-18T07:14:15.171Z",
+      "recordedKrw": 18843,
+      "found": true,
+      "apiPrice": 18187,
+      "result": "applied"
     },
     "ali-fnirsi-dso-tc3": {
       "itemId": "1005005292253988",
@@ -399,5 +400,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-18T01:02:01.281Z"
+  "updatedAt": "2026-12-18T07:14:16.664Z"
 }

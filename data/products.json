@@ -211,12 +211,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 9798,
-    "domesticKrw": 14820,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,320 + 배송비 ₩2,500",
+    "domesticKrw": 13730,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 11,230 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -239,13 +239,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "domesticKrw",
-        "from": 14930,
-        "to": 14450,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.23",
         "field": "domesticKrw",
@@ -307,6 +300,13 @@
         "field": "domesticKrw",
         "from": 13930,
         "to": 14820,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 14820,
+        "to": 13730,
         "source": "쿠팡"
       }
     ]
@@ -5176,11 +5176,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 자동",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
-    "domesticKrw": 291500,
+    "domesticKrw": 311380,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0FQFB8FMG",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9024163013",
@@ -5245,6 +5245,13 @@
         "field": "domesticKrw",
         "from": 296000,
         "to": 291500,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 291500,
+        "to": 311380,
         "source": "쿠팡"
       }
     ]
@@ -5526,11 +5533,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 알리 자동",
     "slug": "ali-redragon-k617-fizz",
     "name": "레드드래곤 K617 피즈 60% 기계식 키보드 (레드 스위치)",
     "category": "it",
-    "priceKrw": 48642,
+    "priceKrw": 48205,
     "domesticKrw": 70000,
     "domesticUrl": "https://link.coupang.com/a/iw00qwJNzo",
     "domesticSource": "쿠팡 판매자 상품",
@@ -5558,41 +5565,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 43411,
-        "to": 43298,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 43298,
-        "to": 43420,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 43420,
-        "to": 43563,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 43563,
-        "to": 43257,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 43257,
-        "to": 43312,
-        "source": "알리"
-      },
       {
         "at": "2026.11.21",
         "field": "priceKrw",
@@ -5655,6 +5627,13 @@
         "from": 68600,
         "to": 70000,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 48642,
+        "to": 48205,
+        "source": "알리"
       }
     ]
   },
@@ -9299,13 +9278,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9553969101",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009135052399.html",
     "slug": "ali-ravemen-fr500",
     "name": "레이브맨 FR500 자전거 전조등(가민·와후 마운트 호환)",
     "category": "home",
-    "priceKrw": 67870,
+    "priceKrw": 67274,
     "domesticKrw": 96160,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님, 다른 판매자 2곳 중 최저)",
     "risks": [
@@ -9393,6 +9372,13 @@
         "from": 68101,
         "to": 67870,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 67870,
+        "to": 67274,
+        "source": "알리"
       }
     ]
   },
@@ -9404,13 +9390,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9816361107",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004995165695.html",
     "slug": "ali-magene-s3plus",
     "name": "마진 S3+ 자전거 속도·케이던스 센서(1개)",
     "category": "it",
-    "priceKrw": 18843,
+    "priceKrw": 18187,
     "domesticKrw": 46200,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9470,6 +9456,13 @@
         "from": 18907,
         "to": 18843,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 18843,
+        "to": 18187,
+        "source": "알리"
       }
     ]
   },

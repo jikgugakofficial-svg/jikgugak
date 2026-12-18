@@ -20,7 +20,25 @@
       "change": "16%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
+    },
+    "ali-trn-vx-pro-plus:domesticKrw": {
+      "at": "2026-12-18T07:14:00.585Z",
+      "slug": "ali-trn-vx-pro-plus",
+      "field": "domesticKrw",
+      "recorded": 66260,
+      "api": 94800,
+      "change": "43%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
+    },
+    "ali-magene-s3plus:text": {
+      "at": "2026-12-18T07:14:15.916Z",
+      "slug": "ali-magene-s3plus",
+      "reason": "가격이 바뀌었는데 요약·주의 문장에 금액을 직접 쓴 곳이 있어요. 토큰({diff} 등)으로 바꾸거나 고쳐 주세요",
+      "lines": [
+        "쿠팡 같은 상품 번호에 46,200·64,800원 두 옵션이 있어 낮은 값을 1개로 봤어요. 결제 전 개수를 확인하세요"
+      ]
     }
   },
-  "updatedAt": "2026-12-18T01:02:01.281Z"
+  "updatedAt": "2026-12-18T07:14:16.664Z"
 }
