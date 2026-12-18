@@ -1404,12 +1404,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "amazon-sennheiser-hd600",
     "name": "젠하이저 HD 600 오픈형 헤드폰",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(10.22 확인)",
-    "domesticKrw": 325300,
+    "domesticKrw": 325000,
     "domesticSource": "쿠팡 일반판매가, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCantMWq",
     "buyUrl": "https://www.amazon.com/dp/B00004SY4H",
@@ -1434,20 +1434,6 @@
       "checkedAt": "2026.11.02"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 313970,
-        "to": 345030,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 345030,
-        "to": 313970,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.13",
         "field": "domesticKrw",
@@ -1510,6 +1496,13 @@
         "from": 323000,
         "to": 325300,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 325300,
+        "to": 325000,
+        "source": "쿠팡"
       }
     ]
   },
@@ -1521,12 +1514,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
-    "domesticKrw": 482700,
+    "domesticKrw": 519000,
     "domesticSource": "쿠팡, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
@@ -1543,20 +1536,6 @@
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9153372586",
     "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9251/b5b67e869837e0a35a1adf7e04e0640bc455b92c9d48463d3b8348dff49a.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 467700,
-        "to": 519000,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.15",
-        "field": "domesticKrw",
-        "from": 519000,
-        "to": 467700,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -1619,6 +1598,13 @@
         "from": 519000,
         "to": 482700,
         "source": "쿠팡 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 482700,
+        "to": 519000,
+        "source": "쿠팡"
       }
     ],
     "match": {
@@ -9483,13 +9469,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9835304316",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005292253988.html",
     "slug": "ali-fnirsi-dso-tc3",
     "name": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터(3in1)",
     "category": "it",
-    "priceKrw": 66790,
+    "priceKrw": 66190,
     "domesticKrw": 93400,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9550,6 +9536,13 @@
         "from": 66988,
         "to": 66790,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 66790,
+        "to": 66190,
+        "source": "알리"
       }
     ]
   },

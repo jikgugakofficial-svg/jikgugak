@@ -134,18 +134,18 @@
     "amazon-sennheiser-hd600": {
       "productId": "8542629824",
       "keyword": "젠하이저 HD 600 오픈형 헤드폰",
-      "at": "2026-12-16T22:48:07.902Z",
+      "at": "2026-12-18T19:16:33.175Z",
       "recordedKrw": 325300,
       "found": true,
-      "apiPrice": 325300,
+      "apiPrice": 325000,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": -300,
+      "result": "applied"
     },
     "amazon-bose-qc-ultra-headphones-2": {
       "productId": "9153372586",
       "keyword": "보스 QC 울트라 헤드폰 2세대",
-      "at": "2026-12-16T22:48:15.802Z",
+      "at": "2026-12-18T19:16:41.051Z",
       "recordedKrw": 482700,
       "found": true,
       "apiPrice": 519000,
@@ -156,7 +156,7 @@
     "amazon-audio-technica-ath-m50x": {
       "productId": "301650987",
       "keyword": "오디오테크니카 ATH-M50x 모니터 헤드폰",
-      "at": "2026-12-17T03:33:29.259Z",
+      "at": "2026-12-18T19:16:45.100Z",
       "recordedKrw": 213000,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -164,7 +164,7 @@
     "amazon-aeropress-original": {
       "productId": "8123350236",
       "keyword": "에어로프레스 오리지널 커피메이커",
-      "at": "2026-12-17T03:33:37.384Z",
+      "at": "2026-12-18T19:16:53.388Z",
       "recordedKrw": 56400,
       "found": true,
       "apiPrice": 56400,
@@ -175,7 +175,7 @@
     "ali-qcy-h3-anc-headphones": {
       "productId": "7876965230",
       "keyword": "QCY H3 ANC 노이즈캔슬링 헤드폰",
-      "at": "2026-12-17T03:33:41.324Z",
+      "at": "2026-12-18T19:16:57.124Z",
       "recordedKrw": 40870,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -183,21 +183,21 @@
     "ali-xiaomi-smart-band-10-pro": {
       "productId": "9644182900",
       "keyword": "샤오미 스마트 밴드 10 프로",
-      "at": "2026-12-17T03:33:45.303Z",
-      "recordedKrw": 84600,
+      "at": "2026-12-18T19:17:01.057Z",
+      "recordedKrw": 89600,
       "found": true,
       "apiPrice": 89600,
       "isRocket": true,
-      "diff": 5000,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-lego-10313-wildflower-bouquet": {
       "productId": "7063125250",
       "keyword": "레고 보태니컬 들꽃 부케 10313",
-      "at": "2026-12-17T03:33:49.758Z",
+      "at": "2026-12-18T19:17:05.026Z",
       "recordedKrw": 67830,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-samsung-t7-shield-1tb": {
       "productId": "6888265108",
@@ -365,7 +365,7 @@
     "ali-baseus-inspire-xh1": {
       "productId": "9241501985",
       "keyword": "베이스어스 인스파이어 XH1",
-      "at": "2026-12-17T03:33:53.311Z",
+      "at": "2026-12-18T19:17:08.984Z",
       "recordedKrw": 316300,
       "found": true,
       "apiPrice": 316300,
@@ -376,10 +376,10 @@
     "iherb-cgn-s-acetyl-glutathione-120": {
       "productId": "6584056433",
       "keyword": "캘리포니아 골드 뉴트리션 S-아세틸 L-글루타치온 100mg 120정",
-      "at": "2026-12-17T03:33:57.338Z",
+      "at": "2026-12-18T19:17:13.040Z",
       "recordedKrw": 81300,
       "found": false,
-      "note": "검색 상위 4개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-cgn-marine-collagen-500g": {
       "productId": "9127064765",
@@ -653,7 +653,7 @@
     "ali-simgot-ew300": {
       "productId": "8797291766",
       "keyword": "심고 EW300 하이브리드 유선 이어폰",
-      "at": "2026-12-17T03:34:01.461Z",
+      "at": "2026-12-18T19:17:17.142Z",
       "recordedKrw": 154300,
       "found": true,
       "apiPrice": 154300,
@@ -664,10 +664,10 @@
     "ali-kz-pr3": {
       "productId": "8530166420",
       "keyword": "KZ PR3 평면 드라이버 유선 이어폰",
-      "at": "2026-12-17T03:34:05.289Z",
+      "at": "2026-12-18T19:17:21.033Z",
       "recordedKrw": 57590,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-truthear-zero-blue2": {
       "productId": "8704415331",
@@ -805,7 +805,7 @@
     "amazon-shure-sm7b": {
       "productId": "8526632283",
       "keyword": "슈어 SM7B 다이내믹 보컬 마이크",
-      "at": "2026-12-17T03:33:33.330Z",
+      "at": "2026-12-18T19:16:49.156Z",
       "recordedKrw": 838350,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -821,10 +821,10 @@
     "ali-sonoff-zbminir2": {
       "productId": "9319489567",
       "keyword": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
-      "at": "2026-12-16T22:48:11.838Z",
+      "at": "2026-12-18T19:16:37.107Z",
       "recordedKrw": 29100,
       "found": false,
-      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-doctors-best-ala-600-180": {
       "productId": "8460206154",
@@ -937,15 +937,15 @@
     "ali-fnirsi-dso-tc3": {
       "productId": "9835304316",
       "keyword": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터",
-      "at": "2026-12-17T03:34:09.382Z",
+      "at": "2026-12-18T19:17:25.053Z",
       "recordedKrw": 93400,
       "found": false,
-      "note": "검색 상위 9개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-fnirsi-dso152": {
       "productId": "9836959193",
       "keyword": "FNIRSI DSO152 미니 오실로스코프",
-      "at": "2026-12-17T03:34:13.290Z",
+      "at": "2026-12-18T19:17:29.181Z",
       "recordedKrw": 48600,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -1040,5 +1040,5 @@
       "note": "검색 상위 3개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-18T14:27:13.531Z"
+  "updatedAt": "2026-12-18T19:17:33.179Z"
 }
