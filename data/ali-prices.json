@@ -323,25 +323,26 @@
     },
     "ali-fnirsi-dso152": {
       "itemId": "1005008545098725",
-      "at": "2026-12-11T22:27:06.250Z",
-      "recordedKrw": 33844,
+      "at": "2026-12-18T23:06:52.363Z",
+      "recordedKrw": 32863,
       "found": true,
-      "apiPrice": 34260,
+      "apiPrice": 33971,
       "result": "applied"
     },
     "ali-ulanzi-ua20": {
       "itemId": "1005007519615764",
-      "at": "2026-12-11T22:27:06.718Z",
-      "recordedKrw": 60606,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-18T23:06:55.177Z",
+      "recordedKrw": 62295,
+      "found": true,
+      "apiPrice": 61390,
+      "result": "applied"
     },
     "ali-nitecore-ap01": {
       "itemId": "1005012029682239",
-      "at": "2026-12-12T12:00:51.634Z",
-      "recordedKrw": 31078,
+      "at": "2026-12-18T23:06:56.085Z",
+      "recordedKrw": 36117,
       "found": true,
-      "apiPrice": 31461,
+      "apiPrice": 35791,
       "result": "applied"
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
@@ -399,5 +400,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-18T19:17:36.108Z"
+  "updatedAt": "2026-12-18T23:06:56.946Z"
 }

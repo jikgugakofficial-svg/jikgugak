@@ -9554,13 +9554,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9836959193",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008545098725.html",
     "slug": "ali-fnirsi-dso152",
     "name": "FNIRSI DSO152 미니 오실로스코프",
     "category": "it",
-    "priceKrw": 32863,
+    "priceKrw": 33971,
     "domesticKrw": 48600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9620,6 +9620,13 @@
         "from": 32960,
         "to": 32863,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 32863,
+        "to": 33971,
+        "source": "알리"
       }
     ]
   },
@@ -9631,13 +9638,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8499922883",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007519615764.html",
     "slug": "ali-ulanzi-ua20",
     "name": "울란지 UA20 20W 에어 튜브 라이트",
     "category": "it",
-    "priceKrw": 62295,
+    "priceKrw": 61390,
     "domesticKrw": 90100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9690,6 +9697,13 @@
         "from": 62480,
         "to": 62295,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 62295,
+        "to": 61390,
+        "source": "알리"
       }
     ]
   },
@@ -9701,13 +9715,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 36117,
+    "priceKrw": 35791,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9767,6 +9781,13 @@
         "from": 36223,
         "to": 36117,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 36117,
+        "to": 35791,
+        "source": "알리"
       }
     ]
   },

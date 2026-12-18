@@ -202,7 +202,7 @@
     "amazon-samsung-t7-shield-1tb": {
       "productId": "6888265108",
       "keyword": "삼성 T7 Shield 포터블 SSD 1TB",
-      "at": "2026-12-17T10:34:53.064Z",
+      "at": "2026-12-18T23:06:20.382Z",
       "recordedKrw": 415000,
       "found": true,
       "apiPrice": 415000,
@@ -384,7 +384,7 @@
     "iherb-cgn-marine-collagen-500g": {
       "productId": "9127064765",
       "keyword": "캘리포니아골드뉴트리션 가수분해 해양 콜라겐 펩타이드 무맛 500g",
-      "at": "2026-12-17T10:34:45.095Z",
+      "at": "2026-12-18T23:06:12.586Z",
       "recordedKrw": 82000,
       "found": true,
       "apiPrice": 82000,
@@ -395,7 +395,7 @@
     "iherb-jarrow-ultra-boneup-240": {
       "productId": "8340015166",
       "keyword": "Jarrow Formulas 울트라 본 업 칼슘 400mg Ultra BoneUp 240정",
-      "at": "2026-12-17T10:34:49.051Z",
+      "at": "2026-12-18T23:06:16.454Z",
       "recordedKrw": 79400,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -411,18 +411,18 @@
     "amazon-beats-studio-pro": {
       "productId": "7568571509",
       "keyword": "비츠 스튜디오 프로 무선 헤드폰",
-      "at": "2026-12-17T10:34:57.387Z",
-      "recordedKrw": 380160,
+      "at": "2026-12-18T23:06:24.404Z",
+      "recordedKrw": 349000,
       "found": true,
       "apiPrice": 349000,
       "isRocket": true,
-      "diff": -31160,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-beats-powerbeats-pro-2": {
       "productId": "8605086546",
       "keyword": "비츠 파워비츠 프로 2 운동용 이어폰",
-      "at": "2026-12-17T10:35:01.080Z",
+      "at": "2026-12-18T23:06:28.749Z",
       "recordedKrw": 284130,
       "found": false,
       "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -430,7 +430,7 @@
     "amazon-beats-solo-4": {
       "productId": "8163708318",
       "keyword": "비츠 솔로 4 무선 헤드폰",
-      "at": "2026-12-17T10:35:05.066Z",
+      "at": "2026-12-18T23:06:32.315Z",
       "recordedKrw": 188300,
       "found": true,
       "apiPrice": 188300,
@@ -672,7 +672,7 @@
     "ali-truthear-zero-blue2": {
       "productId": "8704415331",
       "keyword": "트루히어 x 크리나클 제로:블루2 유선 이어폰",
-      "at": "2026-12-17T03:34:25.276Z",
+      "at": "2026-12-18T23:06:00.347Z",
       "recordedKrw": 136900,
       "found": false,
       "note": "검색 상위 4개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -680,7 +680,7 @@
     "ali-kz-zsn-pro-2": {
       "productId": "8502968328",
       "keyword": "KZ ZSN Pro 2 하이브리드 유선 이어폰",
-      "at": "2026-12-17T10:34:37.100Z",
+      "at": "2026-12-18T23:06:04.378Z",
       "recordedKrw": 30000,
       "found": true,
       "apiPrice": 30000,
@@ -691,13 +691,13 @@
     "amazon-marshall-emberton-3": {
       "productId": "9225565449",
       "keyword": "마샬 엠버튼 3 블루투스 스피커",
-      "at": "2026-12-17T10:34:41.240Z",
-      "recordedKrw": 232960,
+      "at": "2026-12-18T23:06:08.522Z",
+      "recordedKrw": 232700,
       "found": true,
       "apiPrice": 232700,
       "isRocket": false,
-      "diff": -260,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-razer-huntsman-v3-pro-tkl": {
       "productId": "9689633221",
@@ -859,15 +859,15 @@
     "ali-edifier-x3-pro": {
       "productId": "9543665355",
       "keyword": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
-      "at": "2026-12-17T10:35:09.186Z",
+      "at": "2026-12-18T23:06:36.401Z",
       "recordedKrw": 69950,
       "found": false,
-      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 7개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-edifier-evobuds": {
       "productId": "9143978758",
       "keyword": "에디파이어 에보버즈 세미인이어 노이즈캔슬링 이어폰",
-      "at": "2026-12-17T10:35:13.312Z",
+      "at": "2026-12-18T23:06:40.372Z",
       "recordedKrw": 96240,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -875,7 +875,7 @@
     "ali-soundpeats-pop-clip2": {
       "productId": "9552899870",
       "keyword": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
-      "at": "2026-12-17T10:35:17.070Z",
+      "at": "2026-12-18T23:06:44.472Z",
       "recordedKrw": 82900,
       "found": false,
       "note": "검색 상위 9개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -883,7 +883,7 @@
     "ali-sharge-icemag-3": {
       "productId": "9709885359",
       "keyword": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh",
-      "at": "2026-12-17T10:35:21.215Z",
+      "at": "2026-12-18T23:06:48.396Z",
       "recordedKrw": 153500,
       "found": false,
       "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -953,21 +953,18 @@
     "ali-ulanzi-ua20": {
       "productId": "8499922883",
       "keyword": "울란지 UA20 20W 에어 튜브 라이트",
-      "at": "2026-12-17T03:34:17.434Z",
+      "at": "2026-12-18T23:05:52.499Z",
       "recordedKrw": 90100,
       "found": false,
-      "note": "검색 상위 7개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-nitecore-ap01": {
       "productId": "9705544582",
       "keyword": "나이트코어 AP01 초경량 에어 펌프",
-      "at": "2026-12-17T03:34:21.274Z",
+      "at": "2026-12-18T23:05:56.348Z",
       "recordedKrw": 42600,
-      "found": true,
-      "apiPrice": 42600,
-      "isRocket": false,
-      "diff": 0,
-      "result": "same"
+      "found": false,
+      "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-gol-mykind-mens-once-daily-60": {
       "productId": "6079323575",
@@ -1040,5 +1037,5 @@
       "note": "검색 상위 3개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-18T19:17:33.179Z"
+  "updatedAt": "2026-12-18T23:06:52.362Z"
 }
