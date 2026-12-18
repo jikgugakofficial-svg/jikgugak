@@ -451,10 +451,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9hkMSa",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 알리 자동",
     "slug": "ali-ugreen-7in1-usbc-hub",
     "name": "유그린 7in1 USB-C 허브 (HDMI 4K60·기가 랜·PD 100W)",
-    "priceKrw": 38315,
+    "priceKrw": 37971,
     "domesticKrw": 59900,
     "domesticSource": "쿠팡 CM512, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c3gfgUZT",
@@ -479,41 +479,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 31649,
-        "to": 31567,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 31567,
-        "to": 31656,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 31656,
-        "to": 31760,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 31760,
-        "to": 32238,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 32238,
-        "to": 31537,
-        "source": "알리"
-      },
       {
         "at": "2026.11.19",
         "field": "priceKrw",
@@ -576,6 +541,13 @@
         "from": 38288,
         "to": 38315,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 38315,
+        "to": 37971,
+        "source": "알리"
       }
     ]
   },
@@ -3897,10 +3869,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.18 알리 자동",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
-    "priceKrw": 68196,
+    "priceKrw": 67582,
     "domesticKrw": 92890,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
@@ -3928,13 +3900,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.03",
-        "field": "priceKrw",
-        "from": 66382,
-        "to": 65547,
-        "source": "알리"
-      },
       {
         "at": "2026.12.04",
         "field": "domesticKrw",
@@ -3997,6 +3962,13 @@
         "from": 99300,
         "to": 92890,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 68196,
+        "to": 67582,
+        "source": "알리"
       }
     ]
   },
@@ -8558,11 +8530,11 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 자동",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
     "priceKrw": 24936,
-    "domesticKrw": 45020,
+    "domesticKrw": 45470,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-sunflower-lecithin-pure-powder-1-lb-454-g/59514",
@@ -8591,13 +8563,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/9mhO8jRIoNCacUaJ9hY1qDdB1KrSSp5Slza7FlsB9sFqCHM0K9MKloQXgkRmdoCJpZNcI4NKPkOM1j5VAh68dZyvW3euwZu_ceM9lqzh0i3W-c1mV9IV5h-4PdPZpGZ7k_p6U7g5KU3N4guPD53i8UuXIHvcQmewl1nKREuvuNRD4oV_WWp27cLOHj4cazr8tiYNCy93EXJkaPCrQvusweeCN36oC4R6zjnEnAztkIzrHoyqiSGb5CQdEmznnv1qO0puxzn-ZpJ5iHLVUwlufiOMksnBd6AbtfdY2-785oIApMf9ScehpUxiUTZ9RU3XaRBTVa1JPzHQlOYrwINhaehTnbM_3ugDW8BtTW6jawilHZ0-H1_n07koNh7gr_ZpnehoWnVYxEvm--GbwUAel9LX9jFfcKGfgiDYQwJuY5163IFrT2MFBz90kPfmuArOHSkCaxllPSB_P12OHGLkzLzidpXxSmCT-IG02ADp_YBMNt28Uo4ahRjmJ_7Yseqd8fWPz421Qvp5kv6qd6-A3UpXhVhR7Zmf8E5GVQAM",
     "priceLog": [
-      {
-        "at": "2026.11.23",
-        "field": "domesticKrw",
-        "from": 43040,
-        "to": 43480,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.25",
         "field": "priceKrw",
@@ -8659,6 +8624,13 @@
         "field": "domesticKrw",
         "from": 42610,
         "to": 45020,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 45020,
+        "to": 45470,
         "source": "쿠팡"
       }
     ]
