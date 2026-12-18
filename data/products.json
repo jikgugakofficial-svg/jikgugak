@@ -4785,12 +4785,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 저녁",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
-    "domesticKrw": 169000,
-    "domesticSource": "쿠팡 판매자(엑스나인), 화이트 스모크, 무료배송",
+    "domesticKrw": 164000,
+    "domesticSource": "쿠팡 판매자(엑스나인), 화이트 스모크, 쿠폰할인가, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
     "risks": [
@@ -4841,6 +4841,13 @@
         "from": 164000,
         "to": 169000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 169000,
+        "to": 164000,
+        "source": "쿠팡 화면(쿠폰 65,000원 할인, 매니저 저녁)"
       }
     ]
   },
@@ -4854,7 +4861,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX1PGlU",
     "sample": false,
-    "checkedAt": "2026.12.15 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 저녁",
     "slug": "amazon-bose-qc-ultra-earbuds-2",
     "name": "보스 QC 울트라 이어버드 2세대",
     "category": "audio",
@@ -4930,12 +4937,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX6OX6W",
     "sample": false,
-    "checkedAt": "2026.11.09 쿠팡 API 매니저",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 저녁",
     "slug": "amazon-razer-deathadder-v3-pro",
     "name": "레이저 데스애더 V3 프로 무선 마우스",
     "category": "it",
-    "domesticKrw": 155830,
-    "domesticSource": "쿠팡 판매자 상품",
+    "domesticKrw": 148000,
+    "domesticSource": "쿠팡 판매자 상품, 화이트(다른 색 일시품절)",
     "buyUrl": "https://www.amazon.com/dp/B0B6XZLNHQ",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9444695999",
     "risks": [
@@ -4958,7 +4965,16 @@
       "checkedAt": "2026.11.09"
     },
     "bfHold": "11/20: 쿠팡가 확인이 11/17 전이거나 API 값이 기록과 다름. 쿠팡 화면·API로 다시 확인되면 지워요",
-    "hidden": "2026-12-11 숨김: 쿠팡 상품 번호 9444695999가 이름 없는 다른 무선 마우스(45,650) 화면으로 바뀜(12/11 저녁 매니저 확인). 쿠팡 공식 API 검색에도 같은 상품 번호 없음. 데스애더 V3 프로 국내 상품을 다시 찾을 때까지 숨김"
+    "hidden": "2026-12-11 숨김: 쿠팡 상품 번호 9444695999가 이름 없는 다른 무선 마우스(45,650) 화면으로 바뀜(12/11 저녁 매니저 확인). 쿠팡 공식 API 검색에도 같은 상품 번호 없음. 데스애더 V3 프로 국내 상품을 다시 찾을 때까지 숨김",
+    "priceLog": [
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 155830,
+        "to": 148000,
+        "source": "쿠팡 화면(매니저 저녁, 화이트만 재고)"
+      }
+    ]
   },
   {
     "store": "amazon",
@@ -5647,11 +5663,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqi3BWS",
     "sample": false,
-    "checkedAt": "2026.12.11 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 저녁",
     "slug": "amazon-sony-wh-1000xm5",
     "name": "소니 WH-1000XM5 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 307670,
+    "domesticKrw": 313640,
     "domesticSource": "쿠팡 판매자 상품, 스모키핑크(블랙 옵션 없음)",
     "buyUrl": "https://www.amazon.com/dp/B09XS7JWHH",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8879659697",
@@ -5681,6 +5697,13 @@
         "from": 327720,
         "to": 307670,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 307670,
+        "to": 313640,
+        "source": "쿠팡 화면(매니저 저녁)"
       }
     ]
   },
@@ -5962,7 +5985,7 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.10 쿠팡 자동",
+    "checkedAt": "2026.12.18 쿠팡 화면 매니저 저녁",
     "slug": "amazon-elgato-stream-deck-mk2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVmhKUK",
     "name": "엘가토 스트림 덱 MK.2 (15키, 블랙)",
@@ -7518,13 +7541,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.18 쿠팡 화면·알리 API 매니저 저녁",
     "slug": "ali-trn-vx-pro-plus",
     "domesticUrl": "https://link.coupang.com/a/iIA5c7AhmC",
     "name": "TRN VX Pro+ 8BA+1DD 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 44871,
-    "domesticKrw": 66260,
+    "priceKrw": 44467,
+    "domesticKrw": 94800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8379294884",
     "risks": [
@@ -7625,6 +7648,20 @@
         "field": "priceKrw",
         "from": 45003,
         "to": 44871,
+        "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "domesticKrw",
+        "from": 66260,
+        "to": 94800,
+        "source": "쿠팡 화면(매니저 저녁, API와 같음)"
+      },
+      {
+        "at": "2026.12.18",
+        "field": "priceKrw",
+        "from": 44871,
+        "to": 44467,
         "source": "알리 API(매니저 저녁)"
       }
     ]
@@ -9402,7 +9439,7 @@
     "risks": [
       "배송 1~3주",
       "센서 1개는 속도나 케이던스 중 한 가지로 써요. 둘 다 재려면 2개가 필요해요",
-      "쿠팡 같은 상품 번호에 46,200·64,800원 두 옵션이 있어 낮은 값을 1개로 봤어요. 결제 전 개수를 확인하세요",
+      "쿠팡 같은 상품 번호에 개수가 다른 옵션이 있어 1개 옵션 값으로 비교했어요. 결제 전 개수를 확인하세요",
       "알리는 첫 구매 할인으로 더 싸게 보일 때가 있어요. 사이트는 일반가 기준이에요"
     ],
     "summary": [
