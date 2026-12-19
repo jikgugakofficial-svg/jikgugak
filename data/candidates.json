@@ -330,7 +330,7 @@
       "model": "H12 Pro",
       "cat": "home",
       "why": "드리미 국내 공식 스토어(11번가) H12 Pro FlexReach 598,000원 확인(2026.10 웹). 국내 정발가가 높게 잡히는 드리미 습건식 스틱청소기 본품, 알리 공식 스토어 일반가와 비교 가치. FlexReach·Ultra 등 구성 구분 필요",
-      "at": "2026-12-12T11:59:32.017Z",
+      "at": "2026-12-19T19:18:30.576Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -340,7 +340,7 @@
           "name": "드리미 올인원 청소기 H12 Pro FlexReach",
           "price": 796000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/WdstUu9Ei9sesJlXWZDVMXjU31ru8rG9lMhRTIGOv3QJTUsA43oyICCMlVXSrsqywSHM1pIBouzMo37SKPU8AGBacSEMGm1_9Pg7XHrBRurwdGUUFiMYxbVODXRXD1hGb--a7SOOj0wuGhxWe1AlkFVQn_fa-T2_X4Ht0sYL1efAoLayULyu1aVOSOYyfI-PqHG_Xi8VOkPViX4x-E4dAG-VhNoVYCYB0s__jbRgse5NJYQdyhh1XSw9aqNXDwj67fr51siQg2jvo7t-93Ghhu9fPtNaU1B44u02ZVX8FdSmfbVgtgd0FDAhk2IJBgTd5FsNYNr5etCdDrL9g3gqMCEQmMNfrD54x_pIc2UbAJyBAQikx8KfRAfJszOreRniQT2hAdVoBVya31e6YQePGWe6bhgAlXbai5eHL4G09D8mLBVvBHBSt3ofSazLE8TI72oHUvtAaB45IAtuX-FuX-ofF5iTbZWZIdeQ8TeiRGeckyEC154s9PTXCSQR861DfywgU2tS-xdRz_7ERfL6moWEBQWWU8kjUEPjTSu3Ci1E5JU=",
+          "image": "https://ads-partners.coupang.com/image1/PNMZHEKSM2S5D6dLPPCkdFOOruWrtzwLuyA3yOvI1wm5oU5PWAf7rP17Ooy5N4JCsshgc5qckTxHTyiPRFgSyH3FLKwJ3xYIS0cPfWZulWla5jD2dShROG8qczmTY4_X43xDMIUD1qNk1JFHAmDTTwViSEpoGTpoBr8gAwsVIy0zzvaDvUBZEdTJpxckqwb2noNocL7DR7QV_ZG7JhcuvHbJhfNQeSWdZncL1MfHkGjv5ME95Fje9w77sIk-cEStwpYLbi_w0lx7-ktLY2boJmY7r8IuVDK6hVjp89P6anYviQT-z5ysGGcpICa-SUFxK-QI10875aQyNG7SeHpSox-52rDK7hk9j7ZYihsaCUP4pMVpSdKMe0YKTHi0QZnScnTiHJ7iD90K4PTadnAaiCd6ryWkhlCsENAK-pXQSPj7ZXJsKM5cbThGXE291z63iX83vxDfcKfgPjS58ovkM_V5tgEpPkJ7l6D9taVbqO4LgrH9cWgECG6iP83NWHnYnrBm5evAtZxxXFmroVbWvdo95PTXU-vzHygFAcLkFoowEQXlOPMOgQTe4KYXxlCXYvgLb8uDbdmvfxqqvoE5878sVEulWC7tRCCP4KPNSw==",
           "url": "https://www.coupang.com/vp/products/8915328088"
         }
       ]
@@ -351,10 +351,20 @@
       "model": "Dyad Pro",
       "cat": "home",
       "why": "로보락 습건식 스틱청소기 본품(소모품 아님), 국내 정발 유통 + 알리 공식 스토어 판매 품목. 가격대가 높아 20%·1만 원 조건을 넘기 쉬움. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-12T11:59:35.560Z",
-      "status": "none",
+      "at": "2026-12-19T19:18:34.865Z",
+      "status": "no_coupang",
       "coupangTop": 10,
-      "ali": [],
+      "ali": [
+        {
+          "id": "1005013806597958",
+          "title": "로보락 A30pro Combo, A10 Ultrae/F25 ACE/H7 H6/Dyad Pro Combo/SCCS05RR WD6Y1A S 모델용 베스트셀러 집먼지진드기 제거 브러시",
+          "price": 50800,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6ee037c4e6694a8296cc98378a5dbb4bV.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013806597958.html"
+        }
+      ],
       "coupang": []
     },
     "Edifier QR65": {
@@ -363,7 +373,7 @@
       "model": "QR65",
       "cat": "audio",
       "why": "퀘이사존 알리 핫딜 $181.66(2026, 관세 약 3만 원 추가 언급) vs 국내정발 277,060~319,090원(2026.01·광군제 핫딜 글). 150달러 초과 과세라 차이가 작아 애매 가능성 큼",
-      "at": "2026-12-12T11:59:39.532Z",
+      "at": "2026-12-19T19:18:38.639Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -373,7 +383,7 @@
           "name": "Edifier 에디파이어 QR65 HALO2.0 스튜디오 모니터 블루투스 스피커 고해상도 LDAC 코덱",
           "price": 253700,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/1Qyg883XaajDza6-1cF99xkKuM-1Ix7-76BW_LkpIBmG3ZeNT_qVVG-S5G5IA1wofo3SSi2SHRJ-M-QN4OOf0x2CjKLDdMbdUeT-C3Az2xiauJtjIBXuq5q2GY5TOipGK9Uh9TaxVMztjBUJeENqpHrp_3xebaP7bT-y9EppuOXaoac2B4LFX9LCMYKrDHAx8EfbyNlPc8blFSNVFry2VNZRUaVTjowPrwKp4reVqMUKYcef0Z8Jr8dp9VR4_rb3NHXwQuLp2JwkwoDk7bQ5BjjMJ3mTDFScnJk1MK6a2WhUr5TWEuzTmFAoXr_quPywMNV-9yTEKZwFTX8MJc01myQoK4fwyXcjDgp94ppPno6bzmTCYLcW9tzwxEG8aiGdNEgmFP1xoEuny0xB2zEB-ctarkBHjkjX-2fd-8SnyJT06vmPP-OLMYn55eLnqK64ABLPAUEEIjTj8Hjv3d25Me1jL37YTr2BDARGRDKKBdqGtsa7QGIBUp438vxRjKtb1Dl2tEe4GMHoGe1PgZknvyZualqwQf3rZtsk5P3nsPQskg==",
+          "image": "https://ads-partners.coupang.com/image1/1bTKfukdAoQ7s08v1f205Jmz3HlDLpQYWNGPJt-Fl8HZEWQiaqA6pCaaEuoRS4w-Ftxk_XClRAffX_cvaRme8IiVaCmSZO1SSV7U0R6a-d1422tC4hd4TuaX00CIwumTcYKf1YKym1DAc6oraa7iNOZoc4lTeUenVQPyyQ7fT2ZOmEiyXp8ne_YxCNkU9WnHUW56rC5QM-W-Rs0Nq75x0u6wKLKugUaUPd_6QK9YXb7LGUi-HJOfFd-V8z2y7eJIxGoeurOEc4LOi7efVrEMQ0md5EYiBTazyKbbu03alPPxs0z1NszbP-6tJ-FWtX4lVKfmz1R0ps2WF70lCnrgWcc6lyKNunDx1w_jmma4uE2c2rhZ3U44jtM0DxIdYE6qw_uNMBXckZZfZr3eWaskYn3mRQ_Bjt0P_pun4DAvbCZyTjBq7YTUH8WQOlq5kJVc_EZHA2-CZ4oIiWP9rA_oo6Qm7c-Ktxsl021qmNWJWRuDryeXOMbpn9rg1KYn-UquE27bvs3nMnMaH4NuElg4XmKBD9TWXn90pYCsE5SdQQ==",
           "url": "https://www.coupang.com/vp/products/8088779862"
         },
         {
@@ -381,7 +391,7 @@
           "name": "에디파이어 QR65 데스크테리어 블루투스 스피커",
           "price": 329000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/j3JelFx5KJn_ydnjjyHVfTd61Cx46XsT8kdHHPAfQpDYQlHtuMCTVXUDorcTzTJMRGc3YxZUV1ssi2aSOlNu-2TkYJiRKD5TK8P6ULmLcnMEqOxrgz0HCB_Wrbq704xcxg8qSy-tBWFHkR13_m71Fb5VsuOr5xCraNIhaiuOtbJiILtjDytuC5Q_5voSqegvoDWCpPJhMPhPCJAgg1XyVt4-8c4eErNFqvcAzzdmhDvK8OPWkhDknMrPe2sPJf3sJPtCjwGl2N6RfaKaB25OU_aYYio-DOzrIflWCLOfmlrsafPo-pe1INSEmjwwFxxYsBkzf9dY3sW1RhyKRNj26XDcwanTvR5IqBBtnroz4gYJf-55gT0MlFUgsG8goUbFTmYyU97RTaCcMuUXJxNzBv8AqRPf4L_AyyRD9MM9zp4xN54Qqk4DxWMNeJvaTJV1qJ1xhX3SfMEK8m-uZ-fMKLpuOgsnFQX0TYrUXkk98PrHpVja3XNWDoPkK738o5WvVT7z2WuGuDypbSpHuXG1Mcox",
+          "image": "https://ads-partners.coupang.com/image1/leDHiVm8NzTPHO5ZlaDuimaUBVsk9_UKidZ22UwaOARtfLEpuAclVwnMEqdV0Us2mW1YQ4hBU0bnCmn1Kb5tq-xgqPtk-hue9U-Q05Ral6-E07xCtGt0q-8r_tDdh3l7bjWWcOFTmT3ShRnrG6fiWmQKec_jRZsWiLDOo2JZtHiZXqj31Lz45L65obankXw8yyiznXEdP0V-DgiHBb3JNWSBVwg11glTiv8I_0q522Kcfw7la5-wTB-JtM08raTCMJLbYXoTy8e4MtZj1I0ckpMeeoIEs1ok0p_1RbOik3yISL_fiRsugYck2uXJYX47Sjkm7HV4TjMIl8RcybaVOWCZVSYcds98GunfugKJHFoH6gu_Le-TfDGiUp1WQ1UwTNZ7iOE3qHLh5xoi1oAb_ZfKHWKU_k04KBoDIBBduq80myVmV8QGcvV4uSpPkftO_gLjl3EVdmFExk_JfxEQyOhPNmPOR7W15UUrPxhs0Hbn1EPFo34safxXTLIEi9osDFVzHcbNy5mgvi03imfWlA==",
           "url": "https://www.coupang.com/vp/products/8581428900"
         },
         {
@@ -389,7 +399,7 @@
           "name": "에디파이어 QR65 데스크테리어 블루투스 스피커",
           "price": 329000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/MzdSedMs3rqlwdtQMzNN4yZ3GGtMSGutYG87PPETwgsCkU1mg8_X0rkjieRsOxg0WQ3TSteYhbHhHwVxMl_hmYkGM8_2lmSxECBw4CzfHWa0qXZ1Ro1j4q9dNBrq6QStobJtFVl02R1LypSK_5RxkZrpl-PGQi_P3xfg1aY8RB02zFidqlUlxF-r-eP9qKIU7USOGru7UuoAihNIJo0s-ufSbJD7CXz-HXVTuWPQIORjSD-MxHU-0LAXozwwuMqgNdscd0OgpAH4J1YUk7EjcTMf0d0Gusiabr9hZvWCCZy6tIXcaXyC94sOhgErS210JNnptBe7YidCDELBchf9IYJ6aQ-7Ds-G9YneptsnQRG3Jg2RTv3r1cTJjdfBarO3IEVQ8vcUcBoIu8VqgHmGVXrbnO12IhCnxoyI68AFlFIP4BkppOCfBOX6EfIbtcvkZLexgLHMgNEEBpz4gQj1vunhTg3kTCHKNMqa39hP0uU5OSK7d76MzFh06SuNXfCxagj0_uyUXoBcH02vxjyiVlE3",
+          "image": "https://ads-partners.coupang.com/image1/zXxe7CnXWVvjkJjhzYBuoy7IoTqNG9FwqAXjrtmTASBV4sWxS7qMEsB-FO-fweTI9D7Scy1v16yeVfifl7izrr6wRv2k7l7P2El327Z-LubC6Dzn1c4wThAQLu1nKoGEZrefBayqSgY8avEtuDKb3v6YD550yheEZihItNULA5YLwhzO9l-p5syBQDUO56jsmnrFSJc2HY6ta2IdjU9CxYsdWN0cD3UbB3QIQBHlU1PlNmT2yHZiPPDZSXTh6pH9TFXUw66qT1z0Bssq83WNLw2UwNaMuLjaSM7fPmMQzFQ9e2pB8fENV8vhLTN3XaN_EqK5Nr4dT9Rzpc_R3g9X4dfSjqap8fjjfvUSCabiEqID-2SBAosRWae_4NN5ozmsXXtsp4BfQX53TfYCelUa0VxmVfB9peckl7lu8CuLZuLVFu9xq4bqo39C4NB0CLMVa4zzfC1gqK86yw8gD4VZCaqP0j5tXgCglzg5yk4MfBiGHGD0LQb6CKgZjLyEsk-lRzw_5BBeIQsGSxrzP4tT-A==",
           "url": "https://www.coupang.com/vp/products/8581428900"
         }
       ]
@@ -400,24 +410,24 @@
       "model": "MR4",
       "cat": "audio",
       "why": "퀘이사존 에디파이어 정발 세일 글에서 가장 잘 팔리는 모니터 스피커로 언급(QR65 가격의 약 1/4, MR3·MR4 MK2는 세일 제외 → 정발가 비쌀 수 있음). MR4 MK2 같은 개정판 구분 필요",
-      "at": "2026-12-12T11:59:43.519Z",
+      "at": "2026-12-19T19:18:42.401Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012649211385",
           "title": "【신제품】Edifier MR4 MKII 바이앰프 스튜디오 모니터 2.0 스피커 80W RMS 출력 블루투스 6.0 고해상도 무선 스피커",
-          "price": 148800,
-          "orders": 2824,
-          "rating": "98.6%",
+          "price": 169800,
+          "orders": 2879,
+          "rating": "98.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa0ac174666a242bdbc267261d86f13fbG.jpg",
           "url": "https://ko.aliexpress.com/item/1005012649211385.html"
         },
         {
           "id": "1005012789156162",
           "title": "Edifier MR4 MKII 바이앰프 스튜디오 모니터 2.0 스피커 블루투스 6.0 하이 레졸루션 무선 스피커 80W RMS 출력",
-          "price": 148800,
-          "orders": 824,
+          "price": 253400,
+          "orders": 826,
           "rating": "99.8%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se33b1cf059b6447b9d51ecca6b8163f1D.jpg",
           "url": "https://ko.aliexpress.com/item/1005012789156162.html"
@@ -425,9 +435,9 @@
         {
           "id": "1005006067438705",
           "title": "Edifier MR4 스튜디오 모니터 2.0 스피커, RMS 클래스-D 앰프 내장 DSP 목재 인클로저, TRS 밸런스드, AUX, RCA 입력, 42W",
-          "price": 86400,
-          "orders": 800,
-          "rating": "98.3%",
+          "price": 86800,
+          "orders": 807,
+          "rating": "98.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfa750d99efa34fe9829431072cfa9cb0b.jpg",
           "url": "https://ko.aliexpress.com/item/1005006067438705.html"
         }
@@ -438,18 +448,18 @@
           "name": "에디파이어 스튜디오 모니터 스피커 MR4+미끄럼방지매트 패드 10개입",
           "price": 77820,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/tAiXek6Jx_UCEoQytA1jpi0qXOAgihC7J_UK3ZFq2f_z5vrG1Sn9Jb2cCM5OYnwZ4n_p_wJrAF3uupLLaMfEVhXOznF0_UmBvQaLKh5zwUxVx89QaOnN69f3J9OPVKbF3AnKayLvXAv3gCrQs71TymF0mSN3LLaTmWF8KK9Syqjq4lBc91-mqcCyHsTo9yoJ5T7y9zl-yUqVSnvIM8qgQScxnZ_qg8t52UjVkPKLzgK9WEI7QRSCau6kMymYmme-r8IR0ChgqJh95DHfvg5Yy1pVKZ8WPjbC9jdEOcJA2Owkf0J4VBGpx1AAPpdEIU1f3BD9kBL4sXaxMmQtb_kSfm4z5csdoAMsmuIxTN1NBwcd-naQL0Kvpx2olPmxI_1xSCUFHu_g3JlqM_yCws393DpSmRVTTMCzcDwfPIgRqvvDwjJZKmX3AX4FLmK59aRpWKD4qIHpqYf9oV5wpaouAkjVB5KCsQz_c9a1YkGB1uqz-MeJOLEEj_-hnGF-arAVkZOo2xjPc2G88n4zhCpM_b9DPpyiQR30Z3ATxGrzYZ_8CvCV",
+          "image": "https://ads-partners.coupang.com/image1/UbnsZ1wcGfaZRfqNUbiu9nmhxZ_ZdLroZ7KkkxPmuAVrl-b82V-52vTXUQQ7FLFycap8stdMnYltU2Qqo7Su_BClzsXFPfhD5KjqZNJOjaoRKetmU5H1CAv5uZ9vAFBY-umS1rC5OmhvTUuCIgbjNI4__agyXA_-yAAe5jB6ke6IL-1fv9Ng92CbjMX_wtczItA3rMV5KIYZcV_5fRjQZWVp_2r30SGdIgw3nXlKF9DRqIJk2U_g2O056mTIUDkOitkLWXhaXUZ8sg2YZ4Ekapb_g60EB4LEOP5Wnsjoo4jeoQiwg37fE6kdursZaW4Tx0Ov4Fo3dUBAm5hkjLbyu_7_ezdsMhxAVlxQnyj1Qf9HJBow00xhGwxIecHPnRBALhEYX_xbLwOH_P0zQwJhJCXq73_bpl1I-yxh5KfxxbSpTMyp1PlasBMnsHs0utwKRLvFJ1Ig0n2Gk9xoFuiClXIZ--OWM_rNG1vR9UaD54m6sVlf7T-ZaKGK_Sfzbota3ZAQdAxWWjvYs8joQ567E734TAQhd9ls1X7KAgzN7qCiy-c=",
           "url": "https://www.coupang.com/vp/products/8916008374"
         }
       ],
       "best": {
         "aliId": "1005012649211385",
         "coupangId": "8916008374",
-        "aliTotal": 148800,
+        "aliTotal": 169800,
         "coupangPrice": 77820,
         "verdict": "bad",
-        "diff": -70980,
-        "pct": -91
+        "diff": -91980,
+        "pct": -118
       }
     },
     "Insta360 X5": {
@@ -458,25 +468,17 @@
       "model": "X5",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 \"INSTA360 X5 표준번들\" 699,000원(무료배송, 종료·할인코드). 정발 번들(표준/올인원/촬영키트)과 구성 맞춰야 하고 150달러 초과 과세",
-      "at": "2026-12-12T11:59:47.445Z",
+      "at": "2026-12-19T19:18:46.738Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
       "coupang": [
         {
-          "id": "8812905583",
-          "name": "인스타360 액션캠 모터바이크 설치 키트 115cm 셀피스틱 클램프 세트 X5 X4 자전거 오토바이, 단일색상",
-          "price": 63000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/s6mdaT6JSuriWlLSs8Imsofe6-GH7QufJFN4x7ZEFTzxQ1Bp15q5GWsfnLhmTC_AMDFzXtnxnyC8xnJbCk7UJ48UZIxRCP8doDANAzZF7SRcVNlJsxglYpc8p32FWAttzW_b7BU2YBRAGWT9gSjDXKWDxkYFrimS7UneaIkST5ZMXE19Mnxiol1noSN_rIQJKwB23xEXplrFxplHD76KTN8LheS0GIW33vQNI4C4FnQ7-nx8vDhSP-3Wt_L3Bneq8_azEqZ46iHHe1027vpgVHWrqwaesXrhTSZaBwVou1QG3bC8_hvtzMDsDJlNgCmCXOOIidx2RO6-FnIFQjCVEWeMPRvfDofziuuh-clTSGEP0s0vNDVK2RNJQza-kRAaTNxsnievz7urMcPrWA1Dujw6tt5fzwcPwYL8cwteAOCIc27xe7HINno6OttXHEh3gKaknX3Kk66LrOaEn0w9X5yDA4F2Zpr9ulcOX74aKC07PDNDPewOvzhD3nMpYVeYZvFs5aF4cneMn8OSDscATu0igeQMCfeI",
-          "url": "https://www.coupang.com/vp/products/8812905583"
-        },
-        {
           "id": "9156023660",
           "name": "인스타360 X5 액션캠 에센셜 번들",
           "price": 630960,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/9As9t-a6FwLj2plF9OPJvNDb1CovhZsYNz_wEJQvO2yj4xY0wk1NOP2Jgxnr2iHQ7spX-AepoYXMh_n4pw3kNvLDVpRYk0kYCu8LnJO1x80DSV46jshb5NLIWkZ-k1ACGfR-2xJe57pilQ6is_7brYrmKJ97ZO8-w0iR4zNONNSKu4f0EWkeVuM4VQW1jo8aiFQgudXBB_YFWFSVFUHmBn0sRbZlcBmIBn7eREele01Mo05-veiZsfxDBIs0gykljT11VDxYh8gAoxEfQjpOs1IyDbZzyP3ovLmPLYJr3Nnmml5wfgQz7Y7-9oBkPvDrxru5RtlN7-zQ42JpTYFrcB0vm5yw8UgmDmFtyug_rkT6qloTDLzpwdnPLCOjUok95PuPNdM7jRHZbcmiaO6uj9R1gMOI-iZGDRVRPhy3wKcARKuYU3DASO6O31UPmbORKPUA3XaAwAlXvGqSqgcY7N5VyT3I-9nkSItGLxfGyH9U_Wg5zdoEhV2QADl7JwCF5tVN-J8Xobgc38UNLnsfLJHxaxEN9hXUK0LQk9J55biTnIe-",
+          "image": "https://ads-partners.coupang.com/image1/atrrXr72QjAttYBBasI7w02y2CpEIpoDZ7AW4eWCg-O1GczLpYdtig-X1IqcoAguZPqMvgxhj2iBJ86rl-0_zeL4pyMNEy1KpGkSnP5UFMABTyst1fUMTa__18nG0AoO2ZCzxEf2NXCujeoBqtStPQg8oVbn627yldWHItjO3heoWZ12QSGOcanhj3BnA7UZNhKfBjDQfqU77rcdy59CXj8xznsq10G_7GR4hOsnfq8kdExBecqBfwaNijOmctYWyrzuMbN7UPEXwMQVw7FfOgJF8tLMJ9cP5t8VHWOBzb3k41RCkHiDc2s2B9AdfIJ3Dwqa0Nn5qrvHwrstW1XdJzgq3zLLbNwK2OD4275cuAXwdPw5YWiJQpG6sTWV2ZfXeGNrkBBbjDwVvneXZwV8KNV8llnjZ92Yx9QZHnEDsWN30yGBhkCniKQiNQf8hnBPaKQxQW-6wgfqJb1B4BUjX0TfoWzfJBslTm3tS8EtsdN1GFSEMFJaDxUTXzwj653dAF8mD1oLGt3TDkT4Q4V4AalVEbEexXUn7kOIqFd_bS4CPHg=",
           "url": "https://www.coupang.com/vp/products/9156023660"
         },
         {
@@ -484,8 +486,16 @@
           "name": "인스타360 X5 액션 카메라",
           "price": 698750,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/FIJYCFFMAFp4TWTeFPSJQqK-Nb3CN16MnQk54FIEjSSdTdvKAcX9jABeJ0UwNJZzrcCs2eBYh8aQh0FZwfRdqf5xzCxAN4g2IaiIwIN4RcZ83BEdK2had0-46ASJk7qnzJ2dOZE1WYBJewOgQ1C6EFlpXTWl4-YioROgfoV6C6Dlyp37F79WZ-wG3mZ9X03CpxgrAECHGfsVFnB0dor9dzqvjJrdW_bhOGBno7m9zS4G3WhNPoi9LU0c3ym2tM_STjU9ibbRtZyE6srYxkohiO-K4LNPr_bbCST2RFiRD7YvtIrEhdSS4ffq6AGKmT_ZcHaM2ugp80unhq2wF_hDpmUbVTMEMVH1hFh9I43-6YCjtz2NMpKLKteSXzbFMt3mMmrWj7V_z6tOC18oTrCyJf9kkVZrAIdso9FTTMUaTo-Bjm8rB83tMOgNLQOJFjoNZNJUCIKerAQLMNTkbjxWEmkVLhxQdhjvoqyxnH6DkaH6gRbHMg01Y6TiUbJApgD4ioh7-3krZ_y3nDLSlJO46jjqFpjLVE0BuIW1z7NWR-kweeNt",
+          "image": "https://ads-partners.coupang.com/image1/qJX1m6E5EXFS_EV9qMNJ47-4mVYDRR1FPxTX6h9Ff4rnfaupJDcxoRxmz0vtdmbyIEOcn0C8EOkEOCue9ueImvB4PWqlIJJNBYB-ZmgKE1nwcv6av-rhS9ZkPCWtk_GAs-rXzDLlCdnPFTkwMAxMgonrPBswqAReeozUrZnhB9RZEi6OfnFbCE0qsrNyqYVgi4isDC0lVtQAO5rVkLJfg-lCk9FI3VcyQIfFcjX37vqitgbg73T3bTOn5S_I6mOhMSZvAuln0tyMlgJhqB3wcWQiDrxCF5ydtboZgFTYHOgIq3ua6OYnVmsLneir3l4BYuGcUXHt9cp0L-o4292MVGzkl8qrqLo_GNUSdbNy222vBRG-fKkxNzzMGR9VJRfSqSk_o_wOU-8Ytvfm-9S6OD6uqEHHuRCCFjQCBtk-xfvEo4iU_3eZJ-3i5hEXEBq3-FJ86E3V9n8fStiFtFJga6Vl37UjtJNYGeWH_jLzJJ5YlfhEw9BYyBnHbTQre4usff--QxegTXfFA5PHFBY2PNMzzecvmbz9-TxQOfKcgklwdg==",
           "url": "https://www.coupang.com/vp/products/8776040297"
+        },
+        {
+          "id": "9251094656",
+          "name": "Insta360 X5 - 8K 3 스노우 보드 키트 방수 360도 전경 카메라, 보이지 않는 셀카",
+          "price": 893630,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/0Ogf9dA0ZivYbiQk0LY8YLEUFiaBy6ef-2TPKwu78FQFROKdt_Jo3w8NpLCNn4Vvpi1ENPOrOe9ZQbi4lqyMmqgYclztYButyF7W9vS60fUZ79xJofTpZW2P71Y4vGOF1GFbrHrb6PfUFxdT91sIxiobbj_9qvvxGP80lpO7aIrulp_OqQ7n2CU4BGMB7XHRBKzzqG3DQ3v6PQ4nVVfisXVWSGmkLw3oOq88pN1w92BtyYWXipJ92FkkPGOILULBpVYo8N8qm5ToSlonEDhPhMIsnSm-CyBdAC8NJ4Km7Ljhh86mcGyZYjfCW6Mrlzvtc1DzJfGbrebvUP2ZIAhu0JVXUi4mbseY3AJD082cUClDa9JZ8N9jDioC4ArPdAEXaOOeQLgsK6WdE5eBVjar2gLRA8_X0B6wKz3QoLACu3GKCqLW7kAdqri4W37wkf7HqixiAM5pz2q6yfZL1DNEz1ztmQdNGrkAAKSTRd_etPaeFZcaULOo1EsIEQEMQeTYEZJ-_zOV7W0JjbWm4AP1ifjTZtFscAuIY0CReEANl4i4tQ==",
+          "url": "https://www.coupang.com/vp/products/9251094656"
         }
       ]
     },
@@ -495,9 +505,9 @@
       "model": "200W",
       "cat": "it",
       "why": "퀘이사존 2026.07 알리 충전 스테이션 핫딜 조회 9,670·댓글 24, 200W 구매 후기 다수",
-      "at": "2026-12-13T04:54:55.560Z",
+      "at": "2026-12-19T19:18:50.483Z",
       "status": "no_coupang",
-      "coupangTop": 10,
+      "coupangTop": 8,
       "ali": [
         {
           "id": "1005013376064648",
@@ -535,9 +545,9 @@
       "model": "Nano Power Bank",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 $8.75, 금방 품절되고 판매자 주문 취소 후기 다수(직구 수요 높음)",
-      "at": "2026-12-13T04:54:59.438Z",
+      "at": "2026-12-19T19:18:54.396Z",
       "status": "none",
-      "coupangTop": 5,
+      "coupangTop": 10,
       "ali": [],
       "coupang": []
     },
@@ -547,7 +557,7 @@
       "model": "P31i",
       "cat": "audio",
       "why": "클리앙·퀘이사존 3만 원 이하 ANC 이어폰으로 언급(2026.06 오늘의집 2.9만 원 핫딜 조회 8.5천), 알리 신모델 언급",
-      "at": "2026-12-13T04:55:03.470Z",
+      "at": "2026-12-19T19:18:58.396Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -557,7 +567,7 @@
           "name": "Anker Soundcore P31i (Bluetooth 6.1) [완전 무선 이어폰액티브 노이즈 캔슬링멀티",
           "price": 58000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/8E6VIs73Xqh4LrPX8NTRe3GAEBB4omctP-A4nIICHB4W6Ek-JAOa6qWNOK8K7pv7LbnKDuYCM9fx4Wy_F3o9KHZXkv7XMkuZkDncCjG4TS38ArNIR5jjuumSXZZzvJMOXzKkA8kP6N_jWBM9QtO1w3zx-1lvWX7rjxNSFtbtlpdwsf75mX3h9xSRVXYFq9u3YjrBtmvPmVTpLZMplgSWOYVdJ12SzM7t0o_Bi1_8wsKud4D1R__1yKec854jiRGCjN3oyhyPa2TFqLYIBEOWrT8DRHsk_OUd3JiaKqs2bWFbj2cf-YuuylXTjx7yVMqnZQ5CLQjHKNZUDuPoUPqLog-uJlio8WxegxvFLuHUPQJ8P8N-aouCaHz42l4U2S7tpOhQYhae669KTOhJsrP7PIX-GC5wZz0zW3lLcvbHfQHR2vfjBwUUbWDFG9fUfgUWHuiH6Dkx_MjTWDwvOVISD3AkMlXaZl_-f3y1C3yisEQ7ag6-u8tooR-3E2X9Ia7G_vfekk8TF8X5NmTqxjEDkaP-jx_l7ybdRNH8K_dACnQm6Qw=",
+          "image": "https://ads-partners.coupang.com/image1/l3WEwYu-l_ky8B5Hl5Qo7buvBJwHd_Je_v5XzTbvkoHOLK_3q2jsf_URmqY-zaOr-9NDbk3GrVuzMzpHVdKjNxYzDGDUfT8j2Ffr7CGWxzZVCcDGBOh1d-TlZDNLa5n_mFJuZrQWIdWFH3K4uo-lT0OBiQ6WRGQ8NL2_UflzWTnhROKVsd3AL7y3imZtgm_i6oJxdvwVb42CSPEa4W4f1LySpiGPnqOJKwsDXScAHxqLszuBZZlKOqfY4wWt9fBcVJY9ZcejcN1x04XqrVzpIh0zotrJH7ZkueyG1f1wflKcgkmBqAPqZOF60gSQVop2o0hRVsPAZlKrXSUg3id4PKyi74mYKrOp00PhxPsaDgsq8pyk8jAYFZy6avSUY6HprnE-doUzNUv_xx0DwYNGUUEBkSkRSnkVqPjWWZ7H7_-dCaSERFmc_oR8_OpLjmBkjrTUQx1EJx2ZfZO2ur42SgR1psmF2S5MM0orQLkqttJEy934wqvPxOFLfWA1waXzJO3VwjW8JWf0ZcB0ZZYOIzNQv9E3bNoIrBbIMKx9Gr_NYCMW",
           "url": "https://www.coupang.com/vp/products/9464507894"
         },
         {
@@ -565,16 +575,8 @@
           "name": "Anker Soundcore P31i (Bluetooth 6.1) [완전 무선 이어폰액티브 노이즈 캔슬링멀티",
           "price": 61290,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/rFnZhRN3KpT6ybzurLIIMnfEGlIGingleLLb100Fc8uG7r6Xxe4tbbLhAKgPlKLgeLJUEkNvAAS4PegijMgeN6XV0B0AZU3Bht1oLTxTLdsF0zoJ6jc-ZnJgfT_OQyPTx0-ZBZdpN8NNmBkFnbS8zQh6I51ZgsSdLxJgrB7AEsdgREdoN6IGen783adQdkczSXtN_39b5OOrjQZh0L67OCt7S11LksMHQic4RGb9zz0uZn2ssp-EX7pqlIgzFfDBjm0U7RbZ5aGBaW-mNFuf9nAOWqRHa7j-p3F_Tczbho5Xg7Ayqot_jfpCw2tVNRb8UZ55J8K81rM7uYKUykxnGpzTtoQn5BgYD-sxRHnntLFWH4m_iOXhMoByMGB6WhojpCH98xwZlEQD2E1TGcrjQbYu6y18toRoU_chQ3LqFMIpUvQs4qpwiNtdcmUpFhXBYqUpfrjnhhvJu7wTf0zppU0MwyPC7gCDqAAvbbnaWALRLO9PW2_4xJ4K0eL8XlpyFBjI53zVlbWpj_-8gGQot5J1gDXlLtmKikR59lSnMvP1BQ==",
+          "image": "https://ads-partners.coupang.com/image1/rumem-weWj9nzCa-rpjfdAPQZEAtlMnMPvhHJCdmboK14F3Fey9MPIh64NM_9uvCFgjRj3wWDgLP_p3aMW6i0PQzdXSqR9uZrK0rtlkJQ37Ec7oCH0PPvPXoNn3Jto1U4UsfTJqUMarlQt5-NO3g0dpS9_IyLwLnC-mZBlwbIPmY3YjlOGxF_oKuQLgOoszgDbsEeu8lhWj9yEuO3v8ZsR9A2GS1b5nkwIEVDycxdBMlxNgT41zq6OKxUYSO2T9dsrOMp_4UoU3dahHFLXzTAct7nF1tKsxKr6zR7uCVUNsP-6MH7VThA97BlXNe8a58OMRaJHq9T0vHkNoHp3pR1RH3Sl29Kmc24cKPeK6YMeamqjNYcODhN8j92bwkws6UuZIw2rSRoX4C4htkGMQ2YnleSXAKUN9x04s30_tnopG3slHyDWLs0VMC1gWg3t4jXbi7eza4_izIIzAKzKs3IDbdOtexrbyAuVmPm2hl001v2R9G29AC-2yD84t0lSGEvQsfWOjKb9pgVukfDm2BYKJlc3lYbYS2XtM190W_j-bnzFg=",
           "url": "https://www.coupang.com/vp/products/9464507894"
-        },
-        {
-          "id": "9242742357",
-          "name": "Anker Soundcore P31i (Bluetooth 6.1) [완전 무선 이어폰액티브 노이즈",
-          "price": 65610,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Rfj2F01Die9cdfH4RROJ7sC0W3mGrtSuvvLszNfpZmRQrqqGaqn_8T4Tet_VyORHWBM5UN9R29C2V2ORQiYzoHzHYj9mYo_u-4VVZEijPq9Sz_sQNZ-V3LUT6vUwHlJa6ts5i_6yqadosinnxtpbQ635xQO_5a6_nk15BZf6FW6vYPnUYeOLvw5XwRmWSKTZ7cyME8yCu_Hxi4HsSsivHfaLcqq0wNSp3vyJ5g-gNrtALUixleP6IJlCO3d3Vj5gJTvMfLsXPU89gM4mfJW1Dkp59yWhEkanqXKfIl-4sA9qI1xYc3REr7L48gkoktMjJoTZU_k-HTtuTYcfEg3dPfGp5ZJg_mJi6_g0rJX7x9w-04TRuhBedwe6pzrXkuRmc7HtAH13TdW9E9ytmrvy9FeFfcZrnd1O73STLk1BkshCfwH2Df8uAV7B_oNtVXUY8TxP0Li266OUwX_2cLqbIJ2g4heJzLuGhb29hLF8dE_Mn0aUtyhHsi1q7ySG6uX_jtN_LTYHt2hLn5TB0zMG4y9e5wVPRkUDkwprToIWxVwu6w==",
-          "url": "https://www.coupang.com/vp/products/9242742357"
         }
       ]
     },
@@ -7259,5 +7261,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-19T14:42:18.306Z"
+  "updatedAt": "2026-12-19T19:19:02.608Z"
 }
