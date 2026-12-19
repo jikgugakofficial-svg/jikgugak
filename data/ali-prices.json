@@ -195,24 +195,24 @@
     },
     "ali-baseus-bowie-mp1": {
       "itemId": "1005009920180201",
-      "at": "2026-12-13T04:56:29.660Z",
-      "recordedKrw": 49668,
+      "at": "2026-12-19T08:40:45.016Z",
+      "recordedKrw": 46393,
       "found": true,
-      "apiPrice": 50279,
-      "result": "applied"
+      "apiPrice": 61128,
+      "result": "held"
     },
     "ali-truthear-zero-red": {
       "itemId": "1005005589751589",
-      "at": "2026-12-13T04:56:30.128Z",
-      "recordedKrw": 74901,
+      "at": "2026-12-19T08:40:46.725Z",
+      "recordedKrw": 90451,
       "found": true,
-      "apiPrice": 75824,
+      "apiPrice": 89637,
       "result": "applied"
     },
     "ali-tangzu-waner-sg2-red-lion": {
       "itemId": "1005011615420740",
-      "at": "2026-12-13T20:24:20.434Z",
-      "recordedKrw": 29153,
+      "at": "2026-12-19T08:40:47.463Z",
+      "recordedKrw": 29699,
       "found": true,
       "apiPrice": 29769,
       "result": "applied"
@@ -399,5 +399,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-19T02:41:50.532Z"
+  "updatedAt": "2026-12-19T08:40:47.899Z"
 }

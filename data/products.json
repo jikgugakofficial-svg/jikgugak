@@ -2764,11 +2764,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5dJ9Ai",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "iherb-now-l-arginine-1000-120",
     "name": "나우푸드 L-아르기닌 1000mg 120정",
     "priceKrw": 23080,
-    "domesticKrw": 18410,
+    "domesticKrw": 18070,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2792,13 +2792,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.15",
-        "field": "domesticKrw",
-        "from": 20530,
-        "to": 21680,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -2861,6 +2854,13 @@
         "from": 18190,
         "to": 18410,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 18410,
+        "to": 18070,
+        "source": "쿠팡"
       }
     ]
   },
@@ -2875,11 +2875,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5jYuey",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-60-veggie-capsules/9346",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "iherb-jarrow-fem-dophilus-5b-60",
     "name": "자로우 펨도필러스 50억 CFU 60캡슐",
     "priceKrw": 57431,
-    "domesticKrw": 37480,
+    "domesticKrw": 32420,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2904,13 +2904,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 57814,
-        "to": 58192,
-        "source": "아이허브"
-      },
       {
         "at": "2026.11.25",
         "field": "domesticKrw",
@@ -2972,6 +2965,13 @@
         "field": "domesticKrw",
         "from": 31850,
         "to": 37480,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 37480,
+        "to": 32420,
         "source": "쿠팡"
       }
     ]
@@ -3112,11 +3112,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5wLhiC",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-fish-softgels/96436",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "iherb-now-ultra-omega3-180",
     "name": "나우푸드 울트라 오메가3 (EPA 500·DHA 250) 180정",
     "priceKrw": 46177,
-    "domesticKrw": 38800,
+    "domesticKrw": 39650,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3140,13 +3140,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.22",
-        "field": "domesticKrw",
-        "from": 42640,
-        "to": 37940,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -3208,6 +3201,13 @@
         "field": "domesticKrw",
         "from": 38370,
         "to": 38800,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 38800,
+        "to": 39650,
         "source": "쿠팡"
       }
     ]
@@ -3362,11 +3362,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.19 쿠팡 자동",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
     "priceKrw": 29346,
-    "domesticKrw": 36090,
+    "domesticKrw": 36460,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3390,13 +3390,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.22",
-        "field": "domesticKrw",
-        "from": 37400,
-        "to": 35950,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.23",
         "field": "priceKrw",
@@ -3458,6 +3451,13 @@
         "field": "domesticKrw",
         "from": 35950,
         "to": 36090,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "domesticKrw",
+        "from": 36090,
+        "to": 36460,
         "source": "쿠팡"
       }
     ]
@@ -7887,14 +7887,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9498763335",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005589751589.html",
     "slug": "ali-truthear-zero-red",
     "domesticUrl": "https://link.coupang.com/a/iKe175DaRo",
     "name": "트루히어 x 크리나클 제로:레드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 90451,
+    "priceKrw": 89637,
     "domesticKrw": 103800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7975,6 +7975,13 @@
         "from": 126870,
         "to": 103800,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 90451,
+        "to": 89637,
+        "source": "알리"
       }
     ]
   },
@@ -7986,14 +7993,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.19 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9691700942",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005011615420740.html",
     "slug": "ali-tangzu-waner-sg2-red-lion",
     "domesticUrl": "https://link.coupang.com/a/iKe18cEths",
     "name": "탕주 완얼 S.G II 레드 라이온 유선 이어폰",
     "category": "audio",
-    "priceKrw": 29699,
+    "priceKrw": 29769,
     "domesticKrw": 58500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8018,27 +8025,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cow587JpWAKgv3rNd4Hn2v48jLTxXMwz5IIkvYa5IMrEwGNSEKHnYoDVDueavdednwh4t0gHYxMCxN45wnhsJ2OhJuGdFc5UkzdFuK5tiddATDFs2Y1joEs2DuFmQymar2MB7YzTPidWRGFbXLn7076HBNyIr7F6bSSqsIETTrVNvKH1a7MFK6MNUwhsrx0vdosf4DBGzklTWMhQHfSOVXvKViOuStnwVZG1Zn697WrMiITgwU2mjn6IGAvuJKx8XKT81MaKnCPCKdp7BOwEFMHNzBI19yS35d0WTdMoIAgsjRe9y3h1B2qthmhN4GeAJRF7SwyzJL7S7Dh8mLENSpsihYT43mtE2h9fG4H64VWkANJZMOinFeIEOtvYLHaNIWxile940tkE52A76GuYuDhtsLV2vxypWYTJTPg7nzyv9p7LEQTzMLe1eaEva6mGDJkuCOQau6bKnGgh5fjMWscAsVGmD6IxSh12qNnx3ZI43ki9lL9l2ziXWY8MOcExRQGkDGvE9nMoYomSX7e6QuhaAkgUqPUFEgImeASBJ8QGhtvYNeT4O5MtcZqduN1mfXWP7fngLXTscZVOcsGqy83tJBpn89rdzVLhYQy93HCy8FwAzz6sy8oyAYdU1MQzUGHK4kpdUyJCEZTWYtiVMqTI1qHZXsV01SWKkSBtygN4AqYwvnLvoHQiqLjpDfJYMpYmveQ210z4ON",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88d6a193e34c4e6b9f0524bcf2183fc8X.png",
     "priceLog": [
-      {
-        "at": "2026.11.17",
-        "field": "domesticKrw",
-        "from": 58500,
-        "to": 61700,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 26979,
-        "to": 26774,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 26774,
-        "to": 26820,
-        "source": "알리"
-      },
       {
         "at": "2026.11.20",
         "field": "domesticKrw",
@@ -8101,6 +8087,13 @@
         "from": 29801,
         "to": 29699,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.19",
+        "field": "priceKrw",
+        "from": 29699,
+        "to": 29769,
+        "source": "알리"
       }
     ]
   },

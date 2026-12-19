@@ -60,7 +60,17 @@
       "change": "16%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
+    },
+    "ali-baseus-bowie-mp1:priceKrw": {
+      "at": "2026-12-19T08:40:46.725Z",
+      "slug": "ali-baseus-bowie-mp1",
+      "field": "priceKrw",
+      "recorded": 46393,
+      "api": 61128,
+      "change": "32%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
     }
   },
-  "updatedAt": "2026-12-19T02:41:50.532Z"
+  "updatedAt": "2026-12-19T08:40:47.900Z"
 }
