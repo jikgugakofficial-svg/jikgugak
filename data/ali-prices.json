@@ -162,25 +162,26 @@
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
-      "at": "2026-12-15T07:06:00.724Z",
-      "recordedKrw": 15044,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-19T22:34:41.433Z",
+      "recordedKrw": 14600,
+      "found": true,
+      "apiPrice": 15117,
+      "result": "applied"
     },
     "ali-kz-zs10-pro-x": {
       "itemId": "1005006677926866",
-      "at": "2026-12-15T07:06:01.087Z",
-      "recordedKrw": 32897,
+      "at": "2026-12-19T22:34:43.394Z",
+      "recordedKrw": 30532,
       "found": true,
-      "apiPrice": 32778,
+      "apiPrice": 32897,
       "result": "applied"
     },
     "ali-trn-vx-pro-plus": {
       "itemId": "1005007347440400",
-      "at": "2026-12-16T03:14:05.058Z",
-      "recordedKrw": 44191,
+      "at": "2026-12-19T22:34:43.831Z",
+      "recordedKrw": 44467,
       "found": true,
-      "apiPrice": 45003,
+      "apiPrice": 46453,
       "result": "applied"
     },
     "ali-qcy-crossky-c30s": {
@@ -397,5 +398,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-19T19:20:05.788Z"
+  "updatedAt": "2026-12-19T22:34:44.556Z"
 }
