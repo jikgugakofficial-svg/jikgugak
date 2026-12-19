@@ -99,7 +99,7 @@
       "model": "MeloBuds N70",
       "cat": "audio",
       "why": "클리앙 P31i 글 댓글에서 QCY 대표 비교 모델로 언급(성능은 QCY 우세 평)",
-      "at": "2026-12-11T22:25:47.524Z",
+      "at": "2026-12-19T14:41:50.280Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -111,39 +111,11 @@
       "model": "M90",
       "cat": "audio",
       "why": "퀘이사존 2026.06 알리 공구 21종에 포함($91.94), 바이앰프 2.0 스피커",
-      "at": "2026-12-11T22:25:43.557Z",
-      "status": "new",
+      "at": "2026-12-19T14:41:46.279Z",
+      "status": "none",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005011600003372",
-          "title": "에디파이어 Edifier M90 바이앰프 2.0 스피커 컴팩트 디자인 블루투스 V6.0 LDAC 하이 레졸루션 오디오 무선 스피커 (리모컨 포함) 100W RMS",
-          "price": 206000,
-          "orders": 4233,
-          "rating": "98.3%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sde4c458cda2049de80f1e965e5dcc502Q.png",
-          "url": "https://ko.aliexpress.com/item/1005011600003372.html"
-        }
-      ],
-      "coupang": [
-        {
-          "id": "9834956482",
-          "name": "에디파이어 M90 컴팩트 디자인 바이앰프 2.0 스피커 하이 레졸루션 오디오 무선 LDAC 블루투스 V6.0 리모컨 포함 100W RMS",
-          "price": 282660,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/HstcNmvxjXOS8uc5HrJ3O_6rej2bUnlSb-OUs6YLB0BnVtuFHQXEGfjdzuGzy5nck54lXw_jYALIaEljilsygGOVSKEGMY4SQiPmfaoEcHAz9dkIo2z6XvX2DSWMH9pd5nP8mCN7Qt3ip87FS_t9qQM9yNSMp7z-SEJnf9OSaja4lPM7Fev6ff0CZ3iWyqIw2bwFquuc0QTUS3o5-V5AGTgHeAewNZvVHBA2MsirW54DJG7B-E535thkvCDiMQ5J9LyS5zttRyIY3MQgLmZu698Xj2Vvd41vSI8SsMBp80qEVuyKYQAlcu-253yBEfeCqgQEeb-DppqC7oDxQ00UoDZg3HrJSwe_MP5nV5TBkLZ6Cebc5gHJQZIy50beSXmptqodwK5ZYr-a40-46Z010DvFlA21iUMr9WaY4In3EpqXEzkyTCGt6qqup5MWBYfY0DUYyQgtN6nIZoOJvzBgqUFeftqnOciWdHbEs0sBbkLbNNxp6NoCbsZa_PC8gcsE3l0rKj3uRih18frZJigoDwnjnSm6Q9aef4loyqn3LMjYhZi-",
-          "url": "https://www.coupang.com/vp/products/9834956482"
-        }
-      ],
-      "best": {
-        "aliId": "1005011600003372",
-        "coupangId": "9834956482",
-        "aliTotal": 244728,
-        "coupangPrice": 282660,
-        "verdict": "meh",
-        "diff": 37932,
-        "pct": 13
-      }
+      "ali": [],
+      "coupang": []
     },
     "Soundcore Liberty 4 Pro": {
       "q": "Soundcore Liberty 4 Pro",
@@ -151,14 +123,14 @@
       "model": "Liberty 4 Pro",
       "cat": "audio",
       "why": "퀘이사존 2024.11 알리 $67 핫딜(정발 대기 의견 다수), 구형이라 후순위",
-      "at": "2026-12-11T22:25:51.511Z",
+      "at": "2026-12-19T14:41:54.179Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005011962429151",
           "title": "Anker Soundcore Liberty 4 Pro 무선 블루투스 TWS 이어폰 LDAC 고해상도 딥 노이즈 감소 인이어 스포츠 이어폰",
-          "price": 138200,
+          "price": 150800,
           "orders": 54,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e43f49e9f134b6fad46260e20fbd6e5f.jpg",
@@ -167,7 +139,7 @@
         {
           "id": "1005011960448588",
           "title": "Anker Soundcore 오리지널 신제품 Liberty 4 Pro 무선 블루투스 TWS 이어버드 LDAC 고해상도 소음 차단 스포츠 이어폰",
-          "price": 140200,
+          "price": 153000,
           "orders": 6,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S06d5ed863933449890c2d454f216cebcS.jpg",
@@ -178,28 +150,28 @@
         {
           "id": "9820046976",
           "name": "Anker Soundcore Liberty 4 Pro(Bluetooth 5.3) 3.5  A.C.A.A 4.0  & [캐널형 완전 무선",
-          "price": 172330,
+          "price": 170230,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/a_uYaj-EmThUtEola9xIHj3jZUZanxsoNi6FhA9h_FDnjmoNtbxJuxRzKeH9CNlfYxg5-eEpy3RlXe2wThc-OrVGK1QD98QJNdvn5BNvHkIXG-_R6_eQvs38ykm7zgwUxqpM9qxl5xqcwYk84VEJFs3WooS4F4FqQxRE6w0J_qzOQ8BbiDHD0_CRQWMN5H96tZNMpH0QjQEHwaMBXTNYlX-ofwukfC-TFqJEKf0XDjxJZ9Hh1XsafSLO4oE8MT-tspAq3BadA_fn5JNKlJn4aruPFEWYXLfri9C9BODm97LQD8nTdkFJJ3hA162dV46sd1imIJ8AGj9hZqN3scvyMfgGT4uEur2h3oHKxbtbvfh7jK33RVDiqzTE5xK0LQd-qWtdgVY1x8JS4IoFLpgEJynAidflHalw_bUqa0x9Lz_ykhcTeBU08SjtCarp3HwvR_65-5Jpw1105oroNtXJ0mlt3gIQ4PH8oXDew-a5QRx9vCtFS8WWpO075bnz-uhORf2QRIsRH085qz7ZVIPY-uEz1aTSWIDmhdV0pkK8p6Ri57I=",
+          "image": "https://ads-partners.coupang.com/image1/UGIQ2s1NuqZGNH35UB5QBhxAZlgI9FUD8ZzMLqVGD0wd1yM9lDcKkVjbtoG1TeWs3u4AeRTALfmveBbJOust6bwHRFeYOFjiVPVkMrm_SkBf1cxIiTxa4CHXP0cg9Vrs5d-ysGe71wPum7rdCpEyffpko0KBRSZd1iQcoQnkd0WhIcgX9moy36VEmn-ckvJblrS2J80_ctL7fXC4SoU9AeYOSDwlc_INNEDmcMSQDCxyTRFQFOM8ngBEuGH8TGCESYvdW0farKnV9nxDcoZ_YsDOWmQz7OqXa0do63Tt22nJNFjyDcvXsdem2ihytWZyWl3paXJmu3y9VrnJ8TU31sEjv7AbU1yd3GuD6TidKUmutDyRY_13n58jdmEYdw20rT9cL1IIH4kXDV_FxRwMPNq34aFc5xqYNSskKbgKeB5yLLCcaUxwzUm7WLBuzmACNIKAkFz_2GK0CniKrRvUk3aDlU3EStUqhKYC-24ugrfR8KFo1lz_eDwnqcAXt7endXT9yAypuHOl15o1OKjwPdiE6w-nUQ6I4-NKsdR4FyTK-U5A",
           "url": "https://www.coupang.com/vp/products/9820046976"
         },
         {
           "id": "8457551423",
           "name": "Anker 앵커 완전 무선 이어폰 Soundcore Liberty 4 Pro Bluetooth 딥 그린",
-          "price": 177640,
+          "price": 172890,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/T1oS0piix5EbwDb5T8q7B-yeGgQuN9fpSKVSXHrD0JL95uVqbgKR9oc6z2EegPhvq9rmDJB7Uc8tewhuO5OqtbnzMQs9lHcD_CAvxbqrjHg2vxpl2Iblc7jitYex8WhrLKPgQfYUUL2AY4M8M05tNXL4nCevkG7HsszrIKaa22Cff7k72LHwZ1iCJ7gUpS_XibIMXWp6lARaKiCD8MRYp1AmVhLWCMHwfGpBWs2xyeyqOACrotwFQWX_1p8lBgXf02ZOd91Fg9FWA6XWP8MDr2sORzpdYVFjyNQYz2RdxVsAfLaoF-BZK4PPAMwMpIEbGTUIGMwF5Y1VutkpSMlEpnRRW9o_Ywh3txEOZ_A3gWOgu2oa8u8KZ9VZiEiOHCPc4WJs19D7g67L8RlzJb4VN1CXxACRJuQGOESebzT-XAwwvD5fmbAGtepkrkhyK0QwZWirGzN06w2Lyl-eWkCTEK9dvvJw2XQw3YUy-PjrJf9fn5caXI5qUxivH9M72LKFK8VMeTtWShbOpWj7Q4gjkP07Zw0-MYA8ZxRBvMpDEkG23V8=",
+          "image": "https://ads-partners.coupang.com/image1/TPzWhn9XFjTZ9HpYTLLUtUCRJs7ABzecpjYVlWsL6N1jbU7YWs1I8ic_x4lIfaIYAinCGL5AmOn-7RBPgqhr0XAFPh1-lKnn541A2ntscPgCj2JtpTZsJ0BbYWr_jojJNegE1ar2s3diZUtPv3OGFzBDSB2fT7zB9G9kkfnxIBWTQd7zB5sAgpec93kPPe4tY6BxjVgGcX9M35_l5QCbofda1cZi3RYYR1zouVBMSX6AWtOKSmmZikmzId6vAPNPX_FeEpt_8EeRpSUoogHS407MGB0ytZ7StrfVq7X1X1htEuwJ5ojWdcpl8yUhLGitEN--3WdSNFBWzpynhKc09NDXr6WnIaGUduPHSJ0Gb6W9WbzddI8jeuP5UUhhubTLPkZNIjO1VyeNuOEE2f658LdjL_OcKbgHmv1poiL5MmcNOs11RLJz9_iO2L4jjl74eWEKk8ipW3Bl4S6F4eIa8JuXDOmBcwDWA_YfIDuQe3HbCt00-DCUnoJOuPImo-P_REG2dr2p6FrJc_-iMfMrOSaCDT_MM7VnR4ua3Cfon5tU_w==",
           "url": "https://www.coupang.com/vp/products/8457551423"
         }
       ],
       "best": {
         "aliId": "1005011962429151",
         "coupangId": "9820046976",
-        "aliTotal": 138200,
-        "coupangPrice": 172330,
+        "aliTotal": 150800,
+        "coupangPrice": 170230,
         "verdict": "meh",
-        "diff": 34130,
-        "pct": 20
+        "diff": 19430,
+        "pct": 11
       }
     },
     "Logitech G304X Lightspeed": {
@@ -208,24 +180,24 @@
       "model": "G304X",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 G304X 32,602원(무료배송, 종료·알리 쿠폰+코인딜). 같은 계열 G304는 1.2만 원짜리 가품 주의 글도 있어 공식 스토어만 볼 것. 국내 정발가는 이번에 확인 못 함",
-      "at": "2026-12-11T22:25:55.535Z",
+      "at": "2026-12-19T14:41:58.657Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012756914868",
           "title": "로지텍 G304X 무선 게이밍 마우스 57g 경량 듀얼 모드 6개 프로그래밍 가능 버튼 FPS 발로란트 LOL PC 게임용 긴 배터리 수명",
-          "price": 43461,
-          "orders": 521,
-          "rating": "96.3%",
+          "price": 43735,
+          "orders": 523,
+          "rating": "96.7%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2d14073c4095414ca39dd0d5ddb4778fX.jpg",
           "url": "https://ko.aliexpress.com/item/1005012756914868.html"
         },
         {
           "id": "1005011940293074",
           "title": "로지텍 G304X 라이트스피드 게이밍 마우스, 듀얼 모드, HERO25K 센서, 25600 DPI, 6개의 프로그래밍 가능한 버튼, PC 및 노트북용.",
-          "price": 47000,
-          "orders": 291,
+          "price": 49200,
+          "orders": 279,
           "rating": "98.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71ec278cc5f747798e37ddca46a870f3L.jpg",
           "url": "https://ko.aliexpress.com/item/1005011940293074.html"
@@ -233,8 +205,8 @@
         {
           "id": "1005013162091208",
           "title": "로지텍 G304X 라이트스피드 게이밍 마우스, 듀얼 모드, HERO25K 센서, 25600 DPI, 6개의 프로그래밍 가능한 버튼, PC 및 노트북용.",
-          "price": 43755,
-          "orders": 170,
+          "price": 44017,
+          "orders": 171,
           "rating": "99.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71ec278cc5f747798e37ddca46a870f3L.jpg",
           "url": "https://ko.aliexpress.com/item/1005013162091208.html"
@@ -248,7 +220,7 @@
       "model": "W830NB",
       "cat": "audio",
       "why": "같은 브랜드 W820NB Plus가 퀘이사존 알리 $34.54~38.05 핫딜(2025~26, 댓글 활발)로 반복, W830NB는 상위(하이브리드 ANC) 모델이라 정발가와 차이 클 수 있음. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-11T22:25:59.679Z",
+      "at": "2026-12-19T14:42:02.315Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -260,7 +232,7 @@
       "model": "W800BT Plus",
       "cat": "audio",
       "why": "에디파이어 입문 온이어 헤드폰 라인(W820NB Plus와 같은 가격대 비교 대상). 국내 정발가·알리 공식 판매 여부는 후보 발굴 결과로 확인. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-12T11:59:19.512Z",
+      "at": "2026-12-19T14:42:06.567Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -270,7 +242,7 @@
           "name": "자격을 갖춘 이어 패드 Edifier W800BT Plus HEA 용 헤드 빔 용 소프트 쿠션 슬리브",
           "price": 8420,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/gZMfhHYzcSGOiOvYgbx_ELz9DcMOaE5bngp7eRV0AOukHNlPH2UAF2Cmx5jQz0y3KtSg27k2j29rdXcxsv1cE7Ju38pKLN-67FxYBoF9j9XMK3Bxak5VnlrX32sGPglnSJqKRLbMo4jEOJOCclFoEkM2pvVkOa_0ti6IANwKNHfp-Z2MYhTH_542ZfEjkLFCzmoRM3iRSeh2LQmQPUuqgwlaZu0khuK5btLvd6JrbJYdWvvFYDeRvWvU3SxKnutF3SlP18dVVEOWB5RTZyyXOOSkYduxqvnL4kWQdyuZrOC4m7MS9X4BGNCqz_QCMSQgJaQvk5v4niLq09RDDeDWRQvbu-v9xDeL8oYEf1zazkRGTwIH9r0Ko6Ywkyx5N9AQHOJ-BIwRVc3gGgco9MCgbYKDdO3U8I-BhbP1AfTHVGTKjIDvboCIItfFw1pQwHD9_5_r05Snf4daDXw5zAwu7SmHC8r1rVsA1LLPBFQsR2znksDWtQUKzsfkfdfVNw9zP9Ek0NrswlkMLUU3dBByVCAP2Ku7sO1OYVetJdoylTn1Pw==",
+          "image": "https://ads-partners.coupang.com/image1/tjpmmo4VIzA2_g4ctgoCpPs5Jh0gpa8lGdWsHPODdJyf7O4ckAVf68EXxd652fACiM3h6qK_XoXT3DEHE4BxXf1RbadY_oO2oJ4esJ8rhaXJx33u4viOTeK945j2dFwXp7ozMSMJTtWHpQM_bnmma2rVbMFqRwe-sc7D9wM4mVxms5OPAbkmkGaSwMQsSaYQL__E8lpZeA_HzTbC90cmXOnElxRxrve27xsC8S5aHZYfAhkDlM94ThWwNAGqh1dUaw4jYdT_vY2kYY4jk2OY4IoN_G9kb2FfvoIP8Uu8RMQN6G511VvozrPQKPalI7Q3pknSd7PT88UUjVaLZBkVvr1XqOOXXnnQcBAaQpXVj9yN6OF3DepAOpzMgRB5gaAMzgRxMDrpwG3EB5LSeghzNaOK8c5P_Yei_EelQzoFop19YLfZV0IA5okHuqvT8YwLpAhW20Bge1xI7IQ3AIzV6cLRIGBbwB03Gq5I0gl7sg4pR50lfPujSwZv2iku0XE86cN96az7Go451mLyVedw8Z3GbeMrclwPLHrjNcrLvdPYqRjl",
           "url": "https://www.coupang.com/vp/products/6516851050"
         }
       ]
@@ -281,7 +253,7 @@
       "model": "QR30",
       "cat": "audio",
       "why": "퀘이사존 2026.01 네이버 정발 89,100원(핫게 최저) vs 직구 $56.2 비교 글(댓글 22). 150달러 이하라 면세, 다만 차이가 15% 안팎이라 애매일 수 있음",
-      "at": "2026-12-12T11:59:23.536Z",
+      "at": "2026-12-19T14:42:10.596Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -291,7 +263,7 @@
           "name": "에디파이어 멀티미디어 블루투스 스피커 QR30",
           "price": 89000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/C_6I7eMpElalVqVeC_vo5-lL2lOv6_LuR9KmEUmBJmtiaZ28xfoFOCg_6Wp5bd-P1nqsDDe_gmNWrKhX3blCNYzt2pPZJXGSoRViGg1hZ6bmJW4pZcuIk328bqVWjjM3_aslrWKzjg9vbYGzSxmeklb65ui2oSLoKd1HCyUlXQpZVP0b6eOxBwkIp5tIRpDHSMRxggCqSo8iyANI2pG4O1ueJAGpC1q3MosMH8f7TaF7-0lJkQ-AcFPutuUvYGCSG3EHFQ0hHRMBWf83fLzLnmsTdVchMXBdvqzElvMSpE8q6ymSV_ZPn1U4uPU7KAa0DQfRSPlCu36nI8W6jAn3aUqmSSwjxVl5Ur2Mi1a9VC-2oOobD_33apHDPeruUE7oENPmIvYfrqq8BHYS3zZkex3WvsWWsYgwxhuqArA2Lb1tv4x5WxW55-2gfjqaSifKnnnFYmonziFMSAZBf-1K5Ni0QsXcgw2ofLzKHi83Dk3X2fQpBoX7rcpa_Vthe_LW2jgzTpV2AJJgxENDigoPQbe-8X-_TogjP1566mmqnAM=",
+          "image": "https://ads-partners.coupang.com/image1/8KZxN7cdT0GkWFkr8AXFyFvwIc7mMKBo6zBOHB_DyKGLkCP45U9nLnqK87LFzWX8jm-KPfSl_-8G9rdg8R7bhn2WuZAoa-xn3ECpI7XKc2T9gW7hgTX-mqUmWhLwUJ3UPghrtf00KXJCYn7KRVtS-V5lozmqXPmoiNlf3Ujn3zrQme48pDx4LnMkJcy-F-Rz7RttIZ9v61B8MXyviSEngXgtrD-h_HCxdOeGj73YVkhpU8OjM6V3STqCvnUBD7QKkmXzkDcZqaApVqyswWdJebkViTQLQBfKJLeCDPDGUDXrXcj97f5aPX4BEwlEJLpMxWZ5VMM0I4-5utJJdYxv2pxiSORqjx9E1jM4AxnqMp61fFMknEy7djWyNoFED5jPOBwaob85yyOJfd80SINT7nrhVUBZp3yi_HR7qV90_xxCVpaYRZoudqu8vHplGYZFpAd5yOt7i-XBkxo8bmyiSkTBC-6HHPLsubQLaKedHIx8KQKZoxvfaC4yKAbz5wiApzluEXxmo3Lh9GfjVgnB3OXTCsHtvlFkvBGglnEhd9SlLls=",
           "url": "https://www.coupang.com/vp/products/8744873775"
         },
         {
@@ -299,7 +271,7 @@
           "name": "에디파이어 멀티미디어 블루투스 스피커 QR30",
           "price": 89000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/d219KMpypGMuGHWRd9BXOi4fqcD7KhZBZcJGTHQx1k5hbMknbBxr--Id-Y6EM9I8v7D4EL4EnRNWwLcovDpuxdex0E8gqXDEk_l8Q_v4piuO_jsJrvDUwj10wAQuDYa1QYfM9C3ZLo3K-kejT4zWj229XK9uoVD30dL82zE5c4fmr6QlRE08qrMYw1RgdT18jk9I7-ZvrM6M0L07uClag3yFvuGNDUIBtYmJcpSP4wTsIYaMQYMNWxJxqyBFBqSiv9z9k2nfeLXyzWpc8lewNuF6FBwNowJLBtdE47wfnd2bf-duXcNtd-J3-BQaskGbw67hXfPAlUrTcychHYIhmRdpt2oiGXkQMX_EbxGRUQfdhrj6hSPsZurFLHWle2IlQ1gxq5tDnntXr1A9ZnddC-sVSP8rOni4Vp8aHvHTWIbizgBpttCZxpdz4WbUl2DZqfk6wfcfhDDV7eum9kSJ7XZW_capw2DNxlyu28jwsFHi3_3VshDZtar025i2SFoiFH8ClR1CELkTAkMiddmmNrYXjEWAiLTNyfEaMc-ofA==",
+          "image": "https://ads-partners.coupang.com/image1/ACU36TZ1jVMKpo1UACm11NlVyVA4AxLQCY4QE3cuUvQMy3YdFLVIpDdOUwRVcAUQtsQ-4QkOTrHQ1cTn1gtXPPJQh4tEU3mcYyeEaFiWvmYVzQI_BOkpUwndnZTFbgV_6ovd-rwr_FCVMVckM1Na3EuP3y1UBPzidZV7nwRtk6jr_dOSHm5_veR6y4mfLiJX-ddSZ1hWZvYlI38D0RVT6cU9NNS2Ft55GVpbjKQGPpGfAPkif0fSHqjsGo19rcFhi8spoWOzQi1Z-PP42MCGbXxSTbRc1OHUy0FJZv1TJkihtaSu8ezC4yj_mOpyybMceCpC_OOsW1LtqPRo3BNbucdF39JuIXdS4AIEzozicLIUfk1suv7Glag7DkldSXqbIWp16EBY82V6W5ocCrXiPRB56hZ7IoXLLAD7696xR9OwwTHtekUqj-hklciOLKMMVqdaFQ-gbfGbjjNIRJMKsx7YySo_fFptA2em2c8SijBnfg35zpue0RDr2oTTUjJLP4DclwlGUbcibHik4_Maa9i0oHe8vIgujud_D2BUJV0xtBM=",
           "url": "https://www.coupang.com/vp/products/8744873775"
         },
         {
@@ -307,7 +279,7 @@
           "name": "에디파이어 QR30 멀티 미디어 블루투스 스피커",
           "price": 119000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/j2BGBod4XKPr3wHsj4Gnt46qNgZKSl4tLjhe4luxgRItkHZrrnJk0E2QrKEC8QFGwIhiMbwG-5WjXqFMl55Y-0sARJiIKAPAmPIUm01gFCC6xweY96EeBfwe7_2YLWh8dFMN57aMsozR7XStd9mMJPPkGzsioxq4LhtgjiBkBhtrzhSfKdAdCJajLthsnwTrto8F_GnI81wcghLmL5OpjqYH9gY-7hb-fjnRf_aaA8YQGON4P7eKgJy5C4MatmK9bdKqGO2QgTJGOcEyzOODtdz5uW8H9ijqaMKvcK3qhXzJU8FT-mAMXAgC7KqpDHPSez9ohub_CR6SrizJfPk-epQB_98qOaRpYPWqylgokJahE4emDccr3KHOPzpyjf8u54_SWxPJYecV4C-lHuLOtN1MloPh82fhHfJIJu3ZdOq7rvlS8k_JaLEQVZhj1bh-yIByc9UnTrplCDFk6K1dLOiprUzdO4U_gx4-08pTJFGqaSknldaDyE4pIG1ThUfEsd6mbHxF8KEMA3zkX0ZY2g==",
+          "image": "https://ads-partners.coupang.com/image1/2P4mQ4fLPCnDODXx2OblAgYs_U-_rGpEVvE7wksuek9FJ2Q2hGvVBim42a75cgwRjQIJllAIV8byYZ1ZwuuIUSFzB6IZjoI0QVgTc0Dxe-7YRQlGPpkpCLXb5OqGN1Bxj1Yp8v40rMZiVpfsAXsz4CoeIiJ14cEXnmK7_uecGEBWjBbt_Fu7VIVM_9U_O5nLe8vE_4A0Oz5xHJQpuTcRbdd9-USZNCdkKjRSzUGX8AZbF4Ar7s54w-ffIQf5jLMjftUDPcvaM5G4ReZ66JleY0sZfbSmfIfD74ardfiHSr8XsC2R6FZty_7Bl0zgetFSUui4uYYMaEO1hOLV5voTJowSrlROurrSLkJrywTn7XIFmOlrTy-P4CksGStcuRjJNOQLVwYni2fNpR-RU82hwemb6N86MscHKgKMWGKO3iKxslUXE3zEaOnitXaXZ_5PvJQi0BxIhaFVXQtG5wsIpaBLFB58--ID96cnTMNzDBm3t-oBjn0qGwdGe_4xJmbihqN9GIwrUjxac6fG77JyfyHh2p4=",
           "url": "https://www.coupang.com/vp/products/8956012039"
         }
       ]
@@ -318,46 +290,37 @@
       "model": "MX Anywhere 3S",
       "cat": "it",
       "why": "같은 라인 MX Master 3S가 퀘이사존 알리 $56.52 공구(2026.06)에 포함된 로지텍 공식 스토어 품목. MX Anywhere 3S 핫딜 글도 검색에 나옴(내용 미확인). 국내 정발가 확인 전",
-      "at": "2026-12-12T11:59:27.541Z",
+      "at": "2026-12-19T14:42:14.287Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005007306839092",
           "title": "로지텍 마스터 시리즈 MX Anywhere 3S 블루투스 무선 무음 마우스, 부드러운 사운드, 사무실 여성용 태블릿",
-          "price": 79894,
-          "orders": 113,
+          "price": 80353,
+          "orders": 114,
           "rating": "97.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S79d2151649dc44c59e4dc229c8cce533N.jpg",
           "url": "https://ko.aliexpress.com/item/1005007306839092.html"
-        },
-        {
-          "id": "1005013437300873",
-          "title": "로지텍 MX Anywhere 3S, 맥용 MX Anywhere 3S, 마스터 무선 마우스, 블루투스, 로지텍 볼트, 8000 DPI, 글래스 트래킹",
-          "price": 36794,
-          "orders": 8,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3ec2134cf87141f29bd966506ecea645C.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013437300873.html"
         }
       ],
       "coupang": [
         {
           "id": "9447053887",
           "name": "로지텍 코리아 무선 마우스 MX ANYWHERE 3S",
-          "price": 94100,
+          "price": 95000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/AXGB2mLPNQUXGQAwAZuKRX4DtbuYovyqUYTC56q07GiTWUM56qLkCOww-bqqixSOjZbBYYXYD2Kefjj8GhTAWU6ooAVYc8E2acmqOBY7ODr2gy19ic_sfrrein4i8404fCsDlGir6prE4UAJD9e-T_uRBSOKIM2JSK85A1uS_Az3uWd1Noee_nLyNxSxPABZXFtP9GwuKd__XhkBxdRLg2HLla9SyALWgpjn9iZxg9PltKqByb-SkKc9a5PqYOU6zNQ9f2eemJADPk9-_tyxetsF6EooQ3Jofuka6UJ4c79_ACMbxOk2Nn2gZMeUrosR1E0pI3mNxOe0tgMnB52M5e3dJPsnRDlohD4jF3VbScmPyLr6ODwAZItNzRWxlX7umFgXavFxOQf90eMyCbWj7mO4KvNEWWuX-fZE53O9V6lN_ieLyQErsgKtMQvIczurws_Ok5JVTbbgWUYlJenExilI9a0DeZfq59ufGfZGeY2MqCMTvkhtl6zuUTfApVW01Mm0VXk6BuyBSwtVz8NxcQBdMIQ2fItA191Mc5y578YWmpcZ",
+          "image": "https://ads-partners.coupang.com/image1/XcgtgXaJdH9AmFs-Xb4tv9vqerdxuszN4gqyfCA9316OGj2dTAzWcL_ZKmdlUEtWNEnv5zvZx1Pe2vN61GbjandllHzBBh7yzWaTPeT3ZCU_rpdfetB2Qu1GQmeLvT_MiIFIBLRFp70pU2hMZzExwLBHVR5fzmmBbNEo8OCmSHbP3XpERRhraUUQi05aJdmnLRIYw67kmz1s4odhomZAPgcJUqOfV4VlAorqbfVbvHL45vrdZg7FNmo8evyp-Z4gqi6VVKw7kZvpLh0dzSljiwgvzDS5Q-VDew61PjBG6vwq3Kr69vqLx4e0wnqi0DNyHdPYczFAHnVQK8ivdCqhHZ6TDuqIgb0WFtRby0Bhaow8wWPr1-lv4bOKXTgYzJZLfgd4egrKyNpDGC88lUdHjQyfGNYSJxQ-0E-vyW2S2jfjYeXh7oOLL7BYFI6ljLTJ2cfP1XtNYoyEZpav8t97S0OE1WqXyIxk1GRf9xqsyBnA9kB9XPantSadM8sbLJAg8gJ8K8nEEsLa1iMy0vDeYPC2UlChCa0tHLj37_FtLZv7q_0=",
           "url": "https://www.coupang.com/vp/products/9447053887"
         }
       ],
       "best": {
         "aliId": "1005007306839092",
         "coupangId": "9447053887",
-        "aliTotal": 79894,
-        "coupangPrice": 94100,
+        "aliTotal": 80353,
+        "coupangPrice": 95000,
         "verdict": "meh",
-        "diff": 14206,
+        "diff": 14647,
         "pct": 15
       }
     },
@@ -7296,5 +7259,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-19T08:39:45.037Z"
+  "updatedAt": "2026-12-19T14:42:18.306Z"
 }
