@@ -32,7 +32,7 @@
       "source": "쿠팡"
     },
     "amazon-bose-qc-headphones:domesticKrw": {
-      "at": "2026-12-19T02:40:55.383Z",
+      "at": "2026-12-20T13:48:14.237Z",
       "slug": "amazon-bose-qc-headphones",
       "field": "domesticKrw",
       "recorded": 269000,
@@ -42,7 +42,7 @@
       "source": "쿠팡"
     },
     "amazon-bose-qc-earbuds:domesticKrw": {
-      "at": "2026-12-19T02:40:59.460Z",
+      "at": "2026-12-20T13:48:18.227Z",
       "slug": "amazon-bose-qc-earbuds",
       "field": "domesticKrw",
       "recorded": 164000,
@@ -52,7 +52,7 @@
       "source": "쿠팡"
     },
     "amazon-bose-qc-ultra-earbuds-2:domesticKrw": {
-      "at": "2026-12-19T02:41:03.558Z",
+      "at": "2026-12-20T13:48:22.617Z",
       "slug": "amazon-bose-qc-ultra-earbuds-2",
       "field": "domesticKrw",
       "recorded": 309000,
@@ -82,5 +82,5 @@
       "source": "알리"
     }
   },
-  "updatedAt": "2026-12-20T07:07:38.197Z"
+  "updatedAt": "2026-12-20T13:48:58.027Z"
 }

@@ -157,10 +157,11 @@
     },
     "ali-kz-zsn-pro-2": {
       "itemId": "1005006997565403",
-      "at": "2026-12-16T22:48:22.514Z",
-      "recordedKrw": 21045,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-20T13:48:54.384Z",
+      "recordedKrw": 20974,
+      "found": true,
+      "apiPrice": 21694,
+      "result": "applied"
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
@@ -251,18 +252,18 @@
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
-      "at": "2026-12-16T22:48:22.826Z",
-      "recordedKrw": 32883,
+      "at": "2026-12-20T13:48:56.385Z",
+      "recordedKrw": 33388,
       "found": true,
-      "apiPrice": 33487,
+      "apiPrice": 33089,
       "result": "applied"
     },
     "ali-edifier-evobuds": {
       "itemId": "1005009928084299",
-      "at": "2026-12-17T03:34:29.659Z",
-      "recordedKrw": 55821,
+      "at": "2026-12-20T13:48:57.105Z",
+      "recordedKrw": 55657,
       "found": true,
-      "apiPrice": 55657,
+      "apiPrice": 56260,
       "result": "applied"
     },
     "ali-soundpeats-pop-clip2": {
@@ -400,5 +401,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-20T07:07:38.197Z"
+  "updatedAt": "2026-12-20T13:48:58.026Z"
 }
