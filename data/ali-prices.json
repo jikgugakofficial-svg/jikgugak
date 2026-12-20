@@ -48,18 +48,18 @@
     },
     "ali-edifier-m90-speaker": {
       "itemId": "1005011600003372",
-      "at": "2026-12-17T10:35:40.058Z",
+      "at": "2026-12-20T22:52:09.204Z",
       "recordedKrw": 295735,
-      "found": true,
-      "apiPrice": 295735,
-      "result": "same"
+      "found": false,
+      "note": "not_found"
     },
     "ali-soundcore-liberty-4-pro": {
       "itemId": "1005007868177829",
-      "at": "2026-12-17T10:35:40.621Z",
+      "at": "2026-12-20T22:52:11.099Z",
       "recordedKrw": 128937,
-      "found": false,
-      "note": "not_found"
+      "found": true,
+      "apiPrice": 127806,
+      "result": "applied"
     },
     "ali-edifier-evobuds-pro": {
       "itemId": "1005010122935561",
@@ -347,11 +347,11 @@
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "itemId": "1005010586936330",
-      "at": "2026-12-17T16:58:27.545Z",
+      "at": "2026-12-20T22:52:12.034Z",
       "recordedKrw": 55657,
       "found": true,
-      "apiPrice": 55657,
-      "result": "same"
+      "apiPrice": 49639,
+      "result": "held"
     },
     "ali-haylou-mori-pro": {
       "itemId": "1005007398627941",
@@ -400,5 +400,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-20T18:51:55.540Z"
+  "updatedAt": "2026-12-20T22:52:12.426Z"
 }
