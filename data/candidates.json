@@ -726,9 +726,9 @@
       "model": "Bowie MH1",
       "cat": "audio",
       "why": "퀘이사존 2026.03 알리 핫딜 $32.24(ANC·LDAC 헤드폰), 조회 3천",
-      "at": "2026-12-13T20:23:00.341Z",
+      "at": "2026-12-20T01:26:33.414Z",
       "status": "no_coupang",
-      "coupangTop": 10,
+      "coupangTop": 5,
       "ali": [
         {
           "id": "1005010733599925",
@@ -748,15 +748,15 @@
       "model": "F108 Pro",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 목록 $33.82, 풀배열 입문 키보드로 반복 언급",
-      "at": "2026-12-13T20:23:04.317Z",
+      "at": "2026-12-20T01:26:37.498Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012474825722",
           "title": "AULA F108 PRO V2 풀사이즈 ANSI US 레이아웃 유선/블루투스/무선 기계식 키보드 (픽셀 화면 및 RGB 백라이트 지원, 사무용 및 게임용)",
-          "price": 80700,
-          "orders": 1806,
+          "price": 81000,
+          "orders": 1800,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se8208628c5aa4dbf815d060ef19d4deb2.jpg",
           "url": "https://ko.aliexpress.com/item/1005012474825722.html"
@@ -764,8 +764,8 @@
         {
           "id": "1005009384271028",
           "title": "AULA F108 PRO 기계식 키보드 커스텀 100% 레이아웃 RGB 백라이트 무선 블루투스 하이파이 스위치 게이밍 키보드",
-          "price": 67300,
-          "orders": 1790,
+          "price": 60817,
+          "orders": 1777,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5383646c4ed04d9089802c42f5b60e3cF.jpg",
           "url": "https://ko.aliexpress.com/item/1005009384271028.html"
@@ -773,8 +773,8 @@
         {
           "id": "1005013410741499",
           "title": "AULA F108 Pro V2 기계식 키보드 트라이 모드 100% 레이아웃 RGB 백라이트 핫스왑 게이밍 키보드 (e스포츠 PC 컴퓨터 게이머용)",
-          "price": 83400,
-          "orders": 1334,
+          "price": 73700,
+          "orders": 1344,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S96a61f5dd25441ac869bc64be19e4ca6k.png",
           "url": "https://ko.aliexpress.com/item/1005013410741499.html"
@@ -788,20 +788,30 @@
       "model": "Active 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글에서 Bip 6와 비교 고민 댓글(둥근 화면 선호), 알리 공식 스토어 판매",
-      "at": "2026-12-13T20:23:08.437Z",
-      "status": "no_ali",
+      "at": "2026-12-20T01:26:41.352Z",
+      "status": "no_coupang",
       "coupangTop": 10,
-      "ali": [],
-      "coupang": [
+      "ali": [
         {
-          "id": "9439766520",
-          "name": "Amazfit Active 2 Smart Watch 어메이즈핏 액티브 2 스마트 워치 44mm 레드 실리콘",
-          "price": 195100,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/ttYWttYC-Y0Ouq8ltjWra3-IqtgdmWHlfJ5WkfetC1mryKVTc9PJzoWxbt4feftU1wHHQ0LouKkjXokT9lnWd3LSuom3Rk4JiGhQlieDcmOcrX8H9ZaU_RQo9PlD9VW_EW6NGUFiJ-BJ7aBhOZiurOAl9rKWzDIbbp6T8uqPPbear3bdjTEZZDn_msRV0OOorvZdCaTsSikr3uBiGCyE1K_dGnASYboCi_ByTWmjdhnAz5WbdUV10gJ-UxoEo3-oQTtwJDDPXZuqz75sSC-rdfKpB8vqhWGkIilevAGfG9lQoH2a0XKa0or3FGb51TMel38W-F3iDyrIp5J6e-929ErMB61yZNFW2xTiuRZCTX6YuKAG-4p98hC0Ftidd6-fT7XiaImbSQ6vQhGvgn30sc0v42si0aeD46p4RvNNUFEkgmZeYbLvGhwotSR-rGprMo0FWjOuFSDheG7bkEELGU5tCBgKLVO8po1q9UqTpfUGk5PD4_LUWozZY_2ihTlfdxgPZdPSS0IOsS44e3alWK5UQG0NGxL9pauc1Msaait3xtck",
-          "url": "https://www.coupang.com/vp/products/9439766520"
+          "id": "1005012010307613",
+          "title": "Amazfit Active 2(A2437)용 충전 베이스 Amazfit Active2 BIP6 어댑터 액세서리용 스마트 워치 마그네틱 충전기",
+          "price": 4000,
+          "orders": 40,
+          "rating": "96.4%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S48f8d719765547f689263492747118d72.jpg",
+          "url": "https://ko.aliexpress.com/item/1005012010307613.html"
+        },
+        {
+          "id": "1005008664588206",
+          "title": "Amazfit Active 2(A2437)용 충전 베이스, Amazfit Active 2 Square(A2434)용 마그네틱 충전기 및 Amazfit BIP6(A2435)용 어댑터",
+          "price": 7996,
+          "orders": 12,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3291dcdb72f94b9fbc14efaced1cc45bP.png",
+          "url": "https://ko.aliexpress.com/item/1005008664588206.html"
         }
-      ]
+      ],
+      "coupang": []
     },
     "Anker 511 Charger Nano 3 30W": {
       "q": "Anker 511 Charger Nano 3 30W",
@@ -809,9 +819,9 @@
       "model": "Nano 3",
       "cat": "it",
       "why": "운영자 예시 모델, 앤커 공식 스토어 알리 상시 판매·국내 정발 있음(웹 근거 약함)",
-      "at": "2026-12-13T20:23:12.396Z",
+      "at": "2026-12-20T01:26:45.386Z",
       "status": "none",
-      "coupangTop": 2,
+      "coupangTop": 6,
       "ali": [],
       "coupang": []
     },
@@ -821,11 +831,20 @@
       "model": "Space A40",
       "cat": "audio",
       "why": "퀘이사존 알리 코인샵 정발판 4.9만 원 핫딜 댓글에서 가성비·국내 AS 호평",
-      "at": "2026-12-13T20:23:16.336Z",
-      "status": "none",
+      "at": "2026-12-20T01:26:49.395Z",
+      "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9714244674",
+          "name": "Anker Soundcore Space A40(완전 무선 이어폰 Bluetooth 5.2)",
+          "price": 146450,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/5YIQE9iRFPo1uXiR5QRIM74U36dydoCRGUGkfEWO9Ro2jHW0QbIQk-GYcaAaWhxgz7TpH120cHL40JtsnCU82aPN9_SQcjBC46KLmU83xglgfNI2gMW_dHT5hY0y2Lp2LWPYmG-mSh7bzv1_obMygGE2lrY5dWwDC67G_AUl5oK5e7HRVV_jJ7Fu1rftHStvAXGMQDXUibMnRJfrwMtuf3U9WqJ3FvlE7QFYhy0NNNWF-iVesdWDgxyKy7G4q7g_qgalIwfwGqmHSHIL9N1E2TBfuRTpsDazx7ACyhikYPckCgfPTrTVf1jFdXrgGjUX2J1iWZDD0AUBhN96QZAylaYZKhb2VzN1-YSomX0d4dxIZTBZFEv9TgekZVow1damF_LgQc1fVjXs4DlwAuBSk_p_SFt5d5qqv9yZSgmPFIFfNCgk_I1HGL1e1cJ1VW4-Xil9akXUuXgHmWMS4b7E0GSlS8PIq8u-_QxC3nsA1DouicTz9YHJsO9BBP4HeKD8xvPFohEalGcysxn5E2yekvKwl2oGWQTyEzBGaLx47TMt-VU=",
+          "url": "https://www.coupang.com/vp/products/9714244674"
+        }
+      ]
     },
     "MCHOSE ACE68 V2": {
       "q": "MCHOSE ACE68 V2",
@@ -833,24 +852,24 @@
       "model": "ACE68 V2",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 21종에 포함($39.05), 스위치 옵션별 가격 갈림",
-      "at": "2026-12-14T09:10:49.331Z",
+      "at": "2026-12-20T01:26:53.433Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012047729328",
           "title": "MCHOSE ACE68 V2 게이밍 키보드 0.001mm 8KHz 폴링 레이트 256k 스캔 레이트 0.008ms 초저지연 유선 TTC 홀 센서 키보드",
-          "price": 60415,
-          "orders": 317,
-          "rating": "98.2%",
+          "price": 61062,
+          "orders": 323,
+          "rating": "98.3%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf240b93c43b242909d4a036df4231c657.jpg",
           "url": "https://ko.aliexpress.com/item/1005012047729328.html"
         },
         {
           "id": "1005011937658037",
           "title": "MCHOSE ACE60 ACE68 V2 게이밍 키보드 0.005mm/0.001mm RT 16K/128K/256K 스캔 레이트 8KHz 폴링 레이트 홀 이펙트 RT DKS SOCD RGB",
-          "price": 55114,
-          "orders": 8,
+          "price": 56843,
+          "orders": 9,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se0b5029bb0864f6a9f9f9a658c907303U.png",
           "url": "https://ko.aliexpress.com/item/1005011937658037.html"
@@ -858,7 +877,7 @@
         {
           "id": "1005012053861273",
           "title": "MCHOSE ACE68 V2 게이밍 키보드 0.001mm 8KHz 폴링 레이트 256k 스캔 레이트 0.008ms 초저지연 유선 TTC 홀 센서 키보드",
-          "price": 72600,
+          "price": 73400,
           "orders": 3,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scf035ca6585a4860ae9abda9d73f299fF.jpg",
@@ -871,7 +890,7 @@
           "name": "MCHOSE Ace68 V2 8K 한글 래피드트리거 자석축 68키 유선 게이밍키보드 국내정발",
           "price": 79900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/0kh71iPiAzNXTg1b0n1yNH4Opd-1FAjpdM8HfT_ANCBXCVx86dipX5zzLFQ6WgBFf6unkvS2hmgBrgluYLGIUP2S3Vwx48ZEBG0dPGTqBmDXFT7Jw7COTbKptTfK3Zcpjp1TV3ZMGmJTbn94SilZgZSDLJ0YM9KBdCMPvGAoeDr__sL6PbVMRSV7DHZeZP2bqXXTkoGuOQjqaWMqptGHFx5oluc7ive0hNnIdwdGxKzf8-4oCU09T7lckcedkWOJ1DBRLN3bEZ51LdUBqm-hnegPmcqb9-1wyAIfqWSgohYPCsJVdMVH_Lmr2KU-G_ib41A6fba9xwpAARRsL00rfKGt2aSBVaXK5gBG_XH17wFyG3vAuiZuryrjvklqn17NG92yzIg6wTaOC5MiWH7mLR3uPBrS128FoLDKq_FfJRM-RPN5636h2OFiupC3jYuCKLoMv1ReB1Pm5cgoGl3lRUI-OanGpCY0rQA2qfiZNj2MKRKNfhA3jxOhZ35h4ou7JFsr-_uhEczcfwhQqXmwtBAg-vCi1DsQIsNB9XAuMQYmshkNKiQqCABGpr0=",
+          "image": "https://ads-partners.coupang.com/image1/JO_w3IYJykA9XrY_JP8HAx1mlcQNOU6xgxY5mGSf3cUcA1pcvbF8T1x942900FPPVaZ89rPS9PRMFTlOk2-D_4LeiRqajeK6C0cyWHDKQGZ01lHyNqdmNCkrriLPjA2RURtdJ3dZs64CKGoIPWLVjtJQfGosBTxENujUHG8Pb-kKCzAK2pbeVkoVuitVc68_3kO0lVXwg1IylkUoH6dAx-18DVvTYuVsJu9xQDb75bF68EgSp5eTnzEObr4TjCeAFm1exKyoF-mmwv_FymU6TUmXYp20l0xTcBco1kvxrwhI-HBRM6Jlxd6td5Fs7uoummmqp_WeuUCyW8f_PyUewtc-bUGL-z16MxdsVIeWAw797CM8V5_v1NNW7xdvPgb0SGdUFW0zTR4oxSMH3Gni7ZUC0W1Ugi7ncD8V94QzcWCZeXImxe_8-xCeaJzDi3WNIPZWyUMbQlaPufZU00zxaAFUEP1ecJcwzpK7chXpgBx49QMhI-z_l_HH9SaCTE-IzToVywTqHXnmPf5MPLdXGZh6V411ZHlxj4D_i5DLLdhkvS11dK3nzmmc",
           "url": "https://www.coupang.com/vp/products/9540667109"
         },
         {
@@ -879,17 +898,17 @@
           "name": "MCHOSE Ace68 V2 8K 한글 래피드트리거 자석축 68키 유선 게이밍키보드 국내정발",
           "price": 79900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/nijYAgUN9nLQllcjnliNfDRRi1axtuqtUvMsnGFEPrJYi19fE8KbYkN_u6J6ZjaCBMcrDKhEq34E3wVNIIDIvmfENKDKK7XH_unhHME_AqmqqrZyeYt7mNc48-eJMCh1du7orbGghzOV1DDEDGZIN5z3gqb4DFeBTyv75nBBB9zha7enEJW9wwmqn7a-XHz8Z7_lU9DpKIX2zND7iq5PkJhhdNa_Lki7QkPSonmm1MQlqljDwpuximjNGDGcBwUN3rI_-bL0kV3FxQp3WVdm7EGJUKSQ6NyKGva5dfmw1XQxswyaYeJbDJQNoWdbAkQJAgVc9J8hMbWoTHCgv4GVR800Nu76OfPhl60UqgDK7XCf4J4sxdN7AByVm1z9nyD-zoIVYjK2xMrgmZl06NJ9Q52BgnyxjyNUk89ei8ZsLO69TL5WgdHJdPJChtoppFp2DLfXwCJrKLYPX91NSfs7qeRjqDLC2xNubx2LheMS2thcV3pXDRWRnoO3f9NSMD6LVkXivmhMCU-tl9khD5J8SdRWtyQoHuXCG8mzOFp6erF5QIqRicG1TJhMbuA=",
+          "image": "https://ads-partners.coupang.com/image1/Rxe8M7ceaKvSMyoaR8O7UAb4iM1b99SdlJMk4TYZVccbTiJOxY8h23zsSW_Z6LIy2MRhTAFw7TxAm6VLdt5ntFC0tcKqXhUHVJKnNUQZpqpPDtoctZ8lmeP6VjK6xZkkxb0b4x10bmRFWNpFmaghKS2WeNegdo-SgKqi2I8ZfoYPhp4E3mc-g0s2g9dFe1Xaw4g76tww4jZbYrt60QxrDvzIRtY0aMuInhrFfDBJJubLUg7cGHoLfGUFa2jDBjj27qjD0xy-E8FQU0iwnQWmXXm0Npfu8v1vT855_xyaiGZpuGraoTz5sCpzTrzTMlZjKhdkZHO3lactJbhZ6cNpbzcxOPYSXzeBU_Va8FW7JY99nL49vCmPQC9c9eAsgkKfqh9KGrzbYCODuk9LzQ78yvtlenv_a6jF7fYnrshe55dOLAHbkdx4bzum_KzDwpWdt4Fpoo8iXn7NTf-G7jQ2rfcioi_sd0_AM2K245uMt2ZAumPpED5untML6nRWapq7cyhvYhRZbGh4ZM57Uytc09BSrSHUNhiDg-Q_EqJCgvVfxLQXbbHVdKe-",
           "url": "https://www.coupang.com/vp/products/9540667109"
         }
       ],
       "best": {
         "aliId": "1005012047729328",
         "coupangId": "9540667109",
-        "aliTotal": 60415,
+        "aliTotal": 61062,
         "coupangPrice": 79900,
         "verdict": "good",
-        "diff": 19485,
+        "diff": 18838,
         "pct": 24
       }
     },
@@ -899,7 +918,7 @@
       "model": "AilyBuds Pro+",
       "cat": "audio",
       "why": "다모앙·밈코 사용 후기 글 존재(AilyBuds Pro 계열), QCY 상위 인기 라인",
-      "at": "2026-12-14T09:10:53.146Z",
+      "at": "2026-12-20T01:26:57.402Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -911,47 +930,21 @@
       "model": "Balance 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글 국내가 35~36만 원, 고가라 국내외 가격 차 클 수 있음",
-      "at": "2026-12-14T09:10:57.101Z",
-      "status": "new",
+      "at": "2026-12-20T01:27:01.353Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005011755388235",
           "title": "Amazfit 글로벌 버전 Balance 2 스마트워치 47mm 최대 21일 배터리 수명 170개 이상의 멀티 스포츠 운동 모드",
-          "price": 414800,
-          "orders": 439,
-          "rating": "95.8%",
+          "price": 421000,
+          "orders": 406,
+          "rating": "95.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S86252e35f9394ce8ba9819f646b7f34ed.png",
           "url": "https://ko.aliexpress.com/item/1005011755388235.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "8868960053",
-          "name": "어메이즈핏 스마트워치 Balance 2",
-          "price": 359000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/AJvqImSQ1wZfkqJNALEvE0FGaXsPHOAhQdoDzudal8iTvPvPK9f7uU-pkftVQrZEAsgx_3emIjgBXVpXt6LLQwcDdPw6Kb3MX20Q7LKpX1p-NkDPUGIszWHLyl_S3Do7G6ZWXEWBilT9dBY9Otds31JmryacKlb-ct6r-1yJ9RkYHC-EvIsMGbpfLxxvuuOjI4Y-rPC0tRnGol3c26zjIJ4KfYb-jRtlPzWnqgoYrP_qBGMnWUF_-nzZiIfF3v98ACf-FKu-TtaDreOvZbio9ruqmmAmH8DyT8Vni41Xm8IzfBdIP4OtVyPk9YxVTMq449C2Keop2tgMeEp7q7h-V1BdMP5AMC90CCLPilexPf1Y-ovmCqu1Q-SybKTNdUdF3PzD6kW1tJmoLYdoJZLh-5aI-PF8u0QengzoidiatiQJPYij6xuiP250kcdZID4uG9zRHpMup55u__T4D_BgH6nabhOunDliGMpBg1uQ5-l31PdYrPoUTjf76zQdNBG5Kedob0tayxU-8jf9qRN73r-3A_1RkyKUa4fdYeU7L3J_-50=",
-          "url": "https://www.coupang.com/vp/products/8868960053"
-        },
-        {
-          "id": "8880986145",
-          "name": "Amazfit Balance 2 47mm AMOLED 사파이어글래스 배터리 21일",
-          "price": 407970,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/kXa-qvk8Kt_3PE7skXSYlsGZ3ws3UBKe01VxRSA1oXEn-iE9Ngd8fiIaXP-jb5tFyis1yblydiyqaz_vkcxMcWq6RhIMen2LbirAzutrF7KUjLJw0ojfNFVV3P7QzXBg9lxuw4hLh5pdQQEUE3k630b0rnCeyENtAlgv535CJarwJ02wmNdy_fqhduE2F13TJARDcuvhbZc9Gxv03Lla8s01YrojGueUNfNifS-L-bTZjnTr1jlGxVRjGzO7RodjOLikxy9JQMK34wiSaQP_xzOg4sPXD081gzD9rP_FB1kAwI1TYa59CGS7VcjXGj0fYB7X79wfYoO4YLRbG2PTrVfMT5vWNO0TlHj4hu62MAycFzwKIO58YBsWzzTCnLFYKZdTCd2dRz-KZ_FqInFTBi7jCzRETJZIDLNFpxglMnfDq80oG_LIdbOK2DW_79EAVXVuxKpnxjFiuLVwlE4S_jpR8DWYpTwbR5Eu-4FeMAW5tikoAm732LBUv0ojaDzHhyXv7zTBCuk4btC8qK_hLFJiCZSR_kZLk_8Sk2nWHW3xBW8=",
-          "url": "https://www.coupang.com/vp/products/8880986145"
-        }
-      ],
-      "best": {
-        "aliId": "1005011755388235",
-        "coupangId": "8868960053",
-        "aliTotal": 456280,
-        "coupangPrice": 359000,
-        "verdict": "bad",
-        "diff": -97280,
-        "pct": -27
-      }
+      "coupang": []
     },
     "Xiaomi Smart Air Purifier 4 Lite": {
       "q": "Xiaomi Smart Air Purifier 4 Lite",
@@ -7261,5 +7254,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-19T22:33:41.404Z"
+  "updatedAt": "2026-12-20T01:27:05.410Z"
 }

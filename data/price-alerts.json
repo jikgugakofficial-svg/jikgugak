@@ -70,7 +70,17 @@
       "change": "32%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "알리"
+    },
+    "ali-ugreen-nexode-mini-100w-12000:priceKrw": {
+      "at": "2026-12-20T01:28:07.907Z",
+      "slug": "ali-ugreen-nexode-mini-100w-12000",
+      "field": "priceKrw",
+      "recorded": 77925,
+      "api": 96533,
+      "change": "24%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
     }
   },
-  "updatedAt": "2026-12-19T22:34:44.556Z"
+  "updatedAt": "2026-12-20T01:28:08.278Z"
 }

@@ -133,10 +133,11 @@
     },
     "ali-simgot-ew300": {
       "itemId": "1005007543694300",
-      "at": "2026-12-16T14:53:53.214Z",
-      "recordedKrw": 100489,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-20T01:28:07.907Z",
+      "recordedKrw": 100193,
+      "found": true,
+      "apiPrice": 110326,
+      "result": "applied"
     },
     "ali-kz-pr3": {
       "itemId": "1005007805659342",
@@ -186,11 +187,10 @@
     },
     "ali-qcy-crossky-c30s": {
       "itemId": "1005012387181102",
-      "at": "2026-12-16T03:14:07.314Z",
-      "recordedKrw": 39144,
-      "found": true,
-      "apiPrice": 39767,
-      "result": "applied"
+      "at": "2026-12-20T01:28:05.506Z",
+      "recordedKrw": 39633,
+      "found": false,
+      "note": "not_found"
     },
     "ali-baseus-bowie-mp1": {
       "itemId": "1005009920180201",
@@ -242,10 +242,11 @@
     },
     "ali-ugreen-nexode-mini-100w-12000": {
       "itemId": "1005007443357573",
-      "at": "2026-12-16T03:14:07.759Z",
-      "recordedKrw": 76745,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-20T01:28:07.058Z",
+      "recordedKrw": 77925,
+      "found": true,
+      "apiPrice": 96533,
+      "result": "held"
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
@@ -398,5 +399,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-19T22:34:44.556Z"
+  "updatedAt": "2026-12-20T01:28:08.278Z"
 }
