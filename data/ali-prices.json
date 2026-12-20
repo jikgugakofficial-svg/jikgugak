@@ -268,27 +268,26 @@
     },
     "ali-soundpeats-pop-clip2": {
       "itemId": "1005012825291018",
-      "at": "2026-12-17T03:34:31.936Z",
-      "recordedKrw": 69780,
+      "at": "2026-12-20T18:51:52.340Z",
+      "recordedKrw": 69574,
       "found": true,
-      "apiPrice": 69574,
+      "apiPrice": 68949,
       "result": "applied"
     },
     "ali-sharge-icemag-3": {
       "itemId": "1005012286582196",
-      "at": "2026-12-17T03:34:32.314Z",
-      "recordedKrw": 107290,
-      "found": true,
-      "apiPrice": 106925,
-      "result": "applied"
+      "at": "2026-12-20T18:51:54.689Z",
+      "recordedKrw": 106925,
+      "found": false,
+      "note": "not_found"
     },
     "ali-soundpeats-clip1": {
       "itemId": "1005010270567752",
-      "at": "2026-12-17T10:35:37.155Z",
+      "at": "2026-12-20T18:51:54.979Z",
       "recordedKrw": 77389,
       "found": true,
-      "apiPrice": 77389,
-      "result": "same"
+      "apiPrice": 78233,
+      "result": "applied"
     },
     "ali-nitecore-edc37": {
       "itemId": "1005010375163129",
@@ -401,5 +400,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-20T13:48:58.026Z"
+  "updatedAt": "2026-12-20T18:51:55.540Z"
 }

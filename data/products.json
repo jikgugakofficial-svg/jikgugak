@@ -2743,11 +2743,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5dJ9Ai",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "iherb-now-l-arginine-1000-120",
     "name": "나우푸드 L-아르기닌 1000mg 120정",
     "priceKrw": 23080,
-    "domesticKrw": 18070,
+    "domesticKrw": 21920,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2771,13 +2771,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.15",
-        "field": "domesticKrw",
-        "from": 21680,
-        "to": 19230,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.15",
         "field": "domesticKrw",
@@ -2840,6 +2833,13 @@
         "from": 18410,
         "to": 18070,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 18070,
+        "to": 21920,
+        "source": "쿠팡"
       }
     ]
   },
@@ -2854,11 +2854,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5jYuey",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-60-veggie-capsules/9346",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "iherb-jarrow-fem-dophilus-5b-60",
     "name": "자로우 펨도필러스 50억 CFU 60캡슐",
     "priceKrw": 57431,
-    "domesticKrw": 32420,
+    "domesticKrw": 37740,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -2883,13 +2883,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.25",
-        "field": "domesticKrw",
-        "from": 30470,
-        "to": 35670,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.27",
         "field": "domesticKrw",
@@ -2951,6 +2944,13 @@
         "field": "domesticKrw",
         "from": 37480,
         "to": 32420,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 32420,
+        "to": 37740,
         "source": "쿠팡"
       }
     ]
@@ -3091,11 +3091,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5wLhiC",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-fish-softgels/96436",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "iherb-now-ultra-omega3-180",
     "name": "나우푸드 울트라 오메가3 (EPA 500·DHA 250) 180정",
     "priceKrw": 46177,
-    "domesticKrw": 39650,
+    "domesticKrw": 42640,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3119,13 +3119,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 46485,
-        "to": 46789,
-        "source": "아이허브"
-      },
       {
         "at": "2026.11.25",
         "field": "domesticKrw",
@@ -3187,6 +3180,13 @@
         "field": "domesticKrw",
         "from": 38800,
         "to": 39650,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 39650,
+        "to": 42640,
         "source": "쿠팡"
       }
     ]
@@ -3341,11 +3341,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
     "priceKrw": 29346,
-    "domesticKrw": 36460,
+    "domesticKrw": 36470,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3369,13 +3369,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.23",
-        "field": "priceKrw",
-        "from": 29542,
-        "to": 29735,
-        "source": "아이허브 화면(매니저 저녁)"
-      },
       {
         "at": "2026.11.25",
         "field": "domesticKrw",
@@ -3437,6 +3430,13 @@
         "field": "domesticKrw",
         "from": 36090,
         "to": 36460,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 36460,
+        "to": 36470,
         "source": "쿠팡"
       }
     ]
@@ -4956,11 +4956,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYhYh77",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "amazon-lego-10328-bouquet-of-roses",
     "name": "레고 보태니컬 장미 꽃다발 10328",
     "category": "toy",
-    "domesticKrw": 69900,
+    "domesticKrw": 67400,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0CGY4X222",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7792209105",
@@ -4985,13 +4985,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/B2EkeAR_gz5tkXYNB05zuKfZf1I6LZs_lqxn9Jzd5RKGuWK3R1-vz-FIlOF-_vUQNOzmYbk76vvlZjRZGq9nG247iqWCQLVaZ042GfmadckBS4d8w0odhS18Hro9EcH3iJNvUzNDRRdtHsPeQSW77D5sgzwOh5tA8o0o4gMjx_cKcnJOmUAjEzRcE6OzFym2znTCBRVxr0ge7btz17iJO9ER709wJLc86vLHO9RBEUXi-uOOgJnf2u5XkXBbvKtunNlxAjYmv0T-bpyTH6_sHCiMpA6e0YI9yueCDOHBNAX6zA4tj7sy38ecZFtbyPXBeA00S5pEF9FeTpdzDf5Jp3IdxOSxPUC5jbtCFmB_mK1cDv9iDXeJgZU7-JQcItVVW9uSed_uDPwPHoVx7mdpWVcNolJxRlAftPlGQQu0Ge0pe3p548LVsP_PQG0oSGMMNPkBCrw_t1ebjJLZ0GPKYGMyuUTZ6AJTvWOhSSSUx4v_NzuyaINDFdBwR2p0_AmYVxMawvbVd_K5gT932Czsj8MdMAnWvhBd8Bw6HFx7OHsHrbc_OiH3Pfh8y-POYdHLLwdcKouXl-LA5vln",
     "priceLog": [
-      {
-        "at": "2026.11.18",
-        "field": "domesticKrw",
-        "from": 70800,
-        "to": 70100,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.18",
         "field": "domesticKrw",
@@ -5053,6 +5046,13 @@
         "field": "domesticKrw",
         "from": 68800,
         "to": 69900,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 69900,
+        "to": 67400,
         "source": "쿠팡"
       }
     ]
@@ -8786,13 +8786,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9552899870",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012825291018.html",
     "slug": "ali-soundpeats-pop-clip2",
     "name": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 69574,
+    "priceKrw": 68949,
     "domesticKrw": 82900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8851,6 +8851,13 @@
         "field": "priceKrw",
         "from": 69780,
         "to": 69574,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 69574,
+        "to": 68949,
         "source": "알리"
       }
     ]
@@ -8955,13 +8962,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
     "name": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 77389,
+    "priceKrw": 78233,
     "domesticKrw": 68960,
     "domesticSource": "쿠팡 판매자 상품(즉시 할인 적용가, 내일 도착)",
     "risks": [
@@ -9028,6 +9035,13 @@
         "from": 77618,
         "to": 77389,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 77389,
+        "to": 78233,
+        "source": "알리"
       }
     ]
   },

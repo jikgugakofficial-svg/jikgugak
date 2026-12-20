@@ -213,7 +213,7 @@
     "iherb-now-magnesium-glycinate-180": {
       "productId": "1366689007",
       "keyword": "나우푸드 마그네슘 글리시네이트 180정",
-      "at": "2026-12-19T08:39:45.040Z",
+      "at": "2026-12-20T18:51:04.200Z",
       "recordedKrw": 24360,
       "found": false,
       "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -221,7 +221,7 @@
     "iherb-sr-omega3-triple-180": {
       "productId": "6854281548",
       "keyword": "스포츠리서치 오메가3 피쉬 오일 트리플 스트렝스 180정",
-      "at": "2026-12-19T08:39:48.988Z",
+      "at": "2026-12-20T18:51:07.773Z",
       "recordedKrw": 57010,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -229,7 +229,7 @@
     "iherb-jarrow-dophilus-eps-120": {
       "productId": "7626263931",
       "keyword": "자로우 도피러스 EPS 유산균 100억 CFU 120캡슐",
-      "at": "2026-12-19T08:39:53.031Z",
+      "at": "2026-12-20T18:51:11.798Z",
       "recordedKrw": 31880,
       "found": false,
       "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -237,7 +237,7 @@
     "iherb-jarrow-fem-dophilus-1b-60": {
       "productId": "8336583914",
       "keyword": "자로우 펨도필러스 10억 CFU 60캡슐",
-      "at": "2026-12-19T08:39:56.963Z",
+      "at": "2026-12-20T18:51:15.740Z",
       "recordedKrw": 30560,
       "found": false,
       "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -245,69 +245,69 @@
     "iherb-now-silymarin-300-200": {
       "productId": "7156986260",
       "keyword": "나우푸드 밀크시슬 추출물 300mg 200캡슐",
-      "at": "2026-12-19T08:40:01.048Z",
+      "at": "2026-12-20T18:51:19.730Z",
       "recordedKrw": 28060,
       "found": false,
-      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-now-l-arginine-1000-120": {
       "productId": "7066907732",
       "keyword": "나우푸드 L-아르기닌 1000mg 120정",
-      "at": "2026-12-19T08:40:04.961Z",
-      "recordedKrw": 18410,
+      "at": "2026-12-20T18:51:23.698Z",
+      "recordedKrw": 18070,
       "found": true,
-      "apiPrice": 18070,
+      "apiPrice": 21920,
       "isRocket": false,
-      "diff": -340,
+      "diff": 3850,
       "result": "applied"
     },
     "iherb-jarrow-fem-dophilus-5b-60": {
       "productId": "6960887991",
       "keyword": "자로우 펨도필러스 50억 CFU 60캡슐",
-      "at": "2026-12-19T08:40:08.955Z",
-      "recordedKrw": 37480,
+      "at": "2026-12-20T18:51:27.773Z",
+      "recordedKrw": 32420,
       "found": true,
-      "apiPrice": 32420,
+      "apiPrice": 37740,
       "isRocket": false,
-      "diff": -5060,
+      "diff": 5320,
       "result": "applied"
     },
     "iherb-now-zinc-50-250": {
       "productId": "6395389697",
       "keyword": "나우푸드 아연 50mg 250정",
-      "at": "2026-12-19T08:40:12.973Z",
+      "at": "2026-12-20T18:51:31.715Z",
       "recordedKrw": 11260,
       "found": false,
-      "note": "검색 상위 3개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-now-ultra-omega3-180": {
       "productId": "9392378613",
       "keyword": "나우푸드 울트라 오메가3 180정",
-      "at": "2026-12-19T08:40:16.964Z",
-      "recordedKrw": 38800,
+      "at": "2026-12-20T18:51:35.812Z",
+      "recordedKrw": 39650,
       "found": true,
-      "apiPrice": 39650,
+      "apiPrice": 42640,
       "isRocket": false,
-      "diff": 850,
+      "diff": 2990,
       "result": "applied"
     },
     "iherb-now-magnesium-caps-400-180": {
       "productId": "26208",
       "keyword": "나우푸드 마그네슘 캡 400mg 180캡슐",
-      "at": "2026-12-19T08:40:25.020Z",
+      "at": "2026-12-20T18:51:43.955Z",
       "recordedKrw": 17140,
       "found": false,
-      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "iherb-on-micronized-creatine-caps-100": {
       "productId": "65105319",
       "keyword": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
-      "at": "2026-12-19T08:40:28.982Z",
-      "recordedKrw": 36090,
+      "at": "2026-12-20T18:51:47.902Z",
+      "recordedKrw": 36460,
       "found": true,
-      "apiPrice": 36460,
+      "apiPrice": 36470,
       "isRocket": false,
-      "diff": 370,
+      "diff": 10,
       "result": "applied"
     },
     "ali-qcy-melobuds-n70": {
@@ -403,7 +403,7 @@
     "iherb-cgn-organic-spirulina-720": {
       "productId": "6168309514",
       "keyword": "캘리포니아 골드 뉴트리션 올가닉 스피루리나 500mg 720정",
-      "at": "2026-12-19T08:40:21.002Z",
+      "at": "2026-12-20T18:51:39.982Z",
       "recordedKrw": 56400,
       "found": false,
       "note": "같은 상품 번호는 있지만 옵션 번호가 달라요(다른 색·구성일 수 있어 반영 안 함)"
@@ -490,18 +490,18 @@
     "amazon-lego-10328-bouquet-of-roses": {
       "productId": "7792209105",
       "keyword": "레고 보태니컬 장미 꽃다발 10328",
-      "at": "2026-12-19T02:41:39.411Z",
+      "at": "2026-12-20T18:50:55.694Z",
       "recordedKrw": 69900,
       "found": true,
-      "apiPrice": 69900,
+      "apiPrice": 67400,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": -2500,
+      "result": "applied"
     },
     "amazon-osprey-farpoint-40": {
       "productId": "9267318199",
       "keyword": "오스프리 파포인트 40 여행 배낭",
-      "at": "2026-12-19T02:41:43.442Z",
+      "at": "2026-12-20T18:50:59.726Z",
       "recordedKrw": 289360,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -571,7 +571,7 @@
     "amazon-garmin-forerunner-265": {
       "productId": "7209583295",
       "keyword": "가민 포러너 265 러닝 스마트워치",
-      "at": "2026-12-19T02:41:35.449Z",
+      "at": "2026-12-20T18:50:52.098Z",
       "recordedKrw": 449900,
       "found": true,
       "apiPrice": 449900,
@@ -1037,5 +1037,5 @@
       "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-20T13:48:54.383Z"
+  "updatedAt": "2026-12-20T18:51:52.339Z"
 }
