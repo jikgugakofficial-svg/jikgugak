@@ -80,7 +80,7 @@
     "amazon-sony-wh-1000xm6": {
       "productId": "8832674019",
       "keyword": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
-      "at": "2026-12-19T22:34:29.378Z",
+      "at": "2026-12-21T19:58:05.570Z",
       "recordedKrw": 461900,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -88,7 +88,7 @@
     "amazon-logitech-mx-master-3s": {
       "productId": "7242698793",
       "keyword": "로지텍 MX Master 3S 무선 마우스",
-      "at": "2026-12-19T22:34:33.346Z",
+      "at": "2026-12-21T19:58:09.600Z",
       "recordedKrw": 93840,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -96,7 +96,7 @@
     "amazon-crocs-classic-clog": {
       "productId": "7320672616",
       "keyword": "크록스 클래식 클로그 10001",
-      "at": "2026-12-19T22:34:37.460Z",
+      "at": "2026-12-21T19:58:13.561Z",
       "recordedKrw": 55640,
       "found": true,
       "apiPrice": 55640,
@@ -107,7 +107,7 @@
     "amazon-stanley-quencher-40oz": {
       "productId": "6792297030",
       "keyword": "스탠리 퀜처 H2.0 텀블러 1.18L",
-      "at": "2026-12-20T01:27:05.414Z",
+      "at": "2026-12-21T19:58:17.586Z",
       "recordedKrw": 48000,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -115,7 +115,7 @@
     "amazon-timemore-c3s-grinder": {
       "productId": "7320682315",
       "keyword": "타임모어 C3S 핸드 커피 그라인더",
-      "at": "2026-12-20T01:27:09.358Z",
+      "at": "2026-12-21T19:58:21.701Z",
       "recordedKrw": 48360,
       "found": true,
       "apiPrice": 48360,
@@ -126,7 +126,7 @@
     "iherb-on-gold-standard-whey-5lb": {
       "productId": "6714215076",
       "keyword": "옵티멈 골드 스탠다드 100% 웨이 프로틴 2.27kg",
-      "at": "2026-12-20T01:27:13.496Z",
+      "at": "2026-12-21T19:58:25.580Z",
       "recordedKrw": 137500,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -134,18 +134,18 @@
     "amazon-sennheiser-hd600": {
       "productId": "8542629824",
       "keyword": "젠하이저 HD 600 오픈형 헤드폰",
-      "at": "2026-12-20T01:27:17.406Z",
+      "at": "2026-12-21T19:58:29.535Z",
       "recordedKrw": 325000,
       "found": true,
-      "apiPrice": 325000,
+      "apiPrice": 314000,
       "isRocket": true,
-      "diff": 0,
-      "result": "same"
+      "diff": -11000,
+      "result": "applied"
     },
     "amazon-bose-qc-ultra-headphones-2": {
       "productId": "9153372586",
       "keyword": "보스 QC 울트라 헤드폰 2세대",
-      "at": "2026-12-20T01:27:25.361Z",
+      "at": "2026-12-21T19:58:37.515Z",
       "recordedKrw": 519000,
       "found": true,
       "apiPrice": 519000,
@@ -156,7 +156,7 @@
     "amazon-audio-technica-ath-m50x": {
       "productId": "301650987",
       "keyword": "오디오테크니카 ATH-M50x 모니터 헤드폰",
-      "at": "2026-12-20T01:27:29.303Z",
+      "at": "2026-12-21T19:58:41.855Z",
       "recordedKrw": 213000,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -164,18 +164,18 @@
     "amazon-aeropress-original": {
       "productId": "8123350236",
       "keyword": "에어로프레스 오리지널 커피메이커",
-      "at": "2026-12-20T01:27:37.539Z",
-      "recordedKrw": 56400,
+      "at": "2026-12-21T19:58:49.766Z",
+      "recordedKrw": 53750,
       "found": true,
-      "apiPrice": 53750,
+      "apiPrice": 56400,
       "isRocket": true,
-      "diff": -2650,
+      "diff": 2650,
       "result": "applied"
     },
     "ali-qcy-h3-anc-headphones": {
       "productId": "7876965230",
       "keyword": "QCY H3 ANC 노이즈캔슬링 헤드폰",
-      "at": "2026-12-20T01:27:41.445Z",
+      "at": "2026-12-21T19:58:53.608Z",
       "recordedKrw": 40870,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -183,18 +183,18 @@
     "ali-xiaomi-smart-band-10-pro": {
       "productId": "9644182900",
       "keyword": "샤오미 스마트 밴드 10 프로",
-      "at": "2026-12-20T01:27:45.378Z",
-      "recordedKrw": 89600,
+      "at": "2026-12-21T19:58:57.583Z",
+      "recordedKrw": 84600,
       "found": true,
-      "apiPrice": 84600,
+      "apiPrice": 89600,
       "isRocket": true,
-      "diff": -5000,
+      "diff": 5000,
       "result": "applied"
     },
     "amazon-lego-10313-wildflower-bouquet": {
       "productId": "7063125250",
       "keyword": "레고 보태니컬 들꽃 부케 10313",
-      "at": "2026-12-20T01:27:49.397Z",
+      "at": "2026-12-21T19:59:01.580Z",
       "recordedKrw": 67830,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -799,7 +799,7 @@
     "amazon-shure-sm7b": {
       "productId": "8526632283",
       "keyword": "슈어 SM7B 다이내믹 보컬 마이크",
-      "at": "2026-12-20T01:27:33.468Z",
+      "at": "2026-12-21T19:58:45.595Z",
       "recordedKrw": 838350,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -815,7 +815,7 @@
     "ali-sonoff-zbminir2": {
       "productId": "9319489567",
       "keyword": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
-      "at": "2026-12-20T01:27:21.432Z",
+      "at": "2026-12-21T19:58:33.594Z",
       "recordedKrw": 29100,
       "found": false,
       "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -1031,5 +1031,5 @@
       "note": "검색 상위 3개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-21T09:45:45.715Z"
+  "updatedAt": "2026-12-21T19:59:05.534Z"
 }

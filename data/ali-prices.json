@@ -79,11 +79,11 @@
     },
     "ali-moondrop-space-travel-2": {
       "itemId": "1005009402878815",
-      "at": "2026-12-18T01:01:59.953Z",
+      "at": "2026-12-21T19:59:05.535Z",
       "recordedKrw": 41739,
       "found": true,
-      "apiPrice": 41739,
-      "result": "same"
+      "apiPrice": 41380,
+      "result": "applied"
     },
     "ali-redragon-k617-fizz": {
       "itemId": "1005006388894172",
@@ -291,18 +291,18 @@
     },
     "ali-nitecore-edc37": {
       "itemId": "1005010375163129",
-      "at": "2026-12-18T01:02:00.841Z",
+      "at": "2026-12-21T19:59:07.872Z",
       "recordedKrw": 124799,
       "found": true,
-      "apiPrice": 124799,
-      "result": "same"
+      "apiPrice": 123725,
+      "result": "applied"
     },
     "ali-ravemen-fr500": {
       "itemId": "1005009135052399",
-      "at": "2026-12-18T07:14:12.640Z",
-      "recordedKrw": 67870,
+      "at": "2026-12-21T19:59:08.577Z",
+      "recordedKrw": 67274,
       "found": true,
-      "apiPrice": 67274,
+      "apiPrice": 60663,
       "result": "applied"
     },
     "ali-magene-s3plus": {
@@ -401,5 +401,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-21T09:45:48.789Z"
+  "updatedAt": "2026-12-21T19:59:09.537Z"
 }
