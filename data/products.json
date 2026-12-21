@@ -9201,8 +9201,14 @@
         "from": 125168,
         "to": 124799,
         "source": "알리 API(매니저 저녁)"
-      },
-      {"at": "2026.12.21", "field": "domesticKrw", "from": 189370, "to": 134030, "source": "쿠팡 화면(매니저 저녁, 8942890682 품절 → 8866737205)"}
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 189370,
+        "to": 134030,
+        "source": "쿠팡 화면(매니저 저녁, 8942890682 품절 → 8866737205)"
+      }
     ]
   },
   {
@@ -10006,8 +10012,14 @@
         "from": 96986,
         "to": 96699,
         "source": "알리 API(매니저 저녁)"
-      },
-      {"at": "2026.12.21", "field": "priceKrw", "from": 96699, "to": 81545, "source": "알리 API(매니저 저녁, 원가 140,973 그대로·할인)"}
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 96699,
+        "to": 81545,
+        "source": "알리 API(매니저 저녁, 원가 140,973 그대로·할인)"
+      }
     ]
   },
   {
@@ -10265,13 +10277,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
     "slug": "ali-fnirsi-lpm-10a",
     "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
     "category": "it",
-    "priceKrw": 62686,
+    "priceKrw": 59661,
     "domesticKrw": 87870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10340,6 +10352,13 @@
         "from": 87500,
         "to": 87870,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 62686,
+        "to": 59661,
+        "source": "알리"
       }
     ]
   }

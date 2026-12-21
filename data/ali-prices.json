@@ -379,26 +379,27 @@
     },
     "ali-haylou-s40-anc": {
       "itemId": "1005009390995992",
-      "at": "2026-12-17T21:31:59.069Z",
+      "at": "2026-12-21T09:45:45.716Z",
       "recordedKrw": 59637,
-      "found": true,
-      "apiPrice": 59637,
-      "result": "same"
+      "found": false,
+      "note": "not_found"
     },
     "ali-xppen-star-g640": {
       "itemId": "32871479347",
-      "at": "2026-12-17T21:31:59.490Z",
+      "at": "2026-12-21T09:45:47.127Z",
       "recordedKrw": 35309,
-      "found": false,
-      "note": "not_found"
+      "found": true,
+      "apiPrice": 30935,
+      "result": "held"
     },
     "ali-fnirsi-lpm-10a": {
       "itemId": "1005010280762138",
-      "at": "2026-12-18T01:01:57.693Z",
+      "at": "2026-12-21T09:45:47.982Z",
       "recordedKrw": 62686,
-      "found": false,
-      "note": "not_found"
+      "found": true,
+      "apiPrice": 59661,
+      "result": "applied"
     }
   },
-  "updatedAt": "2026-12-21T02:41:53.654Z"
+  "updatedAt": "2026-12-21T09:45:48.789Z"
 }

@@ -2463,7 +2463,7 @@
       "model": "553",
       "cat": "it",
       "why": "앤커 파워익스팬드 8-in-1 허브(등록한 유그린 7in1 허브와 비교 가능), 국내 정발·알리 공식 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T03:33:09.323Z",
+      "at": "2026-12-21T09:44:13.746Z",
       "status": "none",
       "coupangTop": 6,
       "ali": [],
@@ -2475,28 +2475,39 @@
       "model": "Nano 10000mAh",
       "cat": "it",
       "why": "앤커 케이블 내장 보조배터리, 5000mAh 판은 퀘이사존 알리 $8.75 핫딜. 10000mAh 용량판 정발·알리 비교. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T03:33:13.772Z",
-      "status": "no_ali",
+      "at": "2026-12-21T09:44:17.540Z",
+      "status": "new",
       "coupangTop": 10,
-      "ali": [],
-      "coupang": [
+      "ali": [
         {
-          "id": "9030014149",
-          "name": "Anker Nano Power Bank (30W, Built-In USB-C Cable) 10000mAh 30W LED USB-C (모바일 출력 대용량",
-          "price": 81710,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/4ZWy8zAqEqJhTrh64bqv-rDuTuJtugDFcpjkxoB6gZlnHzNHogRGBHXUiI12NF6GFIf8INBL9qR_uA2F-6POL1_brpm6V3wzYlrhXLyESercOLS9Tk-Z7I0Vv2gmhwrmCyr3rJaF5w_GcKnmB4Pjz8zFJROQfoq6ocbptAkDvZwJojd0D8QHb4Y5cTdwOdJ3srQfFoj4zLMGJI2N-Z8_v-8FJ9m19Lin3eiMvpzV5iguznGdOw80QVfM4o4Mbw-Nmw5jlRfwXlJ_GVa2oLgTMhPPjmhNZbboVsPDtWvdn7Gk8Rr4W68ZjGa6IItXK5l7PrAyH9YhktSjmbfmM111UU_beanNc3M8kWDnvEOk0mU7EHmnTBprnjtm3gsCJTLYyZVbrF7W0ouFHYhF9sMpO-rSjMFt2g2j4FarC8JziKfyAjZKOpbqNuVyGpdMoBxyfcZl9WVm8pwgS6m1hi5j8ZHIkCazDWY5AqoM7Ls6FFbJz1x5w0zmP_L_-roq7KnAd19pxUWld7arU33UBVgfQ9PC4NV4ptAQxBJ1XJfzG4g-Bw==",
-          "url": "https://www.coupang.com/vp/products/9030014149"
-        },
+          "id": "1005013194815863",
+          "title": "Anker Nano 파워 뱅크 10000mAh 휴대용 충전기 (내장 USB-C 케이블, PD 30W 최대 출력, 고속 충전 배터리 팩)",
+          "price": 203800,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S205c77c17a5840f0988671f168c8d9280.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013194815863.html"
+        }
+      ],
+      "coupang": [
         {
           "id": "7995828837",
           "name": "Anker Nano Power Bank (30W, Built-In USB-C Cable) 10000mAh 30W LED USB-C (모바일 출력 대용량",
           "price": 85510,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/gOTDQRCPS2MS6TI9gIfmcEOTquuGDanPmwDz2nunE1wWodbK8J-Y1wWSDCUHG1ow9UmB7ulrpWSFWWzZ50oE-nHBN23rk1J3ePCrMfQvRHernHGfIO3B5u34B5PUi_HgcIL6NQAhiD1PfBsyUq2lPJGLHDSa2FZ02GBN983L5QnJCayeEZm98cnwRfACyjRip06sR-zJ6C-qej6TyTxabtwm7Fh0R9v_oDjIPOx1ALN8GqQXfPK7IaZnnKKbjvlbwMrsDLYailktN-eop9iIOjXOWV-p0Et-hPDtFshSYjGeiAL6RNLRtmpFlQoTh90D7PclGwMNcLu7usyeczhsTK5b4sRa-h8AqqvSbH6GucKvKmjkMYZwoZVv6cZIJI5l8ewJ3Xzquddx7EqDH4iUQ1YtHyOksse98MJ8lEKxNr1h0M_LWFj08Wse_dK0k7qRDFiBfwAjt90mq7aM35W4v0_ifyfwY-aRjH46BY-F_HLVfmtnfn8P1aXbOQX7PbmKNNoJMcgIPxJp92Fvtuv3s22OscWCwhcLqOhxIdUw0iWhwPk=",
+          "image": "https://ads-partners.coupang.com/image1/UWt38wS22doGQeNKUVx1aVj9qIefMHO8RlyLjK78LAmX2wvgx811dPvGyIT3wKzpcy4iShSqIsgN2F3R8drhA4QVj_bZ-8Uzr5J_NiA9oDUoNsgZ3GQSDqGF6fo_e5NRf34QvJeJKwkVXa-3WAzlr-YrQtldud7R2cuNuqw_uJTmSHYQ7FhxzihzCJ-tIO_GaeM7zsVXCPMpzhtHhfWYRHy0IXK7As1Z4Xc_D21C55lxfkugPFapvAxaXE7AZcXRd0ecfIwNCS1-JtQKgMDAeeS8FQ_Ax65g2Bho6EgD9V-Z5xAzWy1GHYo4g3y4PjbW7E3jsROk8DD6u3CPXxiueM3zrYU8TyXgFKfnwiKSNRLf-YvQkV_uU72FsSbgjWM6fiD8e1jrGCJwkr2jIazRBet9vPRNHd4dMXRBRvhoaOFXMDgz_U3-Uc7Q1BRtdL9oXpPVhgxQMWGo9_A_5mskiMaF9yy4RRA--MmmtY5am2RT00siWnR6x7x14vUmE9bcNb1pGJVo9CPvhqDeKrBTuZ-lMAWKK6AWG_TTT2n3z0TzYdtx",
           "url": "https://www.coupang.com/vp/products/7995828837"
         }
-      ]
+      ],
+      "best": {
+        "aliId": "1005013194815863",
+        "coupangId": "7995828837",
+        "aliTotal": 224180,
+        "coupangPrice": 85510,
+        "verdict": "bad",
+        "diff": -138670,
+        "pct": -162
+      }
     },
     "Baseus 3-in-1 MagSafe Wireless Charger 35W": {
       "q": "Baseus 3-in-1 MagSafe Wireless Charger 35W",
@@ -2504,9 +2515,9 @@
       "model": "MagSafe 35W",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 베이스어스 3IN1 맥세이프 무선충전기 Qi2.2 35W 54,186원(알리 스토어 쿠폰, 종료). 국내 정발가 확인 전. 거치대(stand)로 표기되면 본품 필터에 걸릴 수 있음",
-      "at": "2026-12-17T03:33:17.334Z",
+      "at": "2026-12-21T09:44:21.530Z",
       "status": "none",
-      "coupangTop": 10,
+      "coupangTop": 5,
       "ali": [],
       "coupang": []
     },
@@ -2516,7 +2527,7 @@
       "model": "XP1",
       "cat": "audio",
       "why": "베이스어스 ANC 오픈형 이어폰, 알리 베이스어스 공식 스토어 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T03:33:21.388Z",
+      "at": "2026-12-21T09:44:25.518Z",
       "status": "none",
       "coupangTop": 7,
       "ali": [],
@@ -2528,9 +2539,9 @@
       "model": "10000mAh 30W",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 \"Yugreen 30W 마그네틱 보조배터리\" $38.41. 국내 유그린 정발가 확인 전",
-      "at": "2026-12-17T03:33:25.230Z",
+      "at": "2026-12-21T09:44:29.651Z",
       "status": "none",
-      "coupangTop": 6,
+      "coupangTop": 7,
       "ali": [],
       "coupang": []
     },
@@ -2540,7 +2551,7 @@
       "model": "25000mAh 145W",
       "cat": "it",
       "why": "유그린 대용량 고출력 보조배터리, 퀘이사존 알리 충전기·보조배터리 공구 단골 브랜드. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T10:34:04.676Z",
+      "at": "2026-12-21T09:44:33.616Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -2550,7 +2561,7 @@
           "name": "UGREEN 휴대용 충전기 USB C 3 포트 PD3.0 배터리 팩 디지털 디스플레이 65W 고속 충전 145W 보조배터리 25000mAh",
           "price": 70800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/13aJIfTf1K_Bk4eI13Kk0fybgNBa-Uro6eTES135t2eCiMDoCgTfffttl6omOw7BDLCRndijVl9n39K-ICiG_ABLAi2UOHxa9hoaZekUxPGLE-HtQwYd3KARyIVqGuksrd4DKD2KB3YF13YMlqylcFGfNV_S90k33H7oiuv5idNaaVfxjnWSrTQzvmqfy__jUbc_-0ArkC2jBZiRl0rixHlj3zP_DBWyasGxoFD_yCVzTXf_r4JRVFIIrbuduBPUAODeiB_hZk8BQydZKrSTykNBdL6Zw7N8Hn8qi-hmf0ALE1rOOUhsiUe-WYY_ZyLtH_Z0Xvzp2MLiQkaZ8-b9ZbtOsga2TlQYf2-4VTfEgvvSNYwOMwaBaO0BwvAJbWUcEXbmSAQVPm1HMc1L1SvF7FraAB8_lQdlrpF51GUgAcTLMSZ_atnAAmYiWI5Hl1-rPgXh6V1-5pCpZO87JUIioUdVZHZifMS0QBlPa4REMzopE4ZulXA2GxwWC5bdrGVKa7W2Pi4qiX8R-7KeDav-1rgR63qoOFmXBrOcIbsFQaAu_mQf5A==",
+          "image": "https://ads-partners.coupang.com/image1/0cUJCTUTBAyq879v0RCupebamzg7rvlwkhr3qOi8LRIbJ65Tkg7A9pVT2weAlFROg6fqSpl1u_wmPUjV_2BdGJC9HASaMRopAa4xq4c_H-c8Q2Lu5LhcqyCVut8WIy7o-DaO4q-y0pBdkLTSSXj_kd7fzOSHitKjVdIst0W96Q35LcEgbIHe5vYFNuTRt4O8S6sW77CM3Xm5mvrnOhxxx7EXE1eotLizuVsdu1IivsoxwQ9uZfhQOvHgQUX7Tda1gh8LqHntBaEgdCzvF62Bhkzzn07u-NPTskztlfdXX93GGqyAfGzVF6HR5J-nZNXGbuLuy6F3spy_vxeanBldVXAyx4Mvo6zaQY3dWeUZIcgdngoux0frKEuPCHz79OfyoDd1ytf2kMGoX_NL3Zy8Lq1IhdWAeY5uSqTaeXXOsIY2MJYV1szeOstbAwBFbYJyheeeect20cR9njcN80brnJjpY0bdIyZUQy09UP7stfc6ailSwb0dlfXddyKbIyJNNihp8XBz5GzLvvmv3fjEvvvzMyT6esJPq7xbT8CncqC3aqqQ",
           "url": "https://www.coupang.com/vp/products/8722406371"
         },
         {
@@ -2558,7 +2569,7 @@
           "name": "UGREEN 145W 보조베터리 25000mAh 대용량 LED 디지털 디스플레이 고속 충전 기존",
           "price": 71000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/LjRG4N5t9amnQkJnLtKdBDq2Oy2ynpjVg4iQVrSMmmBRbF234BZkSxH6LZ5J8WghMDe40oNJGI9MJeX47ZyZPktZ0jjzqXnI4aktkC_juBFpLDbKC_2__xKQUa79FrGAzD6DHLUOuzU6JibLzPDM-JjBn1v3KE7UkbnCe28rGMIsiOppMGc9ucQN_6j_CkMOH544g56kCPGSQJ-afgdcA44nTiG2B6SeU1aEgEG78-dPHckNuXqFaObDGUZ3jUPLjrGmMTSxYQNKZKVqM_xpEM6RYvA62vnQv7D9wlXn-49YSu9Y2SCb-E1H_IjpVUUwV39jDSh9MedhEg73OCY7dGc4Kykn-_NHfnR-oZBYXckLc7rqV9j6Vn_5yIXeVspCNR1M6x9gwsePCaVIzzehhqjOWBAn4X69OiHyZ24Oh2GWtky1ND0IiepHwE8QkBtFJyRuUuBz73qtPYdG3xRwJrgoLeVYxa0aOS9QiYuf5xcv7sGSBmfk5bFrb3COFb9Focl-IronJy6fQQgJmME8sjV-3ZVINFmG0rGcia_Km90P6SI=",
+          "image": "https://ads-partners.coupang.com/image1/zUkrH02bZYwysXdOzYiETgnIU6jKRjNIishCEDjrJwX1Z79TIkpnGBsTI4jx08C1zmyrny5_APK1G4nabqSgKxRq0WpweEnImuIBQw3d2iF_LlluCKC9Vx-SSNwCHsVRQuRpISxE_uAW598SaN0l-xdWxrQ71wRwOYWGA9T5kp_tN-mBTLaAMCijgXu7BlkSpBO1DOvwmjTBDUmdqn2vm0wEFbLQdCU2XScRWe2mxCLrCTlgKvAxMx2GLXfL8ttCNMFSVHdHB7qp7uR6A1422kFURyleHlDUfMTKpQcHj1SN-kTKXiM8Uni5-I_zsF_SQjoaRwQuVxO7BklR5WLxMIObyOI8s7Bsy3_4TuoRMWyh6E-KudRGM-R_b2mfRCdtUD1oJ_i8WlobZKxg0qK1Ef_F4MTwtRWyvOmeCzMroVDLeX-T5z4nsM_uSy5zD7kkg1KCTYaYrNRdLB1Q9VyhYR2iZJe2pZDVHeS2Z0Iu3a2JatwoqUYXBXlPqcihKgIGjTefXJx27DWg8DYldx6MJX0X6VdcL5cOyTp-AFPyuFMYeg==",
           "url": "https://www.coupang.com/vp/products/9269144269"
         },
         {
@@ -2566,7 +2577,7 @@
           "name": "유그린 25000mAh 145W 보조배터리 PD PPS, 90597A, 그레이",
           "price": 89520,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/0I1YHVaMsKPMM-IX0MBVjRGvLXmYeNafiUOsjQAB3R0dK8lhYNMVlAmYKMBebNygEj9SUACtxB6TbwYspHtHZsU9nKBX1xb7IZr8DQ3z5_UAObWa-tjUcKAfOWnALtvD6ztKqzMmlT-mmE8UY1Yt-8vSbinZoneCksB-1T2vMFTM_IkqUzoA1mch2AzM8ohB-vDT2vPIkoQHgPpA9YYjsBVWytKU7hLg7RALPXr8GeZNKE8hPQ9ilh-oic8sxD5_8XcPZ-Pktsx6FGVMvqV040jwl_W0aSMFlv5aBM_atlDUQBpLvTOfqrqSMt34xBskb_UOEj1nPARsPaWRBbm7-oXVws8iZZMRHWmIBCnorUq7dxIsfRI-eq4jTgcNNcGieko3CIrC1vdjYO9pQnjwg_ZMb3Tm0HCT_4GaAFNO6kTgHl1RuwDyIw2fU9LC619wVlbyu_V3GS3ybAlhXFdGBLSZ9yzk5dRM6jSf1xCvf5BRrZl4pTtoTIx12r665qmbKl_ZXrfnuBw=",
+          "image": "https://ads-partners.coupang.com/image1/FSZlOwzp2h1-814jFXrsOWtXlo1m2dmuHY9S_if9vFS9fQeAcXxpIIlDtkZtymwfsHIFsmpvm8Jh57TEOkjgQ-L7Zr4XSxwLWS5coZ01SN6aRNzphP7Ozm4qJ6bq-pRSFPttbCb-6TZBOr-_bE-Ms-YKEk3bsxTzkvyj17u82-vJniWxl0aLJUre4MZCkK9xNZkuAzpkGshi1UfgISbRg9vhAXKPfamvEEFQdiESMwJGsGMd3rP-EYe8EjOSAgJJiyvVH6c-6MNECol63b9pC1ZMhoH8aLXp-XIWzvQmK3FAKC_UfZOdvrCkBxJNsvwK05e2K77B2hizqc2UP4rvtE464zgh0eMuJnFCVXDYye2vDvr3W--C523LDcuOED2oFAi5B3RGEZDZMHgPHnLXKraqzP3IJVWG3bDJOzjJMyBHAUXVPZ4RZJV_qpGQS_db-26qJr5VU0O30iyWX2xSZ3bMqSv9UUM_vk6J0Z8St1uwh4DBgs69YxlOrlvysMdquCXAbEti8vKx",
           "url": "https://www.coupang.com/vp/products/7940170364"
         }
       ]
@@ -2577,14 +2588,14 @@
       "model": "DXP2800",
       "cat": "it",
       "why": "유그린 2베이 NAS, 가격대 높아 20%·1만 원 조건 넘기 쉬움. 국내 정발(쿠팡) 판매 여부 불확실. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T10:34:09.192Z",
+      "at": "2026-12-21T09:44:37.600Z",
       "status": "new",
-      "coupangTop": 10,
+      "coupangTop": 9,
       "ali": [
         {
           "id": "1005012362427429",
           "title": "UGREEN NASync DXP2800 2베이 데스크탑 NAS N100 쿼드 코어 CPU 네트워킹 연결 스토리지(디스크 없음) 4K HDMI 8GB DDR5 RAM",
-          "price": 866600,
+          "price": 859600,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S989b99c77c6a44f6a9591408044dc113p.jpg",
@@ -2593,7 +2604,7 @@
         {
           "id": "1005012976859281",
           "title": "UGREEN NASync DXP2800 2베이 데스크탑 NAS, N100 쿼드코어 CPU 네트워크 연결 스토리지 (디스크리스)",
-          "price": 777800,
+          "price": 771600,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/See506b937b144a1e92e2de62e44eff9c3.jpg",
@@ -2602,7 +2613,7 @@
         {
           "id": "1005012202285022",
           "title": "HT UGREEN NASync DXP2800 2베이 데스크탑 NAS N100 쿼드 코어 CPU 네트워킹 연결 스토리지(디스크 없음) 4K 8GB DDR5 RAM",
-          "price": 763000,
+          "price": 757000,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S928bba6c1fe049009b2c4560fcb76c11g.jpg",
@@ -2613,36 +2624,28 @@
         {
           "id": "8894406605",
           "name": "UGREEN NASync DXP2800 2베이 데스크톱 NAS 인텔 N100 쿼드코어 CPU 8GB DDR5 RAM 2.5GbE M.2 NVMe 슬롯 2",
-          "price": 518180,
+          "price": 529780,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/HQWBcjot6ljv4GMuHZefdXV5U5WgkRliwUstvJmhtVFEPm90c1feBGnEe-GrDOn_eT_wUwlredhQ8sYq7JX2XhBJL9nm22XifFpcBevm575Wi5F3d8EQMUigGlyi41FdOkT0rALB_BHl41Or3X3QW3niCr-6gn9hR98nCHbedAxPb2i1NVx9Gp4NoJNqcQUAevytpixWVK4g7n5jMxkeBnCb0-EsaXulFe3NM0mcA1-yf-2Z9Mj_ivz3iRXgYB5jWRaXuEuKazT3DQJgktt9xyFSM3BnQlC0rpj-nh3IZIUbccMplrVkeFi833g9BmIOzAr-7KA67kpE5g303WvaU1kFK87hTBQrXiAWUVnZ4WE_XAXGYNNuOvtXGeQWnv72ULiCdTDpBMLVlfZ2qVN6dOLMNRQYJTdvY6rpJVV985ArogmFrsGJxQA4_uCrvG8YErJLXtrf0oNEFvHHMP0DwgE6BHRYMAFm9xQq6zsmBegtRVd4LV4Yy9bllvi3lsxxCesuXLsZtWO6XkY28ty6jrYjWpY4Kj-ZqA16c0N-BevmY2Y=",
+          "image": "https://ads-partners.coupang.com/image1/zufHg8LnV81vSdHLzpr8c-GtWhLr33qtEXa88ofVWqYZIV-pJgvYoLIUa2285KpbbHOobzlXNigjRPKMsj4aOBugKeDIQP3eXJnC9ifiSJVZedK09W0XgnQfgMRSySiqeUhh1McQ8p5zDk0Et1OpOqlrPzgJWy9jh2WZRgyoa4TqRJ6u1yH9L4PKPcLk3pid2QRYjuR1BAyFTP_-4S93c7_SghtNOxEod0XoJZwShhEuATQzKfLGzT14p_KnGbRlTmwCGVBsTKIKaGYe4NZH0XAWV2WB1iMEIFxK0oHxox3dYeyqiGBbtk310PtY1VxKucTLOjA0VsQ2hplhJGaWz0CWvA09Sk5w7Lh78HEP-uKFXqyp2kgZj_-m9Qm0nuzhhFgyzh7Y--bFw22CDvuxNFG-Q-UNxTslX6JNWRj2SitofFFpJuKH6-75HeKpMj__vBGLHIujk01yWMR2_oDtKaPtcf0-ohsGzv4V2yhkz-s_8AM2vIGx6JVE0zvGSo6AChJ5bD-E3S2MthNjCSrJHJ11XScxNLcr_ZAzCVwBb-lCeQ==",
           "url": "https://www.coupang.com/vp/products/8894406605"
-        },
-        {
-          "id": "9875843226",
-          "name": "UGREEN NASync DXP2800 GT NAS AMD Ryzen R2514",
-          "price": 606930,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/2kV6nghnqlj8cSpn2tCtRCW1b2x7Kqxntanejyw5m2GPCoqmGZxyYjO-a6VGbCx63oqwV3WyKUXIX4Se19UkRGoaACuv-SnGmrK20S3HO5LknmDksnfpk_ZwmG5p913s8Tv9DFRIfZPgsD2lZOIWVhxZaa2svYCgSuaOyhqtBP1JO1KFkOyKEIZDA2WSpMCtIcG-QcBKhLpTZJvQNYArvplcOvvKoA2iWG5nUceps5Z7yv349YmEunuNvZ-ROJFKsHobBJyPwDIq33_-Zjodt-baKMngnKC5DWxlJVs4AE0sDWsW973WISlEs_lUu-RCl51n3Ia-pnPJ_KFkzBYWuYt2ifiOXbdzV1SAvqVFR3Kb4X5GXiogoyz40XPFdOGPaEBfqZp10O67NbGwUmPxwWiflfLrhqV886d-L-m2J7SsfqNPlupU61ocj2VhIV49nAK4FQ744DNJPOLoWPwRm6WZqusJrI8fBjAbOyHsLmwLtd8lFu9t-YmMSh1N8uwxco-kVph4bqsT3wskomXh3-LpgrK3nwGyKTwoDZoigIlh0A==",
-          "url": "https://www.coupang.com/vp/products/9875843226"
         },
         {
           "id": "9333858747",
           "name": "유그린 고성능 나스 DXP 시리즈 NAS 2베이, DXP2800",
-          "price": 654130,
+          "price": 629280,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/BWJVO0kekdT058j-BfJ7UaCrKCb8xuwvvMwibQ6JzpuYnv005SpYn-7iEm2ajhDeJlBovCB5O2vojfpOKQP_gd9q7D89O72xrwGIcHbpiihij5YNhjxdRhYPo6WehYOQqkUjbe-MUlSmQcMg_Kq0qeipkHrKAsW273i6mMozhQivnEygOYiv3b1cDzouGorSo5E3nKYv2EHRGKUowShUtAc9aqSqT2VWBeGTCE8xAkaI63bACaCGxtik0fW1eXP5pWHl4AYiW9SCz7EKAY5BUQCbe3lkDEOht4NKsZ4_Xe2us5aQsQu__OlICisStO3T3fRuaOMW-wxWS-5_bNt1JP2ipzHd-BEf0E7ViOvCH3CITZnMCCFXJUMwrQZSXjTbK2oLIN8lzA-XVanzXDlTPDeTWlhZ7mTG7EJQpBV1yFO2iO72L9xbKGfgxb59AuCa8LZls9xXYXMmFblP4otnfwRVb6RHTxwFTrgpyti68caJLy0tAj2f2oWdzCPBRZHO-8HFAt2dXg==",
+          "image": "https://ads-partners.coupang.com/image1/MVvzMMFLCz8ZpM-uMRNqYwse_dCF-W2poKfLZvbaoDq2Zi8oGqKIxxRd1fjgrMcCBFnWqKt4sBec2TZ613A-qz8GbPP3WQMGao5NpPCEbg2HV9I6u4i3_dv_TSLXT2SKqI2wD6xXpwjzkDYBeGV5auiGRJpGJjo855B9qyCUmFz9FNVD8VmqgUGNe815mZLoxSMigm2xT1aDChShZzcYSI8Z5f2dsca1Y58Pwdnjr7rSN3PTugeNpJI9H11Z341zn8ujdQ0P-bD15YLrP-D9Qt7pEf8dHX-yFX2Q1QBfe889UIWMuKtErQQSHg5gMswVcChyrQhRVR2NSx3FJhnLHv7gpuVb_ve_dyw6CHdSDV0rCiL0rIi9AWm0VNV4Vl5eFwyxYK_XS7CK1taNJgMhzN7InTvWma9he5Kjb5Wy5F-k6daJucr383NQYIcHCob4GwqB7EC-J3rGu4PaJbiBLZo0gsk5Vu5o1mqqAuwPqBNxOWWWr3K0RO-0-pPu8YkfScbuMqkBJPg=",
           "url": "https://www.coupang.com/vp/products/9333858747"
         }
       ],
       "best": {
         "aliId": "1005012362427429",
         "coupangId": "8894406605",
-        "aliTotal": 953260,
-        "coupangPrice": 518180,
+        "aliTotal": 945560,
+        "coupangPrice": 529780,
         "verdict": "bad",
-        "diff": -435080,
-        "pct": -84
+        "diff": -415780,
+        "pct": -78
       }
     },
     "Edifier Comfo Base": {
@@ -2987,14 +2990,23 @@
       "model": "Osmo Mobile 7",
       "cat": "it",
       "why": "DJI 스마트폰 짐벌 인기 모델, 국내 정발가 대비 알리 DJI 스토어 차이 확인. 7P·SE와 구분. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-17T10:34:13.105Z",
+      "at": "2026-12-21T09:44:41.482Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
+          "id": "1005011961038251",
+          "title": "DJI Osmo Mobile 8/7P/7 짐벌 스태빌라이저 여행용 가방 휴대용 셀카 스틱 액세서리 보관용 숄더백 (하기비스)",
+          "price": 26750,
+          "orders": 9,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S863e8a587ecd430497293e2325a07a2cG.jpg",
+          "url": "https://ko.aliexpress.com/item/1005011961038251.html"
+        },
+        {
           "id": "1005013474248215",
           "title": "DJI Osmo Mobile 8/7P/7 짐벌 안정화 장치용 OM 자석 마운트, 양면 자석으로 제작되어 MagSafe 휴대폰에 빠르게 장착 가능",
-          "price": 27600,
+          "price": 28950,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7ea9a02dbef04d35b626a5865eee6d5ct.jpg",
@@ -3007,18 +3019,18 @@
           "name": "DJI Osmo Mobile 7 짐벌",
           "price": 71500,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/EdExiBb8tc9vtbcDEW2WfyM008GpVyc6ht3GUdO_1VPjgeXOk2HW5o0uMUdI7-DWvDeoNkCWorDcItycw3RMsGBoppt6hxXFH5tvpawxk38wCL93oTiqS4de3hem1uJMaOokCMJCkbjvLDicpzUbPctUvbt4ZER73EQK-W8UxsBRCDuN9MSADKCfVezC0BRe0VMh8XSqPAdwj49ZWmr8CZnvokdEeXtFBddRMhyHSVa_UXP0QZMRz2RKi4wnJF7XlYQ1-W8Egvh0szSYJijDUiIpYs0QjkFB3Zye6aEzLMCFIZmfVSMYN-vhb-s_nPmR9ME8ns-4PrHS6l0FkP7W-J0ADQ2jm10l2FzC2m3lnW9PQQueagmfGf5TOAcgrCDzlEZvfrIQ1I_YtSm2kbf1vPK4-cUkxy91RxwGdeFXj0HIkTKoUwnnf-XgLuL5CALchlH6rik1MMRoJt6msbG7EtjqNUtGF7-UMHYarPx0IQzru-oIIrQt-pttosk-j2tW-fNnukw2zljQ4Sz8NQgdFv1HDJQ=",
+          "image": "https://ads-partners.coupang.com/image1/WVDmIamVW9JMJrZ6WabUpxMfdP6weYKgE-PkSXounyNHl0XKg3cwYlL3yYOnz70Isn0hgDRfSxgpDlA0BUmg4AD8iAcSyfJ9KMjOGTC1ldQSEmXzI-U0tcs0pcbKcN14fRQO0RrVdbnC4-zrzVcpEsjxlhjUq8dZP9yDBbM8i3WpUYtwyf7rtho-nQFeFzOXPxOojmfjSbAMRm0_BP9GOLlv-oLd5a276Ph_HryyMKIOEgOk6Xe5JRvKCwCvqzMCBWAVm7yrRHzT07POJ85zDyVHvO2mLyU5n2b4x6YrwAA2ujO-pz9w9_77FhwXezYvOHFSnGc_Lopi9u6e1pZ9SbRZHk-p3tPOVRCRDFB5a2re9YNzj8zDtS7AHORr2okeW7hK-hftJ7Ly024oirPWaxJoFMxkDN9XftcAfSpet-KnWeqp96xCpxEL516CQ1niGHtR2mEiIwR7mNsnELIlrRN71KlnZV7NN26SFRCHJQBZ_63b7AcUEPw-vItLWODqLeHsQe_CVV4GRt7byOW8PazWaJpG",
           "url": "https://www.coupang.com/vp/products/9366718078"
         }
       ],
       "best": {
-        "aliId": "1005013474248215",
+        "aliId": "1005011961038251",
         "coupangId": "9366718078",
-        "aliTotal": 27600,
+        "aliTotal": 26750,
         "coupangPrice": 71500,
         "verdict": "good",
-        "diff": 43900,
-        "pct": 61
+        "diff": 44750,
+        "pct": 63
       }
     },
     "DJI Mic Mini": {
@@ -7287,5 +7299,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-21T02:40:49.985Z"
+  "updatedAt": "2026-12-21T09:44:45.632Z"
 }
