@@ -9781,13 +9781,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 55657,
+    "priceKrw": 49639,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9847,6 +9847,13 @@
         "from": 55821,
         "to": 55657,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 55657,
+        "to": 49639,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
