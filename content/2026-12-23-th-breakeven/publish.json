@@ -1,6 +1,6 @@
 {
-  "approved": false,
-  "approvedBy": "",
+  "approved": true,
+  "approvedBy": "운영자 \"게시해 (25일도 올려)\" 2026-12-21(미리보기 https://claude.ai/artifact/Ayg4b2wZA7UrNNUYjvGEbW 에서 글 전문·영상을 보여 준 뒤, 팀장 검수 게시 가능)",
   "schedule": "2026-12-23T02:22:00Z",
   "series": "2026-12-21-week-sns (사이트 소개 2/4 주 · 박싱데이 주간)",
   "plan": "2026-12-23 11:22 스레드. 본문은 draft.md '## 본문' 그대로. 팀장 검수 review.md.",
