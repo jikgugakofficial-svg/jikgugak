@@ -12,10 +12,8 @@ import datetime, json, os, subprocess, sys, wave
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-SLUG = 'ali-ugreen-7in1-usbc-hub'
-D = os.path.join(ROOT, 'content/2026-12-15-reel-intro-hubwin')
-OUT = os.path.join(D, 'publish')
-NAME = 'reel-intro-hubwin'
+# 편 고르기: REEL=x3pro python tools/tvc/intro_ad.py (안 주면 12/15 허브 편). 편마다 상품·폴더·화면 글자만 달라요.
+REEL = os.environ.get('REEL', 'hubwin')
 TRACK = os.path.join(ROOT, 'tools/tvc/music/mixkit/mixkit-729.mp3')
 BPM, BEATS = 109.05, 32
 BEAT = 60 / BPM
@@ -25,7 +23,7 @@ SR = 44100
 RNG = np.random.default_rng(15)
 
 # 화면 글자(금액 아님). 자막은 팀장 검수 뒤 고정: [시작 박, 끝 박, 첫 줄 [낱말, 박]…, 둘째 줄 [낱말, 박]…]
-TEXT = {
+TEXT_HUBWIN = {
     'name': '유그린 USB-C 허브', 'sub': '7in1 · 모델 CM512', 'over': '알리', 'overFull': '알리익스프레스',
     'pill0': '알리 일반가 기준', 'shipChip': '무료 배송', 'taxChip': '150달러 아래',
     'rows': [['모델명', 'CM512'], ['구성', '7in1'], ['모델·옵션', '일치']], 'foot': '',
@@ -40,6 +38,31 @@ TEXT = {
         [28, 99, [['관세까지', 28.4], ['더한', 28.8]], [['최종가,', 29.4], ['직구각', 29.9]]],
     ],
 }
+
+# 12/22 사이트 소개 2/4 "크게 싼 직구각": 에디파이어 X3 Pro (팀장 장면표 content/2026-12-22-reel-intro-x3pro/storyboard.md)
+TEXT_X3PRO = {
+    'name': '에디파이어 X3 Pro', 'sub': '노이즈캔슬링 무선 이어폰', 'over': '알리', 'overFull': '알리익스프레스',
+    'pill0': '알리 일반가 기준', 'shipChip': '무료 배송', 'taxChip': '150달러 아래',
+    'rows': [['모델명', 'X3 Pro'], ['사양', 'ANC · BT 5.4'], ['모델·옵션', '일치']], 'foot': '',
+    'caps': [
+        [0, 3.9, [['X3 Pro', 0.15], ['이어폰,', 0.3]], [['다', 0.8], ['더하면', 1.0], ['얼마?', 1.2]]],
+        [4, 6.9, [['하나씩', 4.1], ['더해요', 4.5]], [['배송비', 5.0], ['0원', 5.5]]],
+        [7, 9.9, [['세금도', 7.1], ['0원', 7.5]], [['한도', 8.0], ['150달러', 8.3], ['안', 8.6]]],
+        [10, 13.8, [['다', 10.1], ['더해도', 10.5], ['그대로', 10.9]], [['알리가', 12.0], ['더 싸요', 12.5]]],
+        [14, 17.8, [['X3 Pro끼리', 14.1]], [['맞춰 봤어요', 15.0]]],
+        [18, 22.8, [['배송은', 18.1], ['1~3주', 18.5]], [['쿠팡은', 20.0], ['구매대행', 20.5]]],
+        [23, 27.8, [['링크', 23.2], ['붙이고', 24.5]], [['바로', 25.5], ['판정', 26.0]]],
+        [28, 99, [['관세까지', 28.4], ['더한', 28.8]], [['최종가,', 29.4], ['직구각', 29.9]]],
+    ],
+}
+
+REELS = {
+    'hubwin': ('ali-ugreen-7in1-usbc-hub', 'content/2026-12-15-reel-intro-hubwin', 'reel-intro-hubwin', TEXT_HUBWIN),
+    'x3pro': ('ali-edifier-x3-pro', 'content/2026-12-22-reel-intro-x3pro', 'reel-intro-x3pro', TEXT_X3PRO),
+}
+SLUG, _dir, NAME, TEXT = REELS[REEL]
+D = os.path.join(ROOT, _dir)
+OUT = os.path.join(D, 'publish')
 
 
 def facts():

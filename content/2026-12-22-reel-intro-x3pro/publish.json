@@ -1,0 +1,38 @@
+{
+  "approved": false,
+  "approvedBy": "",
+  "schedule": "2026-12-22T03:25:00Z",
+  "series": "2026-12-21-week-sns (사이트 소개 릴스 2/4)",
+  "note": "12/22(화) 12:25 릴스 · 사이트 소개 2/4 \"크게 싼 직구각\". 에디파이어 X3 Pro(ali-edifier-x3-pro), 17.6초(109.05 BPM 32박), 12/15와 같은 틀·곡(Mixkit \"Pop Track 03\"). 굽기 REEL=x3pro DATE=MM.DD python -I tools/tvc/intro_ad.py. 사진은 알리 제휴 API 이미지에서 배너·워터마크를 지우고 상품만 남김. 12/21 값: 알리 33,089 · 배송 0 · 세금 0 · 쿠팡 69,950 · 36,861원 쌈.",
+  "livecheck": {
+    "checkBy": "2026-12-22 11:40 KST 전",
+    "items": [
+      {
+        "what": "그날 빌드 판정",
+        "url": "npm run build → dist/live.json ali-edifier-x3-pro (intro_ad.py가 스스로 확인하고 아니면 멈춤)",
+        "expect": "verdict good · 배송비 0 · 세금 0 · 150달러 아래",
+        "inText": "화면 \"직구각\" 도장 · \"쿠팡보다 ○원 쌈\""
+      },
+      {
+        "what": "쿠팡 비교 상품이 X3 Pro 단품 · 판매자 상품(로켓·공식 아님)",
+        "url": "products.json domesticCheckUrl(일반 주소 9543665355, 15초 간격). 막히면 /api/coupang 상품명으로 단품만 확인(productUrl은 열지 않음)",
+        "expect": "X3 Pro 한 개, 판매자 상품",
+        "inText": "자막 \"쿠팡은 구매대행\" · 캡션 셋째 줄과 💡 줄(못 보면 caption.md 게시 메모의 대체 문장으로)"
+      },
+      {
+        "what": "알리 판매 중 · 무료 배송 · 공식 스토어",
+        "url": "products.json overseasCheckUrl(일반 주소 1005008524813010) 또는 /api/item",
+        "expect": "판매 중, 무료 배송, Edifier Official Store",
+        "inText": "화면 \"무료 배송\" · 캡션 \"알리의 에디파이어 공식 스토어\""
+      }
+    ],
+    "ifChanged": "셋 다 맞으면 DATE=12.22로 다시 구워 sync_check 뒤 approved true(운영자가 이 묶음 승인 때 금액 바꿔 넣기를 허락한 경우). 하나라도 틀리면 올리지 않음."
+  },
+  "channels": {
+    "reels": {
+      "video": "publish/reel-intro-x3pro.mp4",
+      "text": "X3 Pro 이어폰, 다 더하면 얼마? #광고\n\n에디파이어 X3 Pro를 알리의 에디파이어 공식 스토어와 쿠팡에서 같은 모델로 견줘 봤어요.\n알리는 무료 배송이고, 물건값이 150달러 아래라 관세·부가세가 0원이에요. 그래서 일반가가 그대로 최종가예요.\n쿠팡에서 비교한 상품은 공식 판매가 아니라 해외 구매대행 판매자 상품이었어요. 금액은 영상 끝 날짜 기준이에요.\n\n쿠팡에 있다고 국내가 쌀 거라 보지 말고, 누가 파는 상품인지부터 보세요.\n\n① 모델명 X3 Pro, ANC·블루투스 5.4 사양이 같은지 먼저 맞췄어요\n② 알리 가격은 첫 구매 할인을 뺀 일반가예요\n③ 알리는 색마다 값이 달라서 결제 화면에서 색과 가격을 다시 보세요. 배송은 1~3주예요\n\n💡 쿠팡에 있어도 구매대행 상품이면 직구보다 비쌀 수 있어요.\n📌 결제 전에 꺼내 보게 저장해 두세요.\n\n직구각 링크로 구매하면 수수료를 받을 수 있어요(구매가는 같아요).\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#에디파이어 #무선이어폰 #알리익스프레스 #해외직구 #직구각",
+      "shareToFeed": true
+    }
+  }
+}
