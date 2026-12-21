@@ -138,8 +138,8 @@ def main():
 
 TEMPLATE = '''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>직구각 12월 셋째 주 게시 미리보기</title>
-<meta name="claude:search" content="직구각의 다음 주 홍보 글 묶음을 한 번에 훑어보는 미리보기 페이지예요. 요일별로 스레드 글, 블로그 글, 릴스 영상과 캡션이 실제 게시될 문장 그대로 들어 있고, 팀장 검수 결과가 글마다 표시돼요. 주간 콘텐츠 승인용 검토 문서예요.">
+<title>직구각 12월 넷째 주 게시 미리보기</title>
+<meta name="claude:search" content="직구각의 이번 주 홍보 글 묶음을 한 번에 훑어보는 미리보기 페이지예요. 요일별로 스레드 글, 블로그 글, 릴스 영상과 캡션이 실제 게시될 문장 그대로 들어 있고, 팀장 검수 결과가 글마다 표시돼요. 주간 콘텐츠 승인용 검토 문서예요.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
 :root{ /* 한 줄 흐름: 요약 → 바뀐 것 → 요일별 카드(글 그대로) → 게시 날 확인 */
