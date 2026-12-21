@@ -211,12 +211,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.20 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 9798,
-    "domesticKrw": 15720,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 13,220 + 배송비 ₩2,500",
+    "domesticKrw": 14540,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,040 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -239,13 +239,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.25",
-        "field": "priceKrw",
-        "from": 11604,
-        "to": 11680,
-        "source": "아이허브 화면(매니저 저녁)"
-      },
       {
         "at": "2026.11.26",
         "field": "domesticKrw",
@@ -307,6 +300,13 @@
         "field": "domesticKrw",
         "from": 13730,
         "to": 15720,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 15720,
+        "to": 14540,
         "source": "쿠팡"
       }
     ]
@@ -5115,11 +5115,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.12.18 쿠팡 자동",
+    "checkedAt": "2026.12.21 쿠팡 자동",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
-    "domesticKrw": 311380,
+    "domesticKrw": 310250,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0FQFB8FMG",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9024163013",
@@ -5191,6 +5191,13 @@
         "field": "domesticKrw",
         "from": 291500,
         "to": 311380,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "domesticKrw",
+        "from": 311380,
+        "to": 310250,
         "source": "쿠팡"
       }
     ]
@@ -9865,13 +9872,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 26727,
+    "priceKrw": 27935,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9932,6 +9939,13 @@
         "from": 26806,
         "to": 26727,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 26727,
+        "to": 27935,
+        "source": "알리"
       }
     ]
   },
@@ -10000,13 +10014,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.21 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 38830,
+    "priceKrw": 34633,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10066,6 +10080,13 @@
         "from": 38945,
         "to": 38830,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.21",
+        "field": "priceKrw",
+        "from": 38830,
+        "to": 34633,
+        "source": "알리"
       }
     ]
   },

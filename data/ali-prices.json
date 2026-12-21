@@ -355,27 +355,27 @@
     },
     "ali-haylou-mori-pro": {
       "itemId": "1005007398627941",
-      "at": "2026-12-17T16:58:29.982Z",
+      "at": "2026-12-21T02:41:50.050Z",
       "recordedKrw": 26727,
       "found": true,
-      "apiPrice": 26727,
-      "result": "same"
+      "apiPrice": 27935,
+      "result": "applied"
     },
     "ali-huion-inspiroy-2-m-h951p": {
       "itemId": "1005005245280093",
-      "at": "2026-12-17T16:58:30.835Z",
+      "at": "2026-12-21T02:41:52.527Z",
       "recordedKrw": 96699,
       "found": true,
-      "apiPrice": 96699,
-      "result": "same"
+      "apiPrice": 81513,
+      "result": "held"
     },
     "ali-xppen-deco-mini7-v2": {
       "itemId": "1005005297758401",
-      "at": "2026-12-17T21:31:56.547Z",
+      "at": "2026-12-21T02:41:53.240Z",
       "recordedKrw": 38830,
       "found": true,
-      "apiPrice": 38830,
-      "result": "same"
+      "apiPrice": 34633,
+      "result": "applied"
     },
     "ali-haylou-s40-anc": {
       "itemId": "1005009390995992",
@@ -400,5 +400,5 @@
       "note": "not_found"
     }
   },
-  "updatedAt": "2026-12-20T22:52:12.426Z"
+  "updatedAt": "2026-12-21T02:41:53.654Z"
 }
