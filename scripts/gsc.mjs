@@ -62,7 +62,7 @@ export async function collect(key, urls, today = new Date()) {
   }
   // 페이지마다 구글에 실렸는지(하루 한도 2,000번, 우리는 약 130번)
   const list = []; const todo = [...urls]; let fatal = null;
-  await Promise.all(Array.from({ length: 5 }, async () => {
+  await Promise.all(Array.from({ length: 12 }, async () => {
     while (todo.length && !fatal) {
       const u = todo.shift();
       try {

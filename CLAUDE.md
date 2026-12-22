@@ -28,7 +28,7 @@
 - **상품 후보:** 웹 검색 먼저(10/27 운영자): product-scout가 직구가 싸다는 근거가 있는 상품을 `data/candidates.json`(source:"web")에 → 매니저가 브라우저로 쿠팡 최저가(로켓직구 포함)·알리 일반가·같은 옵션 확인 → 통과하면 등록(A안), API가 가격을 이어서 갱신. API 자동 발굴(시간당 2개)은 보조. 새 상품 쿠팡 링크는 Actions coupang mode=deeplink/links.
 - 홍보: `content/YYYY-MM-DD-주제/`(brief·blog·instagram·reel·threads·cards·review·publish.json), 카드 `tools/cards/render.mjs`, 영상 `tools/tvc/`, 게시 `tools/publish/`(README), 네이버 키트 `tools/publish/naver/kit.py`.
 - 방문자 의견: 의견 창(`public/assets/app.js`) → `api/feedback.js`가 Upstash Redis에 저장(1년 자동 삭제) → `/admin`(ADMIN_KEY)에서 확인, 구매 링크 클릭도 여기. 환경 변수: KV_REST_API_URL·KV_REST_API_TOKEN·ADMIN_KEY(선택 RESEND_API_KEY).
-- 구글 검색 숫자: `scripts/gsc.mjs` → `content/_insights/gsc.json`(매일 06:20, 12/22 운영자 "연결하자"). 아침 점검·주간 계획은 이 파일의 `history` 마지막 줄(실린 쪽·7일 노출·클릭)을 숫자 칸에 적고, `alert`에 글이 있으면 보고 맨 위에 적어요. 파일이 없으면 아직 연결 전. 열쇠는 GitHub Secrets에만.
+- 구글 검색 숫자: `scripts/gsc.mjs` → `content/_insights/gsc.json`(매일 06:20, 12/22 운영자 "연결하자"). 아침 점검·주간 계획은 이 파일의 `history` 마지막 줄(실린 쪽·7일 노출·클릭)을 숫자 칸에 적고, `alert`에 글이 있으면 보고 맨 위에 적어요. 열쇠는 GitHub Secrets에만. `settings.json` `googleVerification`의 두 번째 글자는 읽기용 계정의 소유 확인용이라 지우면 기록이 끊겨요.
 - 확인: `npm test`(계산) → `npm run build` → `node scripts/audit.mjs`(점검). 배포는 main에 push하면 Vercel이 자동으로 해요.
 - **차단 장치(11/6):** ① push 전 자동 검사 `.githooks/pre-push`가 위 세 단계를 돌리고 실패·🔴면 push를 멈춰요(새 작업 환경마다 `git config core.hooksPath .githooks` 한 번). ② Claude Code 훅 `.claude/settings.json` → `.claude/hooks/guard.mjs`가 제휴 링크 열기(브라우저 이동·웹 읽기·curl 등)와 `git push --force`·`git reset --hard`를 실행 전에 막아요. 막히면 이유를 읽고 다른 방법으로 해요. 장치를 끄거나 우회하지 않아요. 브라우저에서 화면의 링크를 '클릭'하는 건 장치가 못 막으니 규칙 1을 계속 지켜요.
 

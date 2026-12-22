@@ -36,7 +36,7 @@ claude.ai에 남은 두 개는 python·gh가 필요해서 옮기지 않았어요
 | `coupang.yml` | 매시 41분, 실적 매일 09:20 | 등록 상품 가격 자동 반영, 후보 발굴, 사진 채우기, 실적 |
 | `publish.yml` | 매시 07분 + 09:23·11:23·12:23·12:26·17:53·20:23 | 승인된 `publish.json` 게시(인스타·릴스·스레드·스토리), 직전 환율 확인. 예약 실행이 가끔 늦거나 빠짐 → status.md 7장 수동 실행 |
 | `insights.yml` | 매일 23:10 | SNS 성과 → `content/_insights/latest.json` |
-| `gsc.yml` | 매일 06:20 | 구글 서치 콘솔 숫자(색인된 쪽·페이지별 상태·노출·클릭) → `content/_insights/gsc.json`. 공식 API로 읽기만. GitHub Secrets `GSC_SERVICE_ACCOUNT`가 있어야 돎(운영자 연결 기다림, 12/22) |
+| `gsc.yml` | 매일 06:20 | 구글 서치 콘솔 숫자(색인된 쪽·페이지별 상태·노출·클릭) → `content/_insights/gsc.json`. 공식 API로 읽기만. GitHub Secrets `GSC_SERVICE_ACCOUNT`로 돎(12/22 연결됨, 읽기용 계정은 서치 콘솔 소유자) |
 | `indexnow.yml` | 매일 12:10 | 오늘 고친 페이지를 IndexNow에 알림 |
 | `refresh-tokens.yml` | 매주 월 10:00 | Meta 게시 토큰 갱신 |
 | `fetch-assets.yml` | `content/_assets/request.txt` 푸시 때·수동 | 상품 사진(제휴 제공 이미지) 내려받기(카드·캡처용) |
