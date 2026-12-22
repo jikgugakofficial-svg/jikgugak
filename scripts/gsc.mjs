@@ -21,12 +21,12 @@ export function parseKey(raw) {
   return k;
 }
 
-export function makeJwt(key, now = Math.floor(Date.now() / 1000)) {
-  const head = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64({ iss: key.client_email, scope: 'https://www.googleapis.com/auth/webmasters.readonly', aud: TOKEN_URL, iat: now, exp: now + 3600 })}`;
+export function makeJwt(key, now = Math.floor(Date.now() / 1000), scope = 'https://www.googleapis.com/auth/webmasters.readonly') {
+  const head = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64({ iss: key.client_email, scope, aud: TOKEN_URL, iat: now, exp: now + 3600 })}`;
   return `${head}.${createSign('RSA-SHA256').update(head).sign(key.private_key, 'base64url')}`;
 }
 
-async function call(url, opt, what) {
+export async function call(url, opt, what) {
   for (let i = 0; ; i++) {
     const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(30000) });
     const j = await r.json().catch(() => ({}));

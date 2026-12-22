@@ -1,0 +1,24 @@
+# 한 번만 쓰는 작업: 서치 콘솔 읽기용 계정의 사이트 소유 확인(12/22 운영자 "소유자로 해"). 끝나면 지워요.
+name: gsc-verify
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        type: choice
+        options: [token, verify]
+        required: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+          STEP: ${{ inputs.step }}
+        run: node scripts/gsc-verify.mjs "$STEP"
