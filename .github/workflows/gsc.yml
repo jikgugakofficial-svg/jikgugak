@@ -1,0 +1,31 @@
+# 구글 서치 콘솔 숫자(색인된 쪽·노출·클릭)를 공식 API로 읽어 content/_insights/gsc.json 에 기록해요(읽기만 해요).
+# 매일 06:20 KST. 열쇠는 GitHub Secrets GSC_SERVICE_ACCOUNT 에만 있어요(없으면 아무것도 안 하고 끝나요).
+name: gsc
+on:
+  schedule:
+    - cron: '20 21 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gsc
+jobs:
+  gsc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Read Search Console
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: node scripts/gsc.mjs
+      - name: Save
+        run: |
+          git config user.name "jikgugak-bot"
+          git config user.email "jikgugak.official@gmail.com"
+          git add content/_insights/gsc.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "구글 검색 숫자 기록 [skip ci]" && git pull --rebase && git push)
