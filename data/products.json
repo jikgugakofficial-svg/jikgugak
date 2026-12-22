@@ -10,10 +10,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynB86MpNI",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-omega-3-premium-fish-oil-100-fish-gelatin-softgels-1-100-mg-per-softgel/62118",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-omega3-premium-100",
     "name": "캘리포니아골드뉴트리션 오메가3 프리미엄 피쉬 오일 100정",
-    "priceKrw": 16362,
+    "priceKrw": 16685,
     "domesticKrw": 31170,
     "domesticSource": "쿠팡 1개, 무료배송",
     "risks": [
@@ -72,6 +72,13 @@
         "from": 16244,
         "to": 16362,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 16362,
+        "to": 16685,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -86,10 +93,10 @@
     "domesticUrl": "https://link.coupang.com/a/ibpAfOIwSW",
     "buyUrl": "https://kr.iherb.com/pr/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-240-tablets-100-mg-per-tablet/16567",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-doctors-best-magnesium-240",
     "name": "닥터스베스트 고흡수 마그네슘 240정 (1정당 100mg)",
-    "priceKrw": 27659,
+    "priceKrw": 23975,
     "domesticKrw": 18790,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(무료배송)",
     "risks": [
@@ -114,13 +121,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 23560,
-        "to": 18960,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.13",
         "field": "domesticKrw",
@@ -197,6 +197,13 @@
         "from": 27460,
         "to": 27659,
         "source": "아이허브 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 27659,
+        "to": 23975,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -211,10 +218,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
-    "priceKrw": 9798,
+    "priceKrw": 9992,
     "domesticKrw": 14540,
     "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,040 + 배송비 ₩2,500",
     "risks": [
@@ -308,6 +315,13 @@
         "from": 15720,
         "to": 14540,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 9798,
+        "to": 9992,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -616,10 +630,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9pSRP2",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-qcy-t13-earbuds",
     "name": "QCY T13 무선 블루투스 이어폰",
-    "priceKrw": 28639,
+    "priceKrw": 28698,
     "domesticKrw": 22660,
     "domesticSource": "쿠팡 화이트, 무료배송 · 11/3 확인",
     "buyUrl": "https://s.click.aliexpress.com/e/_c421DlQp",
@@ -644,20 +658,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 25306,
-        "to": 25235,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 25235,
-        "to": 25293,
-        "source": "알리"
-      },
       {
         "at": "2026.11.17",
         "field": "priceKrw",
@@ -734,6 +734,13 @@
         "from": 28737,
         "to": 28639,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 28639,
+        "to": 28698,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -1339,10 +1346,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynCah38Cq",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-gold-standard-100-whey-protein-double-rich-chocolate-5-05-lb-2-29-kg/27509",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-on-gold-standard-whey-5lb",
     "name": "옵티멈 골드 스탠다드 100% 웨이 프로틴 2.27kg",
-    "priceKrw": 162442,
+    "priceKrw": 165648,
     "domesticKrw": 137500,
     "domesticSource": "쿠팡 해외 판매자 1개, 쿠폰가(10월 쿠폰, 기간 한정)·무료배송",
     "risks": [
@@ -1393,6 +1400,13 @@
         "from": 164595,
         "to": 162442,
         "source": "아이허브"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 162442,
+        "to": 165648,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -1777,10 +1791,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4fhASy",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-qcy-h3-anc-headphones",
     "name": "QCY H3 ANC 노이즈캔슬링 헤드폰",
-    "priceKrw": 43471,
+    "priceKrw": 43506,
     "domesticKrw": 40870,
     "domesticSource": "쿠팡 로켓배송 화이트 일반판매가 · 11/23 확인",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EydPsOg4Uc4qLmGyI22dVeyiRAGQdhn97ikfmRL8tCkQDasFnWX7stpAXWtLzOa0br0xccZYUZagKETm0o3ZCTR9H8NF1junybBgi4C85g9Lsmrl8TJssO58E3IWPx9oCcQoDSyuvNoYioaYb46pzUx97vgGu0RqIIpFnXhsE6shbjp05jQomWWzAaufzwbnqjkbm23nRakjJH68rfB6YCxEgyTse2diDoKpkCl2kyDVYlbDKDnKukKpSbHMqOzrs8NEm4RA2U5iB4ghrMGkxIV3mrSbZ2bRPcgjeLQjtltiAjlJsJ01eDyaIEnvJ9WBPoFNAUvbLV6cjnKaWNKJCxAclbo0OcnkXYG4uIKQAXeW8CqiDQJvL50HH8ZSrgTWse8zNCV4WpanUqPCMG7IDuGYoZoPFcDvgGZL14Pvu5ldQGU9pkiHDVtfW1A63XjSfKOPX59fJEfpUopwLThnvTVpfeB3xfg91wTPHKZKFDNFhepq5cOkx5m9KgajG5TW8HL8k7rD4uoD7Eua7lYSyiVe9stO2NZzUVwpKuVpSP7vdl5xNxzwNzHF4cdjahxE4df0FxYoVP5zXZDr5XRTq0EIYWofUZ3RWTzGsWV2eoPzQSBhUA8zHlAo8eOJX9pYP37anAAspnN4m717V2hh8A84mLPBOxudjsrGuVvzNG7BuQzCkk6mWzjJfa1iZd7k3VtStmwCC83l2",
@@ -1875,6 +1889,13 @@
         "from": 44044,
         "to": 43471,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 43471,
+        "to": 43506,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -2101,10 +2122,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4E65Iq",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/88819",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-magnesium-glycinate-180",
     "name": "나우푸드 마그네슘 글리시네이트 180정 (1정당 100mg)",
-    "priceKrw": 20927,
+    "priceKrw": 21340,
     "domesticKrw": 24360,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2129,20 +2150,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 21190,
-        "to": 25850,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 25850,
-        "to": 22890,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.13",
         "field": "domesticKrw",
@@ -2219,6 +2226,13 @@
         "from": 24619,
         "to": 20927,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 20927,
+        "to": 21340,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2233,14 +2247,13 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4M1Kii",
     "buyUrl": "https://kr.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-sr-omega3-triple-180",
     "name": "스포츠리서치 오메가3 피쉬 오일 트리플 스트렝스 180정",
-    "priceKrw": 73742,
+    "priceKrw": 75197,
     "domesticKrw": 57010,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
-      "12.16 기준 아이허브 품절이에요(재입고 날짜 미정)",
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
       "₩40,000 이상이라 배송비 없음"
@@ -2262,27 +2275,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 61770,
-        "to": 48960,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 48960,
-        "to": 61210,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 61210,
-        "to": 48720,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.14",
         "field": "domesticKrw",
@@ -2359,6 +2351,13 @@
         "from": 74720,
         "to": 73742,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 73742,
+        "to": 75197,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2373,10 +2372,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4TgU9I",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-jarro-dophilus-eps-120-veggie-caps-5-billion-cfu-per-capsule/7006",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-dophilus-eps-120",
     "name": "자로우 도피러스 EPS 유산균 100억 CFU 120캡슐",
-    "priceKrw": 43845,
+    "priceKrw": 44710,
     "domesticKrw": 31880,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2402,13 +2401,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "domesticKrw",
-        "from": 37240,
-        "to": 32880,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.12",
         "field": "domesticKrw",
@@ -2485,6 +2477,13 @@
         "from": 43530,
         "to": 43845,
         "source": "아이허브 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 43845,
+        "to": 44710,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2499,10 +2498,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD4ZOXZY",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-1-billion-cfu-60-veggie-capsules/68259",
     "sample": false,
-    "checkedAt": "2026.12.16 아이허브 화면 매니저 오전",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-fem-dophilus-1b-60",
     "name": "자로우 펨도필러스 10억 CFU 60캡슐",
-    "priceKrw": 38123,
+    "priceKrw": 38875,
     "domesticKrw": 30560,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2528,13 +2527,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.10",
-        "field": "domesticKrw",
-        "from": 30930,
-        "to": 37270,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.11",
         "field": "domesticKrw",
@@ -2611,6 +2603,13 @@
         "from": 45444,
         "to": 38123,
         "source": "아이허브"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 38123,
+        "to": 38875,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2625,10 +2624,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD45qsuq",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-milk-thistle-extract-300-mg-200-veg-capsules/13870",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-silymarin-300-200",
     "name": "나우푸드 밀크시슬 추출물 300mg 200캡슐",
-    "priceKrw": 32976,
+    "priceKrw": 33626,
     "domesticKrw": 28060,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2653,13 +2652,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 29650,
-        "to": 26380,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.14",
         "field": "domesticKrw",
@@ -2736,6 +2728,13 @@
         "from": 33413,
         "to": 32976,
         "source": "아이허브"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 32976,
+        "to": 33626,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2750,10 +2749,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5dJ9Ai",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-l-arginine-1-000-mg-120-tablets/411",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-l-arginine-1000-120",
     "name": "나우푸드 L-아르기닌 1000mg 120정",
-    "priceKrw": 23080,
+    "priceKrw": 23535,
     "domesticKrw": 21920,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2847,6 +2846,13 @@
         "from": 18070,
         "to": 21920,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 23080,
+        "to": 23535,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2861,10 +2867,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5jYuey",
     "buyUrl": "https://kr.iherb.com/pr/jarrow-formulas-fem-dophilus-60-veggie-capsules/9346",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-fem-dophilus-5b-60",
     "name": "자로우 펨도필러스 50억 CFU 60캡슐",
-    "priceKrw": 57431,
+    "priceKrw": 58564,
     "domesticKrw": 37740,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -2959,6 +2965,13 @@
         "from": 32420,
         "to": 37740,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 57431,
+        "to": 58564,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -2973,10 +2986,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5pzYI0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-zinc-50-mg-250-tablets/883",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-zinc-50-250",
     "name": "나우푸드 아연 50mg 250정",
-    "priceKrw": 11764,
+    "priceKrw": 11996,
     "domesticKrw": 11260,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -3001,13 +3014,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "domesticKrw",
-        "from": 11170,
-        "to": 13630,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.12",
         "field": "domesticKrw",
@@ -3084,6 +3090,13 @@
         "from": 14023,
         "to": 11764,
         "source": "아이허브"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 11764,
+        "to": 11996,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -3098,10 +3111,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5wLhiC",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-fish-softgels/96436",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-ultra-omega3-180",
     "name": "나우푸드 울트라 오메가3 (EPA 500·DHA 250) 180정",
-    "priceKrw": 46177,
+    "priceKrw": 47089,
     "domesticKrw": 42640,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -3195,6 +3208,13 @@
         "from": 39650,
         "to": 42640,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 46177,
+        "to": 47089,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -3209,10 +3229,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5CH0OO",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-magnesium-caps-400-mg-180-veg-capsules/662",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-magnesium-caps-400-180",
     "name": "나우푸드 마그네슘 캡 400mg 180캡슐",
-    "priceKrw": 15692,
+    "priceKrw": 16003,
     "domesticKrw": 17140,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -3237,27 +3257,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 15970,
-        "to": 19850,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 19850,
-        "to": 17570,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "domesticKrw",
-        "from": 17570,
-        "to": 15890,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.14",
         "field": "domesticKrw",
@@ -3334,6 +3333,13 @@
         "from": 18461,
         "to": 15692,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 15692,
+        "to": 16003,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -3348,10 +3354,10 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
-    "priceKrw": 29346,
+    "priceKrw": 29926,
     "domesticKrw": 36470,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
@@ -3445,6 +3451,13 @@
         "from": 36460,
         "to": 36470,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 29346,
+        "to": 29926,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -3591,10 +3604,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau662nWai",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-edifier-m90-speaker",
     "name": "에디파이어 M90 블루투스 스피커 (블랙)",
-    "priceKrw": 295735,
+    "priceKrw": 206954,
     "domesticKrw": 259000,
     "domesticSource": "쿠팡, 한국 정발 블랙, 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dqtHwHUNvoNtEzQGMfrvzRbufrwqXTbeQ1kju0nMKIMZ8VlgA1MUzhJpkE9B3OlKxCSdVypmqfxCo7GaDyl9I3dIYqB3VolglpYSMPPSNXh01oNgrs6NmHnK0DxlkvANTtQZvGuzfgrC6BoR4nnsui8CxFa5AjN2nt2Qgnc9mMkYcsst4DVWMdzCkG19uVBmkFpCFp2lD2x6sG4XNWp5lHGLk0tj0Y5nty9X67l65e7r5XMKxhjBxVSalcCG4ofW8oDQdfW4rgb1iyeuGaZZowV1hA0Au93itWziAhFu88XI0UkNj32bIN3PeudS2EYC7T7BDN1YTu3HtHvsbDqG7YSzWw7Ls6QOQZKisnQjGehbB4dZex5Nxu0IIQAGq5TlLFSH5S3EJfApYSUbTyCROZHtB9iFDaW9Fi33INvDupzSCu8tnh73jih1PZS7gjqLlBQeNPlnd0dy3jgSWuWTQbjVOSBUCyBfsqLZ89Q6iHfOpfJIs4JwMUUozlTBU1UKNJp7eVGKMK8nl2nSmq9LpobgyxCy4WotKbEqzWqU5ibQJ3bmrxPEwNYSLDzNHHve3sDBTbFv632Jw7cPSuPcNuSo1JXIgLlxkt3ItA7ZnxLSlCg1kZPXZZdaStc52PmqxZuQtEGeDWx0DhqPrQeliYeNFPLeRFPrA2qb0s6zHShJ2j9iiogzOPvCoWjIPkK5dK24xJYbSJoT",
@@ -3606,7 +3619,7 @@
     ],
     "summary": [
       "에디파이어 공식 스토어 블랙과 쿠팡 한국 정발 블랙, 같은 M90끼리 비교했어요.",
-      "알리 일반가가 면세 한도(150달러)를 넘어 관세·부가세가 붙으면 쿠팡 정발보다 {diff} 비싸요. 정발은 국내 A/S도 돼요.",
+      "알리 일반가가 면세 한도(150달러)를 조금 넘어 관세·부가세가 붙어요. 세금까지 더하면 쿠팡 정발보다 {diff}({pct})만 싸요. 정발은 국내 A/S도 돼요.",
       "알리가 {beKrw} 아래로 내려가면 직구각이에요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9481089707?itemId=28228883961",
@@ -3621,27 +3634,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.16",
-        "field": "priceKrw",
-        "from": 219291,
-        "to": 219902,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 219902,
-        "to": 220631,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 220631,
-        "to": 219075,
-        "source": "알리"
-      },
       {
         "at": "2026.11.19",
         "field": "priceKrw",
@@ -3718,6 +3710,13 @@
         "from": 296611,
         "to": 295735,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 295735,
+        "to": 206954,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -3731,10 +3730,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
-    "priceKrw": 127806,
+    "priceKrw": 127908,
     "domesticKrw": 125900,
     "domesticSource": "쿠팡, 앤커코리아 정식 판매, 로켓 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyL4rsYxgLtV6Ru80gIl84olqj7MqbXORZdtnSCkc1fvhaVYL3WQPOuK6RPBRJpPloZT443BW2P7SVnVyA1hxaTVY0akq9NtinwUFXLh0OfyFvczv4skIoGQyS9ovGW0CLUbRBkiX1Ox100yzPvTwKTLniRvZ87HjEEp3RVOQ3iEldkPHIsJCmqyZKbuEk08kvs131sTMH6aMViXej9ASVt8Fsn7YH65HHIWrjqngwCAdQHj9TLqgHrSskXMYKvHIUmWkZ8EuQkTmUyhrCMVRokKlTg0PEdhtQuyrlpRIwdxCwsDkLp1PFNbXOGPDFl6zE07wTOVfOrgioJKEVmYFIFS4QcFRvcRuIoaAAW4AgXm8okwh7KOOt5g9zPHSXrRSQd9Z6NxRsk7qRRh6K1hOVFoa9fJ39aPlgMstrQIK7tq6xOFbe1lYrjYRbVwjJVQFiHGYlOVmnef9kVdwPiKTAiltxBUTOW7HtysWwBclftGpd1ilJlkjJXIxqslFiTivUAbzP7gwHE5kvjG3JhsIDMZeSO1LcgbPphODoBerRWTd15Lg3Tj7zkmChDZSyKJ03pXFSmsWVD4F2QosZrcpliSlB8eUlDAvdRvqUatPK0uNWpgfXOc7QFIGpaAqaLCJa4Nyd74NK2XnJCgj6br2gV1ocMTtVwvS9aR0CEz5gqdYPQClgv0YYjUyYXHMD1m2Vrr2IljPdxjZ",
@@ -3829,6 +3828,13 @@
         "from": 128937,
         "to": 127806,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 127806,
+        "to": 127908,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -3842,10 +3848,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
-    "priceKrw": 67582,
+    "priceKrw": 67610,
     "domesticKrw": 114360,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
@@ -3942,6 +3948,13 @@
         "from": 92210,
         "to": 114360,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 67582,
+        "to": 67610,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -3956,10 +3969,10 @@
     "domesticUrl": "https://link.coupang.com/a/ib10yTQTrU",
     "buyUrl": "https://kr.iherb.com/pr/california-gold-nutrition-coq10-usp-grade-ubiquinone-100-mg-360-veggie-capsules/95215",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-coq10-100-360",
     "name": "캘리포니아골드뉴트리션 CoQ10 유비퀴논 100mg 360캡슐",
-    "priceKrw": 58273,
+    "priceKrw": 59423,
     "domesticKrw": 113400,
     "domesticSource": "쿠팡 해외 판매자 1개, 무료배송",
     "risks": [
@@ -4026,6 +4039,13 @@
         "from": 59046,
         "to": 58273,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 58273,
+        "to": 59423,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -4039,10 +4059,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/icLoGHV3gy",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-baseus-inspire-xh1",
     "name": "베이스어스 인스파이어 XH1 노이즈캔슬링 헤드폰 (Sound by Bose)",
-    "priceKrw": 208749,
+    "priceKrw": 189252,
     "domesticKrw": 316300,
     "domesticSource": "쿠팡 해외 판매자, 코스믹 블랙, 무료배송(국내 정식 판매 없음)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C27y349f6dLxpGxw0ruz6J5gZhLNS4iyjYDmpb5aNOZEzWD8P54TQMFzGcsDGcyHAym9Rwk7L6Z3lmA7sM4hBsWvgt6f3mrBU2JTj9hcpwGwStMNKP8cZ7Af2tGgWGYloaYuu0LjBOznWf7tunuIZwE5eEhfrxG9cBcmKSSZHPw9pAN5AC104xN2Sl7vqDPpLn9OaqAb2ctuz2WjOe15tCnywLcIA6NlutrPLwrDthkNnJ348grTpjjsHq8yBbfHFiZBGIxI6kVSMI4AXGWS0sc3X7SX0EDwFfPPXlm8KpLkdZg4ojJXEonur2j3erkTyYTyBzQwrbG73MsZ52HpF8drVI4ni6PIC9kn6obSk24JQpbBt5Fsf7VV3i2q82Yz5JmMc8MkI1OVH6ZjDR6870m8rqkdAP5bZFmHUwIx0FMgJ4kc27qryAQARZtxDfr3vck38E4lAWZHHHszQwsOQ9ufLtLnezIAdXCSdGODxRxmSbgs3Qu87GLXd1JAYEUKU7SXlEyOAzZgVyYh5NUhKqFcAgt82TCE32yPh1ZMTrSsDWOeg7LiriTpID11nYLQq2KMWDsRH9IMPNCwONZPheyO8Q2PiFwty2m6D5vURCMwCoy7Ui4uOTNeBao2qHN71iXyDu7Tw8vXJhI4lBEcYx2dw1brmmFXvooYMN8bVScrdgIIk6Qz6rwQNQ7M2ZGgB6YWF354d81lfp",
@@ -4138,6 +4158,13 @@
         "from": 190894,
         "to": 208749,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 208749,
+        "to": 189252,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -4150,10 +4177,10 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-s-acetyl-glutathione-120",
     "name": "캘리포니아골드뉴트리션 S-아세틸 L-글루타치온 100mg 120캡슐",
-    "priceKrw": 48128,
+    "priceKrw": 49078,
     "domesticKrw": 81300,
     "domesticUrl": "https://link.coupang.com/a/icOCWUcqGW",
     "domesticSource": "쿠팡 120정 1개 최저가, 무료배송(해외 배송)",
@@ -4229,6 +4256,13 @@
         "from": 48766,
         "to": 48128,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 48128,
+        "to": 49078,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -4241,10 +4275,10 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-marine-collagen-500g",
     "name": "캘리포니아골드뉴트리션 가수분해 해양 콜라겐 펩타이드 무맛 500g",
-    "priceKrw": 57616,
+    "priceKrw": 58753,
     "domesticKrw": 82000,
     "domesticUrl": "https://link.coupang.com/a/icOCWZKaTk",
     "domesticSource": "쿠팡 500g 1개 최저가, 무료배송(해외 배송)",
@@ -4299,6 +4333,13 @@
         "from": 58380,
         "to": 57616,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 57616,
+        "to": 58753,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -4311,10 +4352,10 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-jarrow-ultra-boneup-240",
     "name": "자로우 울트라 본업 240정",
-    "priceKrw": 54957,
+    "priceKrw": 56041,
     "domesticKrw": 79400,
     "domesticUrl": "https://link.coupang.com/a/icOCW4TpBI",
     "domesticSource": "쿠팡 울트라 본업 240정 1개 최저가, 무료배송(해외 배송)",
@@ -4376,6 +4417,13 @@
         "from": 55685,
         "to": 54957,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 54957,
+        "to": 56041,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -4388,10 +4436,10 @@
     "shipNote": "₩40,000 미만이라 배송비 ₩6,000",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-cgn-organic-spirulina-720",
     "name": "캘리포니아골드뉴트리션 유기농 스피룰리나 500mg 720정",
-    "priceKrw": 30910,
+    "priceKrw": 31520,
     "domesticKrw": 56400,
     "domesticUrl": "https://link.coupang.com/a/ic5kAVDfDE",
     "domesticSource": "쿠팡 ₩49,700 + 배송비 ₩6,700",
@@ -4460,6 +4508,13 @@
         "from": 30687,
         "to": 30910,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 30910,
+        "to": 31520,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -5452,11 +5507,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.18 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-redragon-k617-fizz",
     "name": "레드드래곤 K617 피즈 60% 기계식 키보드 (레드 스위치)",
     "category": "it",
-    "priceKrw": 48205,
+    "priceKrw": 52418,
     "domesticKrw": 70000,
     "domesticUrl": "https://link.coupang.com/a/iw00qwJNzo",
     "domesticSource": "쿠팡 판매자 상품",
@@ -5553,6 +5608,13 @@
         "from": 48642,
         "to": 48205,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 48205,
+        "to": 52418,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6104,14 +6166,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-moondrop-chu2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVuRlEi",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CogRJU9pVzmRNozV57SjUb6HvXXuvLYXy1ujDWvXn9OHhrHTTaPMZbocE9o4j3zfdDLP5MclN9nwQ6u1Sc3zFGwDzw7RlANvhZY34q4oqn3SO0CupnZQ15xSTqZYFzKIDanIZIdzY4nKYcaSkZ3GzDEVarMMVFD7evrX5YRBEku9A4VWgMbjAEGhUhLzl1uBnnR4gUM6USijvpyV9Ih8qPVYDJhMuQ9mCfdkvUm3e2Qas4Zjy68uhwPmkwHXrBWnd6qzoaQJtKLq84Z5V7cIySkmKY5Zl6Nnf86tplRSJ6revVTWNM5YtOLetZXnkbqXljuG21YxDg6LI5WXWwLLd119a0SEolIDHG72wbwVPYcUOBonOsXSXAgOAS7kk05H0v5oO5BclK6a7RrdgztNo8ZZR5wWixwwRFYGDLg7gDDSnBJotIiZSgZohDwtbFsOecvCEFwBUImpqN7Ke5MHXJCnXfN1LbrPAd7ml2dgyNkemlpSV2o5lGohdbIwHD2XmFreaJjRmeAxVVjJrS7lNQo2IcZkyiFPjjXH1AL45th2TLXJrIrpnjl47skmnbet8Fm9qb8I1DuPvCrTI0sY4u3P8Twe118PLScG6EDU3cP4PcSU5ftt4YLSquEiFTCcvT9LPPxFTxu5wtyTw36vPWGda0TYiuYGchCpWNOLcE4KbUlkPEMQXu5zC3pDFJEdFoE8UINkH3Lbvm",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71478de1cc0042f1b3e41ec3f5d2177dg.jpg",
     "name": "문드롭 츄2 (CHU II) 유선 인이어 이어폰",
     "category": "audio",
-    "priceKrw": 31709,
+    "priceKrw": 31721,
     "domesticKrw": 89100,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9725175748",
@@ -6205,6 +6267,13 @@
         "from": 98800,
         "to": 89100,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 31709,
+        "to": 31721,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6216,14 +6285,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-fosi-q4",
     "domesticUrl": "https://link.coupang.com/a/iAjCVAb6hU",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C25gFDXYL6ljijDBbo9YLnP8Zedx0BUO6Hd0LuW9qzi2rFcT9ASelqGLbR1bg7dJhBaJWzUendfUhbw1JY0q0FQhkyYJ2fZF2zDZIwfidqg0MT4dngRJXXg8mWKwt45wQGdxmM947wbrXktav56KaM09p00d7zspcjjlfBx8jNpUjt8CeDH7I5iQBGV63waRCeRMLUCvjxUPDtdKZ4dFYdfXdPMhF3tT8rMzdJgqZC9vtrGIF6Axdgu2VxozjX6XT3zjaMRTitqBapkZwDw8Na6FJGJXmeUj6yQazEpC4uAZlLCBadZ97lnryW32K9T7UCB0YerGCAw6X98kAuj9hBBi3tl7KyGi7MPppqNU06fMwzs94VuqgpsqqPGDZqDCjt8IOPNNVhDhUtadYErCXOcYRbNvbgf4PPUQcG4ynWnjQ6O1ICW3SUWY2ZMhP09nSnxazAueBX09gd4I7CssWdcK5BLPaKiAmsKsjVCv17VjWHziH1czM2CFgRxHOk2cLloh170MxXuwHHI9UyjoSpp8hYTUbPDUl5TGK2ueih4iO85gUmQoyd4SzACGN2tKQ6ZKAqvWKRt6b5YQxZgIj9U3U9ISgyzgMOJ0gUk9LpBf1DL0GM1NsToPXz2jwawc5332eXaSGZAP3Kh62oPTFGe5HyyZD4gXqSnLPYxvzJqAvRPvdyZGUlPxaxxZm9vgaHxreUJ1TihbC8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/A5b901685149643f1a661b7d54a26db6f6.jpg",
     "name": "포시오디오 Q4 USB DAC 헤드폰 앰프",
     "category": "audio",
-    "priceKrw": 62616,
+    "priceKrw": 52459,
     "domesticKrw": 101400,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7401672495",
@@ -6317,6 +6386,13 @@
         "from": 102080,
         "to": 101400,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 62616,
+        "to": 52459,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6328,14 +6404,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-ugreen-nexode-air-65w",
     "domesticUrl": "https://link.coupang.com/a/iBYTJWEq9k",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmyH9YFbcdrf7wjUSwbCj003MaHic22LKqNgmHQyfHpkAyTjzAOBpVFIPerq3SIEmLXaLdVhi0KffVdKJvOT9rXGrF13sg7bkeeZdXFvQenLAVLuEFjAwYEqSufUFEYWM1Ailj7x8eW8o2PDOzdB3WSnDx3dHCy1cM5a6nPlvV99eZOjpmewHDo8UZh7c6u6LpYROnc2NhKUeuOMHA8yr4BuYplbMUAvTcWaxxEDzxavmsTFpX6iXDlvbXxftfxZhjhzaeOrww9iB06I4Z2ZGqCw3HZ5UHp8JRviOZE3MelcU6Fid7PzgtN6j3izhfQRhfN16nbiGKjPD3iNX1pFX1UyTOC2wVTt7TqjW2LebZ2DDais0XWLH3wOpPSolOWnhYNA4Ayh8FqMC1bvceVzup9WDcYyf69KPT2Utyqj7SE8pcafVQ4nIgP3lUYZm0QqU0lJy6XhmpUdM3IKak6KAPVfxitzqWf8cNsjtOhruqGl46TTTwtwuYVHjZAD8DcrFPQfOZz5G8UY9kExKhIgU9qfXoBhc20Jp78QpjRgRQZGh52G8zNJYXZRtZlA9hLy9KkubgSvQB9NHW5avtpg6YzJQgwNXLr5J6yb5WRxSE0JWRm16V6FSyxiBgtsV3tj8NMs9FGmxWu8x51sRQYEMi0bR5QCb48Fk68RNG5JWDLKfakUXXp0ybNPp1F3VRIeH8K4X8YKWzgzC8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1381f441eea416d9504e0d6a600c793q.jpg",
     "name": "유그린 넥소드 에어 65W GaN 초소형 충전기",
     "category": "it",
-    "priceKrw": 36329,
+    "priceKrw": 34381,
     "domesticKrw": 53900,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9780240448",
@@ -6360,20 +6436,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 33177,
-        "to": 33020,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.14",
-        "field": "priceKrw",
-        "from": 33020,
-        "to": 32949,
-        "source": "알리"
-      },
       {
         "at": "2026.11.15",
         "field": "priceKrw",
@@ -6450,6 +6512,13 @@
         "from": 36767,
         "to": 36659,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 36329,
+        "to": 34381,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6461,14 +6530,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-baseus-bowie-mc2-air",
     "domesticUrl": "https://link.coupang.com/a/iBYTJ0WdY4",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cmw60uOJpAqeUVXDbUeL1qHvdQeWl41L7J9jgxvoVM1R9UKRrh8QGFfHBBqdQtmWnpeCj02R0JNpBCr6mKkuXcVeuBmi1rMXY9U5GAcz8p08Y6tvms82Cp3rHA4q0Vx8lnVkZxGZwPX4iJ7W10HgPTHacHe1T4qgHwWblWy2ThjzG5we4U5aiTuHGQVUWxQb851chv3mHlQL6AP3H8cXYZozm6moOB8oW4AhYbkjbDV2Nj9AiBeaQLHahtIvOJNcCPp9THhjE0GUAKatsELtE00p4kCCRi73cJbHeOvT6HusBsZdK8ArShAvvIb99V4W2knlVNf4B6TNLfsnI5PwdDD3E8D9PcevmKVwOAOauwBUfl6BVkaZbuAvIULL456jZAusoeT0U5m6SCjXfhXK9Y358giPjm65fOoo6ZXvxlOuqSvCbyiDtKfExVWiNFfGU4ooK89yOL2ijSfDZ3cJOjjeBmPU4GihTz3357D0VYLV9xMP580h6FDEt9waUSfwEx7szJWLGepq4kmqjwnIoqwxKKPjRIfR0xtGVdV5tNQXXEffjmSKl9H7b5o1jbUlQFtM3o04vpSpu5yEnwddKaZYkpwCJcISk9DkXdARAvsSgsWWDnqqpmKyCOsRFtMJC2Q5LvNC5J2pCeev0I74qlJjkx0tB1tDj5ny3OEMdW9RrhSbA7IdfGafvkyW8vPHxdXLXHUEebxIQ8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb361503483724ba6af2f43c65fc618ccy.png",
     "name": "베이스어스 보위 MC2 에어 오픈형 이어클립 이어폰",
     "category": "audio",
-    "priceKrw": 41618,
+    "priceKrw": 41634,
     "domesticKrw": 68900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9685144131",
@@ -6562,6 +6631,13 @@
         "from": 42881,
         "to": 41618,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 41618,
+        "to": 41634,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6573,13 +6649,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-simgot-ew300",
     "domesticUrl": "https://link.coupang.com/a/iDBoDSbfW0",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4PLXIDZysKBfVMy6eZsCnUNbWjmn49lXFM16vLUwbw2uMZKfCipilPbbLv4vFQVLQXN2Vu58G2Mc6Wv9jYQpumBzmbg0cYbeDZ4zOQ9Rr3N3hlrdDu7oah9RJYP9XnlwpyoIi1BVUBAMmR6b9OoH2YuzP2bmDskTXYXqVzS5bEKWUoq5LEYxDTXM01AB9ifpgVqhSy9brK8U2cOT7xH2aW1SBthRBR7XQBfF1tLj2G3YjWLi2T6zUW1OV8FmWLYjWzjOlnxwBLTaiqg7cq2A0q4x3S1Hznpr44iDGPWvqeuBL5TUPNliZRhjmSqoFheRI5Eq2yV0xTe5WH9t30uOyrepE0Ug346gwaQZa5AF0yJMekViK4ZMgXevA9U2MVcNULmz2wW4rU6MXIssFnrBZuyalx7ebQDHI5Cd4VvHzvoUCCEOrjxqdIA3yVuuneGbG0QK8ovPO3jTcnpdWaIHB8GSMc6J3VOOJuxXeCGY8Gk32Wht3nrgepDTQM78hpVbAcEwtFY4V8ZABJkwS33oC95OYMc6kguQOj0DMV1aJhXEJX0zzd7DJ121aUvS37xo3PowJfV83QpgCMdwAUBJcYnypOntfF36VxYRcYv2FCgfN6L4JYkoMmRuONuNy5hfp0t5dnCrJT9wtCs4AjChVh5vTcL006C7u869DbCjGX1m7C9DSwDZJKWyHSPIf4fh0aq5QTpEf2RlS",
     "name": "심고 EW300 하이브리드 유선 이어폰 (3.5mm)",
     "category": "audio",
-    "priceKrw": 110326,
+    "priceKrw": 110369,
     "domesticKrw": 154300,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8797291766",
@@ -6674,6 +6750,13 @@
         "from": 100193,
         "to": 110326,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 110326,
+        "to": 110369,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6685,13 +6768,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-kz-pr3",
     "domesticUrl": "https://link.coupang.com/a/iDBoDWyajY",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoQLj5PUmsVwKkDK4jiTkB74RukE7hXMAPWjdoLFtzJw9rzLzY6jRHIyVZw1j7AubDLP31xQVSTXbFUviJ4jniIwN3P8Euf5L8Gv0l1n8btu8M0doENqYlyNZpZaSs3MwN0wYY1Kui4lBSjd7VTbMHFjQL1tqFL4K50eZc0cmvCHb5rZ5GgkweldTayVmSGWpg2MM46dXYt0hvd4zu50yUFdbQ3uI8kCBsWjoUwJ5yh0vrsvcjUtVGkn2b2fO0isQjWcp1jzCj5QGbzpR2j7XgYmu5wDv5Zg3HZXNFw8mOyTZOhzOV0Yd3CZL7zbiO8MzhMY7v06dh3JB9wSWsmHvnNP7Yxk4XewDxWJ5kJqQnwvqpIGtyOJ7Zw3CQbQVN9tkBEvtIRF4p5i2pxfRP55OgZ4trRl9ruEFE1FbfRCYB3YeMwEZ9iEHsDybQlvGRGvD1XHWH9YytXnoraEwpBXlFx21QWGE4tMMAJZOs30WDs0r6YJquOQXVpWd0igr1CBCu42KxpaA6wWnf0mezpPbVstk3fVH0g60o6PgMUxYzXaqOVdkuCjpBcTsOxnAnx4YnuKCQwHJg5MRqstbJc6AvKn7PbSozQP9Z8DrJ9FBJa6EdmR7JCVvXleHIIC3BPoGpBmKz2FeXxzL0uDFl1PMpSvD1Qw4udALP9brPoZfgQbgoJLRKE5mJgeLe6aNLXB4ZTbKOYuTTyaDb",
     "name": "KZ PR3 평면 드라이버 유선 이어폰",
     "category": "audio",
-    "priceKrw": 40205,
+    "priceKrw": 43734,
     "domesticKrw": 57590,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8530166420",
@@ -6786,6 +6869,13 @@
         "from": 44964,
         "to": 40205,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 40205,
+        "to": 43734,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6797,13 +6887,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-truthear-zero-blue2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD2z4zA",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4kHHbp3TDqGITuVjyLBOJb2rCkBj0zAzxTSJtOe2Io3RbTVDr9T1HBfvL2hkBfkFc1mvIqYXQitsRzlVwLm46ekub51BmgHVVSaBgpas0b9twRGnz7GkcjNFlYgE8jivOGYCzsIWvSkxJbNwv2F1SrMs0XlYiYToH5c1buUT4QzgvPbcIxUOw1mqpNrUGEIa8DiOkai46Gbe2Aezmkfjo4J7NLijXY6lgZPD449RjvSY5qVTwydVew6F83j4tQtIgAMeW9JeZARslGzUfspa3A3cTMrReO3jMBBRcQrpfII8mnO9KDMbMmz1tDyUfW75Dpi13Vk8RhoSFt0jmg1Co4Uho8o9WWIYGQbe6NDqegtqURf72gSJM5qrGzrXUqiWBu4p21hFAWNlQoJlcDuUSzcnGMYKzwDC7qdyqcjWmXnLF8CompFD7ljYxCTeuHZx1L3hCUbDIfHNnRMyVtD8tpCTxyQgUk2DzYU9YQEQhv1683Ugx5jPWB24R0NZWExDoTpkiMxYoxFy1Rkp9iDWGoEhizGqHVxtbTw169fnVhjUGZJmtQkX51hzz7PwQpPlZ2Ozqw04dBVd1pV37NO8xTOW91OFSXKkGVaY7S6PK1VgOjbXdHgaKSLtCN0Bsw8l3svs84sEoSDszYprI1dPFRUwqeudPrWtmtMDlQrK5ymh8FaPx8YfzyKDK4AfcGDYZfwA1W1cnQWza",
     "name": "트루히어 x 크리나클 제로:블루2 유선 이어폰 (3.5mm)",
     "category": "audio",
-    "priceKrw": 89637,
+    "priceKrw": 89672,
     "domesticKrw": 136900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8704415331",
@@ -6898,6 +6988,13 @@
         "from": 90451,
         "to": 89637,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 89637,
+        "to": 89672,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -6909,12 +7006,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-kz-zsn-pro-2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD7XW8W",
     "name": "KZ ZSN Pro 2 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 21694,
+    "priceKrw": 21711,
     "domesticKrw": 30000,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8502968328",
@@ -7011,6 +7108,13 @@
         "from": 20974,
         "to": 21694,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 21694,
+        "to": 21711,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7185,12 +7289,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-sonoff-snzb-02d",
     "domesticUrl": "https://link.coupang.com/a/iIA5cW37Ku",
     "name": "소노프 SNZB-02D 지그비 온습도 센서 (LCD, 1개)",
     "category": "it",
-    "priceKrw": 15117,
+    "priceKrw": 15123,
     "domesticKrw": 27900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8807347296",
@@ -7286,6 +7390,13 @@
         "from": 14600,
         "to": 15117,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 15117,
+        "to": 15123,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7535,12 +7646,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "slug": "ali-qcy-crossky-c30s",
     "domesticUrl": "https://link.coupang.com/a/iIA5dcg3wa",
     "name": "QCY 크로스키 C30S 오픈형 클립 이어폰",
     "category": "audio",
-    "priceKrw": 39633,
+    "priceKrw": 39713,
     "domesticKrw": 65800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8906816172",
@@ -7643,6 +7754,13 @@
         "from": 39767,
         "to": 39633,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 39633,
+        "to": 39713,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7692,14 +7810,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9719002042",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009920180201.html",
     "slug": "ali-baseus-bowie-mp1",
     "domesticUrl": "https://link.coupang.com/a/iKe171rCO4",
     "name": "베이스어스 보위 MP1 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 45519,
+    "priceKrw": 45537,
     "domesticKrw": 135900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7793,6 +7911,13 @@
         "from": 46529,
         "to": 46393,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 45519,
+        "to": 45537,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7804,14 +7929,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9498763335",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005589751589.html",
     "slug": "ali-truthear-zero-red",
     "domesticUrl": "https://link.coupang.com/a/iKe175DaRo",
     "name": "트루히어 x 크리나클 제로:레드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 89637,
+    "priceKrw": 89672,
     "domesticKrw": 103800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7899,6 +8024,13 @@
         "from": 90451,
         "to": 89637,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 89637,
+        "to": 89672,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7910,14 +8042,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9691700942",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005011615420740.html",
     "slug": "ali-tangzu-waner-sg2-red-lion",
     "domesticUrl": "https://link.coupang.com/a/iKe18cEths",
     "name": "탕주 완얼 S.G II 레드 라이온 유선 이어폰",
     "category": "audio",
-    "priceKrw": 29769,
+    "priceKrw": 29794,
     "domesticKrw": 58500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8011,6 +8143,13 @@
         "from": 29699,
         "to": 29769,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 29769,
+        "to": 29794,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8022,14 +8161,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9555459833",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005260044338.html",
     "slug": "ali-sonoff-minir4",
     "domesticUrl": "https://link.coupang.com/a/iKe18gOkTs",
     "name": "소노프 MINIR4 와이파이 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 13655,
+    "priceKrw": 13660,
     "domesticKrw": 21870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8123,6 +8262,13 @@
         "from": 13221,
         "to": 13655,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 13655,
+        "to": 13660,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8247,13 +8393,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 13641,
+    "priceKrw": 13646,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8343,6 +8489,13 @@
         "from": 12568,
         "to": 13641,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 13641,
+        "to": 13646,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8355,10 +8508,10 @@
     "shipNote": "₩40,000 이상이라 배송비 없음",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-doctors-best-ala-600-180",
     "name": "닥터스베스트 알파리포산 600mg 180정",
-    "priceKrw": 44766,
+    "priceKrw": 45649,
     "domesticKrw": 82680,
     "domesticUrl": "https://link.coupang.com/a/iPcTELwhpI",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
@@ -8400,6 +8553,13 @@
         "from": 45359,
         "to": 44766,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 44766,
+        "to": 45649,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -8412,10 +8572,10 @@
     "shipNote": "₩40,000 미만 주문 시 (이상이면 무료)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 쿠팡 자동",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-now-sunflower-lecithin-powder-454g",
     "name": "나우푸드 해바라기 레시틴 순수 분말 454g",
-    "priceKrw": 24936,
+    "priceKrw": 25428,
     "domesticKrw": 45290,
     "domesticUrl": "https://link.coupang.com/a/iPcTEO9xFk",
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
@@ -8514,6 +8674,13 @@
         "from": 45470,
         "to": 45290,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 24936,
+        "to": 25428,
+        "source": "아이허브 화면(매니저 오전)"
       }
     ]
   },
@@ -8723,13 +8890,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 56260,
+    "priceKrw": 55178,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8804,6 +8971,13 @@
         "from": 55657,
         "to": 56260,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 56260,
+        "to": 55178,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8815,13 +8989,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9552899870",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012825291018.html",
     "slug": "ali-soundpeats-pop-clip2",
     "name": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 68949,
+    "priceKrw": 68975,
     "domesticKrw": 82900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8888,6 +9062,13 @@
         "from": 69574,
         "to": 68949,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 68949,
+        "to": 68975,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8899,13 +9080,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9709885359",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012286582196.html",
     "slug": "ali-sharge-icemag-3",
     "name": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh (Qi2.2 25W)",
     "category": "it",
-    "priceKrw": 106925,
+    "priceKrw": 106072,
     "domesticKrw": 153500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8980,6 +9161,13 @@
         "from": 146000,
         "to": 153500,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 106925,
+        "to": 106072,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -8991,13 +9179,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 화면 매니저 저녁(같음)",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
     "name": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 78233,
+    "priceKrw": 78264,
     "domesticKrw": 68960,
     "domesticSource": "쿠팡 판매자 상품(즉시 할인 적용가, 내일 도착)",
     "risks": [
@@ -9071,6 +9259,13 @@
         "from": 77389,
         "to": 78233,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 78233,
+        "to": 78264,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9338,13 +9533,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.18 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9816361107",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004995165695.html",
     "slug": "ali-magene-s3plus",
     "name": "마진 S3+ 자전거 속도·케이던스 센서(1개)",
     "category": "it",
-    "priceKrw": 18187,
+    "priceKrw": 19271,
     "domesticKrw": 46200,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9411,6 +9606,13 @@
         "from": 18843,
         "to": 18187,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 18187,
+        "to": 19271,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9422,13 +9624,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9835304316",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005292253988.html",
     "slug": "ali-fnirsi-dso-tc3",
     "name": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터(3in1)",
     "category": "it",
-    "priceKrw": 66190,
+    "priceKrw": 63567,
     "domesticKrw": 93400,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9496,6 +9698,13 @@
         "from": 66790,
         "to": 66190,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 66190,
+        "to": 63567,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9507,13 +9716,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9836959193",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008545098725.html",
     "slug": "ali-fnirsi-dso152",
     "name": "FNIRSI DSO152 미니 오실로스코프",
     "category": "it",
-    "priceKrw": 33971,
+    "priceKrw": 30544,
     "domesticKrw": 48600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9580,6 +9789,13 @@
         "from": 32863,
         "to": 33971,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 33971,
+        "to": 30544,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9591,13 +9807,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8499922883",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007519615764.html",
     "slug": "ali-ulanzi-ua20",
     "name": "울란지 UA20 20W 에어 튜브 라이트",
     "category": "it",
-    "priceKrw": 61390,
+    "priceKrw": 58489,
     "domesticKrw": 90100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9657,6 +9873,13 @@
         "from": 62295,
         "to": 61390,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 61390,
+        "to": 58489,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9668,13 +9891,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35791,
+    "priceKrw": 35806,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9741,6 +9964,13 @@
         "from": 36117,
         "to": 35791,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 35791,
+        "to": 35806,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9753,10 +9983,10 @@
     "shipNote": "₩40,000 이상 주문이라 무료 배송",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.17 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.22 아이허브 화면 매니저 오전",
     "slug": "iherb-gol-mykind-mens-once-daily-60",
     "name": "가든오브라이프 마이카인드 오가닉 남성용 원스데일리 멀티비타민 60정",
-    "priceKrw": 52881,
+    "priceKrw": 53924,
     "domesticKrw": 93410,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://kr.iherb.com/pr/garden-of-life-organics-men-s-once-daily-60-vegan-tablets/58123",
@@ -9764,7 +9994,7 @@
     "overseasCheckUrl": "https://kr.iherb.com/pr/garden-of-life-organics-men-s-once-daily-60-vegan-tablets/58123",
     "coupangKeyword": "가든오브라이프 마이카인드 남성 원스데일리 60",
     "risks": [
-      "12.16 기준 아이허브 일시 품절이에요(재입고 예정 2027.1.3). 주문 전에 재고를 확인하세요",
+      "12.22 기준 아이허브 품절이에요(재입고 날짜 미정). 주문 전에 재고를 확인하세요",
       "건강기능식품: 미국발도 $150 기준(배송비 포함)",
       "6병까지 자가사용 인정",
       "30정짜리는 다른 상품이에요. 60정끼리 비교했어요",
@@ -9793,8 +10023,16 @@
         "from": 53582,
         "to": 52881,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 52881,
+        "to": 53924,
+        "source": "아이허브 화면(매니저 오전)"
       }
-    ]
+    ],
+    "hidden": "2026-12-22 숨김: 아이허브 품절, 재입고 날짜 미정(12/22 오전 매니저 화면 확인). 재입고되면 숨김을 풀고 품절 문장 지우기"
   },
   {
     "store": "aliexpress",
@@ -9804,13 +10042,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 API 매니저 오전",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 49639,
+    "priceKrw": 46779,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9877,6 +10115,13 @@
         "from": 55657,
         "to": 49639,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 49639,
+        "to": 46779,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9888,13 +10133,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 27935,
+    "priceKrw": 27946,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9962,6 +10207,13 @@
         "from": 26727,
         "to": 27935,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 27935,
+        "to": 27946,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9973,7 +10225,7 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 매니저 저녁",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
@@ -10037,13 +10289,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 알리 자동",
+    "checkedAt": "2026.12.22 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 34633,
+    "priceKrw": 34646,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10110,6 +10362,13 @@
         "from": 38830,
         "to": 34633,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 34633,
+        "to": 34646,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
