@@ -3,10 +3,10 @@
   "items": {
     "ali-ugreen-7in1-usbc-hub": {
       "itemId": "1005008093143399",
-      "at": "2026-12-18T14:27:13.532Z",
-      "recordedKrw": 38315,
+      "at": "2026-12-22T02:26:03.042Z",
+      "recordedKrw": 37971,
       "found": true,
-      "apiPrice": 37971,
+      "apiPrice": 37351,
       "result": "applied"
     },
     "ali-aula-f75-keyboard": {
@@ -87,11 +87,10 @@
     },
     "ali-redragon-k617-fizz": {
       "itemId": "1005006388894172",
-      "at": "2026-12-18T07:14:15.916Z",
-      "recordedKrw": 48642,
-      "found": true,
-      "apiPrice": 48205,
-      "result": "applied"
+      "at": "2026-12-22T02:26:02.691Z",
+      "recordedKrw": 52418,
+      "found": false,
+      "note": "not_found"
     },
     "ali-baseus-bowie-mh1": {
       "itemId": "1005007015955340",
@@ -307,11 +306,11 @@
     },
     "ali-magene-s3plus": {
       "itemId": "1005004995165695",
-      "at": "2026-12-18T07:14:15.171Z",
-      "recordedKrw": 18843,
+      "at": "2026-12-22T02:26:00.387Z",
+      "recordedKrw": 19271,
       "found": true,
-      "apiPrice": 18187,
-      "result": "applied"
+      "apiPrice": 19271,
+      "result": "same"
     },
     "ali-fnirsi-dso-tc3": {
       "itemId": "1005005292253988",
@@ -401,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-21T19:59:09.537Z"
+  "updatedAt": "2026-12-22T02:26:03.826Z"
 }

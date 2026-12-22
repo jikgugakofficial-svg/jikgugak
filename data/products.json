@@ -465,10 +465,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9hkMSa",
     "sample": false,
-    "checkedAt": "2026.12.18 알리 자동",
+    "checkedAt": "2026.12.22 알리 자동",
     "slug": "ali-ugreen-7in1-usbc-hub",
     "name": "유그린 7in1 USB-C 허브 (HDMI 4K60·기가 랜·PD 100W)",
-    "priceKrw": 37971,
+    "priceKrw": 37351,
     "domesticKrw": 59900,
     "domesticSource": "쿠팡 CM512, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c3gfgUZT",
@@ -493,13 +493,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 31537,
-        "to": 30525,
-        "source": "알리"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -561,6 +554,13 @@
         "field": "priceKrw",
         "from": 38315,
         "to": 37971,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 37971,
+        "to": 37351,
         "source": "알리"
       }
     ]
@@ -7127,12 +7127,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 쿠팡 자동",
+    "checkedAt": "2026.12.22 쿠팡 자동",
     "slug": "amazon-marshall-emberton-3",
     "domesticUrl": "https://link.coupang.com/a/iDBoEc0TRI",
     "name": "마샬 엠버튼 3 블루투스 스피커 (블랙 앤 브라스)",
     "category": "audio",
-    "domesticKrw": 221100,
+    "domesticKrw": 233220,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://www.amazon.com/dp/B0DDCJMDJC",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9225565449",
@@ -7197,6 +7197,13 @@
         "field": "domesticKrw",
         "from": 232700,
         "to": 221100,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "domesticKrw",
+        "from": 221100,
+        "to": 233220,
         "source": "쿠팡"
       }
     ]
