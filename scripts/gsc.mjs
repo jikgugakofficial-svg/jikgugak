@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://www.jikgugak.com/';
+const PROPS = [SITE, 'sc-domain:jikgugak.com']; // 서치 콘솔 속성: 주소 속성 먼저, 없으면 도메인 속성
 const OUT = path.join(ROOT, 'content', '_insights', 'gsc.json');
 const TOKEN_URL = 'https://oauth2.googleapis.com/token';
 const b64 = (v) => Buffer.from(typeof v === 'string' ? v : JSON.stringify(v)).toString('base64url');
@@ -39,10 +40,13 @@ async function call(url, opt, what) {
 export async function collect(key, urls, today = new Date()) {
   const t = await call(TOKEN_URL, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: makeJwt(key) }) }, '구글 로그인');
   const h = { authorization: `Bearer ${t.access_token}`, 'content-type': 'application/json' };
+  const seen = (await call('https://www.googleapis.com/webmasters/v3/sites', { headers: h }, '속성 목록')).siteEntry || [];
+  const prop = PROPS.find((p) => seen.some((s) => s.siteUrl === p && s.permissionLevel !== 'siteUnverifiedUser'));
+  if (!prop) { const e = new Error(`이 계정이 볼 수 있는 직구각 속성이 없어요(보이는 속성 ${seen.length}개).`); e.status = 403; throw e; }
   const end = iso(new Date(today - 2 * 864e5)); // 구글 숫자는 이틀쯤 늦게 채워져요
   const start = iso(new Date(today - 57 * 864e5)); // 8주
   const from28 = iso(new Date(today - 29 * 864e5));
-  const q = (body) => call(`https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`, { method: 'POST', headers: h, body: JSON.stringify(body) }, '검색 숫자');
+  const q = (body) => call(`https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(prop)}/searchAnalytics/query`, { method: 'POST', headers: h, body: JSON.stringify(body) }, '검색 숫자');
   const row = (r) => ({ key: r.keys[0], clicks: r.clicks, impressions: r.impressions, position: Math.round(r.position * 10) / 10 });
   const [days, queries, pages] = await Promise.all([
     q({ startDate: start, endDate: end, dimensions: ['date'] }),
@@ -62,7 +66,7 @@ export async function collect(key, urls, today = new Date()) {
     while (todo.length && !fatal) {
       const u = todo.shift();
       try {
-        const r = (await call('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: h, body: JSON.stringify({ inspectionUrl: u, siteUrl: SITE, languageCode: 'ko-KR' }) }, '색인 확인')).inspectionResult?.indexStatusResult || {};
+        const r = (await call('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: h, body: JSON.stringify({ inspectionUrl: u, siteUrl: prop, languageCode: 'ko-KR' }) }, '색인 확인')).inspectionResult?.indexStatusResult || {};
         list.push({ path: u.replace(SITE, '/'), indexed: r.verdict === 'PASS', state: r.coverageState || r.verdict || '모름', lastCrawl: (r.lastCrawlTime || '').slice(0, 10) });
       } catch (e) {
         if (e.status === 401 || e.status === 403) fatal = e; else list.push({ path: u.replace(SITE, '/'), indexed: null, state: e.message.slice(0, 120), lastCrawl: '' });
@@ -73,7 +77,7 @@ export async function collect(key, urls, today = new Date()) {
   list.sort((a, b) => a.path.localeCompare(b.path));
   const states = {};
   for (const x of list) states[x.state] = (states[x.state] || 0) + 1;
-  return { at: today.toISOString(), site: SITE, index: { checked: list.length, indexed: list.filter((x) => x.indexed).length, unknown: list.filter((x) => x.indexed === null).length, states, pages: list }, search: { through: end, weeks, queries28: (queries.rows || []).map(row), pages28: (pages.rows || []).map(row) } };
+  return { at: today.toISOString(), site: prop, index: { checked: list.length, indexed: list.filter((x) => x.indexed).length, unknown: list.filter((x) => x.indexed === null).length, states, pages: list }, search: { through: end, weeks, queries28: (queries.rows || []).map(row), pages28: (pages.rows || []).map(row) } };
 }
 
 // 어제 기록과 이어 붙이고, 실린 쪽이 크게 줄면 alert를 남겨요

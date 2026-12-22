@@ -14,13 +14,14 @@ const claim = JSON.parse(Buffer.from(c, 'base64url'));
 assert.equal(claim.exp - claim.iat, 3600);
 assert.match(claim.scope, /readonly$/);
 
-const real = globalThis.fetch; let forbid = false;
+const real = globalThis.fetch; let forbid = false; let prop = 'https://www.jikgugak.com/';
 globalThis.fetch = async (url, opt) => {
   const ok = (j, status = 200) => new Response(JSON.stringify(j), { status });
   if (url.includes('oauth2')) return ok({ access_token: 'x' });
+  if (url.endsWith('/sites')) return ok(prop ? { siteEntry: [{ siteUrl: prop, permissionLevel: 'siteRestrictedUser' }] } : {});
   const b = JSON.parse(opt.body);
   if (url.includes('searchAnalytics')) {
-    assert.ok(url.includes('https%3A%2F%2Fwww.jikgugak.com%2F'));
+    assert.ok(url.includes(encodeURIComponent(prop)));
     if (b.dimensions[0] === 'date') return ok({ rows: [{ keys: ['2026-12-20'], clicks: 1, impressions: 5, position: 3 }, { keys: ['2026-12-13'], clicks: 0, impressions: 7, position: 3 }] });
     return ok({});
   }
@@ -36,6 +37,8 @@ assert.deepEqual([r.search.weeks.at(-1).impressions, r.search.weeks.at(-2).impre
 const m = merge({ history: [{ day: '2026-12-21', indexed: 10, unknown: 0 }] }, r);
 assert.match(m.alert, /10 → 1/); assert.equal(m.history.length, 2);
 assert.equal(merge(m, r).history.length, 2); // 같은 날 다시 돌아도 한 줄
+prop = 'sc-domain:jikgugak.com'; assert.equal((await collect(key, urls, day)).site, prop);
+prop = ''; await assert.rejects(collect(key, urls, day), /속성이 없어요/); prop = 'https://www.jikgugak.com/';
 forbid = true; await assert.rejects(collect(key, urls, day), (e) => e.status === 403);
 globalThis.fetch = real;
 console.log('서치 콘솔 코드 시험 통과');
