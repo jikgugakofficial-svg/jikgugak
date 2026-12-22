@@ -8611,14 +8611,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.20 알리 자동",
+    "checkedAt": "2026.12.22 쿠팡 화면·알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9543665355",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008524813010.html",
     "slug": "ali-edifier-x3-pro",
     "name": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
     "category": "audio",
-    "priceKrw": 33089,
-    "domesticKrw": 69950,
+    "priceKrw": 33101,
+    "domesticKrw": 43900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
       "배송 1~3주",
@@ -8636,8 +8636,8 @@
       "domestic": "",
       "overseas": "",
       "model": "Edifier X3 Pro (ANC·BT 5.4·IP54)",
-      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(EDIFIER X3 Pro ANC Bluetooth 5.4 IP54)과 알리 제휴 API 제목(Edifier Official Store, X3 Pro BT V5.4 IP54)으로 맞춤. 쿠팡 같은 모델 9543665355 69,950원·9688607413 86,000원 둘 다 판매자 상품이라 낮은 값으로 비교(11/24 매니저)",
-      "checkedAt": "2026.11.24"
+      "note": "쿠팡 화면이 막혀 바코드는 못 봤고, 쿠팡 공식 API 상품명(EDIFIER X3 Pro ANC Bluetooth 5.4 IP54)과 알리 제휴 API 제목(Edifier Official Store, X3 Pro BT V5.4 IP54)으로 맞춤. 쿠팡 같은 모델 9543665355 69,950원·9688607413 86,000원 둘 다 판매자 상품이라 낮은 값으로 비교(11/24 매니저) / 12/22 매니저 화면: 쿠팡 9543665355 단품(Black·Gray, 판매자 백운대인터네셔널, 중국 발송, 무료배송) 43,900원으로 내림(정가 표시 54,900). 알리 Edifier 공식 스토어 무료 배송, 화면 세일가 26,120(12/23까지)이지만 기록은 API 일반가 33,101",
+      "checkedAt": "2026.12.22"
     },
     "domesticUrl": "https://link.coupang.com/a/iVQzr8CN3s",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LnCBpxs5ROQ5z9lAnan603YbajV0TeTtSJTTIqdrcIbdT0dhUy9zH53OZSzFtVexB2cvcDXzQdyLIQIwnKhvGQuPYAYTp1Jvtj4rlYAiXvicEso21NhVuRNaJqK775SHvlZ5VxvHNtjnQG6bsnMMYEWtwv64X0BIlGTVk6V4fRdUzGykPwNff8y6i2jGT5QJUGDr1YTfy5creQ8DvU4A6j2oOKqVtEfGDbBugiTAqQjOBb2y2spI8lGdJX8XLceaZAzJOQjmt8bR8JFnpScqi9Z7x9yDc2vsEVCEm17XD5nWsXMP8WPfqR2bXyNgGkTjoeLz5Gq6ZG12fdpWGLzTx8sju7fMNkR5oTEpOkjnC6nGxuO3OEvQzufuo9KM2NkFTGkUMCLsxhFgqhkglyzSlyxO030jLGDZXPAaLqUD9ZDOGIjRsFlXnqQEcUERFPoLcFrR8sCakyc1sbbON4K8523fEOCqprsxD4MQluJ6ovJg8Tj8fX2CVKXpJIROYWtXxnXM0bZClbMaoaBQd3CGAv3ol4ZPVT7vsKGV03AibKNUYYrkwF2i0tDnQ2x4BnQFqAMhv5H2GiSz9PwODPhaqHVN2tfpHIow9E3fdrhPRb0j9MYTuekleRI70WsPPbigqxcCmuLz2PjS9oRBMke3MM83n5hLs1ATy2BSjpwSVpAqyxAex71ZpSh0fDd4B1sergpNrKWJuG2c",
@@ -8684,6 +8684,20 @@
         "from": 33388,
         "to": 33089,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "priceKrw",
+        "from": 33089,
+        "to": 33101,
+        "source": "알리 제휴 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.22",
+        "field": "domesticKrw",
+        "from": 69950,
+        "to": 43900,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ]
   },
