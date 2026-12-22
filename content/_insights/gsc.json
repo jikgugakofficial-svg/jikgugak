@@ -1,0 +1,882 @@
+{
+ "at": "2026-12-22T01:34:29.531Z",
+ "site": "https://www.jikgugak.com/",
+ "index": {
+  "checked": 130,
+  "indexed": 1,
+  "unknown": 0,
+  "states": {
+   "제출되고 색인이 생성되었습니다.": 1,
+   "크롤링됨 - 현재 색인이 생성되지 않음": 78,
+   "Google에는 아직 알려지지 않은 URL입니다.": 51
+  },
+  "pages": [
+   {
+    "path": "/",
+    "indexed": true,
+    "state": "제출되고 색인이 생성되었습니다.",
+    "lastCrawl": "2026-12-19"
+   },
+   {
+    "path": "/calculator",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-30"
+   },
+   {
+    "path": "/calendar",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-12"
+   },
+   {
+    "path": "/deals/1111",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/deals/blackfriday",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/disclosure",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/domestic",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/guide",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-25"
+   },
+   {
+    "path": "/guide/aliexpress-customs-duty",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-30"
+   },
+   {
+    "path": "/guide/aliexpress-shipping-in-the-limit",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/black-friday-direct-duty",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/customs-vs-payment-rate",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/duty-vat-formula",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-19"
+   },
+   {
+    "path": "/guide/iherb-shipping-and-duty",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/iherb-supplement-6-bottles",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/overseas-return-duty-refund",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/same-seller-same-day-combined",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-29"
+   },
+   {
+    "path": "/guide/singles-day-ali-duty-limit",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/guide/split-orders-duty-free",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/guide/us-direct-200-dollar-limit",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-21"
+   },
+   {
+    "path": "/p/ali-aula-f75-keyboard",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/ali-baseus-bowie-mc2-air",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-baseus-bowie-mh1",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-baseus-bowie-mp1",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-baseus-inspire-xh1",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/ali-edifier-evobuds",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-edifier-evobuds-pro",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/ali-edifier-m90-speaker",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-25"
+   },
+   {
+    "path": "/p/ali-edifier-x3-pro",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-fnirsi-dso-tc3",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-fnirsi-dso152",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-fnirsi-lpm-10a",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-fosi-q4",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-haylou-mori-pro",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-haylou-s40-anc",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-huion-inspiroy-2-m-h951p",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-kz-pr3",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-kz-zs10-pro-x",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-kz-zsn-pro-2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-magene-s3plus",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-moondrop-chu2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-moondrop-space-travel-2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-10"
+   },
+   {
+    "path": "/p/ali-nitecore-ap01",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-nitecore-edc37",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-qcy-crossky-c30s",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-qcy-h3-anc-headphones",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-qcy-melobuds-n70",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-27"
+   },
+   {
+    "path": "/p/ali-qcy-t13-earbuds",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/ali-ravemen-fr500",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-redragon-k617-fizz",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-12-05"
+   },
+   {
+    "path": "/p/ali-sharge-icemag-3",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-simgot-ew300",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/ali-sonoff-minir4",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-sonoff-snzb-02d",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-sonoff-zbminir2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-soundcore-liberty-4-pro",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-25"
+   },
+   {
+    "path": "/p/ali-soundpeats-clip1",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-soundpeats-pop-clip2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-tangzu-waner-sg2-red-lion",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-trn-vx-pro-plus",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-truthear-zero-blue2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-12-05"
+   },
+   {
+    "path": "/p/ali-truthear-zero-red",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-18"
+   },
+   {
+    "path": "/p/ali-ugreen-7in1-usbc-hub",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-24"
+   },
+   {
+    "path": "/p/ali-ugreen-nexode-air-65w",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-ugreen-nexode-mini-100w-12000",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-ugreen-usbc-hdmi-capture-passthrough",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-ulanzi-ua20",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-xiaomi-smart-band-10-pro",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/ali-xppen-deco-mini7-v2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/ali-xppen-star-g640",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-aeropress-original",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-25"
+   },
+   {
+    "path": "/p/amazon-apple-airpods-pro-3",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-25"
+   },
+   {
+    "path": "/p/amazon-apple-pencil-pro",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-audio-technica-ath-m50x",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/amazon-beats-pill-2024-matte-black",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-beats-powerbeats-pro-2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-beats-solo-4",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/amazon-beats-studio-pro",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/amazon-bose-qc-earbuds",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-09"
+   },
+   {
+    "path": "/p/amazon-bose-qc-headphones",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-bose-qc-ultra-earbuds-2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-bose-qc-ultra-headphones-2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-23"
+   },
+   {
+    "path": "/p/amazon-crocs-classic-clog",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/amazon-elgato-stream-deck-mk2",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/p/amazon-garmin-forerunner-265",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-lego-10280-flower-bouquet",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/amazon-lego-10309-succulents",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-24"
+   },
+   {
+    "path": "/p/amazon-lego-10313-wildflower-bouquet",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-lego-10328-bouquet-of-roses",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-lego-10359-fountain-garden",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-12-05"
+   },
+   {
+    "path": "/p/amazon-logitech-g-pro-x-superlight-2",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-logitech-mx-master-3s",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-24"
+   },
+   {
+    "path": "/p/amazon-marshall-emberton-3",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-osprey-farpoint-40",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-razer-huntsman-v3-pro-tkl",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-12-05"
+   },
+   {
+    "path": "/p/amazon-samsung-t7-shield-1tb",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-29"
+   },
+   {
+    "path": "/p/amazon-sennheiser-hd600",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/amazon-sennheiser-momentum-4",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-shure-mv7-plus-white",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-shure-sm7b",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-sony-wf-1000xm5",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-sony-wh-1000xm5",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/amazon-sony-wh-1000xm6",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-21"
+   },
+   {
+    "path": "/p/amazon-stanley-quencher-40oz",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-23"
+   },
+   {
+    "path": "/p/amazon-timemore-c3s-grinder",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-25"
+   },
+   {
+    "path": "/p/iherb-cgn-coq10-100-360",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/p/iherb-cgn-marine-collagen-500g",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/p/iherb-cgn-omega3-premium-100",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/iherb-cgn-organic-spirulina-720",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-cgn-s-acetyl-glutathione-120",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-28"
+   },
+   {
+    "path": "/p/iherb-doctors-best-ala-600-180",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-doctors-best-magnesium-240",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-25"
+   },
+   {
+    "path": "/p/iherb-gol-mykind-mens-once-daily-60",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-jarrow-dophilus-eps-120",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-24"
+   },
+   {
+    "path": "/p/iherb-jarrow-fem-dophilus-1b-60",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-25"
+   },
+   {
+    "path": "/p/iherb-jarrow-fem-dophilus-5b-60",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-jarrow-ultra-boneup-240",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-now-l-arginine-1000-120",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-29"
+   },
+   {
+    "path": "/p/iherb-now-magnesium-caps-400-180",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-now-magnesium-glycinate-180",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-24"
+   },
+   {
+    "path": "/p/iherb-now-silymarin-300-200",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-now-sunflower-lecithin-powder-454g",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-now-ultra-omega3-180",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-22"
+   },
+   {
+    "path": "/p/iherb-now-vitamin-d3-k2-120",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-25"
+   },
+   {
+    "path": "/p/iherb-now-zinc-50-250",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/p/iherb-on-gold-standard-whey-5lb",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-21"
+   },
+   {
+    "path": "/p/iherb-on-micronized-creatine-caps-100",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-10-27"
+   },
+   {
+    "path": "/p/iherb-sr-omega3-triple-180",
+    "indexed": false,
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "lastCrawl": ""
+   },
+   {
+    "path": "/privacy",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-13"
+   },
+   {
+    "path": "/sale",
+    "indexed": false,
+    "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+    "lastCrawl": "2026-11-12"
+   }
+  ]
+ },
+ "search": {
+  "through": "2026-12-20",
+  "weeks": [
+   {
+    "from": "2026-10-26",
+    "to": "2026-11-01",
+    "clicks": 13,
+    "impressions": 114
+   },
+   {
+    "from": "2026-11-02",
+    "to": "2026-11-08",
+    "clicks": 10,
+    "impressions": 102
+   },
+   {
+    "from": "2026-11-09",
+    "to": "2026-11-15",
+    "clicks": 4,
+    "impressions": 103
+   },
+   {
+    "from": "2026-11-16",
+    "to": "2026-11-22",
+    "clicks": 0,
+    "impressions": 64
+   },
+   {
+    "from": "2026-11-23",
+    "to": "2026-11-29",
+    "clicks": 0,
+    "impressions": 1
+   },
+   {
+    "from": "2026-11-30",
+    "to": "2026-12-06",
+    "clicks": 0,
+    "impressions": 3
+   },
+   {
+    "from": "2026-12-07",
+    "to": "2026-12-13",
+    "clicks": 0,
+    "impressions": 4
+   },
+   {
+    "from": "2026-12-14",
+    "to": "2026-12-20",
+    "clicks": 0,
+    "impressions": 6
+   }
+  ],
+  "queries28": [
+   {
+    "key": "직구",
+    "clicks": 0,
+    "impressions": 5,
+    "position": 89.2
+   }
+  ],
+  "pages28": [
+   {
+    "key": "https://www.jikgugak.com/",
+    "clicks": 0,
+    "impressions": 14,
+    "position": 52.4
+   },
+   {
+    "key": "https://www.jikgugak.com/p/iherb-cgn-lactobif-30-60",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 2
+   }
+  ]
+ },
+ "alert": "",
+ "history": [
+  {
+   "day": "2026-12-22",
+   "indexed": 1,
+   "unknown": 0,
+   "checked": 130,
+   "impressions7": 6,
+   "clicks7": 0
+  }
+ ]
+}
