@@ -344,6 +344,33 @@ function dealPromo() {
   return `<a class="deal-promo" href="/deals/${esc(d.slug)}"><span class="deal-promo-pill">${e ? esc(e.name) + ' ' + evDday(e) : '세일 딜'}</span><b>${esc(d.h1)}</b><span class="deal-promo-go">알리 인기 상품 최종가 보기 →</span></a>`;
 }
 
+// 홈 맨 위 계산기(12/22 운영자 결정). settings.json homeCalcFrom 날짜부터 자동으로 켜져요(매일 11:30 Vercel Cron 빌드).
+// 미리 보려면 HOME_CALC=1 npm run build, 되돌리려면 homeCalcFrom을 지워요.
+const homeCalcLive = () => process.env.HOME_CALC === '1' || (!!site.homeCalcFrom && site.homeCalcFrom <= kstToday());
+function homeCalcHero() {
+  const nx = upcomingMajor[0];
+  const cats = Object.entries(CATEGORIES).map(([k, c]) => `<option value="${k}">${esc(c.label)}</option>`).join('');
+  return `<section class="hc2" aria-labelledby="hc2-title">
+  <div class="hc2-copy">
+    <h1 id="hc2-title">직구, 관세까지 <br>더하면 얼마일까요?</h1>
+    <p>해외 가격만 넣으면 세금과 최종가가 바로 나와요.</p>
+  </div>
+  <form class="hc2-form" data-home-calc>
+    <fieldset class="hc2-f hc2-from"><legend>어디서 와요?</legend><div class="seg">
+      <button type="button" data-hc-origin="other" aria-pressed="true">중국·일본 등</button>
+      <button type="button" data-hc-origin="us" aria-pressed="false">미국 (특송)</button>
+    </div></fieldset>
+    <div class="hc2-f hc2-price"><label for="hc2-price">해외 가격</label><div class="hc2-join"><select id="hc2-cur" aria-label="돈 단위"><option value="krw">원</option><option value="usd">달러</option></select><input id="hc2-price" type="number" inputmode="decimal" min="0" step="any" placeholder="예: 159000" autocomplete="off"></div></div>
+    <div class="hc2-f"><label for="hc2-ship">국제 배송비</label><input id="hc2-ship" type="number" inputmode="decimal" min="0" step="any" placeholder="무료면 0" autocomplete="off"></div>
+    <div class="hc2-f"><label for="hc2-cat">종류</label><select id="hc2-cat">${cats}</select></div>
+    <div class="hc2-f"><label for="hc2-dom">국내 최저가 <small>(원, 선택)</small></label><input id="hc2-dom" type="number" inputmode="numeric" min="0" step="any" placeholder="쿠팡 등 같은 모델" autocomplete="off"></div>
+  </form>
+  <div class="hc2-out" aria-live="polite" data-hc-out><p class="hc2-empty">가격을 넣으면 여기에 최종가가 나와요.</p></div>
+  <p class="hc2-more"><a href="/calculator">자세히 계산하기</a><a href="/calculator#cart">여러 개 한 번에 계산</a></p>
+</section>
+${nx ? `<a class="hc2-sale" href="/calendar" data-next-sale><b data-ns-dday>${evDday(nx)}</b><span data-ns-name>${esc(nx.name)}</span><span class="hc2-sale-date" data-ns-date>${daysUntil(nx.date) <= 0 && nx.end ? `${md(nx.end)}까지` : weekdayLong(nx.date)}</span><span class="hc2-sale-go">세일 캘린더</span></a>` : ''}`;
+}
+
 function pageHome() {
   const bf = events.find((e) => e.id === site.featuredEvent) || events[0];
   const upcomingAll = upcoming;
@@ -356,7 +383,7 @@ function pageHome() {
   const usedCats = [...new Set(items.map((p) => p.category))];
   const chips = usedCats.map((k) => `<button type="button" class="cat" data-cat-filter="${k}" aria-pressed="false"><span class="cat-ico">${catIcon(k)}</span>${esc(CATEGORIES[k].label)}</button>`).join('');
   const body = `
-<section class="hero">
+${homeCalcLive() ? homeCalcHero() : `<section class="hero">
   <div class="hero-main">
     <div class="hero-top">
       <div class="hero-copy">
@@ -378,7 +405,7 @@ function pageHome() {
     <span class="hc-ok"><i></i>면세 한도 안 · 예상 세금 ₩0</span>
     <span class="btn btn-ink">계산기 열기</span>
   </a>
-</section>
+</section>`}
 
 ${pasteBar()}
 
@@ -417,7 +444,7 @@ ${dealPromo()}
 </section>
 ${GUIDES.length ? `
 <section class="block guide-qs" aria-labelledby="gq-title"><h2 id="gq-title" class="h2">관세·면세 한도, 질문별로 바로 답해요</h2><ul class="guide-list">${GUIDES.map((g) => `<li><a href="/guide/${esc(g.slug)}">${esc(guideTokens(g.question || g.title))}</a></li>`).join('')}</ul></section>` : ''}`;
-  return layout({ title: '', urlPath: '/', body, current: '/', scripts: ['/assets/home.js'], ld: [{ '@type': 'WebSite', name: site.siteName, url: site.siteUrl, inLanguage: 'ko-KR', description: site.description }, { '@type': 'Organization', name: site.siteName, url: site.siteUrl, logo: absUrl('/icon-512.png'), email: site.contactEmail }] });
+  return layout({ title: '', urlPath: '/', body, current: '/', scripts: homeCalcLive() ? ['/assets/home.js', '/assets/home-calc.js'] : ['/assets/home.js'], ld: [{ '@type': 'WebSite', name: site.siteName, url: site.siteUrl, inLanguage: 'ko-KR', description: site.description }, { '@type': 'Organization', name: site.siteName, url: site.siteUrl, logo: absUrl('/icon-512.png'), email: site.contactEmail }] });
 }
 
 // ---------- 페이지: 판정 상세 ----------

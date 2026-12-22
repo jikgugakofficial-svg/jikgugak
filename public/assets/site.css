@@ -905,3 +905,50 @@ legend { font-size: 15px; font-weight: 800; padding: 0; margin-bottom: 10px; }
 @keyframes inst-up { from { transform: translateY(12px); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (min-width: 761px) { .inst-card { bottom: 20px; left: auto; right: 20px; } }
 @media (prefers-reduced-motion: reduce) { .inst-card { animation: none; } }
+
+/* 홈 맨 위 계산기 (12/29부터) */
+.hc2 { background: var(--brand); color: #fff; border-radius: 22px; padding: 32px 36px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: 20px 28px; }
+.hc2-copy { grid-column: 1 / -1; }
+.hc2-copy h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: 40px; line-height: 1.2; }
+.hc2-copy h1 br { display: none; }
+.hc2-copy p { margin: 8px 0 0; }
+.hc2-form { background: #fff; color: var(--ink); border-radius: 18px; padding: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.hc2-f { display: flex; flex-direction: column; gap: 6px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.hc2-from { grid-column: 1 / -1; }
+.hc2-f label, .hc2-f legend { font-size: 14px; font-weight: 800; padding: 0; }
+.hc2-f legend { margin-bottom: 6px; }
+.hc2-f label small { font-weight: 500; font-size: 13px; color: var(--sub); }
+.hc2-f input, .hc2-f select { width: 100%; min-width: 0; height: 50px; border: 1.5px solid var(--line-strong); border-radius: 12px; padding: 0 12px; font: inherit; font-size: 16px; background: #fff; color: var(--ink); }
+.hc2-f input:focus, .hc2-f select:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
+.hc2-join { display: flex; gap: 6px; }
+.hc2-join select { flex: 0 0 84px; width: 84px; }
+.hc2-form .seg button { min-height: 46px; }
+.hc2-out { background: var(--point); border-radius: 18px; padding: 22px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.hc2-out p { margin: 0; font-size: 15px; }
+.hc2-out .hc2-total { font-size: 32px; font-weight: 900; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.hc2-out .hc2-verdict { align-self: flex-start; background: #fff; border-radius: 999px; padding: 4px 14px; font-weight: 900; margin-top: 6px; }
+.hc2-out .hc2-note { font-size: 13px; color: #D5DCEC; }
+.hc2-more { grid-column: 1 / -1; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; }
+.hc2-more a { color: #fff; font-weight: 700; padding: 6px 0; }
+.hc2-sale { display: flex; align-items: center; gap: 6px 12px; padding: 12px 18px; border: 1px solid var(--line); border-radius: 14px; color: var(--ink); text-decoration: none; font-size: 15px; }
+.hc2-sale:hover { border-color: var(--ink); color: var(--ink); }
+.hc2-sale b { color: var(--brand); font-weight: 900; }
+.hc2-sale-date { color: var(--sub); font-size: 14px; }
+.hc2-sale-go { margin-left: auto; font-weight: 800; font-size: 14px; }
+@media (max-width: 760px) {
+  .hc2 { grid-template-columns: minmax(0, 1fr); padding: 18px 16px; gap: 12px; border-radius: 20px; }
+  .hc2-copy h1 { font-size: 27px; }
+  .hc2-copy h1 br { display: inline; }
+  .hc2-copy p { margin-top: 4px; font-size: 15px; }
+  .hc2-form { padding: 14px; gap: 10px; }
+  .hc2-price { grid-column: 1 / -1; }
+  .hc2-f:nth-last-child(1) { grid-column: 1 / -1; }
+  .hc2-form .seg button { min-height: 44px; padding: 6px; font-size: 14px; }
+  .hc2-f input, .hc2-f select { height: 46px; }
+  .hc2-out { order: 1; padding: 12px 16px; flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 2px 10px; border-radius: 14px; }
+  .hc2-form { order: 2; }
+  .hc2-more { order: 3; }
+  .hc2-out .hc2-total { font-size: 25px; }
+  .hc2-out .hc2-verdict { margin: 0; padding: 2px 12px; }
+  .hc2-out .hc2-tax, .hc2-out .hc2-note { flex-basis: 100%; }
+}

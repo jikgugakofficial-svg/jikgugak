@@ -1,6 +1,6 @@
 # 자동 게시 (인스타그램·스레드, Meta 공식 API)
 
-운영자가 미리보기를 보고 "게시해"라고 하면 매니저가:
+팀장 검수와 매니저 확인이 끝나면(12/22 운영자 결정으로 건별 "게시해" 없이) 매니저가:
 1. `python3 tools/publish/prepare.py content/<폴더>` → `publish/*.jpg` 생성(인스타 API는 JPEG·공개 주소만 받아요. 빌드가 `www.jikgugak.com/social/<폴더>/`로 올려요)
 2. `content/<폴더>/publish.json`을 `"approved": true`로 만들어 push
 
@@ -54,7 +54,7 @@ GitHub Actions(`.github/workflows/publish.yml`)가 push 직후와 매시 7분에
 - 스토리는 24시간 뒤 사라지니, 하이라이트(`docs/marketing/ig-profile.md` 6번)로 모으는 건 운영자가 앱에서 해요.
 
 ## 이미 올린 글에 답글·댓글 (2026-10-28 추가, 정정·추가 안내용)
-새 폴더의 publish.json에 이렇게 적어요(운영자 승인 필수). 원 글 id는 그 글 폴더의 `publish-result.json`에 있어요.
+새 폴더의 publish.json에 이렇게 적어요(운영자 승인 필수, 자동 게시 범위 아님). 원 글 id는 그 글 폴더의 `publish-result.json`에 있어요.
 ```json
 "channels": {
   "threadsReply": { "replyTo": "18118671422603330", "text": "정정: …" },
