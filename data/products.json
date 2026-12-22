@@ -3820,11 +3820,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 자동",
+    "checkedAt": "2026.12.23 쿠팡 자동",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
     "priceKrw": 67582,
-    "domesticKrw": 114360,
+    "domesticKrw": 104570,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
     "risks": [
@@ -3851,13 +3851,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "domesticKrw",
-        "from": 96840,
-        "to": 99300,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -3920,6 +3913,13 @@
         "from": 67610,
         "to": 67582,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "domesticKrw",
+        "from": 114360,
+        "to": 104570,
+        "source": "쿠팡"
       }
     ]
   },
@@ -5805,12 +5805,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.19 쿠팡 자동",
+    "checkedAt": "2026.12.23 쿠팡 자동",
     "slug": "amazon-apple-pencil-pro",
     "domesticUrl": "https://link.coupang.com/a/iAjCVhNNFk",
     "name": "애플 펜슬 프로",
     "category": "it",
-    "domesticKrw": 162740,
+    "domesticKrw": 168130,
     "domesticSource": "쿠팡 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D3J71RM7",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8106270209",
@@ -5834,13 +5834,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/xJdWIy_XfRI-_gB1xNOv3WX_zQsPt89fuPEo1w1eOwa9O130esBxbc6c43AEDMFmrpQdJ4xuTICNbYpCWHHzawZMK1QAyI4vZELIhcMLEdWH_RTlDKwAa1CicA38mLV33fN7CXgkzsmIzWAmxwvSJPpF7P2k4Wtda-hjb1dsodivsdE4SF8WtjqZLFgKg7V6GRbDFUW3BFwBJ01BhNO-s2wd5eXxJimI0Ao_Vj5vAYE1NA930XgU2SQkswAxkYyHdcfJFuh-V0wo5jcViIVerU5C0-e36q0wBzKLSZSeDUQFESNupX2VmvYiIbzAFRppjabd6FbRZ9L3aURP63M1f5ujA_W6XrRjmxBLQ1FsL3iUvgMW4v5tC83X6dXWvcJpbZS5XORHNH9zIwj8Y_GsqmY08RbFQ2R8zGyyHspxPb16ZtfxbshEe7k6cBCu2YBVlMI6fRPizAfkm7uiU2pYUpWgNW3uzWpRJomsEhe-gg_TPdo4PH3zenqAxO0H-4sL5D0QNxNESq_0WEQmxOx4SK5nTLtt4oVqMMHnpQRhsjslCd5c",
     "priceLog": [
-      {
-        "at": "2026.11.23",
-        "field": "domesticKrw",
-        "from": 161500,
-        "to": 161460,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.25",
         "field": "domesticKrw",
@@ -5903,6 +5896,13 @@
         "from": 162930,
         "to": 162740,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "domesticKrw",
+        "from": 162740,
+        "to": 168130,
+        "source": "쿠팡"
       }
     ]
   },
@@ -5915,12 +5915,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.21 쿠팡 자동",
+    "checkedAt": "2026.12.23 쿠팡 자동",
     "slug": "amazon-elgato-stream-deck-mk2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVmhKUK",
     "name": "엘가토 스트림 덱 MK.2 (15키, 블랙)",
     "category": "it",
-    "domesticKrw": 211180,
+    "domesticKrw": 210900,
     "domesticSource": "쿠팡 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B09738CV2G",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8518179410",
@@ -5992,6 +5992,13 @@
         "field": "domesticKrw",
         "from": 210900,
         "to": 211180,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "domesticKrw",
+        "from": 211180,
+        "to": 210900,
         "source": "쿠팡"
       }
     ],
@@ -6250,7 +6257,7 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 API 매니저 오전",
+    "checkedAt": "2026.12.23 쿠팡 자동",
     "slug": "ali-fosi-q4",
     "domesticUrl": "https://link.coupang.com/a/iAjCVAb6hU",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C25gFDXYL6ljijDBbo9YLnP8Zedx0BUO6Hd0LuW9qzi2rFcT9ASelqGLbR1bg7dJhBaJWzUendfUhbw1JY0q0FQhkyYJ2fZF2zDZIwfidqg0MT4dngRJXXg8mWKwt45wQGdxmM947wbrXktav56KaM09p00d7zspcjjlfBx8jNpUjt8CeDH7I5iQBGV63waRCeRMLUCvjxUPDtdKZ4dFYdfXdPMhF3tT8rMzdJgqZC9vtrGIF6Axdgu2VxozjX6XT3zjaMRTitqBapkZwDw8Na6FJGJXmeUj6yQazEpC4uAZlLCBadZ97lnryW32K9T7UCB0YerGCAw6X98kAuj9hBBi3tl7KyGi7MPppqNU06fMwzs94VuqgpsqqPGDZqDCjt8IOPNNVhDhUtadYErCXOcYRbNvbgf4PPUQcG4ynWnjQ6O1ICW3SUWY2ZMhP09nSnxazAueBX09gd4I7CssWdcK5BLPaKiAmsKsjVCv17VjWHziH1czM2CFgRxHOk2cLloh170MxXuwHHI9UyjoSpp8hYTUbPDUl5TGK2ueih4iO85gUmQoyd4SzACGN2tKQ6ZKAqvWKRt6b5YQxZgIj9U3U9ISgyzgMOJ0gUk9LpBf1DL0GM1NsToPXz2jwawc5332eXaSGZAP3Kh62oPTFGe5HyyZD4gXqSnLPYxvzJqAvRPvdyZGUlPxaxxZm9vgaHxreUJ1TihbC8",
@@ -6258,7 +6265,7 @@
     "name": "포시오디오 Q4 USB DAC 헤드폰 앰프",
     "category": "audio",
     "priceKrw": 52459,
-    "domesticKrw": 101400,
+    "domesticKrw": 100740,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7401672495",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007950469791.html",
@@ -6282,20 +6289,6 @@
       "checkedAt": "2026.12.17"
     },
     "priceLog": [
-      {
-        "at": "2026.11.21",
-        "field": "domesticKrw",
-        "from": 102060,
-        "to": 101930,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.23",
-        "field": "domesticKrw",
-        "from": 101930,
-        "to": 103550,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.25",
         "field": "domesticKrw",
@@ -6358,6 +6351,13 @@
         "from": 62616,
         "to": 52459,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "domesticKrw",
+        "from": 101400,
+        "to": 100740,
+        "source": "쿠팡"
       }
     ]
   },
@@ -6481,14 +6481,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 API 매니저 오전",
+    "checkedAt": "2026.12.23 알리 자동",
     "slug": "ali-baseus-bowie-mc2-air",
     "domesticUrl": "https://link.coupang.com/a/iBYTJ0WdY4",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cmw60uOJpAqeUVXDbUeL1qHvdQeWl41L7J9jgxvoVM1R9UKRrh8QGFfHBBqdQtmWnpeCj02R0JNpBCr6mKkuXcVeuBmi1rMXY9U5GAcz8p08Y6tvms82Cp3rHA4q0Vx8lnVkZxGZwPX4iJ7W10HgPTHacHe1T4qgHwWblWy2ThjzG5we4U5aiTuHGQVUWxQb851chv3mHlQL6AP3H8cXYZozm6moOB8oW4AhYbkjbDV2Nj9AiBeaQLHahtIvOJNcCPp9THhjE0GUAKatsELtE00p4kCCRi73cJbHeOvT6HusBsZdK8ArShAvvIb99V4W2knlVNf4B6TNLfsnI5PwdDD3E8D9PcevmKVwOAOauwBUfl6BVkaZbuAvIULL456jZAusoeT0U5m6SCjXfhXK9Y358giPjm65fOoo6ZXvxlOuqSvCbyiDtKfExVWiNFfGU4ooK89yOL2ijSfDZ3cJOjjeBmPU4GihTz3357D0VYLV9xMP580h6FDEt9waUSfwEx7szJWLGepq4kmqjwnIoqwxKKPjRIfR0xtGVdV5tNQXXEffjmSKl9H7b5o1jbUlQFtM3o04vpSpu5yEnwddKaZYkpwCJcISk9DkXdARAvsSgsWWDnqqpmKyCOsRFtMJC2Q5LvNC5J2pCeev0I74qlJjkx0tB1tDj5ny3OEMdW9RrhSbA7IdfGafvkyW8vPHxdXLXHUEebxIQ8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb361503483724ba6af2f43c65fc618ccy.png",
     "name": "베이스어스 보위 MC2 에어 오픈형 이어클립 이어폰",
     "category": "audio",
-    "priceKrw": 41634,
+    "priceKrw": 41617,
     "domesticKrw": 68900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9685144131",
@@ -6513,20 +6513,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 37800,
-        "to": 37534,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 37534,
-        "to": 37582,
-        "source": "알리"
-      },
       {
         "at": "2026.11.22",
         "field": "priceKrw",
@@ -6589,6 +6575,13 @@
         "from": 41618,
         "to": 41634,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "priceKrw",
+        "from": 41634,
+        "to": 41617,
+        "source": "알리"
       }
     ]
   },
@@ -9772,13 +9765,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 API 매니저 오전",
+    "checkedAt": "2026.12.23 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8499922883",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007519615764.html",
     "slug": "ali-ulanzi-ua20",
     "name": "울란지 UA20 20W 에어 튜브 라이트",
     "category": "it",
-    "priceKrw": 58489,
+    "priceKrw": 58162,
     "domesticKrw": 90100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9845,6 +9838,13 @@
         "from": 61390,
         "to": 58489,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "priceKrw",
+        "from": 58489,
+        "to": 58162,
+        "source": "알리"
       }
     ]
   },
@@ -9856,13 +9856,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 API 매니저 오전",
+    "checkedAt": "2026.12.23 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35806,
+    "priceKrw": 35791,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9936,6 +9936,13 @@
         "from": 35791,
         "to": 35806,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.23",
+        "field": "priceKrw",
+        "from": 35806,
+        "to": 35791,
+        "source": "알리"
       }
     ]
   },
