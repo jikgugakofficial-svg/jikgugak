@@ -117,11 +117,11 @@
     },
     "ali-ugreen-nexode-air-65w": {
       "itemId": "1005012274502051",
-      "at": "2026-12-18T19:17:34.770Z",
-      "recordedKrw": 36659,
+      "at": "2026-12-22T17:16:26.333Z",
+      "recordedKrw": 34381,
       "found": true,
-      "apiPrice": 42743,
-      "result": "held"
+      "apiPrice": 34367,
+      "result": "applied"
     },
     "ali-baseus-bowie-mc2-air": {
       "itemId": "1005010724623265",
@@ -315,18 +315,17 @@
     },
     "ali-fnirsi-dso-tc3": {
       "itemId": "1005005292253988",
-      "at": "2026-12-18T19:17:35.273Z",
-      "recordedKrw": 66790,
-      "found": true,
-      "apiPrice": 66190,
-      "result": "applied"
+      "at": "2026-12-22T17:16:28.804Z",
+      "recordedKrw": 63567,
+      "found": false,
+      "note": "not_found"
     },
     "ali-fnirsi-dso152": {
       "itemId": "1005008545098725",
-      "at": "2026-12-18T23:06:52.363Z",
-      "recordedKrw": 32863,
+      "at": "2026-12-22T17:16:29.088Z",
+      "recordedKrw": 30544,
       "found": true,
-      "apiPrice": 33971,
+      "apiPrice": 30531,
       "result": "applied"
     },
     "ali-ulanzi-ua20": {
@@ -401,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-22T09:35:29.097Z"
+  "updatedAt": "2026-12-22T17:16:29.524Z"
 }
