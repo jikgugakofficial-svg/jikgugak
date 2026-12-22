@@ -11,18 +11,19 @@
     },
     "ali-aula-f75-keyboard": {
       "itemId": "1005007099240050",
-      "at": "2026-12-18T14:27:16.970Z",
+      "at": "2026-12-22T09:35:27.940Z",
       "recordedKrw": 53100,
       "found": true,
-      "apiPrice": 90042,
+      "apiPrice": 90061,
       "result": "held"
     },
     "ali-qcy-t13-earbuds": {
       "itemId": "1005005042789596",
-      "at": "2026-12-18T19:17:33.179Z",
-      "recordedKrw": 28639,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-22T09:35:28.373Z",
+      "recordedKrw": 28698,
+      "found": true,
+      "apiPrice": 28681,
+      "result": "applied"
     },
     "ali-qcy-h3-anc-headphones": {
       "itemId": "1005012204345276",
@@ -63,8 +64,8 @@
     },
     "ali-edifier-evobuds-pro": {
       "itemId": "1005010122935561",
-      "at": "2026-12-18T14:27:15.994Z",
-      "recordedKrw": 68196,
+      "at": "2026-12-22T09:35:25.538Z",
+      "recordedKrw": 67610,
       "found": true,
       "apiPrice": 67582,
       "result": "applied"
@@ -400,5 +401,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-22T02:26:03.826Z"
+  "updatedAt": "2026-12-22T09:35:29.097Z"
 }

@@ -4676,7 +4676,7 @@
       "model": "MeloBuds Pro",
       "cat": "audio",
       "why": "퀘이사존 알리 핫딜 QCY HT08 멜로버즈 30,776원(무배, 할인코드+코인 적용, 25.07.03). 색(블랙·화이트·골드) 옵션 맞출 것",
-      "at": "2026-12-17T21:30:36.874Z",
+      "at": "2026-12-22T09:33:53.557Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4688,7 +4688,7 @@
       "model": "MeloBuds N60",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 N60 ANC 최종가 약 $18.43(26.04.03), 귀찌·커널형 모음글에도 $23.66(26.02.02)",
-      "at": "2026-12-17T21:30:40.566Z",
+      "at": "2026-12-22T09:33:57.522Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4700,7 +4700,7 @@
       "model": "MeloBuds N50",
       "cat": "audio",
       "why": "루리웹 알리 QCY Melobuds N50 23,919원(쿠폰+코인, 26.04.08)",
-      "at": "2026-12-17T21:30:44.515Z",
+      "at": "2026-12-22T09:34:01.497Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4712,24 +4712,24 @@
       "model": "Crossky C30",
       "cat": "audio",
       "why": "루리웹 알리 QCY Crossky C30 클립형 24,773원(쿠폰+코인, 26.04.10). C30S와 다른 모델이라 구분 필요",
-      "at": "2026-12-17T21:30:48.571Z",
+      "at": "2026-12-22T09:34:05.585Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005007393960298",
           "title": "큐씨와이 Crossky C30 이어 클립 이어폰, 블루투스 5.4, 무선 오픈 이어 스포츠, TWS 이어버드, 이중 연결 헤드폰",
-          "price": 28030,
-          "orders": 243,
-          "rating": "96.2%",
+          "price": 27778,
+          "orders": 238,
+          "rating": "96.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S458bb85acb404c379f76f25f138c7f86O.jpg",
           "url": "https://ko.aliexpress.com/item/1005007393960298.html"
         },
         {
           "id": "1005007529297549",
           "title": "QCY Crossky C30 이어클립 무선 이어폰 Bluetooth 5.4 오픈 이어 스포츠 TWS 이어버드 듀얼 연결 헤드폰 클립온 헤드셋",
-          "price": 28698,
-          "orders": 71,
+          "price": 29101,
+          "orders": 72,
           "rating": "92.7%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2928c7b025e496bb27435fc3dccaf52f.jpg",
           "url": "https://ko.aliexpress.com/item/1005007529297549.html"
@@ -4737,8 +4737,8 @@
         {
           "id": "1005012924194609",
           "title": "QCY Crossky C30 무선 이어폰 BH24QT33A 블루투스 5.4 오픈 타입 4 마이크 ENC 이어버드 오픈 이어 클립 헤드폰 스포츠용",
-          "price": 33000,
-          "orders": 56,
+          "price": 28168,
+          "orders": 57,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd0976ec22ab48f28a676b81832573ecL.jpg",
           "url": "https://ko.aliexpress.com/item/1005012924194609.html"
@@ -4826,15 +4826,15 @@
       "model": "Crossky C50",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 Crossky C50 최종가 약 $17.07(26.04.03)",
-      "at": "2026-12-17T21:30:52.523Z",
+      "at": "2026-12-22T09:34:09.572Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005009084986255",
           "title": "QCY Crossky C50 오픈 이어 무선 이어버드 블루투스 6.0 컴포트 클립온 이어폰 4 마이크 AI 클리어 콜 베이스 부스트 헤드폰 35시간 재생 시간 스포츠 러닝용",
-          "price": 37152,
-          "orders": 7843,
+          "price": 36818,
+          "orders": 7693,
           "rating": "97.3%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7f4bffc553a142da9bce7d881fe25af5o.jpg",
           "url": "https://ko.aliexpress.com/item/1005009084986255.html"
@@ -4848,15 +4848,15 @@
       "model": "H3S",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 H3S ANC 헤드폰 최종가 약 $20.37(26.04.03). 등록된 H3 ANC와 다른 후속 모델",
-      "at": "2026-12-18T01:00:25.626Z",
-      "status": "new",
+      "at": "2026-12-22T09:34:13.488Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005009940780547",
           "title": "QCY H3S -56dB 어댑티브 ANC 오버이어 헤드폰 하이 레졸루션 LDAC 공간 음향 무선 이어폰 블루투스 6.0 듀얼 드라이버 102H 헤드셋",
-          "price": 47055,
-          "orders": 1826,
+          "price": 46632,
+          "orders": 1796,
           "rating": "96.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S678b996dbe464d189975e0acee2c7eacc.jpg",
           "url": "https://ko.aliexpress.com/item/1005009940780547.html"
@@ -4864,41 +4864,23 @@
         {
           "id": "1005010311409980",
           "title": "QCY ANC 무선 헤드폰 H3S 56dB 노이즈 캔슬링 하이 레졸루션 3D 공간 오디오 이어폰 LDAC 블루투스 6.0 오버 이어 헤드셋",
-          "price": 47904,
-          "orders": 61,
-          "rating": "98.1%",
+          "price": 47473,
+          "orders": 62,
+          "rating": "98.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4e5b4d40ada46599d88d848989dfcc1o.jpg",
           "url": "https://ko.aliexpress.com/item/1005010311409980.html"
         },
         {
           "id": "1005010338993531",
           "title": "QCY H3S 오버이어 헤드폰 무선 블루투스 6.0 하이 레졸루션 LDAC 공간 음향 이어폰 듀얼 드라이버 -56dB 적응형 ANC 헤드셋 102시간",
-          "price": 47904,
-          "orders": 48,
+          "price": 48314,
+          "orders": 46,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S420489ac26f64e7c9d0b4980bd175692k.jpg",
           "url": "https://ko.aliexpress.com/item/1005010338993531.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "9844983424",
-          "name": "QCY H3S EXTREME ANC 노이즈캔슬링 56dB 블루투스 6.0 무선 헤드셋",
-          "price": 50900,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/OY6NIWwYs7lOTkHLOf_tUQfxEjpjRJFEfVVErJ180f3aHgWIKMXwyQikH2eRdpanmHdDJIYrpvnWq5EF5KDlpWDbM_4d1UhQNXTCY_qPcqZ8IBxwZeuzJxk-vceDmoveYM1wq6BiAVBwPQrOZ6lhuwnXJdm8HjWUFBfTcCT2M1YtggFlo6gFsqfZMiXAuAuUESTd5pet0p2xNH1qi6c4vDbD_vEJTodkvyihF94w_BjPcBUXEG8YGmK1W7_HyHu7zn8XJ3c1OBj-pV9sE2sJWpDAPPL2vSUcEMhj-_I5gAHUeZXmkoTAc2VF-cu2y2vae_9mJwIKkgv90Wt2TNnKTUNNEasz7qMtF1HXpMN0BYn0CZz1UcVrGDkGw_WDix4nR9xh112gcRrd90IJCxvSHPU0pc_yReodbcRBmqKd48CXFbSK2J9KvTVchrH85Pon6GQfLBmB-RXeSBbeZaFoaS5Fh1rFTMSds2zt8ztKvhk_GL88jL8w2043Jvz_1xZriBcdb64eiMPwNFSbAMWRaLAI",
-          "url": "https://www.coupang.com/vp/products/9844983424"
-        }
-      ],
-      "best": {
-        "aliId": "1005009940780547",
-        "coupangId": "9844983424",
-        "aliTotal": 47055,
-        "coupangPrice": 50900,
-        "verdict": "meh",
-        "diff": 3845,
-        "pct": 8
-      }
+      "coupang": []
     },
     "QCY T13 ANC": {
       "q": "QCY T13 ANC",
@@ -4906,15 +4888,15 @@
       "model": "T13 ANC",
       "cat": "audio",
       "why": "루리웹 알리 QCY T13 ANC 18,816원(코인+코드, 26.04.09). 등록된 일반 T13과 다른 모델(댓글엔 T13 ANC2 언급, 세대 확인 필요)",
-      "at": "2026-12-18T01:00:29.867Z",
+      "at": "2026-12-22T09:34:17.521Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005010285535355",
           "title": "QCY T13 ANC 이어폰 Bluetooth 5.3 능동형 소음 제거 무선 헤드폰 4 마이크 ENC TWS 이어 버드 0.068s 낮은 대기 시간 30Hrs",
-          "price": 28400,
-          "orders": 4142,
+          "price": 27050,
+          "orders": 4088,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb880d43f65af45a1bf3c428c35003bd1E.jpg",
           "url": "https://ko.aliexpress.com/item/1005010285535355.html"
@@ -4922,17 +4904,17 @@
         {
           "id": "1005009559267301",
           "title": "QCY T13 ANC 이어폰 Bluetooth 5.3 능동형 소음 제거 무선 헤드폰 4 마이크 ENC TWS 이어 버드 0.068s 낮은 대기 시간 30Hrs",
-          "price": 29400,
-          "orders": 1983,
-          "rating": "96.9%",
+          "price": 25149,
+          "orders": 1972,
+          "rating": "96.8%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S094e54c37d01434b86d7f7869125e1886.jpg",
           "url": "https://ko.aliexpress.com/item/1005009559267301.html"
         },
         {
           "id": "1005005222129894",
           "title": "큐씨와이 T13 ANC 무선 이어폰, 블루투스 5.3, TWS ANC 노이즈 캔슬링 헤드폰, 4 마이크 ENC 헤드셋, 인이어 핸즈프리 이어버드",
-          "price": 25218,
-          "orders": 1718,
+          "price": 24991,
+          "orders": 1676,
           "rating": "96.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8fafc79a0e7f4cb586357b3a933a339e8.jpg",
           "url": "https://ko.aliexpress.com/item/1005005222129894.html"
@@ -4944,26 +4926,26 @@
           "name": "QCY 노이즈 캔슬링 블루투스 이어폰, QCY-T13 ANC APP, 블랙, 7시간",
           "price": 28200,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/eSh19TqTo1ltX0KZeQX0w9dspQbrjWzlWg8GJwWLMMpoLh5-58n2k7DrTW6mM-qZskhJEbejOewvJrPjc7Ff8ttNPPrvwnhnjE5FnTSPrrW9zBUysr3uxGBoX9HY_qjCs3G9RYUY7l8jCt5ZK0oNuosd16vw-oLiE_xzha3ECYfr_A0Z4VKhHSpVGkR6YF2i3McYKTxw5iinvI5tRXwmZtXckfQnKdmiZ0-DgW2Pm50GQrbAhEGh5OuzI_HLY-o9p2VqZRsjC2DT6liEDm6obCOqaxi0JmQd0ihIion94FV7K-lIGvUwn3TK_rbTDiMFzxEP3n9fznLZMPvWidKZMeeteW17v8uHDCkzgtmD51_foQKDX9-o9K6jeXPqNyin7iRI4AbDsNy2hKQ0wPS_ChOGZsad0DtwL2tCuHe4PHJREh8SuAvvt3ZxBwwdSUUt9NaOZlgmpY2IFgPg42ED1Dns2X-8DirPOFdOnyr_pCO9xRC1fclECzRwRjd9nKBYn2C25WgpWIQA5NSJY3ys9lzhEcPE-NO4W4pn7dCXJgebJw==",
+          "image": "https://ads-partners.coupang.com/image1/uYAVTNulaUHVAkAiuVZZRVDvK1sm36ukBIKEqETQydXqCmKWAvTOg5sB6qKlzxz6CU1yA7ciKqCp7e_Gv5AhDfiezL6fAqurjUWXxs9valqJK_gAV5mK33Vxj_thGNZphSUtBgW6Z5_KIpuMAeqqUjE5XHeB9fm1eVih6IISrBXHASmDVrFUY0-322e2AMvyvFpgbzidw2xmQfkKCK6jqyxU2ztmKu6dbSS7vKQjH_DrBl3-qnKH5mI3LZWJQgnr1z1_tlhDHtN-JX1Y29KV7lpuin-b_K_83Qi8S-Esnr4LkL_dDF1Ie3NQOwmqSV6WpUbBCNbnLcS61i39URCr7mKhOm-gcKUcLmjCkpTrT-d1oTwy7gRutgyfap6YaXzMhoroZdvcXEEC4PkkuOt0KosSfRgfyCGRdTnXCa4oW7QSb6XS2ZyLZTwT5aKDC2rpp8CTowResZ2etx1X1MEX4V75NpgkGhPv8y_LiWKPWln-hSHBRp2uO-1vzepWeddp3eRqtUCQYk32vKrEf3MCvDIbxt4Hi1QfcpTLL9K6o5Avy44=",
           "url": "https://www.coupang.com/vp/products/7273823749"
         },
         {
           "id": "9799779169",
           "name": "QCY T13 ANC 무선 이어폰 혼합색상 무선 이어폰",
-          "price": 49540,
+          "price": 52160,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/wF1bVkhSEKYuuW4rwPa-Uq52pRdqhIWAXwD9pXR3mA1clbxSECoW0vR0ANAI6xa5OpYr_3Ryf1K6EpYUCUoPQ6m1XGs7eIcQS7fCycbuwk4VA1vlgUofCjLK_Em0_Kzatkb5b_IDAaNB7mzZ0f4OL-eBbeDQnjXAG0j5XPyNWHd8hhTfRZWDzcAnFBazX8coDEM0BEfap_RxHzFyTMagS5EacpccEvjgIflFbHQcywLeyqOY4Lpam2GBYYctcU0fIcJFQfcht2DS0yeeTFWLCdtMhXaiRuPzKMaErdWAtPLq8cYxZGoVCreQkk1Dlp7Xy-hbONvpvItLPca-xX8bFI61A6efr2JX99Khe7ILXohvFeIO5I6noSuxyC4RyR6adNkBdXUBGlYvgyU0y8WUfoRRIknf1jbicuYWUV4QuemabqhBEvtWOhUy2KL4FTYOY5lu4i92RHadVWwygp-3DwOixUo8uFG8b2GCWtBlJm3S8UKkz9-MoFKaRE0K3xSEA1NICepzbtBekTbyRHQq8W6UBOQjtvFbCcb-vZfNuk4YTG0=",
+          "image": "https://ads-partners.coupang.com/image1/lmK4WnIPdgYbwjtdlrc-ZX1KM7m2hqN6v9aHoqpvyx-42wFqct0qIX54ZT7ObWYIMDCx8r_eZeXToC-FwD6jaXT1GDYbng0MhpgBosHU0HrAlj7eHN3NNslMR8sUo_auIUNjjAgdVRzLYlQ9z7lPGQqqBdUD5DO60fKRR9i3vn_vb7JCA6uQ6394aVIVP3tFuf7hV47v5fVCj5NaSLi_KIxo3oaOeCBOlxaPR9eWHdcwgG6En2j8V9ekxVZwpHYEb6RaKI3DL273PpB0iXTXdp4QS-DIg8jwYaZQ2pa5sIVKSoGlbfCR03ORShe1evjxcO5r-VhDg1WbLt8YgqKHqtk_NgpQ0RuAszcgAYsJj-N8wXg4zu6O74wL1eQQqXw3J4S2OIiARK8NmG2ll1KSeZtzkfT1lmiygZ7wwkcz1GLZ8W1V3j5Xje5nRFxYHlK4TI4n_WuSy6IqsD8LbtJjeWVNcz2GN7yqyOXsU4KQTMldrs6QEBOR9YgBn5FhIdmtLUoRrVjGLpY8BoSnMDTnqMhyERwRBKBdDwQL9nBooAo4lVA=",
           "url": "https://www.coupang.com/vp/products/9799779169"
         }
       ],
       "best": {
         "aliId": "1005010285535355",
         "coupangId": "7273823749",
-        "aliTotal": 28400,
+        "aliTotal": 27050,
         "coupangPrice": 28200,
-        "verdict": "bad",
-        "diff": -200,
-        "pct": -1
+        "verdict": "meh",
+        "diff": 1150,
+        "pct": 4
       }
     },
     "Edifier MR5": {
@@ -4972,7 +4954,7 @@
       "model": "MR5",
       "cat": "audio",
       "why": "루리웹 알리 에디파이어 MR5 스피커 $89.49(무배·코드+코인+결제할인, 26.11.01). 광군제 중 반복 핫딜",
-      "at": "2026-12-18T01:00:33.543Z",
+      "at": "2026-12-22T09:34:21.552Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -4982,7 +4964,7 @@
           "name": "에디파이어 MR5 트라이앰프 파워 스튜디오 모니터 스피커 글로벌버전 유럽형 플러그 220V",
           "price": 155170,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/R-F09aUY4uKcWGxKRwz-91QBNibdX4C_9hegl7Dd27qMblyP8oZqc0BbIuKvWb_1s_ClZBe-PQT3L-YdzezlhZNl-435RtKy9XFbYj5HTWjaBRKuXu1-LSrOFKBDep4mi24K9OoiGsB8ydH7tdI-6oveQGjrWaEE65vRVf3XsPPKagWR73_S0dmHPEA8-1Ar9EpIK3xHqxkKTda0GhCQtaTekWE6U5PLRq-NIfqK6DjF4X-KrcE4B-0JbRHvosq01n4mfneaS7kZcqmpsaDClTmc-w1S_nmW_AFxCSxZFRbvBI9n1QFM12q7WZHnBNNRo8OJs_NrlxLph19FtT295a6dxS2dCbe0dk2ShK1AayCWG6iIHD2B2PxTighM6gqAP1mQ_QG6Mvk8rONAEJTQrJaDWMEIlKRFQPxl06awl1R0Ogx_mL_oWwzAloyDCg-_Xc1tS63WB8dtTjC4MSqdJDxc057n_FosTlOqShSGT7YEJSe10KorMk34vG0rSeewAtLc5xm9JSPcKs_M7hoqUOQRKkHAxwPOc1rgjNb-59nzTho=",
+          "image": "https://ads-partners.coupang.com/image1/LFi_bYXixcNoAIHILNj9DwMA4URqPW785Ppos3IeISlUBERwFDd1GWJLumRF7Jx0w0ayHxQlgKqQp8hOu5fQpCsDZCzAuu5aeQXxLHSz8tP-4JN5nC9c-RCwe6DASrsw8yShFZ8jdOJyuP-uoqD23HEJ0dHcQW_TUKkH8U3XFn_xrDT-hciv8-U2knvDrt7E7neKfI8q9GGYjSZNuLoTJEx-AiK192fERbq9lR5ZXVnK7dNvk_5D_h7Mvxs4Hm6K32-Zn0APysNGX6oRNaUgsM7T9n-yg6Z3wh_oLqDka9zgaSK6h9em2iHQS_K6uaZ6ptZJ62_Okz2DAAxkbU5xZb35KUR2x-d9yArXrVWzHojH6WQ-6HR7zKmuwX9BGyAQMTZFKjzHIGYpDTJdcHmjBk1BOLaBxgZqX9ffdy9dk6Z83T6zjfFhmkBSKHP6rALfPEAvlw4WJ49U5m7Xl48CB02zf3FTQX_YqzhM_X71lRmOZoyhzNIpuF4TiuvRmN0Y1hCVes0kw1-5DDKlXEBV0XJXpjPSyjjT8udj8pf7gQFhhYB6",
           "url": "https://www.coupang.com/vp/products/8797237900"
         },
         {
@@ -4990,7 +4972,7 @@
           "name": "에디파이어 MR5 트라이앰프 파워 스튜디오 모니터 스피커 글로벌버전 유럽형 플러그 220V",
           "price": 155170,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/yHUaQfejV1CSitsTyKx-TxjrAtg6wEIrY0WsqW-Ewzu-FC4igTqkluh7GP09p0Sd_FqUOHQBlSiWei7YizOPPA73gfpVlzYByszV-S3I_Nj54etrpOEB2WVegfz6GiAI_ihDHXvcdE0LxUj12MBuDWNKRpXzbh9Ypw_Z_deFgmCr4OKCRcG-GS--vOgIgfLUXgBYhNl9VfGEyJMvUCFXWrWESP1bJrPcr_cMPfc5qLs4xtD5U_T9dxdlWijrYm-3LE6OFtPw1O_zRnNn-XzjgLrfxWlClR0kI_6_v2APOucoQATRquWI2OzZxzHRcgBiv9x61ImzZggcJskPYhjAL7VA3l-8OhudKVQL2flyOqsXbr5PgqjupWg749j6MqQP5KW1m5QSOfWyUBBE0I4yCDtLQqzP1ZrYCnb0vJ8DTq7twWPqxh3_EbFH08Y3zGXF-7bD-iy8LzcevtaOQIKruGdt8uUgCEuDLC2AkCvzhVMBLraom0Hhc_Hw0qFolkOyEkTbO6PmqJh0HXbcMVSvgyX86svk1qqgdyssJg9N3d6XnXY=",
+          "image": "https://ads-partners.coupang.com/image1/-13KwdWpKsNEzgeP-3jPqX_Em08kt0_-PFwKmZjtuHOvO-Nwl9qB__PLqdJxIWxvIq8exJUkVJy8fiHz2Mq_S7FMMVqfdWaTHB0oiAjM7ddVEb4Qk94WYlh64iIwOJc9Y1QrOPGYzM_9KqHUQpOVJAHJbGwQc-3ur-TH0pFlf2BsAH5wmBekG-iKjp0M-hMELCNDojNRO-tQL2fdQLkc8RbDiuXSweVKv5mXCO08ubWJ7qQkxgy4KtqeSxXuZwu4YyIInIxkVI6ZUuC8iegA0xxYZEgvu1EzhbV3E1tJckkenlZSf24fdff5yGH5SoRJ7Qr-2fyVnjjZV4SXC2-PgFSi2D2tmfBhT1ijZ3tP5DpR_GJEs11wI3WLkA9Ss6JfbMO_YLZ3Ge35puS5kn5okx_eFoq1wKQ6EUpq-uWTbGMAZY3Od11pV_P2d0h-f278mvNrPiZkUvRiol47Ez51kt_GZgRvSnTtJ6gph9h__dKx110nOhVa7bUH_w0hQdkKWGX1Ch96ZPl9jF7Ln8ln-4sibX4yZ9TanTS_K2GGiqf5T9Y=",
           "url": "https://www.coupang.com/vp/products/8797237900"
         }
       ]
@@ -7303,5 +7285,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-22T02:25:00.592Z"
+  "updatedAt": "2026-12-22T09:34:25.501Z"
 }
