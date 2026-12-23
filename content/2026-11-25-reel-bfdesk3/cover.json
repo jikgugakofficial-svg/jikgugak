@@ -1,0 +1,16 @@
+{
+  "bg": "cream",
+  "lines": [
+    "마우스·키보드,",
+    "아마존은 얼마면?"
+  ],
+  "art": {
+    "type": "photos",
+    "images": [
+      "img/1-mx.jpg",
+      "img/2-gpro.jpg",
+      "img/3-huntsman.jpg"
+    ],
+    "pill": "? 달러"
+  }
+}

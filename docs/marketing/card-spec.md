@@ -54,3 +54,13 @@
 ## 릴스 배경음·환율 숫자 (10/26)
 - 릴스는 `reel.py`가 직구각 자작곡(`tools/cards/bgm/`, `bgm.py`로 만든 저작권 없는 120 BPM 경쾌한 곡 3개) 중 하나를 자동으로 넣어요. 카드는 표지 2초·본문 3초·마지막 4초로 박자에 맞춰 넘어가요(10/26 운영자: 템포 빠르고 후킹되는 쪽). 인스타 인기 음악은 API로 못 붙이니, 반응 좋은 릴스만 운영자가 앱에서 따로 올려요.
 - 달러를 원화로 바꾼 숫자를 카드에 넣으면 publish.json `fxCheck`에 꼭 적어요(`tools/publish/README.md`). 게시 직전에 환율이 바뀌어 숫자가 틀리면 자동으로 게시를 멈춰요.
+
+## 릴스 표지 (`tools/cards/cover.mjs`, 12/23 운영자 요청)
+- `content/<폴더>/cover.json` → `node tools/cards/cover.mjs content/<폴더>` → `publish/cover.jpg`(1080×1920 JPEG). "⚠ 칸을 벗어남"이 나오면 글자를 줄이고, 만든 그림은 꼭 눈으로 봐요.
+- 제목 두 줄 = 릴스 첫 자막·캡션 첫 줄과 같은 말, 한 줄 9자 안팎. 판정 단어로 답을 미리 말하지 않고, 바뀌는 가격은 안 적어요. 상품 이름이 나오면 제휴 이미지 사진도 같이.
+- 바탕은 크림과 진한 색을 번갈아: 크림 → 남색 → 크림 → 주황 → 크림 → 남색 …(격자에서 같은 색이 붙지 않게). 12/22 남색, 12/29 크림이니 다음은 주황.
+- 프로필 격자는 가운데 3:4, 피드 공유는 가운데 정사각형만 보여요. 제목·그림은 모두 y 420~1500 안(틀이 알아서 맞춰요).
+```json
+{ "bg": "cream|navy|orange", "lines": ["첫 줄", "강조 줄"], "art": { "type": "product", "image": "img/product.jpg", "chips": ["+ 배송비", "+ 세금", "= ?"] } }
+```
+- `art.type`: `product`(사진 1장+칸 3개) · `photos`(사진 3장+`pill`) · `chips`(보기 3개 `items`) · `calendar`(`head`·`big`) · `week`(`head`·`days`·`marks`) · `limit`(한도 선을 넘는 막대, `bar`·`label`·선택 `image`) · `tag`(가격표 `big`·`small`) · `bars`(막대 둘 `items`).

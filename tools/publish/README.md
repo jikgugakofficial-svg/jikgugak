@@ -32,8 +32,9 @@ GitHub Actions(`.github/workflows/publish.yml`)가 push 직후와 매시 7분에
 - 영상 만들기: `python3 tools/cards/reel.py content/<폴더>` → `publish/reel.mp4`(1080×1920, 장당 3초, 배경음은 직구각 자작곡 `tools/cards/bgm/` 3곡 중 하나 — 인스타 음악은 API로 못 붙여요)
 - publish.json 채널에 추가:
 ```json
-"reels": { "video": "publish/reel.mp4", "text": "캡션(첫 줄 #광고)", "shareToFeed": false }
+"reels": { "video": "publish/reel.mp4", "cover": "publish/cover.jpg", "text": "캡션(첫 줄 #광고)", "shareToFeed": false }
 ```
+- `cover`(12/23~ 필수, 점검이 막아요): 1080×1920 JPEG 표지. `tools/cards/cover.mjs`로 만들어요(`docs/marketing/card-spec.md` 릴스 표지). 표지는 게시할 때만 정할 수 있고, 올린 뒤엔 운영자가 앱에서만 바꿔요.
 - `shareToFeed: false`면 프로필 그리드에는 안 올라가고 릴스 탭에만 올라가요(같은 내용의 카드뉴스와 겹치지 않게). 팔로워가 아닌 사람에게 퍼지는 건 릴스 쪽이에요.
 
 ## 게시 직전 환율 확인 (`fxCheck`)

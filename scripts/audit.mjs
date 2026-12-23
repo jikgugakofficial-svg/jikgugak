@@ -50,6 +50,17 @@ for(const e of E){
   if(e.status==='confirmed' && !e.fixedDate && !/^https?:\/\//.test(e.source||'')) issues.push('🔴 event '+e.id+': 확정인데 출처 주소(source)가 없어요 → 공식 발표 주소를 넣거나 reported/expected로');
   if(e.status==='reported') issues.push('INFO event '+e.id+': 공식 발표 전('+e.date+'~'+(e.end||'')+'), 공식 확인되면 confirmed로');
 }
+// 릴스 표지: 승인된 새 릴스는 표지(1080×1920 JPEG)가 있어야 해요. 없으면 인스타가 0초 빈 화면을 썸네일로 써요(12/23 운영자 지적)
+const jpegSize=(b)=>{ if(b[0]!==0xff||b[1]!==0xd8) return null; for(let i=2;i<b.length-9;){ if(b[i]!==0xff){i++;continue;} const k=b[i+1]; if(k>=0xc0&&k<=0xcf&&![0xc4,0xc8,0xcc].includes(k)) return [b.readUInt16BE(i+7),b.readUInt16BE(i+5)]; i+=2+b.readUInt16BE(i+2); } return null; };
+const C=path.join(root,'content');
+for(const d of fs.readdirSync(C)){
+  const f=path.join(C,d,'publish.json'); if(!fs.existsSync(f)||fs.existsSync(path.join(C,d,'publish-result.json'))) continue;
+  const j=JSON.parse(fs.readFileSync(f,'utf8')), r=j.channels&&j.channels.reels; if(j.approved!==true||!r) continue;
+  const c=r.cover&&path.join(C,d,r.cover), how=' → cover.json을 쓰고 node tools/cards/cover.mjs content/'+d+', publish.json reels에 "cover":"publish/cover.jpg"';
+  if(!c||!fs.existsSync(c)) { issues.push('🔴 '+d+': 릴스 표지 없음'+how); continue; }
+  const b=fs.readFileSync(c), z=jpegSize(b);
+  if(!z||z[0]!==1080||z[1]!==1920||b.length>8*1024*1024) issues.push('🔴 '+d+': 릴스 표지는 1080×1920 JPEG, 8MB 이하여야 해요(지금 '+(z||'JPEG 아님')+')'+how);
+}
 const S=JSON.parse(fs.readFileSync(path.join(root,'data','settings.json'),'utf8'));
 issues.push('INFO fx: '+S.fx.label);
 const sm=fs.readFileSync(dist+'/sitemap.xml','utf8'); issues.push('INFO sitemap urls: '+(sm.match(/<loc>/g)||[]).length);

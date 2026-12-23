@@ -63,7 +63,11 @@ async function postReel(me, dir, spec) {
   const folder = path.basename(dir);
   const url = `${SITE}/social/${folder}/${path.basename(spec.video)}`;
   await waitUrl(url);
-  const creation = (await call(IG, `/${me}/media`, IG_TOKEN, { media_type: 'REELS', video_url: url, caption: spec.text || '', share_to_feed: String(spec.shareToFeed !== false) }, 'POST')).id;
+  // 표지(12/23): 정해 주지 않으면 인스타가 0초 화면(글자가 나오기 전 빈 화면)을 써요. cover(publish/cover.jpg)를 보내고, 없으면 2초 화면으로.
+  const params = { media_type: 'REELS', video_url: url, caption: spec.text || '', share_to_feed: String(spec.shareToFeed !== false) };
+  if (spec.cover) { params.cover_url = `${SITE}/social/${folder}/${path.basename(spec.cover)}`; await waitUrl(params.cover_url); }
+  else params.thumb_offset = '2000';
+  const creation = (await call(IG, `/${me}/media`, IG_TOKEN, params, 'POST')).id;
   for (let i = 0; i < 60; i++) {
     const st = await call(IG, `/${creation}`, IG_TOKEN, { fields: 'status_code,status' });
     if (st.status_code === 'FINISHED') break;

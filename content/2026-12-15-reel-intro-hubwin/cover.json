@@ -1,0 +1,16 @@
+{
+  "bg": "cream",
+  "lines": [
+    "알리 USB-C 허브,",
+    "세금 더해도 쌀까?"
+  ],
+  "art": {
+    "type": "product",
+    "image": "img/product.jpg",
+    "chips": [
+      "+ 배송비",
+      "+ 세금",
+      "= ?"
+    ]
+  }
+}

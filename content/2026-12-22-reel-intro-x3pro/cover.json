@@ -1,0 +1,16 @@
+{
+  "bg": "navy",
+  "lines": [
+    "X3 Pro 이어폰,",
+    "다 더하면 얼마?"
+  ],
+  "art": {
+    "type": "product",
+    "image": "img/product.jpg",
+    "chips": [
+      "+ 배송비",
+      "+ 세금",
+      "= ?"
+    ]
+  }
+}
