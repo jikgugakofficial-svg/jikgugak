@@ -6529,15 +6529,15 @@
       "model": "AJ139",
       "cat": "it",
       "why": "루리웹 알리 AJAZZ AJ139 경량 무선 마우스 $15.31(25.06.16). AJ139 Pro·V2와 구분 필요",
-      "at": "2026-12-19T02:40:27.472Z",
+      "at": "2026-12-23T23:30:59.916Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005010155218862",
           "title": "AJAZZ AJ139 V2 MC PAW3311 RGB 자기 충전 베이스가 있는 무선 게임용 마우스 24000DPI Bluetooth/유선 마우스, PC 게이머",
-          "price": 28500,
-          "orders": 1656,
+          "price": 28450,
+          "orders": 1650,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a48b9ee4d7a486d8d42dc8ac297eac0Z.png",
           "url": "https://ko.aliexpress.com/item/1005010155218862.html"
@@ -6545,8 +6545,8 @@
         {
           "id": "1005009030228894",
           "title": "AJAZZ AJ139 V2 MC PAW3311 RGB 자기 충전 베이스가 있는 무선 게임용 마우스 24000DPI Bluetooth/유선 마우스, PC 게이머",
-          "price": 29700,
-          "orders": 1614,
+          "price": 29650,
+          "orders": 1608,
           "rating": "97.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4a48b9ee4d7a486d8d42dc8ac297eac0Z.png",
           "url": "https://ko.aliexpress.com/item/1005009030228894.html"
@@ -6555,7 +6555,7 @@
           "id": "1005009123138578",
           "title": "AJAZZ AJ139 V2 MC 3가지 모드 유선/무선 블루투스 게이밍 마우스 3311 센서 낮은 대기 시간 전송 인체공학적 디자인",
           "price": 23950,
-          "orders": 180,
+          "orders": 175,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb52ec88d1dfe4c3997e8065624f7e7195.png",
           "url": "https://ko.aliexpress.com/item/1005009123138578.html"
@@ -6563,22 +6563,30 @@
       ],
       "coupang": [
         {
-          "id": "9264401683",
-          "name": "AJAZZ AJ139 V2 MC 무선 게임용 마우스 PAW3311 12000DPI RGB 자기 충전 도크 노트북 PC 용 매크로 정의 마",
+          "id": "9065253308",
+          "name": "AJAZZ AJ139 V2 MC PAW3311 무선 게임용 마우스 RGB 자기 충전 도크 매크로 마우스 PC 게이머 용 Bluetooth 12000-24000DPI",
+          "price": 36000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/79ElyLrv-a3fyHgm75j5J-B8lpOF0MFk_8rFqpXqzpHpCvHeiiOAIMUK68C2L552TB_XORM7JeddCl9hrpPG5GBmmcse19Rsog3HpQIF7Y0X1ZEjDm5hYzrYzC6wRZ1UPJK9dJi1IasqgtYp1aLcoHqeqZfucRF5cn_olMu0A-PgQeLSTnLpOc4L0HebslXXAUnYMr7-4VEX1CWy1WPwjxCWA_jc_2QFFANgnKcbIJJxBVRDl1FZPCKAQ4UUiJEHw_f4FS0E_TgGZxo--_MhT9TslV5c2QsuFDy3sEJdiAB_vJEYFh_Lc5IAiVpz7LLA7u1gTwDl8i4ZzjO9yz2vv7NDtzP9jEWshlfFPizB3Wdji8FHj6n-FAXumVwaySd3LRz1G_Tr4d0fy0rT7khQmRchc-ElRyOLeiPHeYqwMT6YBp--dadAGvEvay71GfeTfGGw8V5i9dVYQraw3ohhfvBM_FSKK8i8hOsPsqjkiGEugFzQWXg3eAIOqEXfjAb_sYOwWwv2RwDgO64kSpdiSh4io3705tsMWyh1xBJqxJOhAQ==",
+          "url": "https://www.coupang.com/vp/products/9065253308"
+        },
+        {
+          "id": "8840740185",
+          "name": "AJAZZ AJ139 V2 MCPro 무선유선 게임용 마우스 PAW33953311 센서 1K 반환 속도RGB 풀 컬러 마그네틱 베이스 충전 포함",
           "price": 39980,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Sm-W50iuQDbryOnfSijf91OqGo2NhniCwpPJX57EUCFyzq6gd90B9XXPhW2WkaIh9eZgHNK9CEE16n2UUPYWMYsZ0uzGm3Il9WaBE7a1EN8atVQj_f9bwLHfLbEr4zwplXnAbjL5NXfUD8nYCSCFCO6U4PtM6UAuA74fj1bjccruBwbTfl6FuJkzLMkgole4Tl0zvt1qDdP1Zc9ug_sJrKcnv-HYqgox0DBU7mz5BmQRthqMQOQ-uljlkGGIpqLtEXHuupNaGXAkINfx_sZFjr68UVnTuuNgBvRRDtMC_rITOXX_cxptnNFs5XCo-0jMedFFJHL1NnF4CaguMKGkADUEQSr2pLoiIXtTL_0JJy4-a3rKcV61eUBMsBPqMYc3JrfBZemThhq8XfqQiORFwVTrdVjppziGRRu0zb-fM2K-Br90PLHZKHV8zWN_tSf9S5emcOkWABYllrprtXUOzaeBPI6EPmBwTtX9knH3kPkQFfSLV1Btw13vXZASKnNSj8bnwHFIic2gAwQ6LC8AWX0gXHInGBpIAD_qPLUcMGmxFmE=",
-          "url": "https://www.coupang.com/vp/products/9264401683"
+          "image": "https://ads-partners.coupang.com/image1/cCQWOoVO2k7K3hpPcFFmr71GnKc3L2cNM3Iy8b-tcNjfRxJF-63baSG-cj18sTp3fy93oAJNXaY-8taKPTezJPz68_ch_VKVTBo7ycA1p4m-MBcAXc7toIunhpWJCysfrt2GhPnpDcjidysxC31AdkbUTQICepexbiqNRNfBa6Vgs9GXJXVlW0AHwhJTes-XoaBnDxX5tVAQePH-phz_ucimwJlAHpV2ieUE7YUjmaiidNzJhO7vytxqMY_qTGy40LYd3mqQ9ReqPX0mnsiLV5mXDDCey5_FZL5jPGZqCjZ5KZ7OufDi7kDpnwGqbM_1BSnsKoK8_IS6BqD1PCh069fWBwh5CioYADZyr0DNh9SNr54xZRXI4VSS63yDQStv4ytgaL-ONlbRX-LquOmzGNS4GQ7n2nJLiH-aADPBC8haOlGFLeMBqNmUv7yB2DP6iK-o5ovWhCJW8k81V-Zyoh9TVT-ZA7XLx6n9XuaIrhmjNjns7EDrlGTILdx59dqZa8iZp44knCkB-5fz3rVaCwqeAby3jDMRlXqJ9Rd8AyhB5B0=",
+          "url": "https://www.coupang.com/vp/products/8840740185"
         }
       ],
       "best": {
         "aliId": "1005010155218862",
-        "coupangId": "9264401683",
-        "aliTotal": 28500,
-        "coupangPrice": 39980,
-        "verdict": "good",
-        "diff": 11480,
-        "pct": 29
+        "coupangId": "9065253308",
+        "aliTotal": 28450,
+        "coupangPrice": 36000,
+        "verdict": "meh",
+        "diff": 7550,
+        "pct": 21
       }
     },
     "MCHOSE V9 Turbo+": {
@@ -6587,15 +6595,15 @@
       "model": "V9 Turbo",
       "cat": "it",
       "why": "클리앙 MCHOSE V9 Turbo+ 사용기(26.09.13, 구매처·가격 없음). V9 Pro·Turbo·Turbo+ 등급 구분 필요",
-      "at": "2026-12-19T02:40:31.620Z",
-      "status": "new",
+      "at": "2026-12-23T23:31:03.694Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012185335338",
           "title": "MCHOSE V9 Turbo+ 게이밍 헤드셋 무선 자기 충전 헤드셋 마이크가 있는 4모드 게이밍 전문 e스포츠 헤드폰",
-          "price": 93584,
-          "orders": 53,
+          "price": 93329,
+          "orders": 60,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0c04ae7eaa7d42338634e4f4b7ae636fD.jpg",
           "url": "https://ko.aliexpress.com/item/1005012185335338.html"
@@ -6603,8 +6611,8 @@
         {
           "id": "1005013031371902",
           "title": "MCHOSE V9 Turbo+ E-스포츠 마그네틱 무선 게이밍 헤드셋 7.1 서라운드 사운드 90 °   회전식 이어컵 저지연 자기 충전",
-          "price": 118200,
-          "orders": 31,
+          "price": 118000,
+          "orders": 30,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/A02031b82373a4f9dad6b38e67bc4646fI.jpg",
           "url": "https://ko.aliexpress.com/item/1005013031371902.html"
@@ -6612,40 +6620,14 @@
         {
           "id": "1005012636588558",
           "title": "MCHOSE V9 Turbo+ E-스포츠 마그네틱 무선 게이밍 헤드셋 7.1 서라운드 사운드 90 °   회전식 이어컵 저지연 자기 충전",
-          "price": 119200,
-          "orders": 11,
+          "price": 119000,
+          "orders": 10,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/A02031b82373a4f9dad6b38e67bc4646fI.jpg",
           "url": "https://ko.aliexpress.com/item/1005012636588558.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "9826426802",
-          "name": "MCHOSE V9 Turbo+ 무선 게이밍 헤드셋 마이크포함  4모드 7.1채널  마그네틱 충전 독 포함",
-          "price": 82500,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/m_eRR_Uv1oh1ZQZvm3CM9E_WFYWA78BWjo2eEftnp8VS-Q2HBY4Sqm9JtfNoL3tXOrJIkfkYb4LHnYOipvwrlagOP297N-eLuSZLOh-rdDS3ymKn7B9tGxQs2bJ8MGvNMuz87XaS1gx0Oi47y9U20dD9_DrgrDZ7DcRyDTtCBf_eX5iKB03gpZtlslHg7LeWpMVthzUZMPa4wxAWmerdV16D_tG_Zw3TgqikreIkuvfmjFjY728bVvhsc8jW38Q1DxYt3fO5nXfzgBryqrKq4cVDa3MjCCjLLTyqrN0Q-z_gfGvE_K30kZeaTt2RLMBzW--UjJlBCoarmXVUZgSuaZdq6CRHp9MGwLAL3b3bI7JthPMa-8kkQJT58pGOaiurrJZnWO1ntwEknTpsxUT5wS0L0VXOU9N9Ysk42DaL2oxcWV6PCpAaN5mu8fVwr6nev4JPTpq1-4oMlVGVWxJpL9lM0rTS4afO5BTvCeOIJ2IJK-6n__0CiCPwgmfa4cgfzKMCr51ubrMTn6FWMDFsPDM9xdejkh8Sm55Y7QGcZgIJURJZ",
-          "url": "https://www.coupang.com/vp/products/9826426802"
-        },
-        {
-          "id": "9302273715",
-          "name": "MCHOSE V9 Turbo+무선 충전 이스포츠 헤드셋",
-          "price": 84500,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/a0LWsqnNfcN95jSEa8byKIQgZkRU2kLFshzhYLJmzpgaT36nmBecBogzPE7Q-J1IeLlvCpB2e4l_CdazBI7zSgdBn9ta9a49fpnYQTlE5s64HskR9ggP40t2dBncYs5Bky_YDHu50VgHWzQnfP1RCfbY7mOGRWW_SFHYKxbi6UaGVIesybk41PEiII2Ge5o8UlvLoVFSfHpsYuG9VuAbBsuChKf9UtBQfznFTFR12jTHxEoJLeANxxaDetUVK5vMSjJVLJHPIkoAoyO5FiPIQkjg3XW1gyucPtobAOJT_BA5s02t-uINlH8zxr5fnlxIFbv0UjPi_uiZossXGdaSsZIvpKlin3ZGbyHbk9nQmURKJYtgk4rAwPEERRXRG0Ci2XqT3U55ME29JyGHHNlxFpbEDxIrpahmXwQ5VRqsDH0tw18cDzdHDPa7v3AfgW1ReSSOC4HO5H76Jwjaso-U8eGVryi3RKaUClxATUy7LCk4okLX7R3nj1jJbOQAbuO8eHB6EAxGr4-4aouEok-92FDhSdY-LauurKY99gsoFSS9-qvL_w==",
-          "url": "https://www.coupang.com/vp/products/9302273715"
-        }
-      ],
-      "best": {
-        "aliId": "1005012185335338",
-        "coupangId": "9826426802",
-        "aliTotal": 93584,
-        "coupangPrice": 82500,
-        "verdict": "bad",
-        "diff": -11084,
-        "pct": -13
-      }
+      "coupang": []
     },
     "MCHOSE G3": {
       "q": "MCHOSE G3",
@@ -6653,7 +6635,7 @@
       "model": "G3",
       "cat": "it",
       "why": "뽐뿌 알리뽐뿌 무선 마우스 모음 글에 Mchose G3 포함(글 날짜 확인 못 함, 가격 생략). G3 Pro·Ultra와 구분",
-      "at": "2026-12-19T02:40:35.412Z",
+      "at": "2026-12-23T23:31:07.757Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
@@ -6661,7 +6643,7 @@
           "id": "1005010599237288",
           "title": "MCHOSE G3 V2 게이밍 마우스 트라이 모드 무선 센서 경량 인체공학적 e스포츠 무선 마우스 PC 게이머 액세서리 PAW3311",
           "price": 29800,
-          "orders": 67,
+          "orders": 64,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S712093ce4ed645128a1806715f00d926u.jpg",
           "url": "https://ko.aliexpress.com/item/1005010599237288.html"
@@ -6669,8 +6651,8 @@
         {
           "id": "1005010487386311",
           "title": "MCHOSE G3 V2 무선 게이밍 마우스 PAW3311 트라이 모드 2.4G 블루투스 USB 유선 800mAh 경량 e스포츠 마우스 노트북 게이머용",
-          "price": 22450,
-          "orders": 58,
+          "price": 22400,
+          "orders": 53,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9d3434164ca64062af29a7802d22bf5cB.jpg",
           "url": "https://ko.aliexpress.com/item/1005010487386311.html"
@@ -6678,8 +6660,8 @@
         {
           "id": "1005009831384969",
           "title": "트리플 모드 연결(블루투스/유선/2.4G) 및 3311 센서를 갖춘 게임 및 사무용 MCHOSE G3 V2 무선 마우스",
-          "price": 24550,
-          "orders": 40,
+          "price": 24500,
+          "orders": 36,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sddec7b0d39a94324b7fd9fd5b488a936i.jpg",
           "url": "https://ko.aliexpress.com/item/1005009831384969.html"
@@ -6691,7 +6673,7 @@
           "name": "MCHOSE G3 A 3모드 게임 오피스 무선 마우스",
           "price": 15770,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/V5Ze0g1NwYQRDD3BV3W6lFh4p5gFy7fGTaLTIs16j0hOziY7mK4BLJxbY3u1k6pzmropa798YO_Cvlo1uBR37GUg28zKwK0t-zGdPKRMkwMCo10JcgdTSyZKjndKQC03KEVGmk08AKYHjIaOf-tbpZgx7YXZIEgZKw272vDOu1tT1UQzDy0ShN-02872KF8ihyJP4VPOYMqm02xsFXg3sg1qK62D8ef4r562vpGBaeO6s6QUp0T4BrVaEXoMyFOjcVGZteu_6_TpY3UZz6So_d9FfVRgdFXajoYDMVLTwmcQc6nM4_MxG0C8w4fKxNbKB-P26-EZ0sjNGCL3o7XI4mqIeFAwuz-e08U-NeAJTGBageGqDnd3pDee6f6xL0HsGQ1TGkW6NfA9Wfc5Bvq325zLLOwp4GLZg-TbxIoi3EH4Hr4xrrLd8Je_ycu90YWiTpbRLQRTmAwjydPZmHnF5ULTcNbLWycycrm4HN4xXUJvv_tU80nfgRC0wm9Jo02By0eTlaZTcGAljtvUgY-jupPZW4fulc15Q8r3VQKM2kOY0Q==",
+          "image": "https://ads-partners.coupang.com/image1/vTuRtV45x4q3cAUcvY43h-4LNcP1EPiC9ctdd9XObtwugKlCr52J45h2W9Z0NyImxYwGn52cr-7AtTwjDiTeO9fJ_HWduZx9jYr7ZktENA8JW7ryAvliRfqWvPCTcjaSKYCfCronwZgTh-JmxAkchlEcQ_7mOmJ8m_epaEq2Nxc7WEsQQwiF4rGIANakubnYmOgpDQokMtpEef4L8i1HR2b2X32QBTxxGsSLahUgp7zGNVvXwrqUCpn1CKJd_Ijt1kSkfzNjil_7mPyFU-hw_hJnFYYQqtB-WVyxdUCHZ_i9Cnd7ulqnHpWhx86GzwhBlAeEU06Ea2F2_w_Mc1w8pGY96t7jASR0APvLJNLdkepoAH6YIOU6uSEUce7dZdEixUiZxhd8wIVoJskAJcgWU2XBLHRT_n_gdDTqyw_fp5zqCpKU_zh4_f9FejgNnzGu9svHbS1SxoI6nW2YvFEpndXPtSM9-JJckbVjP7VkqPx3X0fu7roDsl2YHMLIvrEU3FgqaDjGJ1GisIIUkz-0ibWGOWw2N-XrOjSAnYSLzkosRw==",
           "url": "https://www.coupang.com/vp/products/8561357624"
         },
         {
@@ -6699,7 +6681,7 @@
           "name": "MCHOSE G3 V2 3모드 유무선 마우스",
           "price": 18680,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/cqg4WOAgj4sYngFfcl3s3jnHmi55WRznJrtDHCo8lQTZOXzOF8H-MiE0JMLmZWgZekQlRrvUwZszAWpFVDpncqj2tzp6P-IAF-envdNV1GM3zEx8A4mrLECYYso3rJ_WUmgJgijSJXi09YcSh6coRrmWN8xLnSECiWTWYsvjfyxRIZdCrCDVY6Fjvj_-oc8jX2F6zn1D_OVGtj445N4u34iJq3cqpvmiDBLnBfsVftA4pXcSqmy0wUzl0xf6uOZFid7j7I0lReoWz0KTl1BW6e9XuIcyBQYdFuCsfDFkuUSezQdMC6xulQ710G5fEUeV1Ff7iNi4CBYxmirkht3B7A3x_TnR-5v_JzW5x0MYgds3eKGp8LgD_bWoJOVGwrGnthoWK58zDEXxqqOrZ4hn5kG6AZhuo2wzUfuOXfzPcXLvkOwIJeliaq7ft_omayfEnyz8FnM1Hd-vrgl3V0rJUFarwOfdV5gQakEQJIXIuAEgoF9Fkos8h8mJDhcl5fof4398oNdX3qfEyh7dehEye8y7281HN1Pk4lyTiBXHFl8QkNzq",
+          "image": "https://ads-partners.coupang.com/image1/arECddhEhX0bYoP-aqDr9PIk7SfmjyCJEF9qxcXRIlgXxMMpdosZjnAFv8DjTI3tRbRLZopmYboe6iNMgODYVH8eU1R2vjba1ZqDERrNs8ZAABIL0lCIBf5OKQlS1kuiTFNfnNxWz4Y-DTHgbZwuISbzC5Gm4UAtjBns890sQfluxk2bzkImgRKun3OmSYHtGfmTXaf63iME2tIFZowji4mWiLUv97gF36n7zf5dFKR8XG6SB6lmGfnkJG2mCVHSufK7hlLRf5c2f_wikMVKlX1crSZk8BfCK-tyr1S6YzAK-c0_CEBK9lZj5K4p_ZOyxw13wxmi38NH8y1FN-cCEEZpmBGO0d1i6W4wP0fk0xdNmFSKPVE5M0-1LKBjmtGJZRoFqdH9FcAWlI2YoqXXxJEWVooRwia6UykrakTdK2OS7-123_pbbu89XmRm1wChl0zu-Oe1VzGoDziVcljU6g7P0WD0qaL1-WivVlKsSib2vDnRf6TleKGh04hRfRXe2lhEij0cIoun_jcuTBOa6hV5SF0IbZ630gMcMgUhQcLFXg==",
           "url": "https://www.coupang.com/vp/products/8885296545"
         },
         {
@@ -6707,7 +6689,7 @@
           "name": "MCHOSE G3 V2 3모드 유무선 마우스",
           "price": 18680,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/cOz9uW8W2czGCo-UcFIueSDVD3RuFNMkFZvorOKJE51HNEOPzQppYjTnM70Vr5QttrBC-0FdCALAJMxD564cnojF67-ngXUX-dNejuHomlJbOmhEeN4aCjUQym_HIhAI-4o4YB44Pm8hhfzrLcK_9OIXwdegG85yx6swL_gKxxmIRC75mKRluVlB0d_14kfI7rQ_JI7lKDgCKO7sxKWoFog3nobyZlBbraXQjKAGOKriDEL6Lef8qHcTlU34eI60lxfcTv6QgAp0Gpdv7DQn6CoUfwG35tsGtOYVIWDTnSQrCKnQw5JPPRBrDZ5Qf0z3QIweg-cZW6rV1xyPmaBoxHj5545WdOHhkEdIjpVrXLZx1Tx63BO2K9cy2EWsSeO2XmvPWTpxx_rVejmGfdbopoBvsWrNnGfcdiOvf5PyeElttZytup-OXU-4RC_3tsl6UX6RAdsEOLWddQuiws-jNltOlejyqh5fAnFosLtArYQoZStgZN1pbxAiZxCks8w4jVqlEiBrp8wW-wTzvqVKkOEi_JBNJDAzAhTr-hVpTnfNUj-6",
+          "image": "https://ads-partners.coupang.com/image1/r6sMusldx1NkqoUXr0V_MgNn_NsW_u-6NCbfsC7CpG8EW_et-Rc9LAvn7nkaLZGKDVYxVXwl9G2DtlYS1SEfybU7Yb8zpSl72HYm4hnKnPvQNA83KNo7T0eO2RjnEbxxJLeiKDv9tnKhJ_1-3IjO8g4qiIGGeQs2SDzIe7IOfizL0rmapQdBc3dtgfobRCp0wWsRmQYN_SDtxvNlhLdUBlnaTh7GObzQAw6GfYmJrbDFT2WsBa7cZU2a3-LLtv9BgbG0tFypM7Ogyqw3HlEGS6-XDF5gPetrIk630HltuVkHGeVxrFGy-EuS_UoOsYtHcR0cTOYyM3L5KhsO9EyNltR8Dc2WwHdI0LQjCA20UIlf3ugLSsPS3VfSmSZnilsrD51p6OXnLdpDNaBM_kbCnzLn0g5Aui2-4yJNkvqrrCbKWRrfk6u3qgHkpNlNTk_IYnIxKoWKJm2Yw4mx-PLhEdxwlog8MLjMpgh5ZAFM-lrPnt7h0f0AnnnxR1x5eJAnB5NA6QUP2Eaj3DZLR8UT95Bd4fBsumKae-0QeU7G3L-kk4Ek",
           "url": "https://www.coupang.com/vp/products/8885296545"
         }
       ],
@@ -6727,7 +6709,7 @@
       "model": "45W 10000mAh",
       "cat": "it",
       "why": "루리웹 알리 베이스어스 45W 10000mAh 울트라 미니 파워뱅크 $20.78(코드+코인, 26.03.24), 뽐뿌 알리뽐뿌에도 $17~18 글. 정확한 시리즈명은 글에 없어 상품 페이지에서 확인 필요",
-      "at": "2026-12-19T02:40:39.460Z",
+      "at": "2026-12-23T23:31:11.924Z",
       "status": "no_ali",
       "coupangTop": 7,
       "ali": [],
@@ -6737,7 +6719,7 @@
           "name": "Baseus PicoGo AC22 미니 파워 뱅크 10000mAh 45W PD 내장 USBC 케이블 휴대용 충전기 초소형 배터리 팩 iPhone Duo18171615 및 Sam",
           "price": 71800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/uXQnJWeWh3GOalWquXrSnK4d_iOqRy-fDWmeh9yPPtp4M9TLoWEbLLmEZS3hvmRVfftrQHb5MWqOCLfQ7be-wibQiuXyi8abvQqLcMioh8tazDlhxMaThiuC7_UpSzqVtBliTozq7aFCO2s74dGEN19lXknhLRO567gpBoneH-5jW0iNpI1qPwTwix1pOkBA8I7xnjCXvh-rPGFOU3_FXm3MXTKb6JVTWPR52dpu7udc-4c3FfpknRrpH7VcbFgkCHJa9bDDhzIXvQAgT5OBV1W1ctAGEXT-ljaj1YVGWIJ4NMNYdeOfey00r0Mcl7Y8vWsKRuFaUUSnqHb1mn_FUcSZoPQmgcmEhyNOOhYUVf9cp_hd9UWzn2HcBLKv8tq6QSDlk0npGiRc0fzbCqxRtIuOhX3jWhtpyTH-VL6iy4ahtRAjcNqSBXVwu5r78bgHQXe8BKiV_qgB99HPTSLYSEyI4xhr8yo3F__pRNIH-i1xn4ZnD_Pke6EuG3hSQqciXPln54KNtHrwgDDSlC8-LpL_dbsE9BntZGCXId9P9UzI1HNJ",
+          "image": "https://ads-partners.coupang.com/image1/rmB0B2zL_0rMtay9rtU1jpC815jDOEL5mtNv5wXhi81FqACTnJCJarvKkoRdZ7P-phOAif3gdhHZkP5nrFptAFMqM41bU_oBhjr96TBFwcMO97U-t2wxxDPcENphk__-J2PqiKgYBjX6HT-E7eMvzHoyn1LHz7jK8IsO3V2gX6yMoWgC3yR4NFaYy64ZyavL89e7isogXcJj-bv9QRyTQXgeYxdbp5q-2EO2TSLN-Fw-Q59WQDDA-oqm4dPv32VLRp0Bal7023rHQATekPjZU_19KzhVtCmFY0CJuFHTlRhiGnkcUiy5zFsj3C0dyX8KZCHMedAnY1XHgazB8Ch-Z1pDedw2ixfcttXvOcH2U2ncr4L_I6VtOFQSwJd-BghMoM5S98TpMvtIDVIw2HWPjqMse3dsS2Ck4PtaBTWfC4J79XUFGhybAN336DGdlkzIg_xRKOc6V0uGYB6sYio4_XN37xoScjaBdaGXPpNPkW02nTStcqwlffaWDOaDF1N1wBCVwSd-A61f41gKQesx3cK8pCPd69U61xf4t7DkUUdghg==",
           "url": "https://www.coupang.com/vp/products/9863931829"
         }
       ]
@@ -6748,7 +6730,7 @@
       "model": "MEO705",
       "cat": "home",
       "why": "루리웹 알리 공동구매 모음에 샤오미 MIJIA 구강세정기 MEO705 $21.48(26.03.15). 모델번호가 분명",
-      "at": "2026-12-19T02:40:43.389Z",
+      "at": "2026-12-23T23:31:15.820Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -6760,7 +6742,7 @@
       "model": "1X",
       "cat": "home",
       "why": "루리웹 알리 미지아 스마트DC 선풍기 1X $16.71·$18.03 핫딜, 구매자 주의 글까지 있을 만큼 관심 큼(글 날짜는 본문 미확인). 계절 상품이라 여름 전 우선",
-      "at": "2026-12-19T08:39:12.997Z",
+      "at": "2026-12-23T23:31:19.810Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -6770,7 +6752,7 @@
           "name": "샤오미 미지아 스탠딩 선풍기 1X 업그레이드 버전",
           "price": 77500,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/qb1ngMvHrc2XmPnvqaVn0BrAlZXlmF2mN0I49wTB23a3j5NTFMq5jayqFCDZCozH2Qis1ALBYqK-vB-P74xQXEInjdHmp1wm-OA2eNGLd9PfGEKuL07fSu97deG54KY0hdC4_5zaYeEdJOnYECK11kGO_1WajCTgG4A46G9-jDsYEbKXhAuCWWMmgdROyzsS5o2VBVV2Ca0hLoUB5wQUjvRbKKG6w01rvu7R-geLSSEm7l8-fb9lUNMHzjSme7ZMmZl-H4P0l_VaqeCu9jCa5AU6NTltFCyamgD7K9HEKydNmSLfsR1_jjjfhNZSYw-8O9HOAgSB-m3z-vkGtLYtrARrciaWGJFnuVFQ8XJArmXnm7hOXS3xMLCdyarFlGpja7AfILE508rQ7Gb12fxnu5c96E5jnotfWFvkxzfPgQbvEObCbw8-fYfgD3sSyR91jMIxvmbcq2VwVjR-J96Lj3DSwpw6JyfsqHAwShpylEVKjRoSCWVw6JTfBedtkpg0QRsnP8OpM7gCqaIwFP84SoH7sc0MM3DI0ZyjCSydG-gXdRg=",
+          "image": "https://ads-partners.coupang.com/image1/y50SXADarnCyMhPZy6ejrnCYPfMmLzzmRJ69rkn43l_u9IjTTYIsSWPVl5w6pEirvkgzByChERIJbHARd7SroFJJ1mpg4aOrTlIYMalJgkFvnR2xlF9h3YepU_LO1Vvxpy4l_IIsmwDCGigX1OsLlxI3NDkvyFSyqXQRUW66p6et4CNhE1rscMB0KD2I4Phl5hvmic3ao5zoiX9aMUEXkI6lMgSHCR-1hiIkdRMELXqQTTIDGNPSBqfMa62kCIf-JcuwlI7qtjWw5ym3CN0wnZjsz-kMYGogXE7koMf0wsJM6G0VtvHSDZkjMNQ60LwbdMSUah09AoGPaM5S98ELBgaDD6likB0M6YHu7GJCzbNSnVz_MWVGEBgx9gLsiMmj09E5IOeMXUpg9Zb1PdnX2PyI1S8vwNPm1V6PbLDQwvI48_gxSV2qqHHr4oRqXDcnIkWpLY1E3zk47v7Wb__8U1gKt-zqcg5TtFW7-yL5Wz03A4ynhQmafhI5XNAX1AFnMhKivO-19KHDbMY0yM9Iq_8dtOhkCH-_ycxcUA6gw9K9jQ==",
           "url": "https://www.coupang.com/vp/products/7353677472"
         },
         {
@@ -6778,7 +6760,7 @@
           "name": "[서큘레이터 선풍기] XIAOMI MIJIA 스마트 DC 주파수 변환 스탠딩 팬 1X 업그레이드 버전 보조베터리 전원 공급 장치 지원 APP",
           "price": 126100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/foy5ru57dwp8WBxcfoKvKwg_Z2ghSORbasp_3g4s9YruyPLzpNWkkj0FvfW7uVIKR6YM0kkukG5PmoPd1Wr5wZZpwknJMEtguKiNpGjJpmoBfUJMvNw8Mmk6yDmrJPpLBh9JJyZBc6tPRO6nlfPiy1cyP1SjHQa-ckDbP7XNYycBLUAYtweKXy_lSTH790kquaG4_64ridrgGYzs3oCRRxY4p7PammeAXI11bw47vyUT4lWFrUwRvGRZG1jxNbSAZNFV_tg1bBsqBAl7-lQPIT8o0jX1bMO9Cu9nx5cVNck9vatjlPmESmkxSO0BtuLjTmn_MuHLTfQPg15n6jIJ6iM1VD3mKyzUo9-M4H96RtOVcKsWPMuu6mZR-rmX49VZV86QCahH-DulPGLyA4bQ2BqZbvqBgK7Od5Jnel58CHf3RgbH6XOEXmR0grTxNZMTmyYM9rrxDn98LmC45d2YHumGbXTGfygm4dhqswq9S8Okgmd9oHJOB93qi9FnzgC_hUcMb1EpeIqCe7pnuwkwEW2W2Wa8OH4QtbNuA-GBL9L-TjY=",
+          "image": "https://ads-partners.coupang.com/image1/NSWn0r1w_emzEuXENZTVKEY1Pju_48EYKzTgz16zUwdwHpAlpWBcuXSIIAXLobbPnZL0lo4bJzH1VXMBW4qsKuB4VX1y7cp_9YgaFPVs2ccwA-siUaCdtCdu4gimR87JAzNWXUEZ1Y7TStcxwVhGhSEoGHA-iXIi-bWP0NKCMQPGpEIY_zuToqSbhpOH82BSOWIBa81t-EwWa1aCKB7uZwbX1l34Au5PdRtGBP17oWj0WwWarHf1kBQRMRKoaNhRoO2Q3vKLgzdo7Ie-pRK-hLaEMq6kSuHkuWAh9sxv-I9zeJNE8GJ_M-AtDqBWjmms7MRGQ3nJ0157z4JINP8lXOn_zV2m0WfHs5ciyKhgk2masj6wa4sxQvJEMZ4Rv_yEVAuGT6kqOtKr3pnhLjFWvJz6W-hcvGKy28vhNuRsBuNAU9H2MkfEYNtwIhnWlieGrZbFse2mEB2an07OFI9SS2lpWCy3AQ7SKJajtnkJlEk0k6xPBSNWFR-bL6lkLhhaHlXbqi3dg9cVwgdGXERW8jezgotWPjHOs3Nektp5NkRjKWAs",
           "url": "https://www.coupang.com/vp/products/8551073684"
         },
         {
@@ -6786,7 +6768,7 @@
           "name": "[서큘레이터 선풍기] XIAOMI MIJIA 스마트 DC 주파수 변환 스탠딩 팬 1X 업그레이드 버전 보조베터리 전원 공급 장치 지원 APP",
           "price": 148400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/sH3bAO1r6J7-mP8wsHXQinFh671oE4bVMabMvC4B_pjvIWl5ZsjGrUSpnVMl53Y9XnZi4ofBOuLBxVrjVu4CNTA2vqu3QASC25rKvZJc_9u8ZRQ8geuadFEX90MqQL9t7UWe9fX189abm4pVoqpGkMCy5x20cUr56BjsFXUjWjZI8ig5iXc1MoqQJbeSaNrPYAVCDxlTLA-JQEds7ku2biC9azGXvzVXOU7UiKCgYnzNqR1OTT5pUx01IPVB755ljP-zgU1lI_t1NpAB5CDPALIgvYLz5Pw82nQHmtR5orWGn0WuZsaL5x4Qo5WEJElr6u5IBgZhezkqOLJMp1RvITrmV7XRA_g_FAdWByZR9wrRnH2es0JRqQPlSz_-shtoDAVZJA9HxVrZ2RfKtRvViartsUCvH5_ustocaJPEi3jS81XLkWhw_XYGYIHE3YiWLZR0400VIcIqpibSibSJwpAufyFB2po_ya8zeacTZXSKfISMjwl1Vgg8ruldbVEjAzbKXiHJ8Dm67Z4KDQJnHu4gqCy3nTreQhWMF63MjGYN8GBMvA==",
+          "image": "https://ads-partners.coupang.com/image1/2F9NcR52r360IvK12OwLObfIlV_nIWIVMbyPDuaZNavyQx9QhT8gpdB1XS21xEB539dEV4g2-MJYsQoij-1OWchgRzJdYNw3oJeXtoqb_stNmkzd8QJJaLb33hC-MF-GGPO-pvt6PFtGWenFz7NSCJauM4dXQxb8OXBQbJuDB5vyFSIaxNOY2vovzIe_Cof2Gp52uoBBDe5jjny4RO_FndySm4kOoYWW0hfhC6GZJ3xShUlXtTzVEB9RLreRcx4cGEx9QCygJ8snX-XalK1GDz4xfyMvo54nYqvsswItZeznkTN9zbZq7K2bLKaDcZyqLZGiu9OuLAhFQ7BicHeuYfZp02dM8jmgZpzIhpmkY3eBXebUqqbZcn_Xbnbuo_Q06fBK8v2N-0IbS1OrWpXRESTBp8UUjjjcMtUAG06xlLHK-b9Y05vPk27-n6jI5w8VQPtnpiYyzGGQfoRaDUr2nISW5-QIlY6yUB6AzDT9-QP3h6T-0fdBIKwnxjNrN97eNjBEawUPjLaeXu5BxN3R-6bko9HUBvdBvNSDsloQ_VYrrETJWg==",
           "url": "https://www.coupang.com/vp/products/8975954806"
         }
       ]
@@ -6797,32 +6779,32 @@
       "model": "Pocket 3",
       "cat": "it",
       "why": "클리앙 OSMO Pocket 3 사용기(23.12.28)·국내 가격 글. 본품 단품·콤보 구성 구분 필수",
-      "at": "2026-12-19T08:39:17.110Z",
+      "at": "2026-12-23T23:31:23.626Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012742946984",
           "title": "STARTRC 냉각 라디에이터(DJI Osmo Pocket 4P/4/3 카메라용), 아이스 코어 냉각 팬, 3단계 속도 조절 기능, 콜드 슈 포함",
-          "price": 28550,
-          "orders": 442,
+          "price": 28500,
+          "orders": 437,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7078ec8117c44bbea7c91e62c310ee3d5.jpg",
           "url": "https://ko.aliexpress.com/item/1005012742946984.html"
         },
         {
-          "id": "1005012117757350",
-          "title": "DJI OSMO Pocket 4/3 액세서리용 BRDRC 마그네틱 매크로 렌즈 클로즈업 필터 HD 매크로 사진 렌즈",
-          "price": 26750,
-          "orders": 2,
+          "id": "1005013751078840",
+          "title": "SmallRig 파워뱅크 5000mAh 무선 마이크 직결 20W 고속 충전 배터리 핸들 DJI Osmo Pocket 4P 4 3 Xtra Muse용",
+          "price": 49200,
+          "orders": 5,
           "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S384f31c35820499dac3daf0e51df6e93v.jpg",
-          "url": "https://ko.aliexpress.com/item/1005012117757350.html"
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1fbae8a4f6534a93b1a7e9043ca7b7bdo.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013751078840.html"
         },
         {
           "id": "1005013448939269",
           "title": "M07K-RC07 무선 블루투스 리모컨, DJI Osmo Pocket 3, 4 및 Nano 액션 카메라용",
-          "price": 26500,
+          "price": 25100,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa782b585838148a0ab83094424973f96U.jpg",
@@ -6837,30 +6819,28 @@
       "model": "Pocket 4",
       "cat": "it",
       "why": "루리웹 네이버 DJI 오즈모 포켓 4 사전예약 스탠더드 콤보 662,000원(26.04.17). 콤보 구성 구분 필수",
-      "at": "2026-12-19T08:39:20.921Z",
-      "status": "no_coupang",
+      "at": "2026-12-23T23:31:27.680Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
+      "ali": [],
+      "coupang": [
         {
-          "id": "1005012117757350",
-          "title": "DJI OSMO Pocket 4/3 액세서리용 BRDRC 마그네틱 매크로 렌즈 클로즈업 필터 HD 매크로 사진 렌즈",
-          "price": 26750,
-          "orders": 2,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S384f31c35820499dac3daf0e51df6e93v.jpg",
-          "url": "https://ko.aliexpress.com/item/1005012117757350.html"
+          "id": "9597842452",
+          "name": "(당일발송) DJI Osmo Pocket 4 스탠더드 콤보 액션캠",
+          "price": 749000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/32HftiJiY6mfkKTo3xO_Lc6lM2xLts4Yt2nNm6BUsAncKfeiTjOnx9cuQCxlIkxIfQINpOkuSr4A7aSF45E0DoJ4ajh2cVoR7GHNCyf3Syexa-Wri_r3dYdC43zO2yG9LsbrLKXIm691piePl45GoYlfRmWKIKUVcxM33TT-xbANpwsSATawGa_5qxHnVL7w3xNimFX8Vv3iIeRj3LbjOGHqTUsD3KzysdkMpnWi5AjzgpoGTRpg5Mwu8g3yR21gb5RfLIO5HLrGIeiK0b1FwwBaMJonw054RTSmjGyjzCPNtR7nCAybosTF8mJXxf_NZnq36fVehr5dje89kk_n2QzGNzbNVB141Ex7qw-R_S3ekrKwwMrTMFlNVyZDrw7EqSttppO5wLsBSWd2kDJDrxIeqYcQtvdJaYcZ1XfJXammkR-OTkVacZ3WOrY_cMuVc_-IQAlc51IOx2iLmKZDnP7W6mDU6rIwlGw2PiKOXnY4hLd2-7TKyTpq8cCW4XtsaCWUWjoAEs8DH64gKHqJmU5iwokUCVtBLO4SICXs7oylTuDEAIu9ZVAWgCVoLchkRWGGKtyBl9H8FwGOQHhiV5JVHvwKUQ94TRllXyu7wA==",
+          "url": "https://www.coupang.com/vp/products/9597842452"
         },
         {
-          "id": "1005013448939269",
-          "title": "M07K-RC07 무선 블루투스 리모컨, DJI Osmo Pocket 3, 4 및 Nano 액션 카메라용",
-          "price": 26500,
-          "orders": 0,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa782b585838148a0ab83094424973f96U.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013448939269.html"
+          "id": "9878354668",
+          "name": "DJI Osmo Pocket 4 제작자 콤보 포켓 짐벌 Vlog 카메라",
+          "price": 1145810,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/pr3ovkweXVoXI6AoplCcnHExTLaA599tnRlGXp-5Lmz5XBz12AwBNG7QUWK1wW20CfP4RvqSHpP5Uks8C0uhp5U7n21FixC5aYPYTOBpXay0VKudFQeyjHd9p4v50E2DfW-nsGM2JlojITDuklf0n9ruZ5mVAxwkATbZCrhsfkVdg7OYI9ybAFKOQ2d-kchpBarPXCtLAGb2TR5plLrlOtYPyQoUAgMLKDwJKCjQjSNT6QWCWQTI0jueGRhv0prdX55JsiklxVweCTOK1-Sq1m-RzoXR8n3L_INlU79n82uGlFlzl4We8SfJCLo74cvtdwSPBWpaSi5N-DybGCKWqZaDVTqNy3HcfGu5OPgK9VZ0UtPP9vQk8ogXPp6pVmoJK0b0fxvH3JrR9lEJ1bLXFa6oBH3gNuE-dwLqHmNrag2EeminlmQfb-E50FWI757Wvc9PT_1PAdvOkU2my21Vhmnp91Xps5u7jR-ht5zbx4GnekFlJcpWGQi29T6B5MabR1p21caYrL0tj3NoF11KRS_zQw99dczkgKEGTXgjWtwcPU7wMZ8U-lXehK9K6IvbG2cI4D8j9_3WvNFvp0U4gCt1_9804nAws7huceAr",
+          "url": "https://www.coupang.com/vp/products/9878354668"
         }
-      ],
-      "coupang": []
+      ]
     },
     "DJI Osmo Action 5 Pro": {
       "q": "DJI Osmo Action 5 Pro",
@@ -7247,5 +7227,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-23T18:14:22.826Z"
+  "updatedAt": "2026-12-23T23:31:31.751Z"
 }

@@ -43,8 +43,8 @@
     },
     "ali-qcy-melobuds-n70": {
       "itemId": "1005009801120235",
-      "at": "2026-12-19T19:20:04.766Z",
-      "recordedKrw": 74055,
+      "at": "2026-12-23T23:32:31.862Z",
+      "recordedKrw": 74806,
       "found": false,
       "note": "not_found"
     },
@@ -73,10 +73,10 @@
     },
     "ali-baseus-inspire-xh1": {
       "itemId": "1005009462893635",
-      "at": "2026-12-19T19:20:05.090Z",
-      "recordedKrw": 190894,
+      "at": "2026-12-23T23:32:33.945Z",
+      "recordedKrw": 187823,
       "found": true,
-      "apiPrice": 208749,
+      "apiPrice": 207254,
       "result": "applied"
     },
     "ali-moondrop-space-travel-2": {
@@ -167,10 +167,10 @@
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
-      "at": "2026-12-19T22:34:41.433Z",
-      "recordedKrw": 14600,
+      "at": "2026-12-23T23:32:34.456Z",
+      "recordedKrw": 15123,
       "found": true,
-      "apiPrice": 15117,
+      "apiPrice": 15088,
       "result": "applied"
     },
     "ali-kz-zs10-pro-x": {
@@ -400,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-23T18:15:26.710Z"
+  "updatedAt": "2026-12-23T23:32:35.293Z"
 }
