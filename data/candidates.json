@@ -6217,14 +6217,14 @@
       "model": "737 24000mAh",
       "cat": "it",
       "why": "루리웹 알리 앤커 737 140W 보조배터리 정발판 약 85,000원(24.06.01), 24000mAh $46.93(25.06.18). 등록 후보 737 충전기(120W)와 다른 제품",
-      "at": "2026-12-18T23:05:32.504Z",
+      "at": "2026-12-23T18:13:50.937Z",
       "status": "no_coupang",
-      "coupangTop": 9,
+      "coupangTop": 4,
       "ali": [
         {
           "id": "1005013048497324",
           "title": "세일즈 앤커 737 휴대폰 보조 배터리 앤커 A1289 듀얼 140W 고속 충전 24000mAh TFT 디지털 디스플레이 아웃도어 3C 인증",
-          "price": 118800,
+          "price": 118600,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0f12e92431f74c26a6dd5da94eb82a02h.jpg",
@@ -6233,7 +6233,7 @@
         {
           "id": "1005012194408287",
           "title": "Anker 보조 배터리 737 140W 24000mAh PowerCore 3 포트 휴대용 고속 충전 디지털 디스플레이",
-          "price": 380500,
+          "price": 379990,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc45fae45276c46bc99c625b6d61551e86.jpg",
@@ -6248,14 +6248,14 @@
       "model": "SOLIX C300",
       "cat": "it",
       "why": "루리웹 알리 유튜버 공동구매 모음에 Anker SOLIX C300 $105.19(26.03.15). C300 DC·AC 버전 구분 필요",
-      "at": "2026-12-18T23:05:36.382Z",
+      "at": "2026-12-23T18:13:54.758Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005011688551758",
           "title": "골드셀러 치아오지앤커 SOLIX C300 DC 앤커 아웃도어 에너지 저장 모바일 파워 서플라이 휴대용 300W 고출력 90000mAh 대용량",
-          "price": 900500,
+          "price": 899400,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S889578d9c8834215988d403e6366db0e5.jpg",
@@ -6270,19 +6270,10 @@
       "model": "MX Master 4",
       "cat": "it",
       "why": "루리웹 알리 공동구매 모음에 로지텍 MX 마스터 4 약 $100.54(26.03.15). 등록 상품 MX Master 3S의 후속, 색 옵션 맞출 것",
-      "at": "2026-12-18T23:05:40.667Z",
+      "at": "2026-12-23T18:13:58.795Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
-        {
-          "id": "1005013225098973",
-          "title": "인체공학적 디자인의 무선 마우스, 로지텍 MX Master 4. MagSpeed 스크롤 기능을 갖춘 블루투스 오피스 마우스로, 여러 기기에서 생산성을 높일 수 있습니다.",
-          "price": 212400,
-          "orders": 0,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scd3aed107d4b430d8bb2c8ebb1b5f3b3Y.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013225098973.html"
-        },
         {
           "id": "1005013745273865",
           "title": "로지텍 MX MASTER 4 블루투스 마우스 사무용 무선 노트북 저소음 무한휠 가로휠 병행",
@@ -6295,38 +6286,38 @@
       ],
       "coupang": [
         {
+          "id": "9101803314",
+          "name": "로지텍 MX MASTER 4 무선 마우스",
+          "price": 139700,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/opPtgI-auCf8h0d8onjrN52ssVuc6QytzQ6Oj3BCjaRF4OuClehM7AeIG4N_j9VEz2JH9leQ-CUh4s9xB0aZrF8hdAt3zir5pVt40LX1_i8SwLaD8jEiUOdh3zHijm9e7RRZ-Ahd2caoa6KWgr8kw97b1Ug23WrrL3w9_9m-rAdG4eZt5QAlK-VC1SCh0tzPe97Ocq4-w-_j5Qsd6zxDEDL8tvkmUQcI5ozVClIFPSfITThm0zbjI31UQrOKuNZECm5HzmT2D20YId7K7AYBH1egOi5qjOG_jkS_Wu_RZx-aT9dePXg0jHccxMA5ggRuxwSaLCsn36nTr2fu_2XAp0bWO1YYvWIIQ793PSfrYzgE8Uc8doy0Jg2fJCxERnkV02PiPHW0Wqzkqn3BT1wcptOOKOhEqW_aJsbkmvsRFQG2OZp6fyaGDfuH3TjJqU88FDbRg78ghOzclx85i7MZ4ELb8PQq2Kn-ZRtUAoG49Nxmb6QwSOC4OaylH38nKc1SAfQfuBEQmJ8N1fo86wdAEHDod2K2hPJn_mrA2Kmv_qYkQQ==",
+          "url": "https://www.coupang.com/vp/products/9101803314"
+        },
+        {
           "id": "9858182671",
           "name": "로지텍 MX MASTER 4 블루투스 마우스 사무용 병행+스링마우스패드",
           "price": 165900,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/m8MtfDasoo89dvv6mwt-fDQZtAPSHLAmnPLOE1iXmUW3Q0RYZz15hA8dbnWbZOdcB4YLU5cnkhNKC8G4eTSJq67m79wrd4j5my_HYLHkHcDy1QgOGHzhyIs5MI67y5D_0hiT9bk_fBl11gQ4g2IdNomg3lxrvk-jUzXPl0X77ec4LOYZNSA282vJk3xjbsbDxlE00cl-zJYVzp9qZAgbNKTclrdUWnYGgeiVFoslfZTl8frw_0Af6OWMh6tIuCkqhz7EJ9Owdfu7ELeLD25EcREcG16xpVWu8LGVtVLu0YIQxzF-T7-nLH4L92GdvR3UDmR11U3G9pMVA2ueZDq2HK6whDDH81ukqVjLsWj_3_1apeZhl8-JPK8UyehRU4fI67GwqZIe8POnNibrtMr3Il9FXzzPBJlVVywusXpYPN6j_FGYImTfMTZj2sSq0kTA3k7KCpbrm7mca53K7CWAwyKjmVK2OPRo55eU_B4WBL5I4l-BFkogMdpoBSCiYO5bBon_m_qvU4avy5omQZHRxQNGaRvqvTEaOyDq4ToZx-96h9kv",
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/IAzp4mNw-_lIhRRvICE_i7bi7k4VBfw8-f5dEO00_qj-RXMM4klfMQ8RsoDCDiyzf8h3803Ptsf7kbQpmpLcms9qxCj3szLLYkfKFYoowFCtbU4A6WOpzJDz5_NEhXU8IDm5QjmtrLa0lOL6cVfAurfEmkuo3GOx2efjgqqKvQbXY5CUyyoHjpE0dMO3OoCI9yUsIjIJ_Wa7hlfVGqVKsmr1XKzljhXNHEJxW6Yf_HTMq7SL1_IUg1WCYi8AR1LDZWLzw-ibQMCns8u-v4f5gulHuoox2HWui3ZECX9dCkEFLwE052g5aBwe_Jm3WIj09XX8isTP0mKOEQinMBG8UCE2N8A72dY6u26LGLhLSHPX4tj_iTbBxciY2YURpFF8Rgz3duJMSiCeD1FuTq8fh9IFVE8z0NLzGpGUNJwL3YTVAHkisWqZTddwFIJcJeNSZ6N9OZlSmoi2lOl7C_H7Hch5M1ELmxUyoKCTigN8hX1dJNiclWOpDu1f7eX_DJpPaHpZo_ydivqq4QjzSDNtk99T4BvaO5vAoJzq2dxIag4-zcA=",
           "url": "https://www.coupang.com/vp/products/9858182671"
         },
         {
           "id": "9101803314",
           "name": "로지텍 MX MASTER 4 무선 마우스",
-          "price": 171800,
+          "price": 179000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/DFz-jGmMiVFdDT4eDMHvtC3R3nTqS3G_lI8189wOpi4YatVfwc2pXgNgKU0tRdgm_VkL8WhFc8QPFcgpxnBmWWdN5O9qk2z_licG6sXIco75BN1Yf39p2-UEOUNZchRToLvwO4kxek9PlNSk427IgcQNSQnSYrXjRewBirs7WvkqdRmb4SGI9KJemSI0Z25nHb0H5arAYciWICTeOJWGk-5ijYOWX6ntP3-fw_POdauIWe8IfOSx7-Y3Vo1gvHRJotIr44cHd_WplXCPzaQwcxUcFHQc_73CfSVnmayVt9_-_fX7qlQfqN8Skwn6vh2zB0_MLRoP5tnsmqhP3juJ3QGB8ewv6XoSw2eevpWk-RpuBgsUYdhWnGxr0hfQ9oyjEddFnOXEK9SEIwZ3AlH-saUyMs4q9AjRkwZh-9GXZMkuDySKvSAmM15KtcAzoUCxXTXbBsDsEcSC7zo_kDpWAL3DpJhs5GuNsUZCC5yVMPFT08eZjtOg4IX6tp7lO20spDdrDyZ7BtYDhR-ZxHlkuKVmv2sbupA0eUhrKY9eKNJeMes=",
-          "url": "https://www.coupang.com/vp/products/9101803314"
-        },
-        {
-          "id": "9101803314",
-          "name": "로지텍 MX MASTER 4 무선 마우스",
-          "price": 171800,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/-QzHLEwWaFCGANEv-QisM6g_hmHcO3sJiJcVR_ogSOeGWG2Ief9Yz9qMzrbU3jDkjIItxfWqqib7AD_OQv_704LcRyb1AfY7Eht8mCcekSpVeMviwA5s0oBy9VlgjUZjp5yKxFNxJMsSoK9LcFz8-WJioVzI2EQx-AsGnN47HgX0Q8wu-hKEICj4-g8aqrYuf0lhzKrJbsrc4JWljLcFf2GPmG2z-nyBBktUdMl20hvySfszSu-C5_Ue08QHpelGwYbmqmpRHhUwxdBpVWHi6v7Qi5fpdS4sD99gHDCpdn2B_J1qA5sU-MBBPhBTvKDJmkynIKrc5332lC8x47VJM_D-WGUmMHBqw_NtLrJcwqmAFW1t6GjC8IDRkOrQSPToj5l5PRa5yDpRgQ4KYhSTIJi4W_Gc1t-bRBAlEB868VO-nL4Pla7z2fDr3j7gWshbm6kEl2HSQjWCh0ClpndzYsdW0H2P6oct6nxxsHGg-xcQm2WOmAyXCAE-wGhlIeYA5L_P5UlyudjPxwv8dtFKOfWxd6PO9FXYFURecTvUp35vIUk=",
+          "image": "https://ads-partners.coupang.com/image1/Qx2a8llztTqjasD9Q4oG4yb2C7Qyldyx-2xeehXOQ8Zod-z0j5f8AZe0oQ3QgSt2i1kpPw96K7AxeFCA0RYgMncPa4A08PWleqE_1I_xcz4SLUcIkG6pcFomwdCEBCAMznAguumyZ0UHEBNXBUOkJqPPlOFeCDeG-DfbBV4zQf9bDx6ihvIyyfWquviiL0IUp21bv3-wDyztbH-F41AD9qtzvbI8UN56gZWlsFK38_qqzM1QzXvAH_p4Rz2ernIBq919sdAcsZqncACd-8mo5BhYAFE3mAQ2w0oxD56kfbpSUmiB3C8iYvP9O15IraTfxUMs2vuSCEEx830dyMM9ZF7mWSGqE8ZCePn-B52s45MCL6vV5mB9JS3QCwUL2M3FyTTGHmuQU67imyxxftBTX8QzD5X3Pp7fzZnIZgMsPL0RVnh_Og4N3NIEFzldh5SRNbNPS-yK3aZevWYXXi4G-BPeXL0jrMBItTjVhXUzQ4-apd-zvOnlqSRR2z4o-uGQMfHhRXw0Uq8I7VbN5EG6VdtUm7qqhzKgVFgw6G-Y2F2aCGXm",
           "url": "https://www.coupang.com/vp/products/9101803314"
         }
       ],
       "best": {
-        "aliId": "1005013225098973",
-        "coupangId": "9858182671",
-        "aliTotal": 233640,
-        "coupangPrice": 165900,
+        "aliId": "1005013745273865",
+        "coupangId": "9101803314",
+        "aliTotal": 240900,
+        "coupangPrice": 139700,
         "verdict": "bad",
-        "diff": -67740,
-        "pct": -41
+        "diff": -101200,
+        "pct": -72
       }
     },
     "8BitDo Micro": {
@@ -6335,7 +6326,7 @@
       "model": "Micro",
       "cat": "it",
       "why": "루리웹 알리 공동구매 모음에 8BitDo 마이크로 컨트롤러 그린 $11.39·블루 $12.06(26.03.15). 색 옵션 맞출 것",
-      "at": "2026-12-18T23:05:44.708Z",
+      "at": "2026-12-23T18:14:03.101Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -6345,7 +6336,15 @@
           "name": "8BitDo Micro Bluetooth Gamepad 마이크로 컨트롤러 스위치 블루투스 무선 게임패드",
           "price": 21800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/xdM48L4NpvFR6ItcxQ93hbz7qWcane00U8suuHABq32hl2JqeiXSe6WjuTq5_I2O1Pini_0uXzjzZp9ovFboJvYrp_SkD4bFRLcWsrO-6VmSh7mZ7Kuv_X-5WX5lg19-SBpg9csNoyxO6gnOqwte3UizbtRTmcL_ftKA7_1sW-kPxin8eS1JCIsVyBv5yvxaFIqVPln42CCCQJC_0rwJfHs8NUq7kUR-orLFpvV7kGmcWPcnsUL1_n99safJvXv0G4q_0DcnGt3GXOtnutu2B7_odqz_11i9ODeQlY9eQP-4rOvjnXgBC5YxM-IglgJEnGwZIoch17zZg_-vuFNjMYrOHacpXoDAWrnlfPf2fW9ZX8tIRwM1bfHI-TO0adHou8WhUyVi0wtsyBlhLm0dJk7bQ6xI8GhJYLsKFtAxeTPFW7j3CTut05kfqNmsPxprGqJB-sWelkfAFUZEMD5DzepmgwwMxiR3sFOEi13lMZDhbV7UDJef2_NW7b-yAe2NTzIsNTJAcoSvarXkh9zaK2HPmHWb8iMu2ICvqilndyxHu3Y=",
+          "image": "https://ads-partners.coupang.com/image1/LNLsg1XfG4PKEr7JLNXumeWh-UnM3ugwTS2ptb5rUV4-jN8DlB5o4W7rPjR-YLtjNXiqYG-sHK2kUaUv9ImewDcJxgHxmMNKoGF7NxJ9UZdyDmH45DPMsp_3C6lMcWVM3pvDBWLykabzOEqFTLNqbt3KKHXAPddyFM5_yDhTbi7K_FxH3uXMLVVmB5r2xA0kYdQz-WwwScHcKwikEsT8ZtvIedXhvAUSulnkuOZ5Sd87bShJrx3uKQKSU7sKp-Bu72WXFyUq2Zd6jgfhrhrnjDkNCu_XdUfSiRW6LuHT7_Ja08vf5H4p30pNDgFnrB3YGjyTnRgeEcnJZlInoFnV1p2uG9CDmSaUvVwaMeGHzRmZ5eqcd11o3jvcHYOUG2VBZFqKrjiJt8jcp9X5qBLBqOWJnQYHeIb_di-vLfSA-tjqPisZeussZmLuCDaG7V44e8wEOPnAO921u_eGVNGh1A5Vas-4EAU5IScWJvV_6Zvv-56tjSCSj5_eie5HbdeIXPWe6R6emgyky8Kh5B-1qS-wb2VN0_t6bOBcI1q6x4NgduA=",
+          "url": "https://www.coupang.com/vp/products/9766400809"
+        },
+        {
+          "id": "9766400809",
+          "name": "8BitDo Micro Bluetooth Gamepad 마이크로 컨트롤러 스위치 블루투스 무선 게임패드",
+          "price": 21800,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/PZ1aw1pmMZGbO7DiPXngJvPQMwC4psxo4Wr3Eajo_D9Yd9_p46xvsZRT_Ecjx6AYiSzMSfDFtX_bRrtS6E1b-yKXxrngGgFllQ_FjhwgwVMIyrEl38DoVe2p-6RdwRrSXsMBu965y4m__BindrDiwsf7mm8Fsu0yWiyfPUcETQqWYnh4-_W9wxnRGLvC_Uo8WknwzmrlrrocyactTUea__IA-z2sfr8zzf5OpKfXjEYUIC8VHj5n1AA0Bw9-3W1OBHHLKs3o-eXt36ipgDSgUE3M0g-1BFeNzFN65M3VDnOKBkEShkcpXZLPCZoUJFu5By0TKMIXWFi4UX3W6b0_Z_swiR_8ZnaVAZYZhia2quUeiAlEstOjaU-zBKr3fXtURMncJfoIxaKIRWoHQyQ4zhMVbWWdhyPOQOPJFuVvCRG9a57gkOPgABC5z1L8K0owNbDEvPBDy2Gj6Ukv0oa-o9DU5YdbN9R1qv2R37aY-GHHNoSyBCpfYUZO9bJl7zeDP9ttMFf9tk9mlLwBomhQUizHsrjYbS6s5BMWUFcWh3JYxbg=",
           "url": "https://www.coupang.com/vp/products/9766400809"
         },
         {
@@ -6353,16 +6352,8 @@
           "name": "[국내정발] 8BitDo Micro Bluetooth Gamepad 마이크로 컨트롤러 일러스트 단축키",
           "price": 31900,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/hx0x1JRhat0z9Mxvh7YZsDKz15xfVqJ7SExfbuJsraBOJkdfHYr_7t612uSP7pbtpYJDplitlWKOlaU2zo9ZkGQ5Jh_J4HWvKZjm5ktN0CTcftp8lB6fQ5FUjTorNCMJbaSJw28g49uPxmgjWusAioo8Mb8ZBQzQ9eTHmubU_ggds9PPAaZXS_RcjygOzoWj9-Lqee7nhSFLsNp8vZm_JnhMwqfgqLrJdG3EWZdFGtX3FYJsy0RlOMFrhUuvs8zvBwYEM7zcFTHOhX8vnjRu6VTTH5uEP448zAWELsRloygadn_N7sGyKbt05lIffKVTi74HSM2t5U-_e514BEvQtYaxkIujBNoc9wy-bOi0C9HqaPbmCZPvuzgk6XexYzPaKwStOwgMEQnLfksFV1guKbZW7hABd-KlSz5Ev9oQTjxPkFKVibJn2rpYTmK0YoQ_ZtsIGCJD9HfJ_kQlEG7OgyojVgOpOIYpRumOPhKEb_JUq9syDjEziKHSz0YHNMlneOE-yW5EnaFZDKhtzzLObN1xthyw6SThtrYpaJUAonmJog==",
+          "image": "https://ads-partners.coupang.com/image1/Veaq6tU_vowOuChjVShB1m4I_aQeR8kvW-NusKCueiHDjMekNTBdOPqiXboDoiUEsZRmh5PJZs1wT4N0XEAj_3fuxXqp5tBNhNWv5X1RHgM2bBIhSS2DyvDYfG4QO4JurDw-fjp65j48zsN_cOYyQp09XlNbb2T0XaP2KoP8sLc0qcaHqYCcwUuutdBdsZe9YFdHvsBga-cVxyap1YFfchYmPHkFhkoDPi6d_vXHppdIPBUu7QnZxpDOkPIHye2clBD9tdyPF4RiOIIKq0GW7_66UFpZ76cGrVJFLUSvY_0RxlXn7IOMLYdvRgFTADN3kPOfmc2crGgdm60dYSJ3AatyLsicGQ2v2aLHoiyUxI8jGuQGhgCPaK63nzbIOLxiMgViTir8RG1P1H8Ku8ReDw4MuKImLidRY4d7BuJcc_U8WzNzB2K67A2B2ynSQ-2MbVkQHx_nDNwo3R1O8UB_z8TvOO1qnh7Iz1qcLqF4MLVJIw1czC24dJOcvaAMFIwuWqXD5f6ytGewNCj-ftLCiTIDcmnTBkoG8LgYROkMedMf0LU=",
           "url": "https://www.coupang.com/vp/products/8178855541"
-        },
-        {
-          "id": "8049148904",
-          "name": "8BitDo Micro 마이크로 블루투스 게임패드",
-          "price": 35000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/frOy4fmtk3o8463EfrK2jJnD2rZ1jDOdKh6CwhJVH3HdFWxakYDFLatbnF4XAFjM07jblKAv40cPcGG4hwrxIDNwrhBo8XqlX2BelDFqHonBvZYEe7p3DqY_Zn6dyIVSxAQ5Qq2D2sbrtC5npRZM-rsSaJxRt5n7wMt89FT3RI8QbAWfCUGA_f5Dr1GdlisYD-x__g3W6RpBbL26ngTWGUGB3BDKFtE9JqRMmxJsk4est0cgbAV57N7_GTCJBdNjbw1sbuZNtvK_kWtME6DLoapV7b72rjMLvdzARb_IM-gSBYx_Yxtq8VS7j7i13sjw8XrB5RgIQm-2rYfmcuHV9uKi1t75gUA8-RYKbmHQ5NgOwkw9YUvdafhzrzgFwVjmtkUkiVnP-HswlVKuEgDxTGVoXVhMiEdvWmEsKM_1GT_BUqhNeU2Z8sKNflQss5HQWUQ-E2VSOIARaGTRldNN82T9xEX5sZkyTOO9SO9QfH_tzJBCuglID-nu4sN_4LysXfdZ3Qs49kBTW02oM60Porgsw0hm7ytBdoWC_5Ekp4frSQ==",
-          "url": "https://www.coupang.com/vp/products/8049148904"
         }
       ]
     },
@@ -6372,9 +6363,9 @@
       "model": "Ultimate C 2.4G",
       "cat": "it",
       "why": "뽐뿌 알리뽐뿌 8BitDo 얼티밋-C 2.4G 세일 글 2건(글 날짜 확인 못 함, 가격 생략). 블루투스판·등록 후보 Ultimate 2C와 구분",
-      "at": "2026-12-18T23:05:48.617Z",
+      "at": "2026-12-23T18:14:06.866Z",
       "status": "none",
-      "coupangTop": 5,
+      "coupangTop": 10,
       "ali": [],
       "coupang": []
     },
@@ -6384,15 +6375,15 @@
       "model": "X3",
       "cat": "it",
       "why": "퀘이사존 알리 Attack shark x3 게이밍 마우스 $15.78(24.09.08), 클리앙 리뷰(23.10.09). X3 Pro·X3 Max와 구분",
-      "at": "2026-12-19T02:40:15.442Z",
+      "at": "2026-12-23T18:14:10.747Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005010114569881",
           "title": "Attack Shark X3 PAW3395 무선 마우스, Win, Xbox, PS, Mac용 경량 트라이 모드 연결 매크로 게이밍 마우스, 26KDPI",
-          "price": 37200,
-          "orders": 1331,
+          "price": 36400,
+          "orders": 1299,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa190886dc1ab4c3eaf00aca012456b95K.jpg",
           "url": "https://ko.aliexpress.com/item/1005010114569881.html"
@@ -6400,48 +6391,56 @@
         {
           "id": "1005008620878822",
           "title": "Attack Shark X11 X6 X3 R1 무선 게이밍 마우스, RGB, 인체공학적 디자인, 초경량, 트라이 모드, 매크로, PAW3395/PAW3311, 26000 DPI",
-          "price": 23063,
-          "orders": 413,
-          "rating": "95.4%",
+          "price": 23032,
+          "orders": 409,
+          "rating": "95.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S064a06baf2f5410e823e35ffef2a54f0O.png",
           "url": "https://ko.aliexpress.com/item/1005008620878822.html"
         },
         {
-          "id": "1005006996170583",
-          "title": "X3 게임용 마우스 무선 ATTACK SHARK 빨간색 4K 반환, Bluetooth 삼중 모드 연결, PAW3395, 매크로 Bluetooth 마우스 게임",
-          "price": 41200,
-          "orders": 28,
-          "rating": "96.1%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1ecd6fa0e8874bcbac5e58cb752e699as.png",
-          "url": "https://ko.aliexpress.com/item/1005006996170583.html"
+          "id": "1005012950801283",
+          "title": "ATTACK SHARK X3 무선 게이밍 마우스, 49g 인체공학적 컴퓨터 마우스, 트리플 모드 PAW3395 26K DPI 광학 센서, 200시간 배터리 수명",
+          "price": 57000,
+          "orders": 4,
+          "rating": "100.0%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4d3c533248c647d4b5192b1a040c9d8eW.jpg",
+          "url": "https://ko.aliexpress.com/item/1005012950801283.html"
         }
       ],
       "coupang": [
         {
-          "id": "7535869444",
-          "name": "[chengyi] ATTACK SHARK X3 무선 2.4G 블루투스 게이밍  마우스/49g/26000DPI/PAW3395 광학센서 최신상",
+          "id": "8787153454",
+          "name": "어택샤크 X3 3모드 경량 게이밍 유무선 마우스",
           "price": 29900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/4TuKY-IY7WCDFwaH4Ze7SFbz_HZ4_QAfDFQ0F7WlJfAAiBTU5C6oht2mNohuWS5nmC3dNlW8MshSLaoKHeUFcARQ0QyuotGwQDbInr2eK_1qBSYXKupAkaQxQlJDEOgKBE9KsXRLnfpZLEo4RvBBiiumtj61A68mPTgzHfSNO6LBXlte2yONZfD-NjSc0Y13UGCgNuyF3wdVTCtKv97YGX9lB3oaFVzqBbFL43SWvbRjtDOlcdLhzn5fcGTD_uBy6HyH6k0szkSFi9HcFhtEXZG-jpy5QirnEVkMnt42cvrklogBTCbrqS4xLVb0uAaMDUJ5E_40HW6UNaPPxgUuQ3Q-hmH-ZYdBEEDjBWULGAK23LcHFGQeEsHG0Wo96-aXZMbELS5OMcJnnIDXaUxdYtYzEMIkF1awBHgWskNPvdNfbNfW054Uj61H0_izr9WVSe3PZEJsgIvpiOYtXlhwVhqej2FszLETqAE7NcM1yNtMA1wOL03fivASitMP8393is7fQ7DZFspjUhAI44WwCq-fN9QSwfp3zzx5Wf_6KC5EDeo=",
-          "url": "https://www.coupang.com/vp/products/7535869444"
+          "image": "https://ads-partners.coupang.com/image1/UGqOwCz2mz5n9GBFUKnVBlw5uhRRVh9FAX24rmVn_tK8_8uWj3uKIL-apXQN5Uh0s6AGaxGpuHeXRC1QHsEYp2OE_hx9deWdW7XGS8FtyQ2ynRd4sH8q1oNzCymLXlvSQfMBjreyoGVdWQvpfpCjpKKn-SiGMcS98nBrqA6cTQQdVcXakjHFHbI9UHomaoTTGoLwZsBhCvJezNqyzdB42Rv9fYxr5ACCTRH7cKagzvfIIHjMBTYCG_wdzDTjmTHkXNRaaD2FWcRhog-rEEvmY6f2LArCjIvutel-AIn87NPYy5leUgxdVi-WEdX4ju6YwxnV3hKZQt2Ecqqx029zaD6xJ08i1mfBacfaDRMQfFV-4sOhaMV-Sba5u4BqlMnFQZDIFnFZ9Qx3tZxwUP2iq-i6-5sf9RrffI9_JXw8K5qhp7aINZZQjuuqVTtofvDOY4Tnrbp0Tz78VjJYSDI_0n6zFRnxr_tU1UlSJIeE2TdMlwUKEfmxtXu2QyLSYibVw_0Z9zeaccucO5jtG7SEMZlp6eDDW2C6Sx_gQ4vcNzjYsyo=",
+          "url": "https://www.coupang.com/vp/products/8787153454"
         },
         {
-          "id": "9806748071",
-          "name": "ATTACK SHARK X3 이스포츠 게이밍 마우스, PixArt PAW3950 게이밍 센서, 42K DPI 경량 트라이 모드(BT5.2/2.4GHz/유선) 쥐",
-          "price": 47850,
+          "id": "8787153454",
+          "name": "어택샤크 X3 3모드 경량 게이밍 유무선 마우스",
+          "price": 29900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/oAtIvmPT5bOfMCSYoK2ceIGMqGX1EjgQYYs_UdG1K3KBVCN1t_IiYNX8DR0gy6TmPSJ7Z9_KEKV4PVVE7miWuRMF3UDINXGmyYn7Tmn4KBnGj46NVw17yHP_DGlKQtsP_tgb7uoZft7WnKPxqWQXyXNb2nEqb7XFKYOCoyc3fIwgXJvT_RPfwv7oPxpgV-A42XbpVZDXyN_UDfqSDF_1Ktp7HqPDlu_gHaXMk26Vdxyp0ksswIvECH-t4-it7I313ZOgILg_zivG1sWw4S5LjKD94_IM5s6IYmlH5wBWcklTgd9hQaFr-eO4ZtAKLOJhgYrVuIWElZMo0vpNtAv2ng6ofTBgMrvn5W-FGZivncqoL_WrY16tbwjw0krM6j42AEQmKhjj0zsBqjJg9JlmTK3EfTQ4b9ZCYvqApQ6Vaan6U1SaeQlCFK7C8BtfFWtFp5WIHFvLl35p0_HU_lzzdepTOSJvEQ_GQYqegThsASLMy2PaLi2yJvLMYhCY8eHNywUdZtv5U_cSRgXuymyk_5VVL2dPTCbmqn2m9xZ5QtZlc7o=",
-          "url": "https://www.coupang.com/vp/products/9806748071"
+          "image": "https://ads-partners.coupang.com/image1/kM6O54NtQLgsnwwekG9sM4AGzmfcBJZ1TQDvTTIsQrDV8H9mqueE7j7_Gu_sE4Nzgi9i2Gh69hRw8OA5jAMx4OE4_lTdKLnl9TEfeX13CFxLRN9PAMRyAdw_lHihNBYg3oRELsfXr00fiaXga7SrNOMWPG6Hq0XI1-WZevaJ6nZsGBnHGYQDyhnh4HwgLIgJgwxkXCb0kEEhPgVxx7N0XA5bJ6AbXemzV7SNiXuCu8L3qOT-0S62DJKD1hWg7n03WeoGKYJRuFhG1cFb6N2Y0UuqZj0OCpLffII4NSv69XaP-TiXOEuS2riNgI9Yz7X5PdGljlKMA8rYNCXHQHunczGQSro043pnhyjWxezYMJNP4caSKtqnwcYPqJliM_f1DOF9Rcz_DyngZIKp_YORLNm2YqeO9SyhoZh-H_UL9IMlJ1cxZCc3L4ZkcAVBtZr03vBkevEfEKCF1d0CFFI1Fapa13R4bl_SgHwzjnMK3MeRpb6CaOz19Oe2C30hlOtZpFXSDzDcidwdD_DWxts0rNKHvuhKNrB12Sm5pcarE550C92K",
+          "url": "https://www.coupang.com/vp/products/8787153454"
+        },
+        {
+          "id": "8787153454",
+          "name": "어택샤크 X3 3모드 경량 게이밍 유무선 마우스",
+          "price": 46200,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/tyoPGSM6bySMDOqAt3V80tIjCN_Gv6kDinAPgcPk8poEZRADt_2cwyj5lQ_ofEer67gpCZCfv1qUligq-kA9hcRsj1KxwZij4DZHv-lYT9jA5_z6R507sTEzWOndt1Ez-GH1f_-NyKSG02K6ZSZvPy2roVcl2U8W62snbyONwhywPtL6wU29KCWrXYsE7EDZOVOfeejX4I7x0mZulcbhfynP0FFzypLJ6ZeyOl7kQ-hJYP-iV958QiOIMBrSYjvM0fA8niMnzKox9t3-icmJQUpw-Zw9jf3JUlc82GjmCC53ay_Y2kZ-2yCih-VxEHDzLcToySoq6BSjdRdPoE2c8urG6ZzaJUwh6SJp87eEYq0uaID2qQOD5wQ-zcabJ2StSOH-xo9Yf_oHnJ3FhjX-IDooTAX7qjgZYhBQGS0f9a_EsF1UZdyiAwL_pM_RiBTcxXbrYdD-4ywwZgUZ_Xf24fZ8N-tW_1SVfZra6XGNdzVSAnCQ9mvsd__4V4wSewp4FBD1oJrkXtM4Tv1Q7mvJ1endFvH8Lbqt93CFyCuiZhu2eCo=",
+          "url": "https://www.coupang.com/vp/products/8787153454"
         }
       ],
       "best": {
         "aliId": "1005010114569881",
-        "coupangId": "7535869444",
-        "aliTotal": 37200,
+        "coupangId": "8787153454",
+        "aliTotal": 36400,
         "coupangPrice": 29900,
         "verdict": "bad",
-        "diff": -7300,
-        "pct": -24
+        "diff": -6500,
+        "pct": -22
       }
     },
     "Attack Shark R1": {
@@ -6450,15 +6449,15 @@
       "model": "R1",
       "cat": "it",
       "why": "루리웹 후기 '알리에서 주문, 2만 원'(25.05.10)",
-      "at": "2026-12-19T02:40:19.659Z",
+      "at": "2026-12-23T18:14:14.867Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005008144949245",
           "title": "ATTACK SHARK R1 무선 게이밍 마우스, Tri-Mode, PAW3311, 최대 1000 Hz",
-          "price": 23600,
-          "orders": 639,
+          "price": 24550,
+          "orders": 579,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc416051f65214ea4ae7d3423bf79ec64A.jpg",
           "url": "https://ko.aliexpress.com/item/1005008144949245.html"
@@ -6466,20 +6465,20 @@
         {
           "id": "1005007476728637",
           "title": "Attack Shark R1 18000dpi 무선 마우스, 1000Hz, 삼중 모드 연결, PAW3311, 매크로 게이밍 마우스",
-          "price": 23100,
-          "orders": 568,
+          "price": 25300,
+          "orders": 566,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdf5726ec4e5a475bac8b3a4ca6bb7ae0D.jpg",
           "url": "https://ko.aliexpress.com/item/1005007476728637.html"
         },
         {
-          "id": "1005007345338931",
-          "title": "Attack Shark R1 1000Hz Bluetooth 마우스, 18000dpi, PAW3311, 삼중 모드 연결, 매크로 게이밍 마우스",
-          "price": 24050,
-          "orders": 568,
+          "id": "1005010759531585",
+          "title": "Attack Shark R1 X11 무선 게이밍 마우스, 18K DPI PAW3311, 트라이 모드 Bluetooth/2.4GHz/유선, 경량, 매크로 게이밍 마우스",
+          "price": 25750,
+          "orders": 443,
           "rating": "98.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4f2ed1939a294ca38569c3e8b5ddeb5ef.jpg",
-          "url": "https://ko.aliexpress.com/item/1005007345338931.html"
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5c0bd80f53774294ba4d4170edbb7cd3U.png",
+          "url": "https://ko.aliexpress.com/item/1005010759531585.html"
         }
       ],
       "coupang": []
@@ -6490,15 +6489,15 @@
       "model": "X11",
       "cat": "it",
       "why": "뽐뿌 롯데온 어택샤크 X11 충전독 포함 무선 마우스 핫딜(글 날짜 확인 못 함, 가격 생략) → 국내 판매 확인. 색 옵션 맞출 것",
-      "at": "2026-12-19T02:40:23.489Z",
-      "status": "new",
+      "at": "2026-12-23T18:14:18.850Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012049735083",
           "title": "Attack Shark X11 무선 마우스, 트라이 모드 연결, PixArt PAW3311, 터치 자기 충전 베이스, 매크로 게임용 마우스",
-          "price": 26450,
-          "orders": 4107,
+          "price": 29250,
+          "orders": 4078,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S25d91973415a45869e72d1de4c1bba1ep.jpg",
           "url": "https://ko.aliexpress.com/item/1005012049735083.html"
@@ -6506,8 +6505,8 @@
         {
           "id": "1005009176178082",
           "title": "Attack Shark X11 무선 마우스, 트라이 모드 연결, PixArt PAW3311, 터치 자기 충전 베이스, 매크로 게임용 마우스",
-          "price": 26049,
-          "orders": 3157,
+          "price": 26015,
+          "orders": 3147,
           "rating": "99.1%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S25d91973415a45869e72d1de4c1bba1ep.jpg",
           "url": "https://ko.aliexpress.com/item/1005009176178082.html"
@@ -6515,32 +6514,14 @@
         {
           "id": "1005011625888492",
           "title": "ATTACK SHARK X11 시리즈 마우스, 트라이 모드, 경량 게이밍 마우스, PAW3311 센서, 22000 DPI, 400 IPS, 40G, 1K 리턴 레이트",
-          "price": 26421,
-          "orders": 2394,
+          "price": 28750,
+          "orders": 2389,
           "rating": "97.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S677ee870146745c08f119152059469a4i.jpg",
           "url": "https://ko.aliexpress.com/item/1005011625888492.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "8107048068",
-          "name": "[성의샵] 샤크 ATTACK SHARK X11무선 게이밍 마우스 RGB램프 22000DPI 400IPS 1000HZ 300mah PAW331 마그네틱 충전베이스 포함 최신출시",
-          "price": 16500,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/uW5b_omg55grX7SZudskRu9Op016h5z8ZhBCFLLX-2IBDhSWlExqqPV5QuAkBU7w7Z1GMKk6mnFC1HgdR_VtxX4ak04tkpq7Xj3EUjdOWuTvB_peN8lBN9GMUbK4rUycOqRiflv2v-5DuhByNUjkJvleFuDSjFxlst__wgZr6B_zisfVIRzOzK1OnEB8iPx5kv6DPtQ9W14AT2Hl67FrZB_AaKOar0DzHRroSntzhCYHgDJBK3H36e_3d7um9FwS8iSHJmi1c3XrjhQPEQopHxVZKp36Bcp96qTLNOEkqdhupbWCTnHNrX0ymB97N5E__4NEPg5Ti-zoRFRf_A4GjIcRRmHeE8-rbKk7uvBsu3A-go-yF46z0m4iO6jacKh0lqUtyKE2VuZpDBvNUy1i7S-2FYr_mWVxszrl3mPnPmFphupX2oJaTNmVvE5uv_1RZVi30SGQazY9a4m-VAAUAzfrJQL64Zg3tthVYqnUMCnDXlyDXtTO-wa2MTk57RFn-jzZqDJg8glq6dHBzzOXY-NWs7N4hwBCzEXWZEeCcbqgtyY=",
-          "url": "https://www.coupang.com/vp/products/8107048068"
-        }
-      ],
-      "best": {
-        "aliId": "1005012049735083",
-        "coupangId": "8107048068",
-        "aliTotal": 26450,
-        "coupangPrice": 16500,
-        "verdict": "bad",
-        "diff": -9950,
-        "pct": -60
-      }
+      "coupang": []
     },
     "AJAZZ AJ139": {
       "q": "AJAZZ AJ139",
@@ -7266,5 +7247,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-23T10:55:44.347Z"
+  "updatedAt": "2026-12-23T18:14:22.826Z"
 }
