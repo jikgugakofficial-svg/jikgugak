@@ -95,15 +95,16 @@
     },
     "ali-baseus-bowie-mh1": {
       "itemId": "1005007015955340",
-      "at": "2026-12-19T02:41:49.687Z",
+      "at": "2026-12-23T02:57:37.911Z",
       "recordedKrw": 101903,
-      "found": false,
-      "note": "not_found"
+      "found": true,
+      "apiPrice": 74938,
+      "result": "held"
     },
     "ali-moondrop-chu2": {
       "itemId": "1005006499470555",
-      "at": "2026-12-19T02:41:50.031Z",
-      "recordedKrw": 31997,
+      "at": "2026-12-23T02:57:40.374Z",
+      "recordedKrw": 31721,
       "found": true,
       "apiPrice": 31709,
       "result": "applied"
@@ -196,11 +197,10 @@
     },
     "ali-baseus-bowie-mp1": {
       "itemId": "1005009920180201",
-      "at": "2026-12-19T08:40:45.016Z",
-      "recordedKrw": 46393,
-      "found": true,
-      "apiPrice": 61128,
-      "result": "held"
+      "at": "2026-12-23T02:57:40.741Z",
+      "recordedKrw": 45537,
+      "found": false,
+      "note": "not_found"
     },
     "ali-truthear-zero-red": {
       "itemId": "1005005589751589",
@@ -400,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-22T22:30:01.851Z"
+  "updatedAt": "2026-12-23T02:57:41.005Z"
 }
