@@ -1,29 +1,30 @@
 # 다음 주 홍보 묶음 미리보기 한 장(운영자가 한 번 보고 "게시해") — 2026-12-11 매니저, 12/21 이번 주 값으로
-#   python -I tools/publish/week_preview.py   → content/_plans/2026-12-21-preview/index.html (+ 릴스 mp4 복사)
+#   python -I tools/publish/week_preview.py   → content/_plans/<월요일>-preview/index.html (영상도 이 파일 안에 넣어서 한 파일로 보내요)
 # 글은 각 폴더의 draft.md / blog.md / caption.md 에서 그대로 읽어요(이 파일에 본문을 다시 적지 않아요).
 # 매주 바꾸는 곳은 아래 WEEK · CHANGED · DAYS · CHECKS 뿐.
-import html, os, re, shutil, sys
+import base64, html, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 C = os.path.join(ROOT, 'content')
-OUT = os.path.join(C, '_plans', '2026-12-21-preview')
-WEEK = '12/22(화)~12/25(금)'
+OUT = os.path.join(C, '_plans', '2026-12-28-preview')
+WEEK = '12/28(월)~1/1(금)'
 CHANGED = [
-    '지난주가 바빠서 이번 주 묶음을 월요일(12/21)에 만들었어요. 그래서 스레드는 화요일부터 4개예요.',
-    '화요일 릴스는 사이트 소개 2/4 "크게 싼 직구각"이에요. 에디파이어 X3 Pro 이어폰(알리 33,089원, 쿠팡 69,950원, 12/21 값). 쿠팡에는 해외 구매대행 판매자 상품만 있어서 차이가 커요.',
-    '릴스 화면 금액은 게시 날(12/22) 아침 값으로 바꿔서 올려요. 그날 판정이 직구각이 아니거나, 쿠팡 상품이 판매자 상품이 아니면 올리지 않아요.',
-    '12/25 성탄절 스레드는 숫자 없는 질문 글이에요. 올릴지 쉴지 대표님이 정해 주세요.',
+    '스레드와 릴스는 검수와 확인이 끝나서 예약돼 있어요. 멈추고 싶은 글이 있으면 "○○ 쉬어"라고 하시면 돼요.',
+    '블로그는 1편이에요. 화요일에 면세 한도 글(N19)을 올려요. 아이허브 배송비 글(N18)은 4만 원 미만 배송비 6,000원을 결제 화면에서 아직 확인하지 못해 보류했어요.',
+    '화요일 릴스는 사이트 소개 3/4이에요. 실제 화면을 찍은 게 아니라 사이트 글자를 옮긴 카드이고, 상품과 가격이 없어요. 막대 높이는 예시예요.',
+    '1/1 새해 스레드는 숫자 없는 질문 글이에요.',
 ]
 DAYS = [
-    ('12/22 화', [('thread', '2026-12-22-th-price-history', '스레드 · 11:22 예약'), ('reel', '2026-12-22-reel-intro-x3pro', '릴스 · 12:25 예약 · 사이트 소개 2/4')]),
-    ('12/23 수', [('blog', '2026-12-23-naver-boxingday-150', '블로그 N17 · 10시 전 · 대표님이 키트로 직접'), ('thread', '2026-12-23-th-breakeven', '스레드 · 11:22 예약')]),
-    ('12/24 목', [('thread', '2026-12-24-th-calc-three', '스레드 · 11:22 예약')]),
-    ('12/25 금', [('thread', '2026-12-25-th-christmas', '스레드 · 11:22 예약 · 올릴지 정해 주세요')]),
+    ('12/28 월', [('thread', '2026-12-28-th-calc-basis', '스레드 · 11:22 자동')]),
+    ('12/29 화', [('blog', '2026-12-29-naver-over-limit-all-tax', '블로그 N19 · 10:15쯤 키트를 드리면 대표님이 직접'), ('thread', '2026-12-29-th-address-lines', '스레드 · 11:22 자동'), ('reel', '2026-12-29-reel-intro-sitestage', '릴스 · 12:25 자동 · 사이트 소개 3/4')]),
+    ('12/30 수', [('thread', '2026-12-30-th-domestic-filter', '스레드 · 11:22 자동')]),
+    ('12/31 목', [('thread', '2026-12-31-th-sale-calendar', '스레드 · 11:22 자동')]),
+    ('1/1 금', [('thread', '2027-01-01-th-newyear', '스레드 · 11:22 자동')]),
 ]
 CHECKS = [
-    '12/22 아침: X3 Pro 판정이 직구각인지, 쿠팡 상품이 X3 Pro 단품·판매자 상품인지, 알리가 무료 배송인지 확인하고 영상 금액을 그날 값으로 다시 구워요.',
-    '12/23 아침: 박싱데이 일정이 확정·12/26 그대로인지, 관세청 화면 문장이 그대로인지 다시 보고 블로그 키트를 드려요.',
-    '스레드 세 개에 나오는 사이트 칸 이름·문장은 12/21 실서버 화면과 같은 것을 확인했어요.',
+    '12/29 아침: 관세청 예상세액 조회 화면의 인용 문구가 그대로인지 보고 블로그 키트를 드려요.',
+    '12/29 11:40 전: 새 홈이 열리고 붙여넣기 판정이 되는지 봐요. 쿠팡 검색이 멈춰 있으면 릴스를 쉬어요.',
+    '12/31: 세일 캘린더에 예상 일정이 남아 있는지 봐요.',
 ]
 
 esc = html.escape
@@ -110,11 +111,11 @@ def reel(folder):
     cap = read(folder, 'caption.md').split('\n---', 1)[0].strip()
     name = folder.split('-', 3)[3]
     src = os.path.join(C, folder, 'publish', name + '.mp4')
-    shutil.copyfile(src, os.path.join(OUT, name + '.mp4'))
+    video = base64.b64encode(open(src, 'rb').read()).decode()
     paras = ''.join(f'<p>{inline(p).replace(chr(10), "<br>")}</p>' for p in cap.split('\n\n'))
-    return (f'<div class="reelbox"><video controls playsinline preload="metadata" src="{name}.mp4#t=6.9"></video>'
+    return (f'<div class="reelbox"><video controls playsinline preload="metadata" src="data:video/mp4;base64,{video}"></video>'
             f'<div><p class="lbl">캡션</p><div class="post">{paras}</div></div></div>'
-            f'<p class="meta">17.6초 · 소리 있음(무료 음원 + 효과음) · 화면 금액은 게시 날 값으로 바뀌어요</p>')
+            f'<p class="meta">17.6초 · 소리 있음(무료 음원 + 효과음)</p>')
 
 
 def main():
@@ -138,7 +139,7 @@ def main():
 
 TEMPLATE = '''<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>직구각 12월 넷째 주 게시 미리보기</title>
+<title>직구각 다음 주 게시 미리보기</title>
 <meta name="claude:search" content="직구각의 이번 주 홍보 글 묶음을 한 번에 훑어보는 미리보기 페이지예요. 요일별로 스레드 글, 블로그 글, 릴스 영상과 캡션이 실제 게시될 문장 그대로 들어 있고, 팀장 검수 결과가 글마다 표시돼요. 주간 콘텐츠 승인용 검토 문서예요.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
@@ -186,9 +187,9 @@ th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-ali
 <body><main>
 <header>
   <h1>{{WEEK}} 게시 미리보기</h1>
-  <p class="sub">{{COUNT}}. 아래 문장이 그대로 올라가요. 스레드와 릴스는 승인하시면 예약되고, 블로그 두 편은 월·목 아침에 키트로 드려요.</p>
+  <p class="sub">{{COUNT}}. 아래 문장이 그대로 올라가요. 스레드와 릴스는 예약된 시각에 자동으로 올라가고, 블로그는 올릴 날 아침에 키트로 드려요.</p>
 </header>
-<section class="box"><h3>지난 계획에서 바뀐 것</h3><ul>{{CHANGED}}</ul></section>
+<section class="box"><h3>먼저 볼 것</h3><ul>{{CHANGED}}</ul></section>
 {{DAYS}}
 <section class="box"><h3>게시 날 아침에 매니저가 확인하는 것</h3><ul>{{CHECKS}}</ul></section>
 </main></body></html>

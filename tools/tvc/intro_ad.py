@@ -56,9 +56,25 @@ TEXT_X3PRO = {
     ],
 }
 
+# 12/29 사이트 소개 3/4 "사이트가 무대": 상품 0개·가격 0개(storyboard.md). SLUG가 None이면 숫자 확인을 건너뛰어요.
+TEXT_SITE = {
+    'caps': [
+        [0, 3.9, [['알리가', 0.15], ['쌀까,', 0.45]], [['쿠팡이', 0.8], ['쌀까?', 1.2]]],
+        [4, 6.9, [['링크', 4.1], ['넣고,', 4.4]], [['같은', 5.0], ['모델', 5.25], ['고르고', 5.5]]],
+        [7, 9.9, [['배송비에', 7.1], ['세금까지', 7.5]], [['쌓아', 8.0], ['보면', 8.5]]],
+        [10, 13.8, [['많이', 10.1], ['싸면', 10.5]], [['직구각', 12.0]]],
+        [14, 15.9, [['조금', 14.1], ['싸면', 14.4]], [['애매', 15.0]]],
+        [16, 17.8, [['아니면', 16.0]], [['국내가', 16.3], ['나음', 16.6]]],
+        [18, 22.8, [['20%', 18.1], ['그리고', 18.5]], [['1만 원', 19.5], ['이상', 20.0]]],
+        [23, 27.8, [['국내가', 23.2], ['나으면', 23.6]], [['국내', 24.5], ['버튼', 24.8], ['먼저', 25.1]]],
+        [28, 99, [['관세까지', 28.4], ['더한', 28.8]], [['최종가,', 29.4], ['직구각', 29.9]]],
+    ],
+}
+
 REELS = {
     'hubwin': ('ali-ugreen-7in1-usbc-hub', 'content/2026-12-15-reel-intro-hubwin', 'reel-intro-hubwin', TEXT_HUBWIN),
     'x3pro': ('ali-edifier-x3-pro', 'content/2026-12-22-reel-intro-x3pro', 'reel-intro-x3pro', TEXT_X3PRO),
+    'sitestage': (None, 'content/2026-12-29-reel-intro-sitestage', 'reel-intro-sitestage', TEXT_SITE),
 }
 SLUG, _dir, NAME, TEXT = REELS[REEL]
 D = os.path.join(ROOT, _dir)
@@ -84,6 +100,8 @@ def facts():
 
 
 def build_tl():
+    if SLUG is None:
+        return dict(TEXT, beat=BEAT, beats=BEATS, dur=DUR, bpm=BPM)
     f = facts()
     date = os.environ.get('DATE') or datetime.date.today().strftime('%m.%d')
     tl = dict(TEXT, beat=BEAT, beats=BEATS, dur=DUR, bpm=BPM, date=date, **f)
@@ -188,7 +206,8 @@ def main():
     tl = build_tl()
     with open(os.path.join(D, 'timeline.js'), 'w', encoding='utf-8') as f:
         f.write('window.TL=' + json.dumps(tl, ensure_ascii=False) + ';\n')
-    print('숫자', {k: tl[k] for k in ('price', 'ship', 'tax', 'total', 'dom', 'diff', 'date', 'checkedAt')})
+    if SLUG:
+        print('숫자', {k: tl[k] for k in ('price', 'ship', 'tax', 'total', 'dom', 'diff', 'date', 'checkedAt')})
     env = dict(os.environ, NODE_PATH=subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True, shell=os.name == 'nt').stdout.strip())
     r = ['node', os.path.join(ROOT, 'tools/tvc/render_html.mjs'), os.path.join(D, 'ad.html')]
     mp4 = os.path.join(OUT, NAME + '.mp4')

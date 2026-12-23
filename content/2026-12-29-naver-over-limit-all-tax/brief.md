@@ -1,4 +1,4 @@
-# N19 brief: 한도를 1달러 넘으면 (네이버 블로그, 12/31 목 10시 전, 운영자 직접)
+# N19 brief: 한도를 1달러 넘으면 (네이버 블로그, 12/29 화 10시 전, 운영자 직접)
 
 작성: marketing-lead · 2026-12-22(화) 오전 · 본문은 blog-writer(빈칸 M1·M2와 상관없이 먼저 써도 돼요, 대체 문장 있음)
 
@@ -79,7 +79,7 @@
 12/28 스레드(계산기 근거 줄)와 같은 계산기를 말하지만 소재가 달라요. N18의 F5 한 문장과 결론 문장을 똑같이 쓰지 않아요.
 
 ## 12. 링크 (하나만)
-`https://www.jikgugak.com/calculator?utm_source=naver_blog&utm_campaign=2026-12-31-naver-over-limit-all-tax#cart`
+`https://www.jikgugak.com/calculator?utm_source=naver_blog&utm_campaign=2026-12-29-naver-over-limit-all-tax#cart`
 
 ## 13. 광고 표시
 맨 위: "직구각 링크로 구매하면 수수료를 받을 수 있어요(구매가는 같아요)." + "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
