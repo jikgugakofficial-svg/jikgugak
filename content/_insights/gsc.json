@@ -1,21 +1,21 @@
 {
- "at": "2026-12-22T01:38:33.908Z",
+ "at": "2026-12-23T01:29:01.436Z",
  "site": "https://www.jikgugak.com/",
  "index": {
-  "checked": 130,
+  "checked": 129,
   "indexed": 1,
   "unknown": 0,
   "states": {
    "제출되고 색인이 생성되었습니다.": 1,
    "크롤링됨 - 현재 색인이 생성되지 않음": 78,
-   "Google에는 아직 알려지지 않은 URL입니다.": 51
+   "Google에는 아직 알려지지 않은 URL입니다.": 50
   },
   "pages": [
    {
     "path": "/",
     "indexed": true,
     "state": "제출되고 색인이 생성되었습니다.",
-    "lastCrawl": "2026-12-19"
+    "lastCrawl": "2026-12-22"
    },
    {
     "path": "/calculator",
@@ -684,12 +684,6 @@
     "lastCrawl": "2026-10-25"
    },
    {
-    "path": "/p/iherb-gol-mykind-mens-once-daily-60",
-    "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
-    "lastCrawl": ""
-   },
-   {
     "path": "/p/iherb-jarrow-dophilus-eps-120",
     "indexed": false,
     "state": "크롤링됨 - 현재 색인이 생성되지 않음",
@@ -794,71 +788,71 @@
   ]
  },
  "search": {
-  "through": "2026-12-20",
+  "through": "2026-12-21",
   "weeks": [
    {
-    "from": "2026-10-26",
-    "to": "2026-11-01",
+    "from": "2026-10-27",
+    "to": "2026-11-02",
     "clicks": 13,
-    "impressions": 114
+    "impressions": 121
    },
    {
-    "from": "2026-11-02",
-    "to": "2026-11-08",
-    "clicks": 10,
-    "impressions": 102
+    "from": "2026-11-03",
+    "to": "2026-11-09",
+    "clicks": 6,
+    "impressions": 91
    },
    {
-    "from": "2026-11-09",
-    "to": "2026-11-15",
+    "from": "2026-11-10",
+    "to": "2026-11-16",
     "clicks": 4,
-    "impressions": 103
+    "impressions": 110
    },
    {
-    "from": "2026-11-16",
-    "to": "2026-11-22",
+    "from": "2026-11-17",
+    "to": "2026-11-23",
     "clicks": 0,
-    "impressions": 64
+    "impressions": 48
    },
    {
-    "from": "2026-11-23",
-    "to": "2026-11-29",
+    "from": "2026-11-24",
+    "to": "2026-11-30",
     "clicks": 0,
     "impressions": 1
    },
    {
-    "from": "2026-11-30",
-    "to": "2026-12-06",
+    "from": "2026-12-01",
+    "to": "2026-12-07",
     "clicks": 0,
     "impressions": 3
    },
    {
-    "from": "2026-12-07",
-    "to": "2026-12-13",
+    "from": "2026-12-08",
+    "to": "2026-12-14",
     "clicks": 0,
-    "impressions": 4
+    "impressions": 7
    },
    {
-    "from": "2026-12-14",
-    "to": "2026-12-20",
+    "from": "2026-12-15",
+    "to": "2026-12-21",
     "clicks": 0,
-    "impressions": 6
+    "impressions": 4
    }
   ],
   "queries28": [
    {
     "key": "직구",
     "clicks": 0,
-    "impressions": 5,
-    "position": 89.2
+    "impressions": 6,
+    "position": 88.8
    }
   ],
   "pages28": [
    {
     "key": "https://www.jikgugak.com/",
     "clicks": 0,
-    "impressions": 14,
-    "position": 52.4
+    "impressions": 15,
+    "position": 54.7
    },
    {
     "key": "https://www.jikgugak.com/p/iherb-cgn-lactobif-30-60",
@@ -876,6 +870,14 @@
    "unknown": 0,
    "checked": 130,
    "impressions7": 6,
+   "clicks7": 0
+  },
+  {
+   "day": "2026-12-23",
+   "indexed": 1,
+   "unknown": 0,
+   "checked": 129,
+   "impressions7": 4,
    "clicks7": 0
   }
  ]
