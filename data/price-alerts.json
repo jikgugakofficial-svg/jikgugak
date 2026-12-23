@@ -1,5 +1,16 @@
 {
   "note": "자동 가격 반영 중 사람이 볼 것: 판정이 바뀐 상품(요약 문장 확인) · 변화가 커서 반영 안 한 상품(옵션 확인) · 금액을 직접 쓴 문장. 처리하면 지워요.",
-  "items": {},
-  "updatedAt": "2026-12-23T02:57:41.006Z"
+  "items": {
+    "amazon-lego-10309-succulents:domesticKrw": {
+      "at": "2026-12-23T10:56:36.322Z",
+      "slug": "amazon-lego-10309-succulents",
+      "field": "domesticKrw",
+      "recorded": 64080,
+      "api": 74500,
+      "change": "16%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
+    }
+  },
+  "updatedAt": "2026-12-23T10:56:47.882Z"
 }

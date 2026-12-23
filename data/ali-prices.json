@@ -204,27 +204,26 @@
     },
     "ali-truthear-zero-red": {
       "itemId": "1005005589751589",
-      "at": "2026-12-19T08:40:46.725Z",
-      "recordedKrw": 90451,
-      "found": true,
-      "apiPrice": 89637,
-      "result": "applied"
+      "at": "2026-12-23T10:56:44.310Z",
+      "recordedKrw": 89468,
+      "found": false,
+      "note": "not_found"
     },
     "ali-tangzu-waner-sg2-red-lion": {
       "itemId": "1005011615420740",
-      "at": "2026-12-19T08:40:47.463Z",
-      "recordedKrw": 29699,
+      "at": "2026-12-23T10:56:45.879Z",
+      "recordedKrw": 29730,
       "found": true,
-      "apiPrice": 29769,
-      "result": "applied"
+      "apiPrice": 29730,
+      "result": "same"
     },
     "ali-sonoff-minir4": {
       "itemId": "1005005260044338",
-      "at": "2026-12-19T14:43:18.412Z",
-      "recordedKrw": 13221,
+      "at": "2026-12-23T10:56:46.831Z",
+      "recordedKrw": 13629,
       "found": true,
-      "apiPrice": 13655,
-      "result": "applied"
+      "apiPrice": 13629,
+      "result": "same"
     },
     "ali-redragon-k530-pro": {
       "itemId": "1005004887739101",
@@ -400,5 +399,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-23T02:57:41.005Z"
+  "updatedAt": "2026-12-23T10:56:47.882Z"
 }
