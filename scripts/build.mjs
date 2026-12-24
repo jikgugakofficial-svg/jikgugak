@@ -141,7 +141,10 @@ function evaluate(p) {
   let beKrw = null;
   if (p.krwPriced) {
     const target = Math.min(p.domesticKrw * (1 - RULE.minSavePct), p.domesticKrw - RULE.minSaveKrw);
-    const free = Math.floor((target - (p.shipKrw || 0)) / 10) * 10;
+    // 아이허브는 4만 원 아래로 내려가면 배송비가 다시 붙어서, "이하면 직구각"이 늘 맞도록 배송비를 빼 둬요(12/24)
+    const st = CART_STORES[p.store] || {};
+    const shipAt = st.freeShipKrw ? (target < st.freeShipKrw + st.shipKrw ? st.shipKrw : 0) : p.shipKrw || 0;
+    const free = Math.floor((target - shipAt) / 10) * 10;
     beKrw = free <= 0 ? null : free / FX <= limit ? free : (be == null ? null : Math.floor(be * FX / 10) * 10);
   }
   return { kind: 'priced', verdict: j.verdict, limit, cost, diff: j.diff, pct, pctNum, note, breakeven: be, beKrw };

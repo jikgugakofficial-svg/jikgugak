@@ -354,6 +354,22 @@
     "checkNote": "12/23 확인: 라쿠텐 공식 페이지(event.rakuten.co.jp/campaign/thanks/)에 'ポイントアップ期間 2026년 12월 19일(토) 20:00~12월 24일(목) 01:59', 엔트리 기간 12/17 10:00~12/24 01:59 명시 → confirmed. 같은 기간을 appllio 기사도 전함(공식 페이지가 주 출처)."
   },
   {
+    "id": "iherb-yearend-2026",
+    "name": "아이허브 연말 감사제",
+    "date": "2026-12-24",
+    "end": "2026-12-31",
+    "stores": "아이허브",
+    "scope": "overseas",
+    "status": "confirmed",
+    "note": "할인코드 NYPRE30으로 최대 30% 할인, 한국 시간 12월 31일(목) 01시 59분에 끝나요. 할인율은 상품마다 다르고 빠지는 상품도 있어요. 다른 할인과 겹쳐 쓸 수 없고, 영양제는 $150 기준이에요. 시작일은 공식 페이지에 없어 확인한 날(12/24)로 적었어요.",
+    "cats": [
+      "health"
+    ],
+    "major": false,
+    "source": "https://kr.iherb.com/info/sales-and-offers",
+    "checkNote": "12/24 매니저가 브라우저로 확인: 아이허브 '할인·특가·프로모션' 페이지에 '아이허브 연말 감사제. 최대 30% 할인. 할인코드: NYPRE30', '행사 종료: 한국 12월 31일 01:59'. 시작일 표시는 없음."
+  },
+  {
     "id": "ali-1212-2026",
     "name": "알리 12.12 세일",
     "date": "2026-12-12",
@@ -383,7 +399,7 @@
     "major": false,
     "fixedDate": true,
     "source": "https://www.thegoodguys.com.au/boxing-day-sale",
-    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄."
+    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄. 12/24 확인: The Good Guys 공식 페이지 제목 'Boxing Day Sale 2026'과 'Boxing Day Sale is here!' 표기 그대로(본문 앞부분에 날짜·종료 문구 없음), 12/26 유지, confirmed 유지."
   },
   {
     "id": "ali-anniversary-2027",
