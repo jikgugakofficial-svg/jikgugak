@@ -5988,12 +5988,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 자동",
+    "checkedAt": "2026.12.25 쿠팡 자동",
     "slug": "amazon-apple-pencil-pro",
     "domesticUrl": "https://link.coupang.com/a/iAjCVhNNFk",
     "name": "애플 펜슬 프로",
     "category": "it",
-    "domesticKrw": 168130,
+    "domesticKrw": 171790,
     "domesticSource": "쿠팡 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0D3J71RM7",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8106270209",
@@ -6017,13 +6017,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/xJdWIy_XfRI-_gB1xNOv3WX_zQsPt89fuPEo1w1eOwa9O130esBxbc6c43AEDMFmrpQdJ4xuTICNbYpCWHHzawZMK1QAyI4vZELIhcMLEdWH_RTlDKwAa1CicA38mLV33fN7CXgkzsmIzWAmxwvSJPpF7P2k4Wtda-hjb1dsodivsdE4SF8WtjqZLFgKg7V6GRbDFUW3BFwBJ01BhNO-s2wd5eXxJimI0Ao_Vj5vAYE1NA930XgU2SQkswAxkYyHdcfJFuh-V0wo5jcViIVerU5C0-e36q0wBzKLSZSeDUQFESNupX2VmvYiIbzAFRppjabd6FbRZ9L3aURP63M1f5ujA_W6XrRjmxBLQ1FsL3iUvgMW4v5tC83X6dXWvcJpbZS5XORHNH9zIwj8Y_GsqmY08RbFQ2R8zGyyHspxPb16ZtfxbshEe7k6cBCu2YBVlMI6fRPizAfkm7uiU2pYUpWgNW3uzWpRJomsEhe-gg_TPdo4PH3zenqAxO0H-4sL5D0QNxNESq_0WEQmxOx4SK5nTLtt4oVqMMHnpQRhsjslCd5c",
     "priceLog": [
-      {
-        "at": "2026.11.25",
-        "field": "domesticKrw",
-        "from": 161460,
-        "to": 171840,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.27",
         "field": "domesticKrw",
@@ -6085,6 +6078,13 @@
         "field": "domesticKrw",
         "from": 162740,
         "to": 168130,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.25",
+        "field": "domesticKrw",
+        "from": 168130,
+        "to": 171790,
         "source": "쿠팡"
       }
     ]
@@ -8618,13 +8618,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 알리 API 매니저 오전",
+    "checkedAt": "2026.12.25 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 13646,
+    "priceKrw": 13600,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8652,13 +8652,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoUtxY0NK1OISUj3Azos9uqkHu6ahDe5DRFka7wOqLukbB2vf5bc2XzT6KVkLPJTrWOTYV44rTCS2l4HBGCsXQe23bpsPcs9JImt11sah4mRiEr1A3aNE7QVlpnA4DAEuqn7dYZ82NpPhIaVBWsZBexR0AdZbuDZ3DcKaJBuQbZd2X457CBdECNIR3ufcmwxiz631mZ77uoHEC3lx8HuV3eVYtL0uzmo9ql6YSyywpGaIo6rzPCz7KfgfzGDgFYslO5ShaRHEcnVc96GcyprbZlMrdVACIQmNindoLvjLO9egGwLd29guf1LoOmwJgqfv86kzorcvkWmaJEiCqiD5CndJ2h60PQQZOWVwVIgy6ABzfcN8ShvmuPaHOBTvym5sHhOHCJryM1VtkXhWzaGW8VCX96QC1PAgANRH9bXsf0deAmQbqwBTY4eqerHA5twHqi3ZDPf6J0RyH6AVLJ0Nx32h69ZbNwQ9kaxErLg76601E5l48xgVmsQ4c9G71IQWzcnqPdFvIzY8ZKkWOedWw0Zf6CItcoOAJMV4sjctxcSSGNmisgJ2FQeaesZsg2krC6wzB8wWxiozdYQMzkqgm4Vo9mZkXilLOy8DaQbHKIc0y1TLfqhZyrB6CzuYo9ZHQBYVAXI42Dj3hBPpZ1yXw8DdQHNPleGZf48DJSAQXmaGK8uWY6NSP6ls3Yiulv86mklrziG7CxxY1",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7db5098500284affa29cec54eaf1ae1do.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 10093,
-        "to": 10140,
-        "source": "알리"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -8721,6 +8714,13 @@
         "from": 13641,
         "to": 13646,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.25",
+        "field": "priceKrw",
+        "from": 13646,
+        "to": 13600,
+        "source": "알리"
       }
     ]
   },

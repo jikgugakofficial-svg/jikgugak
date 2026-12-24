@@ -151,19 +151,17 @@
     },
     "ali-truthear-zero-blue2": {
       "itemId": "1005008606126729",
-      "at": "2026-12-20T07:07:36.713Z",
-      "recordedKrw": 90451,
-      "found": true,
-      "apiPrice": 89637,
-      "result": "applied"
+      "at": "2026-12-24T19:16:47.181Z",
+      "recordedKrw": 89468,
+      "found": false,
+      "note": "not_found"
     },
     "ali-kz-zsn-pro-2": {
       "itemId": "1005006997565403",
-      "at": "2026-12-20T13:48:54.384Z",
-      "recordedKrw": 20974,
-      "found": true,
-      "apiPrice": 21694,
-      "result": "applied"
+      "at": "2026-12-24T19:16:49.407Z",
+      "recordedKrw": 21711,
+      "found": false,
+      "note": "not_found"
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
@@ -236,10 +234,10 @@
     },
     "ali-sonoff-zbminir2": {
       "itemId": "1005007783265126",
-      "at": "2026-12-20T07:07:37.529Z",
-      "recordedKrw": 12568,
+      "at": "2026-12-24T19:16:48.950Z",
+      "recordedKrw": 13646,
       "found": true,
-      "apiPrice": 13641,
+      "apiPrice": 13600,
       "result": "applied"
     },
     "ali-ugreen-nexode-mini-100w-12000": {
@@ -400,5 +398,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-24T11:58:50.138Z"
+  "updatedAt": "2026-12-24T19:16:49.751Z"
 }
