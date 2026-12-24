@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T01:29:01.436Z",
+ "at": "2026-12-24T01:35:09.369Z",
  "site": "https://www.jikgugak.com/",
  "index": {
   "checked": 129,
@@ -15,7 +15,7 @@
     "path": "/",
     "indexed": true,
     "state": "제출되고 색인이 생성되었습니다.",
-    "lastCrawl": "2026-12-22"
+    "lastCrawl": "2026-12-23"
    },
    {
     "path": "/calculator",
@@ -788,71 +788,71 @@
   ]
  },
  "search": {
-  "through": "2026-12-21",
+  "through": "2026-12-22",
   "weeks": [
    {
-    "from": "2026-10-27",
-    "to": "2026-11-02",
-    "clicks": 13,
-    "impressions": 121
+    "from": "2026-10-28",
+    "to": "2026-11-03",
+    "clicks": 9,
+    "impressions": 122
    },
    {
-    "from": "2026-11-03",
-    "to": "2026-11-09",
-    "clicks": 6,
-    "impressions": 91
+    "from": "2026-11-04",
+    "to": "2026-11-10",
+    "clicks": 7,
+    "impressions": 101
    },
    {
-    "from": "2026-11-10",
-    "to": "2026-11-16",
-    "clicks": 4,
-    "impressions": 110
+    "from": "2026-11-11",
+    "to": "2026-11-17",
+    "clicks": 3,
+    "impressions": 99
    },
    {
-    "from": "2026-11-17",
-    "to": "2026-11-23",
+    "from": "2026-11-18",
+    "to": "2026-11-24",
     "clicks": 0,
-    "impressions": 48
+    "impressions": 35
    },
    {
-    "from": "2026-11-24",
-    "to": "2026-11-30",
+    "from": "2026-11-25",
+    "to": "2026-12-01",
     "clicks": 0,
     "impressions": 1
    },
    {
-    "from": "2026-12-01",
-    "to": "2026-12-07",
+    "from": "2026-12-02",
+    "to": "2026-12-08",
     "clicks": 0,
     "impressions": 3
    },
    {
-    "from": "2026-12-08",
-    "to": "2026-12-14",
+    "from": "2026-12-09",
+    "to": "2026-12-15",
     "clicks": 0,
     "impressions": 7
    },
    {
-    "from": "2026-12-15",
-    "to": "2026-12-21",
+    "from": "2026-12-16",
+    "to": "2026-12-22",
     "clicks": 0,
-    "impressions": 4
+    "impressions": 6
    }
   ],
   "queries28": [
    {
     "key": "직구",
     "clicks": 0,
-    "impressions": 6,
-    "position": 88.8
+    "impressions": 7,
+    "position": 88.7
    }
   ],
   "pages28": [
    {
     "key": "https://www.jikgugak.com/",
     "clicks": 0,
-    "impressions": 15,
-    "position": 54.7
+    "impressions": 17,
+    "position": 53.9
    },
    {
     "key": "https://www.jikgugak.com/p/iherb-cgn-lactobif-30-60",
@@ -878,6 +878,14 @@
    "unknown": 0,
    "checked": 129,
    "impressions7": 4,
+   "clicks7": 0
+  },
+  {
+   "day": "2026-12-24",
+   "indexed": 1,
+   "unknown": 0,
+   "checked": 129,
+   "impressions7": 6,
    "clicks7": 0
   }
  ]
