@@ -7493,12 +7493,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.24 알리 자동",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 32852,
+    "priceKrw": 32887,
     "domesticKrw": 54900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
@@ -7525,34 +7525,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3IOfDxfy5k0cZweSr0E9Id3bYJ1909INSOJ6QLMb2CstkJTKk8GmE2bPSe2fy65BD1GDbQlPgMKwozaMyC6icFvRx6dxlu7yjjtywnyueENyenIu0CUYVODp6gBIqvo4E7zAk1GrGDRGasCHyLx0laZyyekNJ4IN4XMHxn1laj9bGvGs7p04H6WpueRpJwip7XvkWAVOeF4jEfhV1AdtgG9yrQddidjhGL0kLpfcmcwtk6I3rEwr2ddbRsTc9VmDDBrkYMuYiXbBW10IPLrY7ZWMpfggKQi7FJUxRTELqCwO073yreZptwn3OSBTgJ7tJ5IzlrJzK9e3Wl9RadO25oZqeirbfRtr0IMJPS6fscibLVx2JNsktqJLX7rLCTGUPsAF4qjMsjrYWuVO14hMsv23C4MtVFdMaN0tYajBxpKoHxAy9HBDq21FXMjSKY70Az00TocBLXpbLpyUDE1KxrasWAaBo65lAYqvDXwXPOQMYOXBev3e0Y828FIRfNi3SoOnMQpKcpnC5ABjJmoOszSAwFrHym3jLfWaHqkM5aQmTcQJeIjIdgYWc6Wqh9X94k7zUxmjKgnVBW89lN2CRCD7uadCQJuL55iL76Hak9E6Lv32EwABHEUZ7yDsNq4hUj0ZYgNI5EanSdevIre7BSfOPWlUeFCnYu5ByPlKPKzt4WHPfax8fQtMPFvBVhSSLORKntOxZyFX",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6e8656e73a56489ba617fe7f21e22804l.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 27639,
-        "to": 29296,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 29296,
-        "to": 29394,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.23",
-        "field": "priceKrw",
-        "from": 29394,
-        "to": 29555,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.28",
-        "field": "priceKrw",
-        "from": 29555,
-        "to": 30047,
-        "source": "알리"
-      },
       {
         "at": "2026.12.01",
         "field": "domesticKrw",
@@ -7615,6 +7587,13 @@
         "from": 32922,
         "to": 32852,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.24",
+        "field": "priceKrw",
+        "from": 32852,
+        "to": 32887,
+        "source": "알리"
       }
     ]
   },
@@ -7626,12 +7605,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.24 알리 자동",
     "slug": "ali-trn-vx-pro-plus",
     "domesticUrl": "https://link.coupang.com/a/iIA5c7AhmC",
     "name": "TRN VX Pro+ 8BA+1DD 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 46365,
+    "priceKrw": 46312,
     "domesticKrw": 94800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8379294884",
@@ -7658,20 +7637,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cne436PtYBWz7qihgBioJfgpWOeGK3LP0iTn8mxCy6bR2TvzzuGWM7q2HC2Nu7PCHoGR1hbZNRhpk7GNiln3G5fyaZJzUHxS5DwJWg8t5LIjhJFaNuWdKXdOUyssmVVmoq2CR4lnDbq5198ACcO46TRXxB2bazcs17LvgkJbleH4hSH9mY2oEhs9Z15MBQo0hTS6Oj1kIyOmOUXNn8isBzokXyvWfc3YibRkr6EZqyUSQzalRB4E3nhARTAJtV0HjcktZtg543KnScMXf23nETTwyDr5QVAq9EKLRHaskKk501Ie15voIxOL1oJjxTioU15HOrXmxkmS0MSXPzh5f3E86IhDt677goA1dAqKj5z9Abw8pNJL35Iks7OVmpNG9WtV7z26H3aC4F4TLnUN0dMQUAbNxloqN7G96KHYRz9P4heUwUyAPnvkPOqolcg19wKe8kSELPtRz4gPowVUPsBwPVl2EQYsydA50NLL6ZpETfHyyqVHYWn3bC70kqnbnmtZ3aQAFPsgnghfMhFYj9K9g7s8BY31PGwLsZLdCL7ak1hkE1yspLmUwYfeNJDwG5jXCu0tcsJXeaQBR7IyteU0EqQV4zWpKcIgeRgX63vrLzMvUPGty00yl8XpjibQgwGSnclUY2478OTB18o8kIL6HSrHPPTa8yqT7O0tDVBpBUCzezAKQU73VWVYuUPc1zL6cc5plttew4",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S84bc544faae04a55897cbeb284bc6f6at.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.25",
-        "field": "domesticKrw",
-        "from": 65370,
-        "to": 66390,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.11.28",
-        "field": "domesticKrw",
-        "from": 66390,
-        "to": 66260,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.28",
         "field": "priceKrw",
@@ -7734,6 +7699,13 @@
         "from": 46453,
         "to": 46365,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.24",
+        "field": "priceKrw",
+        "from": 46365,
+        "to": 46312,
+        "source": "알리"
       }
     ]
   },
