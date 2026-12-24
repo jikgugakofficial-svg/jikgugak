@@ -135,18 +135,18 @@
     },
     "ali-simgot-ew300": {
       "itemId": "1005007543694300",
-      "at": "2026-12-20T01:28:07.907Z",
-      "recordedKrw": 100193,
+      "at": "2026-12-24T11:58:48.906Z",
+      "recordedKrw": 109991,
       "found": true,
-      "apiPrice": 110326,
-      "result": "applied"
+      "apiPrice": 109991,
+      "result": "same"
     },
     "ali-kz-pr3": {
       "itemId": "1005007805659342",
-      "at": "2026-12-20T07:07:33.940Z",
-      "recordedKrw": 44964,
+      "at": "2026-12-24T11:58:49.281Z",
+      "recordedKrw": 41822,
       "found": true,
-      "apiPrice": 40205,
+      "apiPrice": 41867,
       "result": "applied"
     },
     "ali-truthear-zero-blue2": {
@@ -244,11 +244,11 @@
     },
     "ali-ugreen-nexode-mini-100w-12000": {
       "itemId": "1005007443357573",
-      "at": "2026-12-20T01:28:07.058Z",
-      "recordedKrw": 77925,
+      "at": "2026-12-24T11:58:45.577Z",
+      "recordedKrw": 96240,
       "found": true,
-      "apiPrice": 96533,
-      "result": "held"
+      "apiPrice": 96240,
+      "result": "same"
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
@@ -400,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-24T03:44:12.049Z"
+  "updatedAt": "2026-12-24T11:58:50.138Z"
 }
