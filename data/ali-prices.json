@@ -250,26 +250,25 @@
     },
     "ali-edifier-x3-pro": {
       "itemId": "1005008524813010",
-      "at": "2026-12-20T13:48:56.385Z",
-      "recordedKrw": 33388,
+      "at": "2026-12-24T23:48:35.564Z",
+      "recordedKrw": 33025,
       "found": true,
-      "apiPrice": 33089,
+      "apiPrice": 32988,
       "result": "applied"
     },
     "ali-edifier-evobuds": {
       "itemId": "1005009928084299",
-      "at": "2026-12-20T13:48:57.105Z",
-      "recordedKrw": 55657,
-      "found": true,
-      "apiPrice": 56260,
-      "result": "applied"
+      "at": "2026-12-24T23:48:37.718Z",
+      "recordedKrw": 56153,
+      "found": false,
+      "note": "not_found"
     },
     "ali-soundpeats-pop-clip2": {
       "itemId": "1005012825291018",
-      "at": "2026-12-20T18:51:52.340Z",
-      "recordedKrw": 69574,
+      "at": "2026-12-24T23:48:38.017Z",
+      "recordedKrw": 68818,
       "found": true,
-      "apiPrice": 68949,
+      "apiPrice": 68740,
       "result": "applied"
     },
     "ali-sharge-icemag-3": {
@@ -398,5 +397,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-24T19:16:49.751Z"
+  "updatedAt": "2026-12-24T23:48:38.517Z"
 }
