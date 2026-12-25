@@ -1138,18 +1138,18 @@
       "model": "Cheetah Pro",
       "cat": "it",
       "why": "어메이즈핏 러닝 워치 상위 모델, 국내 정발(amazfit.kr) 정가가 높고 알리 공식 스토어 판매. 같은 브랜드 Active 2는 국내 공식몰 쿠폰가 13.9만 원(2025.04 글)이라 쿠팡 실제가 확인 필요",
-      "at": "2026-12-20T13:47:34.519Z",
+      "at": "2026-12-25T20:52:37.328Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005013455773159",
-          "title": "2026 Amazfit Cheetah 2 Pro 스마트워치",
-          "price": 964200,
-          "orders": 1,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S74e27538af904b26960436dced3eb1227.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013455773159.html"
+          "id": "1005013297913877",
+          "title": "정품 Amazfit Cheetah 2 Pro 스마트워치, 나만의 루트를 만들어 보세요.",
+          "price": 881600,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf17c8641810f4065bb6530dfe26eb797P.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013297913877.html"
         }
       ],
       "coupang": []
@@ -1160,7 +1160,7 @@
       "model": "Active Edge",
       "cat": "it",
       "why": "어메이즈핏 Active 라인(2025 신작), 국내 정발·알리 공식 스토어 모두 판매. Active 2와 이름이 비슷해 등급 구분 주의. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T13:47:38.476Z",
+      "at": "2026-12-25T20:52:41.696Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
@@ -1168,7 +1168,7 @@
           "id": "1005006292287919",
           "title": "Huami Amazfit Active Edge USB 충전 케이블용 1m 충전기 Huami Zepp e/z용 충전 데이터 전원 어댑터",
           "price": 3440,
-          "orders": 9,
+          "orders": 10,
           "rating": "80.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se9d828feb57645fb9f7f7bba9bb81f90h.jpg",
           "url": "https://ko.aliexpress.com/item/1005006292287919.html"
@@ -1176,8 +1176,8 @@
         {
           "id": "1005013591231732",
           "title": "아마즈핏 액티브 엣지(Amazfit Active Edge)용 실리콘 시계줄 및 도구 세트, 모델명: A2212.",
-          "price": 4600,
-          "orders": 6,
+          "price": 4240,
+          "orders": 8,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9d02cdcce32c4d039f79d97d356fbdf5O.jpg",
           "url": "https://ko.aliexpress.com/item/1005013591231732.html"
@@ -1191,28 +1191,11 @@
       "model": "T-Rex Ultra",
       "cat": "it",
       "why": "어메이즈핏 고가 아웃도어 워치, 고가라 국내외 차이가 클 수 있음(T-Rex 3와 별개 모델). [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T13:47:43.000Z",
-      "status": "no_ali",
+      "at": "2026-12-25T20:52:45.591Z",
+      "status": "none",
       "coupangTop": 10,
       "ali": [],
-      "coupang": [
-        {
-          "id": "7474806115",
-          "name": "어메이즈핏 티렉스 울트라 충전기 케이블 T-REX ultra",
-          "price": 6900,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/eXAX9tktdSTIlTsiefWrH5r9xK5pVKlvsQYQgSW5ImxUtiEBxIqs9_0DxjzUV09iZWezFkD5-59CcsdzjTaTohSuLA8V0ncdZgQAQWUFnWHliFz-3lpV_PybZRyZZ71n96JF9AvMRqPN-24nvHNIpDYkyHtUhnjlxI5CsvjZshE3SYyJGlACbmoCF3M8nykPgXFzHpTlVv9K7snD64SFHBUWB0Gs9nwivK7u0Fuiri4a1QyvdO3IqnOguDdaxWVztukPd9g5mnehR8DUoyN2tf71Qdz6M6MUUvsjx56a-p9FEQPGUj8ZVO9Lj9EgOkx4HDggl2fmptFqbTfB0KzmLQF30EljJUcnjiyyYSQq_afAR8Th8QmhT_o0HxazgR0cxt1DfWICydoemI8UXl8_WvLn0V1LqaNH3Hdl8PX5fK7rmigzgTSXXy9qaJLv-4iWR4YmzG6WNwOvSuHBkKSiWHT6xzHbDWMSYz-xVUfY2Kf1OS17uYeLb1EmjTl_C7PHb4oTrEiLcgUic3kgaUjbpHJ1uFyPN-V9BYDy0ssKYMHKDLbg",
-          "url": "https://www.coupang.com/vp/products/7474806115"
-        },
-        {
-          "id": "9373681709",
-          "name": "어메이즈핏 스마트워치 T-REX Ultra 2",
-          "price": 749000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/s2V-mqESlA0JN4Sns4oc61rV9vD4iLbtkAckKKiKUUiz96ySEjRVVoChyEVbZ0u1BlVXweT1dhNyfr5hctqKy76hwyLLuSAAJEKYU7bLrxcffANfeUhFEdxL5cfuZatR-ph5iKBVTRwRoQ9sAJk6kF04zuoFoZLZ5zwso319x0QXV_BGVJwgUsKWmGMPCJEEr6anWdFhRzm5HiOy1JwxlQ7rWI6cHUdcKtcWUc9lzjWfm3zn8E1oWXBOSIOr4R4RGDXJtZApXXGfxeLAZw-yX5a597DT0FJ2AN1ui7deKpJX3fw7SuXayHwsyY7bSndIhDk2DdiW3bj3mjzbIyK-CXY74X2P6lFaMSXnInFUlSIkdcR901D3MbfBVm79TrjYJ-7pmFCj8UrfyagzWXNaHRcFIxKPhN9ydKkf6wbm2EyLJD2kzniTeZmBDj9niQmMhfFOGlCXRa_UnxYI0hWrs1nmZN6zOv0L7ZfTPB7YP7WC6Gl9fNZRuXbl4CJrONhPS37mCymK5T3-R4C1CbArrcHF3YFksZzWh9i2C-kZNiCwPI2u6OBpdJdMTYht1ZHFOUsrrfir2vxRw5GCVarK06ummjKE",
-          "url": "https://www.coupang.com/vp/products/9373681709"
-        }
-      ]
+      "coupang": []
     },
     "Amazfit GTR 4": {
       "q": "Amazfit GTR 4",
@@ -1220,7 +1203,7 @@
       "model": "GTR 4",
       "cat": "it",
       "why": "어메이즈핏 둥근 스마트워치 대표작, 구형이라 알리 할인 폭이 큼. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T13:47:46.583Z",
+      "at": "2026-12-25T20:52:49.528Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -1232,7 +1215,7 @@
       "model": "GO 3S",
       "cat": "it",
       "why": "인스타360 초소형 액션캠, 알리 공식 스토어 판매·국내 정발. 저장 용량(64/128GB)·번들 구성 맞춰야 함. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T13:47:50.446Z",
+      "at": "2026-12-25T20:52:53.675Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
@@ -1240,8 +1223,8 @@
           "id": "1005009506709148",
           "title": "Insta360 Go 3/GO 3S 충전식 베이스 마운트 카메라 액세서리용 Go 3 마그네틱 퀵 릴리즈 어댑터 (1/4 및 Gopro 인터페이스 포함)",
           "price": 10400,
-          "orders": 185,
-          "rating": "92.4%",
+          "orders": 180,
+          "rating": "94.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S22bfa8a43a7347ab94f4693243a1b6c1a.jpg",
           "url": "https://ko.aliexpress.com/item/1005009506709148.html"
         },
@@ -1250,45 +1233,54 @@
           "title": "Insta360 GO3 / GO 3S PULUZ 마그네틱 ABS 퀵 릴리스 베이스 마운트용",
           "price": 12900,
           "orders": 173,
-          "rating": "94.3%",
+          "rating": "94.1%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9dc7f9a6678e48569f80e487141daad03.jpg",
           "url": "https://ko.aliexpress.com/item/1005007315759840.html"
+        },
+        {
+          "id": "1005009505675763",
+          "title": "Insta360 Go 3/GO 3S 카메라 브래킷 충전식 베이스 마운트 액션 카메라 액세서리 용 VRIG Go 3 마그네틱 퀵 릴리스 어댑터",
+          "price": 10100,
+          "orders": 172,
+          "rating": "96.6%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Saa67f224197842a786733a34a3ebf6ear.jpg",
+          "url": "https://ko.aliexpress.com/item/1005009505675763.html"
         }
       ],
       "coupang": [
+        {
+          "id": "9699381646",
+          "name": "PULUZ 마그네틱 ABS 퀵 릴리스 베이스 마운트, 1개, 인스타360 Go 3/Go 3S",
+          "price": 19550,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/htO4dTL4XTgc3r15hugQjUDkcbgUBMUl0xn3gwaivM-IhtHTDRYmpfq3sZNrZwWi2xYbSCZLOvp8ChY2ygk5OsFw1gKc2nZNpNZBh6vdfRi-jwV5QbW9rOyhTn99h1hVRiwRHhxmTtOQGSLIAGi4p36SriJUHyba8Lk8tVGlRpnvjneDRbaBybQaq7mt2sJuyWDtEXCLxLAhfW5gAHUM_NIH6dsoNFAYtUxlo-jY0MBLxM_SzeT-TYmnz78GqIsjYZIRwGIh52qd-rVR4Q8tydDDs9APXeoHTohRfq8x4v4-hhXM4D3-LYyJ99_0xcoMDUe77FgNfJ_lPqcfY1AfWOLgknJh3sXHBWD-mBOPvHtoya61KGlt18beqmrJPGIHlOWTaHIyGP7YxH45kqf7q1r5hxEJRdNlAbyE_3Ng_Vms_LHfxlbezWgTEQ-T0FB3zULNvBe7k_IwEUcWHVBnsfuTOgOVJ8_MMNLb27xi5p5zycmJZkeaJkknNQRRS0JEI14utPQmW4Umj_JdjS19c994lRktDMk=",
+          "url": "https://www.coupang.com/vp/products/9699381646"
+        },
         {
           "id": "9323018199",
           "name": "Insta360 GO 3S",
           "price": 29000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/iMRTdGMTvurtVuNmiC5Bpj29V9RTKRUyr0qfeTvLNsWKRiSCBG4A1DpJugTWsbHIrQ6cM5qGh8Z0JOA-pDz2dI_ezoWstfcaX3bb-MU7Oh_aj8KrKj1iDIv-jGuFROeNsAhz51VdV58rmp5jJ247IhNY-dOASZBG2WNL3_IS07AUK0GBr0JI9mvnWR_0ZOc6eY7r7Em7c1Orhv3OQmVYwbcGnLcRrCuPF15pymAmOFs5ufzMj6zNt_L31CcH5xiNGhO5w51lDAI-hFQXXx6yhJE0DhHucFlovLxdIgxI0ZrEhi7lDCnpnggLB-Zpuv_dOntTZDZTjG_K4lx9E1Az5d1kolijNWDzf6tS0mFKzKsYC6Ej2Gnj_Bp_YjY_DMcl1LHPYHoDCfy-AXIGbf7FUM1pXrbhrWgvIknhU3yxZfbMt5kz-od_dXcRHOMOV0vw_E9ieycTLAyIIMk_KQ-x6mu5hQAs1Pd29pM8sRICrj20vqmRbIkTwmir2CWOAD22ud6OTbqRDmdJ7L33HCqpybl_VfZZl4UXWbUhqDCMzPRKSA==",
+          "image": "https://ads-partners.coupang.com/image1/scCAcax6EoPmaRl8se6yy9ZTbckRxy6UFAbG96u2w2FiP7OJW0w8I7mgAYbgzj2JOetudp7823eMErAxMAn_KNCr5DwD7yqiH2rajU8oyrUo_qYnY1EVDw4dT87V2QXI2uhMOvtVQ8vSMTQqr-zCo4qKEnW44S3MkOAjASrKvuVQIKHfsWACtQkfh0xxGSispmeAquo18UMW8gRWvriwLJOB_iaBAavk4JLZmAd-WiySkJHmlIiDm_qt2hzHP8-By-btopV9QWJbujIvuALR2qG9zxZzm534IjTW0SFeiZg6ExiyA0JvjrYLD8-LmBCZg9KidpDaJIlx39eDhfUX1bYMrcb2SdrKmhqbAfbi0rxLMZEjpJlQlKqZsbwkB4m0k4TYIy-4PSOkzRHpKZeMHmjgygXK6XdAL1blop6Zz6wljjNyY25G2R0pIbGOzjfn7JpGKq9b9ENweUHnSWNTY8rmVh0WJWaIlz2XJ248tJQwVnNL-oPP5xkpHuLBzGRP00I2YmMjyWl0_70fcZpMJhbMXtC04njXvAYihES-EjmTFNE=",
           "url": "https://www.coupang.com/vp/products/9323018199"
         },
         {
-          "id": "9732157182",
-          "name": "Insta360 GO 3S 128g버전",
-          "price": 283530,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/JFQ4Fxr8s7NZcItjJHEOxavxnk-RRsMGW5WuaohDgGF8qQYDC-zBLPyBspC1nnI7_I11Ob9tvNQyX6_pv6uEBJ7upr0ucrX-rjHCeRLyUMGoAmdoB6mnmFctTDeFuSHJEKFVtGsGzovLCrEFbUfYnj7q7psOjxsEgQTufb4mnHzsPdDKO_3oFkxZ01WJpjwZLRbzFzsulawvr1mrfa7-FibRpixWkVZC1_BTE3srfKgK-pNV9zDN_DHwyF4XfnOp0Ovpw-D_X-odwRqWewfGgOmpR5WIB7zmsCmCPaZo5gaPv7mclovMXxprPxl-tuMTVKPUxtuoVE30tv9MADjWkQUtmYR0GEjiw7gZogIGRZaUAgplwvUBxjt-NciLVR8q5Oq-kyqZ3Ihg1U26yaQWWeiY07bV4ihaR7TkP8WxLqyyokjyUMQByZRUSZ070HnnyShs2HAyq5b2fUPVnpsUn8SWa47LTA5zMlWMN7lMgAQkkECF3qEqk3cycZGKQSYMd-CUIKG7DUZ4DwkLSKim2_FRVgRv36LwQbXyltmDsk2rOEAO",
-          "url": "https://www.coupang.com/vp/products/9732157182"
-        },
-        {
-          "id": "9617871278",
-          "name": "인스타360 GO 3S 레트로 번들 128GB",
-          "price": 425000,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/UJ8BxthXS0q8mc0LUFKgdg90GeoBY2KmGnsLcL-Iir2uQP17mk1D6AvhmVvUe5hvB-GsMDScNOYIbGHjhfxB2mRVVGtk3vk6pfDz3JyY4I6sI6phIwmK_7HAT4qrR2_IlTZ8-mo3xoN0BT6KIdzBBYd5iRp2AFeBULNfU3APPovUT_rG9NHmpU2jFEgPTm182csNECJNteEhS99BHWorcXROWx9-RMlL1YtiYSf8mDz7nJWWGaK8pM7UctEGb-hloVlTYJ6Oi-jiAursaV-EXwtzaa6Je-iq631DzyGpkJZ0URIdqnP6U6wPifySqGv9GP2H0_Qhyky9R69-FFb96wcwtkWeB-_J-rIj-8wj2Z_59Yb8cpwFGFfF1sh8WjYA5EH1hl5PwQdojedxHJZzTbjQaYsfzw6l_verb8LsTFy47AC8JetidDrU9IA5QWQrZAUhxJAp5wKmEJO_XLu5O7AGVzDd3pEUYjRee7dEeg_OHx6tMEVCYmqpg6Q3dAsAs6H9PGARWgueVNoxiRBtoW32gjykFyCtYN2_8rZzQeB8RA==",
-          "url": "https://www.coupang.com/vp/products/9617871278"
+          "id": "9510574589",
+          "name": "스페이스쉴드 아스트로 2in1 일체형 트리포드 확장 로드 셀피 스틱 삼각대 1.2m, 1개, 인스타360 GO 3S",
+          "price": 33150,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/ZYPykI1jYV6zYNC-ZWx11V2TUQ3nLWAmbjuGNPxKbGI6fcVwSJWUrab3aYzTpw-9JxKJx5plOHCWa_E1THWCKjrRt3R249Ct6mSU3CddLex7_7e1PIPmxfNznDNWuJ4c-NUYI1qOdk5UHfta_Jp12Si_bQR70m41KZ3K2aZl4c2j6NVHYWnsqDyYzYGLC4wHEfHLUJYdAN5Kz_vQ1w5Io3UFFPi1iCoM7vqkT1Y_J5-dN_h3oQoV5yhTz8pZ3r4l_9WzVtemXnEHfR9T_jf_wbaNGTX9CCpRdnxVyOFSjzy1izFsLBOqieklibeDQ_rVwyJ9-l9DeH8EpOX2FSMSYYxve-zt7uLwdlKrY7FqjLe9c69YZpPfMV5iq-ILAJlVceGkl1c1D1e1wRzYxyWSdJ_GIecVDoFzAWtYe_cSps3DJkju9snQR-tF5D3UoQwvh9hQymR3Qaa2bfUkliE-XqRa4zcQviJ2ME47of3mdbycpk9iANhp9JQptU9uDtCOSbXz5lreLJMz",
+          "url": "https://www.coupang.com/vp/products/9510574589"
         }
       ],
       "best": {
         "aliId": "1005009506709148",
-        "coupangId": "9323018199",
+        "coupangId": "9699381646",
         "aliTotal": 10400,
-        "coupangPrice": 29000,
-        "verdict": "good",
-        "diff": 18600,
-        "pct": 64
+        "coupangPrice": 19550,
+        "verdict": "meh",
+        "diff": 9150,
+        "pct": 47
       }
     },
     "Insta360 Ace Pro 2": {
@@ -1297,73 +1289,36 @@
       "model": "Ace Pro 2",
       "cat": "it",
       "why": "인스타360 액션캠 상위 모델, 알리 공식 스토어 판매·국내 정발. 번들(스탠다드/올인원) 맞춰야 함. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T18:50:19.913Z",
-      "status": "new",
+      "at": "2026-12-25T20:52:57.478Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005010439218972",
-          "title": "Insta360 X5 X4 Ace Pro 2 액션 카메라용 미니포커스 마그네틱 어댑터 마운트 퀵 릴리즈 마운트 확장 베이스 지원 액세서리",
-          "price": 9160,
-          "orders": 871,
-          "rating": "98.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1ae27f777d1b4e90bd31f6b1fccf0e6da.jpg",
-          "url": "https://ko.aliexpress.com/item/1005010439218972.html"
-        },
-        {
-          "id": "1005009994261642",
-          "title": "Insta360 X5 X4 Ace Pro 2 액션 카메라용 미니포커스 마그네틱 어댑터 마운트 퀵 릴리즈 마운트 확장 베이스 지원 액세서리",
-          "price": 9260,
-          "orders": 853,
-          "rating": "90.1%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1ae27f777d1b4e90bd31f6b1fccf0e6da.jpg",
-          "url": "https://ko.aliexpress.com/item/1005009994261642.html"
-        },
-        {
-          "id": "1005008548235127",
-          "title": "Insta360 X4 Ace Pro 2 DJI Action 5 PRO 전화 GoPro 13 12 액션 카메라 알루미늄 합금 마운트 클립 용 오토바이 앞 유리 클립",
-          "price": 12950,
-          "orders": 813,
-          "rating": "97.6%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8099c12b31de40a99cca01e3bc49579ab.jpg",
-          "url": "https://ko.aliexpress.com/item/1005008548235127.html"
-        }
-      ],
+      "ali": [],
       "coupang": [
         {
-          "id": "9638804931",
-          "name": "Insta360 Ace Pro 2용 52mm UV 렌즈 필터 어댑터 링과 렌즈 캡, 1세트, 검정",
-          "price": 15000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/BnhRqy8EDZ9WwjfFBg1S1qUntMrWzlCA3FMiTKwUOCkusOHvKKwMt5Npww1haeTfwHGvAQdhqv9uie-rEfMvBAzCqGuEZj9OyTlCkn572FNwoCfBvS3BKEzvLu1JijruX0-i7YomsjtHehhAKfymDAco5ogkEI0wBawIeF9j8zU-5FBoCdzBGIZ7-lhPPNRfE1O88OzQXd6uLpsXkMhdhK3KhsH674Ek-YfWY-Pi7LQ_CidknFmjWUXPVkIPflvS2P0FmHy2pYnLL7leqlm3N5Y48PIehk4mDEko-VLSUA4nXTUPZd8tS5u69ywUzLVhgNSriNjVVMGRIjj9x04FtNpcaK7W7UxsOEvRceZ9aqQqd2nuHZnux9PbQpJF7cgbxcKiO_NlM2A1sPyGlWrBKd93oGSjWH9cPCIG7o-_PzD_Z71-0lfr3r4XFfazNptaoX9LZ1eSdg1U4RZm-fu2kLE6FoqA5P9NTLCkCg11V7lVklua5kAArLdT2qtiXnu5nv0rjlKOSddbN_gdMBxxbYcKvfegFIlj",
-          "url": "https://www.coupang.com/vp/products/9638804931"
+          "id": "9647160188",
+          "name": "Insta360 Ace Pro 2",
+          "price": 51000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/kpWkELayJr_HhTQgkghLlXLs7Nl5jTBjdIAPlxIz3RJabqaD-fuazMc4ogl7Off3uM9zUIcz41AEjYrjGa8nYJO8KlmW9ggxEcPRwJppvqEt79UIcz8XtvZ1fHOPBAaU8aT-bonjNcNA9BroucbN31oKBh0t1OAIzxx4Dz78k7go6xHgN0pW8shujjyly84cwWgPMf18qSXl8TEUg5MCYyaL2MIvg5ULOXdRI0kc_zqR3fKONePPHEUQ_HJW-xhRxRV7AdIdO3qibmOezFZinuTM1PQ-JTj2UE48_lDbg7hLMC43VfAWIiG_crySTTwWsewTN7_tSYB_WNr83CcRjOkGupsjxrytimZuDfYvlXstxO-44EfGWbc8ZW0oHHM_No67OyvS_GR7FgkNE0jl7mf4W29sAjz30QxbmsfQxrA2qFlFCHa1UmxjicH-Gj3MeWPef_96T8N5nL4CZzL-xWoX3UrlPsqJkXO6sQy88WcCgpE9nZZhBJLB0FIr0IX1iLY_zOP-UWAhx9IroBOGGh7KFnLC1r4EsXxZqrR-TTQYpA==",
+          "url": "https://www.coupang.com/vp/products/9647160188"
         },
         {
           "id": "9734566038",
           "name": "[정품인증] Insta360 Ace Pro 2/Ace Pro 스냅샷 키트, 슬레이트 그레이",
           "price": 96600,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/h3arDY-olo4C0LLYh2O-s2plSf9qQv_mL6M5Sx6QeUmjWSdrBqrZ55tCXOXyXcC98tqowRXd630VvSLXZ2W1HmVntltWz8ztM3jWeMUbt9bei4u0aTnugVucDTyigGJXkBnVKineR3lWrKhxcBzlmdZf-RcEMX7eyuBKPI5Q4B5xO7vGdpUNn1bXxWWPGvvNma2g-Ag7OFDJY22LFuT7Rmwwc6CjR6SGwTBP-150TByo-o5Jhie9Cbhm5Vaw-q6UW0ue6aBvKttgM0k0Qv90ZnqTIiPqtdxznTt3_rq_poa9dqVOAQM_-qJn0CGEna_Lvm_ctUknausz9puSbE70FN8ixubthXsDqzxBf6kYqT8ptJL-oVfG5x4NUtOYX_mZa-XynzmhC6r5vN6DI0ppDgU4CiIzEMuDs72_whD3GZ0_dvsVN8jBM7VYo7ghBbrHf5AaVw3p6hnYeGX3aWZHJbWUf98DkGjobwlNd5xt94KBk0eX3AC0IqPdKPldIpdywCkvm3YZGPMjM0REhmA-5wZlu48jGXybcjQBD-OBJUNTJeM=",
+          "image": "https://ads-partners.coupang.com/image1/SLsypAgeXgv3E-ocSOxbblweFkiMDKRT95_9BwhU0AlK9UY1lGbN48LjPtLZdCRuvHkuvXEXwcz-IP_EUqkEwQQ2W9D68sqc3gQ5K0SREhGNMlHIAI4b-OMrytELQFD5WDxIRCrs98qHjkw0biNDNGBAqQiDfFxKFTw_SlEFR06sBAPJEbFeOtt0iMvdZ_nKS8NS4gwLBAGS13i5dgHk8Kw0GqoBEeRAJH7uUEYNUpuC_jfT8fWxl1mSPb3qGGVkIi0yPEbCU_DzSEx8_SKTZCK15PUlg6kFOzBQ4VNdB2uzZdtBC8z2IGU3zz-nEViSUBYsFFt1rglCvv8FY4b9Y5kfjd40k-jPOmoSmRa3LiSCzKxH50pfSgXMKNhwSLXRXGmR43PsakGj4hD_37QCA5v0_VAKOoqfWFaDSt_DqWXjjFS6HF9ZDKcvxImkjyEVKh--nDncQmuINJIQqdBOJNzg2oLJd20bw-XaBCE9xVpsZSXU-Rt0g9Ul3UyY8MzvhLFNRZLVzfaRJh3ATpz-yPhxCJqigHV-elA7hSZk5bXzXk4=",
           "url": "https://www.coupang.com/vp/products/9734566038"
         },
         {
-          "id": "8527428569",
-          "name": "인스타360 ACE PRO 2 XPLORER BUNDLE 익스플로러 번들 아틱화이트 & 문라이트 실버",
-          "price": 598000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/scLCTBXxP5_8OiO3saUcXpKxY4hgjnTOlryc_fYzJdZd3h3sb4sLmlX9YCqvXlQUTXGxAai8uj3p3Q9j-ykW7CDYbxEbY0vq3DVoO9ehG0LA6W-M_JwXBjABH8FF7Rd8abSX5tY2gqx2OgtW9iyMKhUxzWkM0qugX8lNQo6ueo0Chy6QEQhJ2dZdSVqXRSkz0XhuXkgQ0EkT6KrnmEXEaJfh0hnlSAAcguOdcYhKhBMLlqIIUNGs-KMhw-I57U_EU7GiX6FtnhS8ur9AJe0qqF-CpgwH05cUvHMtxDhCqiO6PAsGW47vbHqOyX-658kZ9v7TszruI9hCYGWG3sgFVUDak9KrNOnYjWKawtq5lRl36fUlRH_YaiXF7xehYF5UirVQjDh8_EqBPrds7ru_b2JuMStsJIWyCK5SVnGy6Xy6cBmvV6mH0SAOPZSVlV5AL_Z1pZ_czpoi1ShKrZsq5U4idG3r1uVCL4SseqCuqtMw-VtdthW5BIj6Q1naY4DcnewoLX2bwjbRQCVvZ8o5ZKB9zrNOwTCTEfzkU2XRBbE=",
-          "url": "https://www.coupang.com/vp/products/8527428569"
+          "id": "9530052327",
+          "name": "Insta360 Ace Pro 2 - 8K 11.3 AI Leica와의 공동 개발에 의한 방수 사양의 액션",
+          "price": 529100,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/jidwQ-Y557GIG2zejpKjnZgUtN-6L8F0BeHy3w-UEvEDU0qwJyHY_D5YBZMSVVeLtH3G7oiavCdTnLra2M8KSC1R20ty64Z-hBCB7VxTBWYt7OH3WcA3O-RSEzoJR0zlxntSPGwGvJiiUY6R-ZlQbbaCNgsbvTBSPiW9Yy4Uei-db8eCWrSE2lpt5e2T5AoJcBgdlR-FIxG2HdYjprbaoxkg70aSk6Qdyw0Skn3f9YmpV4kwFGNxziWiOezdx5wlZ1Zal1hPcyJzLIrBVi3NxEW5ZWKCKUoaMkqvtFJ1UALONmzBcdaAwwIyjMIALXjCIftJl5tXDxgslNWOaY-FSIfk3SFJdGSJ8z8HmlGnDK9dh5qzJaIovhsTMmiLaM-9HYSWb3m-upBnuN2AmaZ2XUYyIGx6cbfnk-S_sOmnshGfFlLwFt5RyIJlZ33Lg5ssVniQbD8d0aFnND5qRk4qhrjk8DH-Umeo-o8tyBba0clqOHB66XTullZ0e440OZESLVjvr2TSUPZv2tUW72jWelDKbskqYXB5chdnLoX8RXGPSA==",
+          "url": "https://www.coupang.com/vp/products/9530052327"
         }
-      ],
-      "best": {
-        "aliId": "1005010439218972",
-        "coupangId": "9638804931",
-        "aliTotal": 9160,
-        "coupangPrice": 15000,
-        "verdict": "meh",
-        "diff": 5840,
-        "pct": 39
-      }
+      ]
     },
     "Insta360 Flow 2 Pro": {
       "q": "Insta360 Flow 2 Pro",
@@ -1371,7 +1326,7 @@
       "model": "Flow 2 Pro",
       "cat": "it",
       "why": "인스타360 스마트폰 짐벌 신제품, 국내 정발·알리 공식 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T18:50:24.012Z",
+      "at": "2026-12-25T20:53:01.621Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -1379,17 +1334,17 @@
         {
           "id": "8680370593",
           "name": "인스타360 Flow 2 Pro 표준 번들",
-          "price": 157000,
+          "price": 159000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/5_-6iCtlRDhsQNYu52KPCqQq-AKj-iO-sDjfAv5_nA6N-PGh-lFP5bWpNy6-FumvsahxYpgJlPMsZRi7ypfPFBFCC6bhyTw2KWf2fdE2b39A_ndh0V_8RNjwCpPau644mGnGamOj-7HTtezAOzPpcWvctQIwfNAC7m-xUcxPZj3h98ej8LV1fjAkAFf5MMPzHNUHSiIbep1hh2gma63sEogPPr3F1I-GCgJ7T_2oBXf9C5lqdmEUOPzUJLxT3ect5pq7uYDp4MusM6LdS1N90D-3OqTgx96BG9yfgAIui8KhKOBzYx02RabUaop2MfPyNhOG3CoFOVHSzazuLmACPvph4bKGU3nh3Hkk77nHGSEuslXDP2Gnz7MJYcvpADjrOC_IhEAT21G9YTjA1qH_Q9Zbotj8_EwJr-9KQVfHZ-fn0ljuE_QJwLaTE2rr1jnmrCaeXfEWFkiOPVXIVC7LGjOSSuH00_N2IvGPl_EbdJfHYok9IKNGbRd1rhOD0ZHwobP-nGxRIcSaoM97FKBVJezo",
+          "image": "https://ads-partners.coupang.com/image1/5ZCTOxXXk3o4tcbb5SDjq040dkotWhixStVn-GjzlHgGug1bvae_icSFCcSXTQJubtd8HWSsZewT-8tQOjSvFDLR5bEXIbEsrHOzQsC-1NIm8VykcwNF4ejjbgvA-GFY6pAAlm2lz39wFFMro2bFMXqiPVDO9FfP02rGy2pCZFC5uD1CxTZv8GeSKDfgRxxD99eja4hySticT6Nd2rh7CV4Uwb9JodAB1LCgopBVSL_gZq65UEyXsORWdDK2yhiZY20ubQYZR8UUziIzGGlGuj84E90kN7hbeDnbAcZrNpoybfRgkQDzc69bukhEVvDhR2da7AtpPijHUN0Eizf02PlGTGIisPQf5-haPgFpP-lZK2ylswPbbC4uVHdG0CNAxwKjIZlu6S_pW31y7yri_QFE5elkRVSdoH03NNeUoxh2mcO6fcPMg_1RJAtUnlrK8f8_njkD2tnEnQiBtMpLTcwlfnZGQf3QXuoNa48uMM17XFQBISaMultBL1gVfpHGZc1vxnif41BUWrhSpA1tdPx07A==",
           "url": "https://www.coupang.com/vp/products/8680370593"
         },
         {
           "id": "8680370593",
           "name": "인스타360 Flow 2 Pro 표준 번들",
-          "price": 157000,
+          "price": 159000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/_oty-LjlT7KwIRuw_k4J8FidkcvAkLEm7Ey3epAc0DuR6X5FufQLNctPlzBkYN_AR-vQJrAO0fLqpB6j2095MW9cVkYAgo5_K7i62rHrVsCp1sdX2-s0f_L7L6a5h6kg-qaHV_QDlK7m6mhB91KPwUb9uJUGUCr-lH9Sz9hl0Onx1m64lIiXVbh5cYX5qJ7e4zJCrBGOjXpfX7SzQWsGu5DO91W4m3YVPsSFs_vZ1dIEHYoJ-CrkgHQU7zslVLiRD-oNBJGC6NIidAaa14rdfQDigmH1Q5lc4qSvcByYmdiX2tZqPKQ1we6ezWpK3ZqTI0D9beFnAo_JRgXqTfUMy7hfVGsZb5JgZswJe6yNhqslMFEIisfYNslphBQYEdsUon0f0TWtt_3JHMlyEJ8BHK7N6yYmx2g4DWJi7nyVZI6RS598lvF_0JAFGf_VUtOcwa3C47xZaw9U2w7l4q2vg5mYDUgZ0MUT5-n-TgXmbBXqRDLx6tCgvGvrFWdVbPjidK7MHAuaO5t0rDGMAIHh8Y4A",
+          "image": "https://ads-partners.coupang.com/image1/-5lbUPF90GgcD3TD--zELD8VIeBXykMC0VE7jgmhD2Oi_eZT1_mNJcfSqd1CKCO4z522SN33MNzYWnzp0PqEFN294aZdBGsz6sjvEhLwGwpzb4mSoSHzkaFPufCZHLflNEcSDwP8VJTeBFuw1uUljbxiSsiuFdq8ZVLVWb1DEoHGappBlCaEPCfO_wpSDPV0XMGhDI2x6gjus4qIxmvD27prFJpovCeJ5EXcmzbDW85SlivsfVvZESn1IlyH9svK0ogSiZIyDlMtX8IofKErHEfjgDFWWY39uYPmJb52NLo45F_nioHgSwnRyLPQ8_gHF36FjZkBA46UhOq2DVmgYBiX7wkw3HnuvYsavGi6q-_pwTpmNJJEjP5ueV_-iNRNrdBUyqYdDcAE0tCSFfScBX6t_UyF-BsxAfMEDRCk0H58u0e4G6-Wm-1e5RwbblEs_Tosjy_bIl0ltnI1IFOtimmZ8u_tNv0r1x6q0IqltDB_g4MaeGwl98nxWo2C1oYezlIp2SZri_tNgwDanoEC0hTASVg=",
           "url": "https://www.coupang.com/vp/products/8680370593"
         },
         {
@@ -1397,7 +1352,7 @@
           "name": "인스타360 Flow 2 Pro AI 트래커 번들 스마트폰 짐벌",
           "price": 203000,
           "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/EESwQFjG-XOF-o74ECuj92svsFsSxdJUufj8IJSpXs28xwe2sbU41G6BcC4rWFDdni1u0H1kKQnKrq3_lNy3W-oMvCFL0viNa1wnNMHB7DEf1RsvGqRWAv0ketTn97SwPTLWnmkRaJaug6DNgup5nxHDRnHlXV5Iaxv4wePs8VkbSxFtk0soIxOh16JyUSJB90SmjhFHo9n_yeN9VsYiyNTNR7TL6-E5980E8OoX-0_sKnSnptl37js2OaiBj7_-3EeHCZ1MUvlZqTeP7AhtQHWiaciBePQTW5RRLmAn2zbFBpEt7pJQkCbDblQSfWlesAlCct26eKoBQYOuEuyxSFw1DU_hUEk60G4Jl2_jvO3krfZvO9Y5mJQ8WmPdag59zOuIwSmQGMqkzzl5aT3RZQ5qGX0MPnSRhIfkIgxkfKBuABiWn2L7cEIEqXfESfYJVbUFvRcdmx5l59hluzNtfchD46nnr7bK811cqZoEdB4vgcFu0YzXMse24hr3YhqIsdlY3vJAEqP804LWc5ls81vGvg==",
+          "image": "https://ads-partners.coupang.com/image1/_9BeHYxgUBaKHUep_zdcmAV35p1wEx9BV2xLEx3DzBLATo4767V5Kx7_6X4KcGnVw8yCnWd5e4huupj2_4StYiQ8-VvdASoDk3nOiaBZ3HnMDaADQ6UNPYcE8pGdZFZmCBIllQs8FrZW5alZMBv9M6a2P7QcifXvPw26_WGKOS_ah6lhA_CHWOR91wgIulgwMoEXaGTfgcn37o22ZKUfKRcma5G4rNgi9yHF8oFK97ZJIEFQI6nm-9IoiJ6jqf6xTW2-IrN0J7oiP7bk60xWrEb1llvC1VKOZKppnX8ipg0MhYy7_VtQejtWJ5p1chKVicDjV0sMjLmN8KrvZhnIBl-DbTw888pzE7BDTe5Y8mphsb8H1dL7v3tsLHsnjqFCC9S3nXuTm-aZLAh_6u1H1mBHo3PNCVS6CAudY2Ne5MIgyTSW1vC3oOCynQATjgOtNDs0FaFSB8zKHhkoZcPKaGQi3cldAsWy15A6uq128JK6q4EfGxqRsrRWoy2XDP4m37q6R7h6V9rwXV3ji1hfbgurrQ==",
           "url": "https://www.coupang.com/vp/products/8700850284"
         }
       ]
@@ -1408,55 +1363,28 @@
       "model": "GO Ultra",
       "cat": "it",
       "why": "인스타360 초소형 액션캠 신작(2025), 국내 정발·알리 공식 판매. 번들·용량 구분 필요. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-20T18:50:27.711Z",
-      "status": "new",
+      "at": "2026-12-25T20:53:05.523Z",
+      "status": "no_ali",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005011832950211",
-          "title": "185 °   Insta360 Go Ultra 카메라용 광각 렌즈 INSTA 360 GO ULTRA 알루미늄 프레임 키트용 시야 확대 필터",
-          "price": 49800,
-          "orders": 10,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa642b08662c4486aafa4b059d2a7617fA.png",
-          "url": "https://ko.aliexpress.com/item/1005011832950211.html"
-        }
-      ],
+      "ali": [],
       "coupang": [
         {
-          "id": "9528723218",
-          "name": "Sunnylife 인스타360 GO ULTRA 렌즈필터 4종 세트 투명 MCUV / CPL / ND32 / ND64, 투명, GU-FI060, 1세트",
-          "price": 64900,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/tcNOta69x4-GNzUEtYQv5ydFAIh6pl45LhlKcvOwGRctTwVwdIWbriVxM6C5pILqQMheZnXpMRthFtKYnMt-RQnWHu1QgT8HvshK6TsigA377qi43rYyI4ltbdol9ENjrzjH9wLoa2QSmQ0vD5GUuGWUERkct0Rht7KGrBMxWktXEZFqueQEAw8z_SMvWq9M6d9bX30YoRs694bp7nY1bSERvT_N7oGcm3G1bsoNu1Ha3GOVqr79AqPGuc3PIuNKyV7FMVjinkqTbvxBTRvONmWHetb92Mld_aB7rYI53SeeI2-0VvzCJvdHYmH8XBT327Y55y3b3JgfU-EL9oyEvDAi6Y4S9JBA5WUSEeCq_fStuCl5JVOS_Gm8HPaPKY2acSIohh079YFbnY16aTvl9sCLTb_VLBxCI-Yw7Ws2Xj3w99CRU8DSgkSHiP7X0AHWq6hskh8q30ot88uhoCYCV7sAmTzAHcqolqWB4VhcR4OnDK1GHsVSpxU2MI_3B1Z-5qn1rHn2ESc=",
-          "url": "https://www.coupang.com/vp/products/9528723218"
-        },
-        {
-          "id": "9615031674",
-          "name": "인스타360 GO Ultra 액션 캠 스탠다드 번들 스노우화이트",
-          "price": 566600,
+          "id": "9497105546",
+          "name": "GO Ultra FlowState [타카나시 사라씨 애용]Insta360 에센셜 킷 미드나이트 블랙-",
+          "price": 639630,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/XO9_kqcBTXUITzogXOjWOBlmQFomixZ-LS5VZPqdKaB1VXW4UJQUEIQ31IhY4AUUbQpvoydO02DWtocR3awQQVhUMfgoj7VrJW9TPQrieBY-mX465Tfu60-yMqDf8SI63de_wKxI-MT7CeX8jJ8pBmCh9cpL8SjeOwFqiTfYzeUS9KL_fxnrZAywxMDMQFhqy7Gd0mVg-G3ehcH2bX7oKr8H1f2hwiO1sQTq2TAphQSyPMUyo2tc6w6IwNRGq6_72aTyrZICf2E-rR49tg9dk8qOf_4cfyVGP3SEsDljuaXKtYhdSjCpo5hIG7BdNMhIjmg5F7oG0OfQkT1EKkUsQj94ktDxT7FY4mqEIswnGqCMkgzaIZep-DyowlyMc3zdwQTfRBJeiCzZqnHxCJBsWgc-i-ACrU16sTnARg_BpRYTHKxEKRrNQTGaYOd3WPq9f4rg6p3BBEiKChJf5wb7aONVxsNheVSqiSTCIehE670FD0uCtkP4stGD_z4zRgATxtUX0p7_TtVaGPvc0SB1Cw6axMQBU2a06r0qrQdYAID6Ug==",
-          "url": "https://www.coupang.com/vp/products/9615031674"
+          "image": "https://ads-partners.coupang.com/image1/BQIxCeStYWs1ycz2BQntXVC5crZaVm1ZaDGyISOXxuvsPGl2Pgj4_bjtLf-Rp9MdXdEsOF3wEgea-hkQSunt138V-y9EMjx-7aIGZ6kv5rEWsV-Upb7-AGVMbdJLTGAuGEZhMAwyWZBaYp13m59qTtnhlbic7YlYB_XX5TogDjamfVv-ZowftokS2W06ogt614is3e7R6R5AENs-ck9xf-KPdIAOyd5liXXAYcn79ZuMeUrdMM5DoHWWnQxZ0Ubb_PqHAthvVP3RErl8GCIbnUyBG9scx6FG3zwZPjqHZiSnX1aGLYIKQDp6lb4oYnosXkisK96cgkfxgUY9j0fVObR8J6Ll55iOE4ndrFDwUFRhftv-AT3bmc8cV-8d8wnJoPbZ88Uw_fM5k-5Fev3TydhyIusijsz2yuVjJxek3dMpi1otobaWNuXzKZZhOQNfZoWM46EAcbmdGC5iwxx4WBZBOwzrsO_qz59hPCm-pqVIkV8fukyG_P6VgnOt8ajvefxFRVHHoH1LZIKUzQgR3aFeGu7ILkswaNjOLqYw1Uo=",
+          "url": "https://www.coupang.com/vp/products/9497105546"
         },
         {
           "id": "9341637280",
           "name": "Insta360 GO Ultra Running Kit - & FlowState & 미드 나이트 블랙 포켓에서 세계가",
-          "price": 678550,
+          "price": 658990,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/CWpvLDLUYGSk7lvPCdlFPvIZNd5mzCNBYiiWAttPqVCq0J2xqncqD0EE-co6avpzER52yOMGNZkTlr1P3ply88KRa_owazNzJl3b6MCNZLWOSf4MEenK6ZEFblyfNu53JXZo-BpfK1liDcxkYjXA2x-csRdLHWEUAAeakmxz_8p-EF0NKiWGT9MhzkLQ9dw7KrkCuwCq6n9bixBuYiC-UtiBSds8foOk3koaNBeHa-k8vNyQCqsGv5KmuTqTXbKhipGgN0FRaiHdPF2Y6l4HTRa3RghqJ-FGss5Zukn2Muju_zXyOtFW1-p4no5TqTJRSns_23U-4rF8ylv8xXiM8Ejs3DiFafhMJzjqVjeXmTiUgrdpj0OnIBgz4uqRjKTTtxaiIYzJeiLOoxsqm_bICKJzr4fehu_nkSSEb14eG6YY-FvaIaNljdb-AQ1p-2umB8PBpeWCbX6uRHldoVBkWEsEZr_TraaJ1d8RVplsJSsFLRtuXUmI8hY9xc1UGyyNTxNGjjV6HSixqazEK4BUw1AXKzSQt30M1Jw_Mu4OSrtM8mg=",
+          "image": "https://ads-partners.coupang.com/image1/glzbaFRasT1TitHZgkjPwOhqqekc_ycNEi0WoMFjhOYl1ZGzhgABGJkbt90N6HJTyht1lohvkRWUe4F4MJbikAGtwV5u1eZr9o2LQvUMkVCDw7EuORSmXihP0z3Ipeo7xsHE61WQT6XyRmAVoT1cJaebPNBMCRsxP5uhdpU5qTXcHgXfEYsOgqTOlgTTc4yUXkUSyH6bBlrbec1v6xzsOFHZcSaJRMtckd-bqMikObCfWJlEFPs216Uw8oej78DCVABJZgvuhgt5omLhHAh9D5b0irnJt3utoV5yyjOx79Yp2Apsvs-tw3TCBlQ5OYVgVfZt4Oxby42Wg-p2MZrvjQjLu2Gc1QGTbqolIDr1-VUZ1pX-5VqqPMfsZH_egFTkBtcvS3S5xlgHww6XotWOQW3epUpMy9H26o2inu-0gLyFqxW-k8wZCdcvJ-7k0WDQPS4b8LKR4TdaKYOVVygBaWsDbhagTPpp1jHCv-EejMxVUC_TOqauxigwu2Vk4klPCfXOr-3fqZqKKU3EtGmvkSBwyc8BnubwjS5qcSl9Jw==",
           "url": "https://www.coupang.com/vp/products/9341637280"
         }
-      ],
-      "best": {
-        "aliId": "1005011832950211",
-        "coupangId": "9528723218",
-        "aliTotal": 49800,
-        "coupangPrice": 64900,
-        "verdict": "good",
-        "diff": 15100,
-        "pct": 23
-      }
+      ]
     },
     "Soundcore P40i": {
       "q": "Soundcore P40i",
@@ -7118,5 +7046,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-25T15:13:03.116Z"
+  "updatedAt": "2026-12-25T20:53:09.518Z"
 }

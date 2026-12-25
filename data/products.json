@@ -1958,11 +1958,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 쿠팡 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
     "priceKrw": 102051,
-    "domesticKrw": 89600,
+    "domesticKrw": 99600,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
     "risks": [
@@ -1987,27 +1987,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.28",
-        "field": "priceKrw",
-        "from": 102996,
-        "to": 102718,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.06",
-        "field": "priceKrw",
-        "from": 102718,
-        "to": 111688,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.14",
-        "field": "priceKrw",
-        "from": 113063,
-        "to": 111919,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "domesticKrw",
@@ -2070,6 +2049,13 @@
         "from": 102168,
         "to": 102051,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "domesticKrw",
+        "from": 89600,
+        "to": 99600,
+        "source": "쿠팡"
       }
     ]
   },
@@ -7203,13 +7189,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 쿠팡 자동",
+    "checkedAt": "2026.12.26 쿠팡 자동",
     "slug": "ali-kz-zsn-pro-2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD7XW8W",
     "name": "KZ ZSN Pro 2 하이브리드 유선 이어폰",
     "category": "audio",
     "priceKrw": 21711,
-    "domesticKrw": 28560,
+    "domesticKrw": 28500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8502968328",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005006997565403.html",
@@ -7236,13 +7222,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dAoFgA2noAoGy6x2X4FfWfxZvKufh99pJcFD3AWRk48tCjbOcRbgLfEYqCDzcTnf3EOvoN60Wjrg2E2wYmXp1SoXv5t7GY5KkiDDZ97OZcKWRxs6cmNIKbU0qzXsvT0G00z5zxWKuT6OSCqDANNKPYiIejghKElRb2nkNQwZKaNUVN28CfHxIlxAVma5GpjV1Vlze4Vlt6dmFRM3WNcy3C56RiRFiD3cecyQX4pBRdjOCGHffT9GjeQvMCrXN5tWQ6w39YVxDRbsvqkhnVkWL9LgIs1bDBTljryrsNKYQOdOEZjXeH3cqGh14ZAFhAUHAm6awZfRlJjojtRpzO3FiWkgx2CKHF0mYIkGZFOPqPaEvwcjYczZwyHLTOB5NMSrs6wAL3wcnovqICCnFtiN0mokNeVce3840R8kv5ekef6S2OBFv1KELF8aVVIEbnnUIWcrSXwpsxnRpfutkPmyvCvSu7AWh7pZ2hUDYUNHnwhMezNQQha9Jcnm5J6GtIoOEOcwo4cqP7Q1qFQZQ4BiNePuKeZGS5yv3i9hrhPOHIZg69XoP7MZEs7yv4VAHjwDqVaybqtIjgBVOTbHKydLD2D04jTQM4cgYE1vvrw0T8Cy64u9LMaHBRIADpbPqJVVkb7b6m9OPFI89isSvfmlcq9dOrynS4LBCwvyTibCLmU1rtgLM3Qt2MxVbg9eH8uxyIl3txLvC2uM",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3610354feb7b4edd972e176f6bbfb3dct.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.21",
-        "field": "priceKrw",
-        "from": 17949,
-        "to": 18009,
-        "source": "알리"
-      },
       {
         "at": "2026.11.24",
         "field": "priceKrw",
@@ -7304,6 +7283,13 @@
         "field": "domesticKrw",
         "from": 30000,
         "to": 28560,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "domesticKrw",
+        "from": 28560,
+        "to": 28500,
         "source": "쿠팡"
       }
     ]
@@ -10660,13 +10646,13 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.26 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
     "name": "후이온 인스피로이 2 M H951P 펜 태블릿",
     "category": "it",
-    "priceKrw": 95649,
+    "priceKrw": 95550,
     "domesticKrw": 110010,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10727,6 +10713,13 @@
         "from": 81113,
         "to": 95649,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 95649,
+        "to": 95550,
+        "source": "알리"
       }
     ]
   },
@@ -10738,13 +10731,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 38364,
+    "priceKrw": 38368,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10832,6 +10825,13 @@
         "from": 34567,
         "to": 38364,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 38364,
+        "to": 38368,
+        "source": "알리"
       }
     ]
   },
