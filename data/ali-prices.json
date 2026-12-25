@@ -50,8 +50,8 @@
     },
     "ali-edifier-m90-speaker": {
       "itemId": "1005011600003372",
-      "at": "2026-12-20T22:52:09.204Z",
-      "recordedKrw": 295735,
+      "at": "2026-12-25T07:00:20.639Z",
+      "recordedKrw": 292187,
       "found": false,
       "note": "not_found"
     },
@@ -273,17 +273,17 @@
     },
     "ali-sharge-icemag-3": {
       "itemId": "1005012286582196",
-      "at": "2026-12-20T18:51:54.689Z",
-      "recordedKrw": 106925,
+      "at": "2026-12-25T07:00:17.988Z",
+      "recordedKrw": 105843,
       "found": false,
       "note": "not_found"
     },
     "ali-soundpeats-clip1": {
       "itemId": "1005010270567752",
-      "at": "2026-12-20T18:51:54.979Z",
-      "recordedKrw": 77389,
+      "at": "2026-12-25T07:00:20.063Z",
+      "recordedKrw": 77585,
       "found": true,
-      "apiPrice": 78233,
+      "apiPrice": 77511,
       "result": "applied"
     },
     "ali-nitecore-edc37": {
@@ -397,5 +397,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-24T23:48:38.517Z"
+  "updatedAt": "2026-12-25T07:00:20.919Z"
 }

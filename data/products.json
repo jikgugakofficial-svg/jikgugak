@@ -872,11 +872,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 자동",
+    "checkedAt": "2026.12.25 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 68540,
+    "domesticKrw": 68340,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -947,6 +947,13 @@
         "field": "domesticKrw",
         "from": 67960,
         "to": 68540,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.25",
+        "field": "domesticKrw",
+        "from": 68540,
+        "to": 68340,
         "source": "쿠팡"
       }
     ]
@@ -7591,13 +7598,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 자동",
+    "checkedAt": "2026.12.25 쿠팡 자동",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
     "priceKrw": 32887,
-    "domesticKrw": 54900,
+    "domesticKrw": 51760,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
     "risks": [
@@ -7623,13 +7630,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3IOfDxfy5k0cZweSr0E9Id3bYJ1909INSOJ6QLMb2CstkJTKk8GmE2bPSe2fy65BD1GDbQlPgMKwozaMyC6icFvRx6dxlu7yjjtywnyueENyenIu0CUYVODp6gBIqvo4E7zAk1GrGDRGasCHyLx0laZyyekNJ4IN4XMHxn1laj9bGvGs7p04H6WpueRpJwip7XvkWAVOeF4jEfhV1AdtgG9yrQddidjhGL0kLpfcmcwtk6I3rEwr2ddbRsTc9VmDDBrkYMuYiXbBW10IPLrY7ZWMpfggKQi7FJUxRTELqCwO073yreZptwn3OSBTgJ7tJ5IzlrJzK9e3Wl9RadO25oZqeirbfRtr0IMJPS6fscibLVx2JNsktqJLX7rLCTGUPsAF4qjMsjrYWuVO14hMsv23C4MtVFdMaN0tYajBxpKoHxAy9HBDq21FXMjSKY70Az00TocBLXpbLpyUDE1KxrasWAaBo65lAYqvDXwXPOQMYOXBev3e0Y828FIRfNi3SoOnMQpKcpnC5ABjJmoOszSAwFrHym3jLfWaHqkM5aQmTcQJeIjIdgYWc6Wqh9X94k7zUxmjKgnVBW89lN2CRCD7uadCQJuL55iL76Hak9E6Lv32EwABHEUZ7yDsNq4hUj0ZYgNI5EanSdevIre7BSfOPWlUeFCnYu5ByPlKPKzt4WHPfax8fQtMPFvBVhSSLORKntOxZyFX",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6e8656e73a56489ba617fe7f21e22804l.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.01",
-        "field": "domesticKrw",
-        "from": 57900,
-        "to": 73100,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.06",
         "field": "priceKrw",
@@ -7692,6 +7692,13 @@
         "from": 32852,
         "to": 32887,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.25",
+        "field": "domesticKrw",
+        "from": 54900,
+        "to": 51760,
+        "source": "쿠팡"
       }
     ]
   },
@@ -9467,13 +9474,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.25 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9205300277",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010270567752.html",
     "slug": "ali-soundpeats-clip1",
     "name": "사운드피츠 Clip1 오픈형 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 77585,
+    "priceKrw": 77511,
     "domesticKrw": 68960,
     "domesticSource": "쿠팡 판매자 상품(즉시 할인 적용가, 내일 도착)",
     "risks": [
@@ -9499,13 +9506,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LUuLhLyl2xQECWIveQqyYUTYdicYebiX7q4YQ5dOiakSaxwbfSQiMCvJf5PMTCrnMfzZNJhgV1k2EgDPg8sL9h5brOglv71eh6NnZtZjOVRxl3eEB1wKbEQQa6Kp3Lg8UgAzowVFtTRCLGapL52QiubLAi6xSOgcqzmf0cjlPtByosKyrfc6AmHAe9GlsEEgWKe7tmyFIKFj4ikdrtPN4OQ9cRB3vUPdW0NwbevGnnL93qTQXmJoS1veTL4hZGObAgDJpp1cv8yxMqG27P38yuEO2fE6zhesyw8JyKMGUtW7mRzXHgMyiCs3lCpqA42ArHzcoxm5X8zFvpQRPtjZJjfn1z9hJnelo0m4fmibLcT1c2P20f5rpGwp0CgJtUeo43VEqfsQ48waJH0mtcTmxop5zoBEmpcUyvHeGQzOnkrZlIf7SF45bMIvr24m5HaQATV0OqOAiDRhBkwxOwShdIkk9qjVtpqbXr2taGdfzH0iP01pOnIVBUBKIzgJkgppLQtztWnqvGcFvJ3JHy4YAw0g0jqNu90wksSOFAymRMzVs3QIix3f76HoEVHZTTs2bzNl6ln37aP3aTlqPabC8qSj4uWHcJ64rgM3J6t7p5QoMkbTgTopUziCyTNAfUNCwpRK5i3rBkx83KnOAQ9Dl4nDLXZjE8ww8fJxgZVbIgbr7iqmxYZX8qwfNa07k39xohMQ7ghm8pZ2",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sda9274f2652a4ead82e972b8b26faf3aR.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.30",
-        "field": "priceKrw",
-        "from": 57536,
-        "to": 57506,
-        "source": "알리"
-      },
       {
         "at": "2026.12.07",
         "field": "domesticKrw",
@@ -9568,6 +9568,13 @@
         "from": 77819,
         "to": 77585,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.25",
+        "field": "priceKrw",
+        "from": 77585,
+        "to": 77511,
+        "source": "알리"
       }
     ]
   },
