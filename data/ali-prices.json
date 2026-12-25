@@ -57,10 +57,10 @@
     },
     "ali-soundcore-liberty-4-pro": {
       "itemId": "1005007868177829",
-      "at": "2026-12-20T22:52:11.099Z",
-      "recordedKrw": 128937,
+      "at": "2026-12-25T15:14:03.259Z",
+      "recordedKrw": 127633,
       "found": true,
-      "apiPrice": 127806,
+      "apiPrice": 128001,
       "result": "applied"
     },
     "ali-edifier-evobuds-pro": {
@@ -343,18 +343,17 @@
     },
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "itemId": "1005010586936330",
-      "at": "2026-12-20T22:52:12.034Z",
-      "recordedKrw": 55657,
-      "found": true,
-      "apiPrice": 49639,
-      "result": "held"
+      "at": "2026-12-25T15:14:05.721Z",
+      "recordedKrw": 55052,
+      "found": false,
+      "note": "not_found"
     },
     "ali-haylou-mori-pro": {
       "itemId": "1005007398627941",
-      "at": "2026-12-21T02:41:50.050Z",
-      "recordedKrw": 26727,
+      "at": "2026-12-25T15:14:06.032Z",
+      "recordedKrw": 27735,
       "found": true,
-      "apiPrice": 27935,
+      "apiPrice": 27676,
       "result": "applied"
     },
     "ali-huion-inspiroy-2-m-h951p": {
@@ -397,5 +396,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-25T07:00:20.919Z"
+  "updatedAt": "2026-12-25T15:14:06.804Z"
 }

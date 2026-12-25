@@ -968,11 +968,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9Iw36i",
     "sample": false,
-    "checkedAt": "2026.12.24 쿠팡 자동",
+    "checkedAt": "2026.12.26 쿠팡 자동",
     "slug": "amazon-sony-wh-1000xm6",
     "name": "소니 WH-1000XM6 노이즈캔슬링 헤드폰",
     "category": "audio",
-    "domesticKrw": 464600,
+    "domesticKrw": 468000,
     "domesticSource": "쿠팡 플래티넘 실버 일반판매가(와우 439,070), 무료배송 · 내일 도착",
     "buyUrl": "https://www.amazon.com/dp/B0F3QJLD3B",
     "risks": [
@@ -1057,6 +1057,13 @@
         "field": "domesticKrw",
         "from": 461900,
         "to": 464600,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "domesticKrw",
+        "from": 464600,
+        "to": 468000,
         "source": "쿠팡"
       }
     ]
@@ -1741,12 +1748,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 쿠팡 자동",
+    "checkedAt": "2026.12.26 쿠팡 자동",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 56400,
+    "domesticKrw": 53430,
     "domesticSource": "쿠팡 일반할인가(와우 47,600), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
@@ -1818,6 +1825,13 @@
         "field": "domesticKrw",
         "from": 53750,
         "to": 56400,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "domesticKrw",
+        "from": 56400,
+        "to": 53430,
         "source": "쿠팡"
       }
     ],
@@ -3843,10 +3857,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2026.12.23 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 알리 자동",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
-    "priceKrw": 127633,
+    "priceKrw": 128001,
     "domesticKrw": 125900,
     "domesticSource": "쿠팡, 앤커코리아 정식 판매, 로켓 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyL4rsYxgLtV6Ru80gIl84olqj7MqbXORZdtnSCkc1fvhaVYL3WQPOuK6RPBRJpPloZT443BW2P7SVnVyA1hxaTVY0akq9NtinwUFXLh0OfyFvczv4skIoGQyS9ovGW0CLUbRBkiX1Ox100yzPvTwKTLniRvZ87HjEEp3RVOQ3iEldkPHIsJCmqyZKbuEk08kvs131sTMH6aMViXej9ASVt8Fsn7YH65HHIWrjqngwCAdQHj9TLqgHrSskXMYKvHIUmWkZ8EuQkTmUyhrCMVRokKlTg0PEdhtQuyrlpRIwdxCwsDkLp1PFNbXOGPDFl6zE07wTOVfOrgioJKEVmYFIFS4QcFRvcRuIoaAAW4AgXm8okwh7KOOt5g9zPHSXrRSQd9Z6NxRsk7qRRh6K1hOVFoa9fJ39aPlgMstrQIK7tq6xOFbe1lYrjYRbVwjJVQFiHGYlOVmnef9kVdwPiKTAiltxBUTOW7HtysWwBclftGpd1ilJlkjJXIxqslFiTivUAbzP7gwHE5kvjG3JhsIDMZeSO1LcgbPphODoBerRWTd15Lg3Tj7zkmChDZSyKJ03pXFSmsWVD4F2QosZrcpliSlB8eUlDAvdRvqUatPK0uNWpgfXOc7QFIGpaAqaLCJa4Nyd74NK2XnJCgj6br2gV1ocMTtVwvS9aR0CEz5gqdYPQClgv0YYjUyYXHMD1m2Vrr2IljPdxjZ",
@@ -3872,27 +3886,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.08",
-        "field": "priceKrw",
-        "from": 129086,
-        "to": 126268,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.10",
-        "field": "domesticKrw",
-        "from": 117900,
-        "to": 125900,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.12.15",
-        "field": "domesticKrw",
-        "from": 125900,
-        "to": 117900,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -3955,6 +3948,13 @@
         "from": 127908,
         "to": 127633,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 127633,
+        "to": 128001,
+        "source": "알리"
       }
     ]
   },
@@ -10554,13 +10554,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.26 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 27735,
+    "priceKrw": 27676,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10642,6 +10642,13 @@
         "from": 27946,
         "to": 27735,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 27735,
+        "to": 27676,
+        "source": "알리"
       }
     ]
   },
