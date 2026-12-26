@@ -5516,11 +5516,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 알리 자동",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 41238,
+    "priceKrw": 41243,
     "domesticKrw": 62210,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -5547,27 +5547,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.11.21",
-        "field": "priceKrw",
-        "from": 34948,
-        "to": 35112,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 35112,
-        "to": 35336,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.12.01",
-        "field": "priceKrw",
-        "from": 35336,
-        "to": 31785,
-        "source": "알리"
-      },
       {
         "at": "2026.12.09",
         "field": "priceKrw",
@@ -5630,6 +5609,13 @@
         "from": 41285,
         "to": 41238,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 41238,
+        "to": 41243,
+        "source": "알리"
       }
     ]
   },
@@ -10950,13 +10936,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
     "slug": "ali-xppen-star-g640",
     "name": "XPPen 스타 G640 펜 태블릿",
     "category": "it",
-    "priceKrw": 34885,
+    "priceKrw": 34889,
     "domesticKrw": 44870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -11044,6 +11030,13 @@
         "from": 30864,
         "to": 34885,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 34885,
+        "to": 34889,
+        "source": "알리"
       }
     ]
   },
@@ -11055,13 +11048,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.26 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
     "slug": "ali-fnirsi-lpm-10a",
     "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
     "category": "it",
-    "priceKrw": 61935,
+    "priceKrw": 61941,
     "domesticKrw": 86950,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -11151,6 +11144,13 @@
         "from": 59661,
         "to": 61935,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.26",
+        "field": "priceKrw",
+        "from": 61935,
+        "to": 61941,
+        "source": "알리"
       }
     ]
   }

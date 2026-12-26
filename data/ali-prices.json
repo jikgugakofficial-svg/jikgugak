@@ -81,10 +81,10 @@
     },
     "ali-moondrop-space-travel-2": {
       "itemId": "1005009402878815",
-      "at": "2026-12-21T19:59:05.535Z",
-      "recordedKrw": 41739,
+      "at": "2026-12-26T01:47:52.496Z",
+      "recordedKrw": 41238,
       "found": true,
-      "apiPrice": 41380,
+      "apiPrice": 41243,
       "result": "applied"
     },
     "ali-redragon-k617-fizz": {
@@ -381,20 +381,20 @@
     },
     "ali-xppen-star-g640": {
       "itemId": "32871479347",
-      "at": "2026-12-21T09:45:47.127Z",
-      "recordedKrw": 35309,
+      "at": "2026-12-26T01:47:49.522Z",
+      "recordedKrw": 34885,
       "found": true,
-      "apiPrice": 30935,
-      "result": "held"
+      "apiPrice": 34889,
+      "result": "applied"
     },
     "ali-fnirsi-lpm-10a": {
       "itemId": "1005010280762138",
-      "at": "2026-12-21T09:45:47.982Z",
-      "recordedKrw": 62686,
+      "at": "2026-12-26T01:47:52.034Z",
+      "recordedKrw": 61935,
       "found": true,
-      "apiPrice": 59661,
+      "apiPrice": 61941,
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-25T20:54:13.097Z"
+  "updatedAt": "2026-12-26T01:47:53.218Z"
 }
