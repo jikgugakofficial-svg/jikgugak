@@ -58,7 +58,17 @@
       "change": "136%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
+    },
+    "amazon-sennheiser-momentum-4:domesticKrw": {
+      "at": "2026-12-26T09:05:45.859Z",
+      "slug": "amazon-sennheiser-momentum-4",
+      "field": "domesticKrw",
+      "recorded": 300000,
+      "api": 351800,
+      "change": "17%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "쿠팡"
     }
   },
-  "updatedAt": "2026-12-26T01:47:53.219Z"
+  "updatedAt": "2026-12-26T09:06:25.886Z"
 }
