@@ -225,12 +225,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.24 아이허브 화면 매니저 저녁",
+    "checkedAt": "2026.12.27 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 11755,
-    "domesticKrw": 13530,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 11,030 + 배송비 ₩2,500",
+    "domesticKrw": 15180,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,680 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -253,20 +253,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.30",
-        "field": "domesticKrw",
-        "from": 14440,
-        "to": 12940,
-        "source": "쿠팡 API 10,440 + 배송비 2,500(매니저 저녁, 화면 차단)"
-      },
-      {
-        "at": "2026.12.05",
-        "field": "domesticKrw",
-        "from": 12940,
-        "to": 13800,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.11",
         "field": "domesticKrw",
@@ -329,6 +315,13 @@
         "from": 9992,
         "to": 11755,
         "source": "아이허브 화면(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "domesticKrw",
+        "from": 13530,
+        "to": 15180,
+        "source": "쿠팡"
       }
     ]
   },
@@ -644,10 +637,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9pSRP2",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 자동",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-qcy-t13-earbuds",
     "name": "QCY T13 무선 블루투스 이어폰",
-    "priceKrw": 28681,
+    "priceKrw": 28718,
     "domesticKrw": 21660,
     "domesticSource": "쿠팡 화이트, 무료배송 · 11/3 확인",
     "buyUrl": "https://s.click.aliexpress.com/e/_c421DlQp",
@@ -672,13 +665,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.22",
-        "field": "priceKrw",
-        "from": 24223,
-        "to": 24805,
-        "source": "알리"
-      },
       {
         "at": "2026.11.26",
         "field": "priceKrw",
@@ -741,6 +727,13 @@
         "from": 22660,
         "to": 21660,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 28681,
+        "to": 28718,
+        "source": "알리"
       }
     ]
   },
@@ -6524,14 +6517,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-ugreen-nexode-air-65w",
     "domesticUrl": "https://link.coupang.com/a/iBYTJWEq9k",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmyH9YFbcdrf7wjUSwbCj003MaHic22LKqNgmHQyfHpkAyTjzAOBpVFIPerq3SIEmLXaLdVhi0KffVdKJvOT9rXGrF13sg7bkeeZdXFvQenLAVLuEFjAwYEqSufUFEYWM1Ailj7x8eW8o2PDOzdB3WSnDx3dHCy1cM5a6nPlvV99eZOjpmewHDo8UZh7c6u6LpYROnc2NhKUeuOMHA8yr4BuYplbMUAvTcWaxxEDzxavmsTFpX6iXDlvbXxftfxZhjhzaeOrww9iB06I4Z2ZGqCw3HZ5UHp8JRviOZE3MelcU6Fid7PzgtN6j3izhfQRhfN16nbiGKjPD3iNX1pFX1UyTOC2wVTt7TqjW2LebZ2DDais0XWLH3wOpPSolOWnhYNA4Ayh8FqMC1bvceVzup9WDcYyf69KPT2Utyqj7SE8pcafVQ4nIgP3lUYZm0QqU0lJy6XhmpUdM3IKak6KAPVfxitzqWf8cNsjtOhruqGl46TTTwtwuYVHjZAD8DcrFPQfOZz5G8UY9kExKhIgU9qfXoBhc20Jp78QpjRgRQZGh52G8zNJYXZRtZlA9hLy9KkubgSvQB9NHW5avtpg6YzJQgwNXLr5J6yb5WRxSE0JWRm16V6FSyxiBgtsV3tj8NMs9FGmxWu8x51sRQYEMi0bR5QCb48Fk68RNG5JWDLKfakUXXp0ybNPp1F3VRIeH8K4X8YKWzgzC8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1381f441eea416d9504e0d6a600c793q.jpg",
     "name": "유그린 넥소드 에어 65W GaN 초소형 충전기",
     "category": "it",
-    "priceKrw": 42613,
+    "priceKrw": 42618,
     "domesticKrw": 53900,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9780240448",
@@ -6556,20 +6549,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 33094,
-        "to": 33137,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.22",
-        "field": "priceKrw",
-        "from": 33137,
-        "to": 33257,
-        "source": "알리"
-      },
       {
         "at": "2026.11.26",
         "field": "priceKrw",
@@ -6632,6 +6611,13 @@
         "from": 34367,
         "to": 42613,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 42613,
+        "to": 42618,
+        "source": "알리"
       }
     ]
   },

@@ -12,7 +12,7 @@
     "iherb-doctors-best-magnesium-240": {
       "productId": "8321734081",
       "keyword": "닥터스베스트 고흡수 마그네슘 240정",
-      "at": "2026-12-24T23:47:35.604Z",
+      "at": "2026-12-26T20:28:39.920Z",
       "recordedKrw": 18790,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -20,13 +20,13 @@
     "iherb-now-vitamin-d3-k2-120": {
       "productId": "28205",
       "keyword": "나우푸드 비타민 D3 & K2 120캡슐",
-      "at": "2026-12-24T23:48:23.562Z",
+      "at": "2026-12-26T20:29:27.747Z",
       "recordedKrw": 13530,
       "found": true,
-      "apiPrice": 11030,
+      "apiPrice": 12680,
       "isRocket": false,
-      "diff": -2500,
-      "result": "same"
+      "diff": -850,
+      "result": "applied"
     },
     "ali-ugreen-7in1-usbc-hub": {
       "productId": "6908511046",
@@ -506,13 +506,13 @@
     "amazon-apple-airpods-pro-3": {
       "productId": "9024163013",
       "keyword": "애플 에어팟 프로 3",
-      "at": "2026-12-24T23:48:27.568Z",
-      "recordedKrw": 309090,
+      "at": "2026-12-26T20:29:31.962Z",
+      "recordedKrw": 315180,
       "found": true,
       "apiPrice": 315180,
       "isRocket": true,
-      "diff": 6090,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "amazon-sony-wf-1000xm5": {
       "productId": "8051760807",
@@ -620,7 +620,7 @@
     "ali-fosi-q4": {
       "productId": "7401672495",
       "keyword": "포시오디오 Q4 USB DAC 헤드폰 앰프",
-      "at": "2026-12-24T19:16:43.104Z",
+      "at": "2026-12-26T20:28:35.753Z",
       "recordedKrw": 100740,
       "found": false,
       "note": "검색 상위 9개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -628,7 +628,7 @@
     "ali-ugreen-nexode-air-65w": {
       "productId": "9780240448",
       "keyword": "유그린 넥소드 에어 65W GaN 초소형 충전기",
-      "at": "2026-12-24T23:47:39.541Z",
+      "at": "2026-12-26T20:28:43.877Z",
       "recordedKrw": 53900,
       "found": true,
       "apiPrice": 53900,
@@ -639,7 +639,7 @@
     "ali-baseus-bowie-mc2-air": {
       "productId": "9685144131",
       "keyword": "베이스어스 보위 MC2 에어 오픈형 이어클립 이어폰",
-      "at": "2026-12-24T23:48:19.802Z",
+      "at": "2026-12-26T20:29:23.725Z",
       "recordedKrw": 68900,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -907,15 +907,15 @@
     "ali-nitecore-edc37": {
       "productId": "8866737205",
       "keyword": "나이트코어 EDC37 8000루멘 EDC 손전등",
-      "at": "2026-12-24T23:47:43.541Z",
+      "at": "2026-12-26T20:28:47.846Z",
       "recordedKrw": 134030,
       "found": false,
-      "note": "검색 상위 7개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 8개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-ravemen-fr500": {
       "productId": "9553969101",
       "keyword": "레이브맨 FR500 자전거 전조등",
-      "at": "2026-12-24T23:48:11.608Z",
+      "at": "2026-12-26T20:29:15.825Z",
       "recordedKrw": 96160,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -923,7 +923,7 @@
     "ali-magene-s3plus": {
       "productId": "9816361107",
       "keyword": "마진 S3+ 자전거 속도·케이던스 센서",
-      "at": "2026-12-24T23:48:15.643Z",
+      "at": "2026-12-26T20:29:19.738Z",
       "recordedKrw": 46200,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -971,7 +971,7 @@
     "ali-ugreen-usbc-hdmi-capture-passthrough": {
       "productId": "9340458647",
       "keyword": "유그린 USB-C HDMI 캡처 카드",
-      "at": "2026-12-24T23:47:47.576Z",
+      "at": "2026-12-26T20:28:51.728Z",
       "recordedKrw": 66970,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -979,7 +979,7 @@
     "ali-haylou-mori-pro": {
       "productId": "9608371758",
       "keyword": "하이루 모리 프로 ANC 무선 이어폰",
-      "at": "2026-12-24T23:47:51.654Z",
+      "at": "2026-12-26T20:28:55.647Z",
       "recordedKrw": 63190,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -987,7 +987,7 @@
     "ali-huion-inspiroy-2-m-h951p": {
       "productId": "9210229245",
       "keyword": "후이온 인스피로이 2 M H951P 펜 태블릿",
-      "at": "2026-12-24T23:47:55.559Z",
+      "at": "2026-12-26T20:28:59.647Z",
       "recordedKrw": 110010,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -995,7 +995,7 @@
     "ali-xppen-deco-mini7-v2": {
       "productId": "9830289295",
       "keyword": "XPPen 데코 미니7 V2 펜 태블릿",
-      "at": "2026-12-24T23:47:59.567Z",
+      "at": "2026-12-26T20:29:03.668Z",
       "recordedKrw": 52430,
       "found": false,
       "note": "검색 상위 6개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -1003,7 +1003,7 @@
     "ali-haylou-s40-anc": {
       "productId": "9689297415",
       "keyword": "하이루 S40 ANC 무선 헤드폰",
-      "at": "2026-12-24T23:48:03.547Z",
+      "at": "2026-12-26T20:29:07.670Z",
       "recordedKrw": 83730,
       "found": false,
       "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -1011,7 +1011,7 @@
     "ali-xppen-star-g640": {
       "productId": "8579714341",
       "keyword": "XPPen 스타 G640 펜 태블릿",
-      "at": "2026-12-24T23:48:07.584Z",
+      "at": "2026-12-26T20:29:11.974Z",
       "recordedKrw": 44870,
       "found": true,
       "apiPrice": 44870,
@@ -1028,5 +1028,5 @@
       "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-26T15:55:58.025Z"
+  "updatedAt": "2026-12-26T20:29:35.714Z"
 }
