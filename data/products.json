@@ -479,10 +479,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9hkMSa",
     "sample": false,
-    "checkedAt": "2026.12.23 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-ugreen-7in1-usbc-hub",
     "name": "유그린 7in1 USB-C 허브 (HDMI 4K60·기가 랜·PD 100W)",
-    "priceKrw": 37265,
+    "priceKrw": 37860,
     "domesticKrw": 59900,
     "domesticSource": "쿠팡 CM512, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c3gfgUZT",
@@ -507,20 +507,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 30525,
-        "to": 30862,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.11.26",
-        "field": "priceKrw",
-        "from": 30862,
-        "to": 30789,
-        "source": "알리"
-      },
       {
         "at": "2026.12.03",
         "field": "priceKrw",
@@ -583,6 +569,13 @@
         "from": 37351,
         "to": 37265,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 37265,
+        "to": 37860,
+        "source": "알리"
       }
     ]
   },
@@ -3954,11 +3947,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
-    "priceKrw": 68818,
-    "domesticKrw": 104570,
+    "priceKrw": 68747,
+    "domesticKrw": 106500,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
     "risks": [
@@ -3985,27 +3978,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 66627,
-        "to": 67164,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.12.16",
-        "field": "priceKrw",
-        "from": 67164,
-        "to": 68398,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.12.17",
-        "field": "priceKrw",
-        "from": 68398,
-        "to": 68196,
-        "source": "알리 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.18",
         "field": "domesticKrw",
@@ -4061,6 +4033,20 @@
         "from": 67582,
         "to": 68818,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "domesticKrw",
+        "from": 104570,
+        "to": 106500,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 68818,
+        "to": 68747,
+        "source": "알리"
       }
     ]
   },
@@ -5627,11 +5613,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-redragon-k617-fizz",
     "name": "레드드래곤 K617 피즈 60% 기계식 키보드 (레드 스위치)",
     "category": "it",
-    "priceKrw": 52238,
+    "priceKrw": 52245,
     "domesticKrw": 70000,
     "domesticUrl": "https://link.coupang.com/a/iw00qwJNzo",
     "domesticSource": "쿠팡 판매자 상품",
@@ -5659,34 +5645,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.11.21",
-        "field": "priceKrw",
-        "from": 43312,
-        "to": 43515,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 43515,
-        "to": 43791,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.11.26",
-        "field": "priceKrw",
-        "from": 43791,
-        "to": 43687,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.03",
-        "field": "priceKrw",
-        "from": 43687,
-        "to": 43138,
-        "source": "알리"
-      },
       {
         "at": "2026.12.10",
         "field": "priceKrw",
@@ -5749,6 +5707,13 @@
         "from": 52299,
         "to": 52238,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 52238,
+        "to": 52245,
+        "source": "알리"
       }
     ]
   },

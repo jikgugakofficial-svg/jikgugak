@@ -3,10 +3,10 @@
   "items": {
     "ali-ugreen-7in1-usbc-hub": {
       "itemId": "1005008093143399",
-      "at": "2026-12-22T02:26:03.042Z",
-      "recordedKrw": 37971,
+      "at": "2026-12-26T15:56:00.238Z",
+      "recordedKrw": 37265,
       "found": true,
-      "apiPrice": 37351,
+      "apiPrice": 37860,
       "result": "applied"
     },
     "ali-aula-f75-keyboard": {
@@ -65,10 +65,10 @@
     },
     "ali-edifier-evobuds-pro": {
       "itemId": "1005010122935561",
-      "at": "2026-12-22T09:35:25.538Z",
-      "recordedKrw": 67610,
+      "at": "2026-12-26T15:56:01.065Z",
+      "recordedKrw": 68818,
       "found": true,
-      "apiPrice": 67582,
+      "apiPrice": 68747,
       "result": "applied"
     },
     "ali-baseus-inspire-xh1": {
@@ -89,10 +89,11 @@
     },
     "ali-redragon-k617-fizz": {
       "itemId": "1005006388894172",
-      "at": "2026-12-22T02:26:02.691Z",
-      "recordedKrw": 52418,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-26T15:55:58.026Z",
+      "recordedKrw": 52238,
+      "found": true,
+      "apiPrice": 52245,
+      "result": "applied"
     },
     "ali-baseus-bowie-mh1": {
       "itemId": "1005007015955340",
@@ -395,5 +396,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-26T09:06:25.886Z"
+  "updatedAt": "2026-12-26T15:56:01.732Z"
 }

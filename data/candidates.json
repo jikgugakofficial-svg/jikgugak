@@ -1783,14 +1783,14 @@
       "model": "ATH-M40x",
       "cat": "audio",
       "why": "등록한 ATH-M50x의 아랫급 모니터 헤드폰, 국내 정발·알리 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T02:40:29.996Z",
+      "at": "2026-12-26T15:54:25.901Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013313159028",
           "title": "오디오테크니카 ATH-M50x, ATH-M40x, ATH-M70x, ATH-M60x 모델용 그래핀 7N OCC 차폐 동축 혼합 이어폰 케이블 (LN007801)",
-          "price": 32400,
+          "price": 32300,
           "orders": 5,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5c2ea6ea383542b8995d4ca841ed2beaO.jpg",
@@ -1808,7 +1808,7 @@
         {
           "id": "1005013292150878",
           "title": "오디오테크니카 ATH-M50x, ATH-M40x, ATH-M70x, ATH-M60x 모델용 OCC 혼합 OFC 꼬임 나일론 이어폰 케이블 (LN008726)",
-          "price": 20700,
+          "price": 20650,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S463eeef65b8743239c8bf38bded3af41G.jpg",
@@ -1823,14 +1823,23 @@
       "model": "Clip 5",
       "cat": "audio",
       "why": "JBL 휴대용 스피커 인기 모델, 국내 정발가 대비 알리 JBL 스토어 차이 확인 가치. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T02:40:34.186Z",
+      "at": "2026-12-26T15:54:29.980Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
+          "id": "1005013795503925",
+          "title": "JBL CLIP 5 & Flip 6 블루투스 스피커 번들, CLIP 5(보조배터리 기능 포함), Flip 6(IP67 방수) - 야외 캠핑용",
+          "price": 34200,
+          "orders": 5,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1a80fe4a63443caaf1b9c8ee9e329462.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013795503925.html"
+        },
+        {
           "id": "1005013669648041",
-          "title": "JBL CLIP 5 어드벤처 스피커, 개울가 트레일을 즐기는 분들에게 이상적, IP67 방수, 견고한 프레임, 선명한 보컬, 타격감 있는 저음",
-          "price": 56000,
+          "title": "JBL CLIP 5 어드벤처 스피커, 개울가 트레일 애호가에게 이상적, IP67 방수, 견고한 프레임, 선명한 보컬, 강력한 저음",
+          "price": 50500,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad95704827844dffb0559ae6b8be568eK.png",
@@ -1838,21 +1847,12 @@
         },
         {
           "id": "1005013724079090",
-          "title": "JBL CLIP 5 휴대용 클립형 블루투스 스피커, 배낭여행자 및 야생 투어에 이상적, 깨끗한 음질, 견고한 클립 및 방수 표면",
+          "title": "JBL CLIP 5 휴대용 클립형 블루투스 스피커, 백패커 및 야외 여행에 이상적, 깨끗한 음질, 견고한 클립 및 방수 표면",
           "price": 43900,
           "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S48cbf759cd224141890a417d52d7e049G.png",
           "url": "https://ko.aliexpress.com/item/1005013724079090.html"
-        },
-        {
-          "id": "1005013669336669",
-          "title": "JBL CLIP 5 캐주얼 클립형 스피커, 캠퍼스 잔디밭에서 학생들에게 이상적, IP67 방수 쉘, 간편한 클립, 따뜻한 음질, 균형 잡힌 고음",
-          "price": 63100,
-          "orders": 0,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb80e6db8f90644cc925c36d9e4360193U.png",
-          "url": "https://ko.aliexpress.com/item/1005013669336669.html"
         }
       ],
       "coupang": []
@@ -2237,16 +2237,16 @@
       "model": "Flip 7",
       "cat": "audio",
       "why": "JBL 휴대용 스피커 대표 라인 신제품(Flip 6 후속), 국내 정발가가 높은 편. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T02:40:38.015Z",
+      "at": "2026-12-26T15:54:34.110Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012951969936",
           "title": "JBL Flip 7 방수 스피커 - IP68 방진 휴대용 스테레오 시스템, 사운드 부스트 딥 베이스 기능 탑재, 아웃도어용",
-          "price": 57800,
-          "orders": 364,
-          "rating": "91.0%",
+          "price": 57900,
+          "orders": 375,
+          "rating": "90.5%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5e53ac51e4924a5c86364580ee8b34ddV.jpg",
           "url": "https://ko.aliexpress.com/item/1005012951969936.html"
         },
@@ -2254,16 +2254,16 @@
           "id": "1005012960512314",
           "title": "JBL Flip 7 휴대용 블루투스 스피커 - IP67 방수 강력한 사운드 무선 야외 음악 플레이어",
           "price": 52500,
-          "orders": 117,
-          "rating": "96.9%",
+          "orders": 118,
+          "rating": "95.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S174f7d34869741c0a2f2c2d58a575e3eQ.jpg",
           "url": "https://ko.aliexpress.com/item/1005012960512314.html"
         },
         {
           "id": "1005013570532723",
           "title": "JBL Flip 7 휴대용 블루투스 스피커, IP68 방수 및 방진 기능, 강력한 저음, AI 음향 증폭 기술, 야외 캠핑용 16시간 재생 시간",
-          "price": 47800,
-          "orders": 40,
+          "price": 47900,
+          "orders": 52,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbfc3f196eb1849cc98a3f3036f2697520.jpg",
           "url": "https://ko.aliexpress.com/item/1005013570532723.html"
@@ -2277,10 +2277,20 @@
       "model": "Go 4",
       "cat": "audio",
       "why": "JBL 초소형 스피커, 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T02:40:42.008Z",
-      "status": "none",
+      "at": "2026-12-26T15:54:37.927Z",
+      "status": "no_coupang",
       "coupangTop": 10,
-      "ali": [],
+      "ali": [
+        {
+          "id": "1005013880180189",
+          "title": "정품 JBL GO 4 휴대용 무선 블루투스 방수 야외 베이스 파티 스피커 JBL GO4",
+          "price": 45400,
+          "orders": 2,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8d3171effca4daf952feb204d7fe8b5b.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013880180189.html"
+        }
+      ],
       "coupang": []
     },
     "Anker 737 Charger GaNPrime 120W": {
@@ -2289,17 +2299,17 @@
       "model": "737 120W",
       "cat": "it",
       "why": "앤커 120W 3포트 GaNPrime 충전기, 국내 정발가 대비 알리 앤커 공식 스토어 가격 차이 확인. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T02:40:46.317Z",
+      "at": "2026-12-26T15:54:41.928Z",
       "status": "no_ali",
-      "coupangTop": 1,
+      "coupangTop": 6,
       "ali": [],
       "coupang": [
         {
           "id": "9793298438",
           "name": "Anker 737 Charger (GaNPrime 120W) 블랙",
-          "price": 115670,
+          "price": 116540,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/qtYZluwu7VM_y3FNqv4KCbl2l_7KnBcIs-3Y_uXotB4QtijneWE8m5L9U0LdgmyB9mzaBIonB3PZRLt4PeoEuFmmjmLKtpo776pJZkxEl9T4cPGQBImhyrnUYWSKVL_5SOYGo3awFlr8rjzE5Nbp81E1kxqpE_1d-rZ9MSC-Ct9Mg2g6WsNJZ2sUzVOB27-NdlXtBRIx0tNwXRwawLofDm2_fDcotCB8wYHl6mxB4YPXe6-YsPXIFYq7cTNRJUrOSCp1wLxnKpCuX6eGVjs1c2Z5lmnwzAuoN0SsQ5dHweXVbEDQ9zsXfUqW7fwaLLEJzFWo9u9KvdNEx74ISMpib7V1H8gL2v7BZ-BM1nUY9a1HddmJJo6pZG2DLuleS5fHwjurjLbBSgLuCVpNZHZmcBVxWEHbW2-ILOTPK3JbOh539QvlSH-cC2pu1uAy2imAStAQvEujwlf_9J4LsrAvBMWckMRFQAUZpv7G8VmNO7Snwf62fY2x5QxuvX7lRF4ZhseWU8ir3HnMOqlMqie_0IVd0mFtYVSdOkuJLZ4ldw==",
+          "image": "https://ads-partners.coupang.com/image1/i5KWhRzJUm9k6wdfi8SyfnCZ9dbJVfzlfP8EGCV4_h979RhtsZl1UcRNdfCTCE2eZB9C7rElu0r_qGc9lWqEf7HbTlk56b-Ae1V6nWAwWoqutIIfP374HXhk7qEK7Lp5BG6qqnKOPdWJsV1S7uAygrnXpuUCWHnF_hnmuc1zQQujw0C5XUHjMwpvdMnhw2CvSJU1_quE_yqa-3naD_9ONt5TND8NKQjSJXCRyFqLA__ngqBpqlfJGi7mzbaz4S3b4pmIQCwFF3o3ud2nZrJazZ-4ZHnLdJuZDJRXR86YWYWYPLhvXCV-2JbkjZmDAsDd88sTCL8VbgIMZuS5AoyAXmNzBvN-4WMlX40vW9fkoBZNTc_a857dT111sIz1xmfeIMwitH0bpYlNV_pL-asoQCXqRaQTSsMXv-7iuF-tg2M0UZ1B2Pch935iYB_u7176PSpy4ncheeGdYT9D-H3CphODgyipAUqfvIL2NgsO5Xx6Ffguo0XNsjlNqdo5Xci2BBunPgpX-iwxLN2uPmx0gzfe2BkSUhY5ToyT4yTqAX3mrg==",
           "url": "https://www.coupang.com/vp/products/9793298438"
         }
       ]
@@ -2310,7 +2320,7 @@
       "model": "553",
       "cat": "it",
       "why": "앤커 파워익스팬드 8-in-1 허브(등록한 유그린 7in1 허브와 비교 가능), 국내 정발·알리 공식 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T09:44:13.746Z",
+      "at": "2026-12-26T15:54:45.939Z",
       "status": "none",
       "coupangTop": 6,
       "ali": [],
@@ -2322,14 +2332,14 @@
       "model": "Nano 10000mAh",
       "cat": "it",
       "why": "앤커 케이블 내장 보조배터리, 5000mAh 판은 퀘이사존 알리 $8.75 핫딜. 10000mAh 용량판 정발·알리 비교. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-21T09:44:17.540Z",
+      "at": "2026-12-26T15:54:49.931Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013194815863",
           "title": "Anker Nano 파워 뱅크 10000mAh 휴대용 충전기 (내장 USB-C 케이블, PD 30W 최대 출력, 고속 충전 배터리 팩)",
-          "price": 203800,
+          "price": 204000,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S205c77c17a5840f0988671f168c8d9280.jpg",
@@ -2342,17 +2352,17 @@
           "name": "Anker Nano Power Bank (30W, Built-In USB-C Cable) 10000mAh 30W LED USB-C (모바일 출력 대용량",
           "price": 85510,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/UWt38wS22doGQeNKUVx1aVj9qIefMHO8RlyLjK78LAmX2wvgx811dPvGyIT3wKzpcy4iShSqIsgN2F3R8drhA4QVj_bZ-8Uzr5J_NiA9oDUoNsgZ3GQSDqGF6fo_e5NRf34QvJeJKwkVXa-3WAzlr-YrQtldud7R2cuNuqw_uJTmSHYQ7FhxzihzCJ-tIO_GaeM7zsVXCPMpzhtHhfWYRHy0IXK7As1Z4Xc_D21C55lxfkugPFapvAxaXE7AZcXRd0ecfIwNCS1-JtQKgMDAeeS8FQ_Ax65g2Bho6EgD9V-Z5xAzWy1GHYo4g3y4PjbW7E3jsROk8DD6u3CPXxiueM3zrYU8TyXgFKfnwiKSNRLf-YvQkV_uU72FsSbgjWM6fiD8e1jrGCJwkr2jIazRBet9vPRNHd4dMXRBRvhoaOFXMDgz_U3-Uc7Q1BRtdL9oXpPVhgxQMWGo9_A_5mskiMaF9yy4RRA--MmmtY5am2RT00siWnR6x7x14vUmE9bcNb1pGJVo9CPvhqDeKrBTuZ-lMAWKK6AWG_TTT2n3z0TzYdtx",
+          "image": "https://ads-partners.coupang.com/image1/ZmBTcP3XJr1KU9iLZoqaFAZsSpV2ge7qsKHiM9s66vXd-uO2uzyfKVHtapTu0hhah-PBDnvGhBnhoLo1OZxeVBupFo8LQYb3rM4XnAfZm7TpHgEDFUndNX7kgGUB_7oQLNtOAAIQD-NKEmThraUP67AbPn6kORATr-zGu4jEGO64Zo76E4Uz3iu1EEf2Q9oCs-b_5nEN_8FZQwZ9BIOEWL59w_XCcOYfx771tsLS8TQasjdJI7cwlIpRqXR3Antx9rlKBNEV-b_JNE6m_n6XjjUDZOgdSqr2HVvgkYZ1l3YABEMIRGQ3nFHD3zvmR4KXBQAgZOUIYRAVY9ZQT_LMnMmcOdoBvdrgNZU1kRDTj_5iUHQcdXMW0oFXAmDcQkVy7O_P01OylpgKftTadSXXxi9oaLuzkTbAItvXtO5We1hmt7hX_07Zv7wbII6gyxUfxGuDPXFlIBGFnhmpJTNvq5GL8LMJMI88_uHxnUzZ9PQlWykLmDViSbCelU6G6W60B8svjR78JMTVbismgo2HmRVaCZQtdvjZXSHRJvzERhrZHgo=",
           "url": "https://www.coupang.com/vp/products/7995828837"
         }
       ],
       "best": {
         "aliId": "1005013194815863",
         "coupangId": "7995828837",
-        "aliTotal": 224180,
+        "aliTotal": 224400,
         "coupangPrice": 85510,
         "verdict": "bad",
-        "diff": -138670,
+        "diff": -138890,
         "pct": -162
       }
     },
@@ -2362,7 +2372,7 @@
       "model": "MagSafe 35W",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 베이스어스 3IN1 맥세이프 무선충전기 Qi2.2 35W 54,186원(알리 스토어 쿠폰, 종료). 국내 정발가 확인 전. 거치대(stand)로 표기되면 본품 필터에 걸릴 수 있음",
-      "at": "2026-12-21T09:44:21.530Z",
+      "at": "2026-12-26T15:54:53.974Z",
       "status": "none",
       "coupangTop": 5,
       "ali": [],
@@ -7029,5 +7039,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-26T09:05:21.876Z"
+  "updatedAt": "2026-12-26T15:54:58.269Z"
 }
