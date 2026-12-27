@@ -1741,12 +1741,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 쿠팡 자동",
+    "checkedAt": "2026.12.27 쿠팡 자동",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 53430,
+    "domesticKrw": 56400,
     "domesticSource": "쿠팡 일반할인가(와우 47,600), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
@@ -1825,6 +1825,13 @@
         "field": "domesticKrw",
         "from": 56400,
         "to": 53430,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "domesticKrw",
+        "from": 53430,
+        "to": 56400,
         "source": "쿠팡"
       }
     ],
@@ -6258,14 +6265,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-moondrop-chu2",
     "domesticUrl": "https://link.coupang.com/a/iAjCVuRlEi",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CogRJU9pVzmRNozV57SjUb6HvXXuvLYXy1ujDWvXn9OHhrHTTaPMZbocE9o4j3zfdDLP5MclN9nwQ6u1Sc3zFGwDzw7RlANvhZY34q4oqn3SO0CupnZQ15xSTqZYFzKIDanIZIdzY4nKYcaSkZ3GzDEVarMMVFD7evrX5YRBEku9A4VWgMbjAEGhUhLzl1uBnnR4gUM6USijvpyV9Ih8qPVYDJhMuQ9mCfdkvUm3e2Qas4Zjy68uhwPmkwHXrBWnd6qzoaQJtKLq84Z5V7cIySkmKY5Zl6Nnf86tplRSJ6revVTWNM5YtOLetZXnkbqXljuG21YxDg6LI5WXWwLLd119a0SEolIDHG72wbwVPYcUOBonOsXSXAgOAS7kk05H0v5oO5BclK6a7RrdgztNo8ZZR5wWixwwRFYGDLg7gDDSnBJotIiZSgZohDwtbFsOecvCEFwBUImpqN7Ke5MHXJCnXfN1LbrPAd7ml2dgyNkemlpSV2o5lGohdbIwHD2XmFreaJjRmeAxVVjJrS7lNQo2IcZkyiFPjjXH1AL45th2TLXJrIrpnjl47skmnbet8Fm9qb8I1DuPvCrTI0sY4u3P8Twe118PLScG6EDU3cP4PcSU5ftt4YLSquEiFTCcvT9LPPxFTxu5wtyTw36vPWGda0TYiuYGchCpWNOLcE4KbUlkPEMQXu5zC3pDFJEdFoE8UINkH3Lbvm",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71478de1cc0042f1b3e41ec3f5d2177dg.jpg",
     "name": "문드롭 츄2 (CHU II) 유선 인이어 이어폰",
     "category": "audio",
-    "priceKrw": 31613,
+    "priceKrw": 31616,
     "domesticKrw": 89100,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9725175748",
@@ -6290,27 +6297,6 @@
       "checkedAt": "2026.11.11"
     },
     "priceLog": [
-      {
-        "at": "2026.12.05",
-        "field": "domesticKrw",
-        "from": 89100,
-        "to": 98800,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.12.05",
-        "field": "priceKrw",
-        "from": 32773,
-        "to": 31173,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.13",
-        "field": "priceKrw",
-        "from": 31173,
-        "to": 31557,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -6373,6 +6359,13 @@
         "from": 31649,
         "to": 31613,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 31613,
+        "to": 31616,
+        "source": "알리"
       }
     ]
   },
@@ -7212,12 +7205,12 @@
     "shipNote": "US$49 이상 무료 배송(적합 상품, 결제 전 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.22 쿠팡 자동",
+    "checkedAt": "2026.12.27 쿠팡 자동",
     "slug": "amazon-marshall-emberton-3",
     "domesticUrl": "https://link.coupang.com/a/iDBoEc0TRI",
     "name": "마샬 엠버튼 3 블루투스 스피커 (블랙 앤 브라스)",
     "category": "audio",
-    "domesticKrw": 233220,
+    "domesticKrw": 221620,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "buyUrl": "https://www.amazon.com/dp/B0DDCJMDJC",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9225565449",
@@ -7289,6 +7282,13 @@
         "field": "domesticKrw",
         "from": 221100,
         "to": 233220,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "domesticKrw",
+        "from": 233220,
+        "to": 221620,
         "source": "쿠팡"
       }
     ]
@@ -7867,14 +7867,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9719002042",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009920180201.html",
     "slug": "ali-baseus-bowie-mp1",
     "domesticUrl": "https://link.coupang.com/a/iKe171rCO4",
     "name": "베이스어스 보위 MP1 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 60944,
+    "priceKrw": 67647,
     "domesticKrw": 135900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -7899,34 +7899,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2o3clFUP4qB69VAFul752TktSyFey3Lmp3v59uJGAThp9EfQadG97RMf9Q92lJpSfOUdorz876czHmWkp9ftZ1UVZWRR1xgFBBtqmCmR2QnHcCPokxl5w9mCfnx7xuV9MLy7vvDcaU13dp9wacDCriUTtSrOvrm9bPbqWGffdMDvCB954MVTCeMykOW3z6aRfPGlRPSgjxe2S0ZKnaVHCYQ4jLydV9QutK8EqnQtVhPAvgNBl9l3pgoExYHnS056lU2jSqQmNZHFKyYZMi4wllyASuQPAvsjWosVyaRlsMhHVqfeqHrJ606mRrBMvr0sBBEtUMzS9Tnyy6AQfdqdbaDn2jhVZGAWvudQG20XrwA1As2kV9UfxZJq82Ih2rY7BvZ48z6pKgnYLtwkb4IGqlO1inHvRhimuLDuUuRY7jpKAyUJETQof1gAy0n03u0gsAQugsL0NgJknIudzdXSzFj0scXDn25BNJxWKXsuENcFQPkk73wg9tPF5wA5vxvGUxOyohTT7HWQNVEfXYb88uuRHvByuMBQ4KegiNyoBU24Zp9KMWleJToh1PsfVuLuqOnVBlp7XjEjGX6vhjWi0vJ0qgmEyJ6N5TtVjzx1WU8hULeqkGxVplGoQedUj1xylIVJ9I8yGgOnBPWlPBttc4QjSEYyAVTfvfmAQwU70GQiG5EIbFwoRVOEiQQIMyCcsTlQO57AOnAX2",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc0149f302beb423db38eb48a906309ffk.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 52024,
-        "to": 51657,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 51657,
-        "to": 45191,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 45191,
-        "to": 45251,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.22",
-        "field": "priceKrw",
-        "from": 45251,
-        "to": 45462,
-        "source": "알리"
-      },
       {
         "at": "2026.11.27",
         "field": "priceKrw",
@@ -7989,6 +7961,13 @@
         "from": 45435,
         "to": 60944,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 60944,
+        "to": 67647,
+        "source": "알리"
       }
     ]
   },
@@ -8000,14 +7979,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9498763335",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005589751589.html",
     "slug": "ali-truthear-zero-red",
     "domesticUrl": "https://link.coupang.com/a/iKe175DaRo",
     "name": "트루히어 x 크리나클 제로:레드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 89365,
+    "priceKrw": 89375,
     "domesticKrw": 103800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8033,27 +8012,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CofgCXnQ3ldnNKmhd2zG1CCqw7eLi9lDMRi4KMohHAp7hzc4GdEt7ZWUsyPa4IbciRzusG4gYqqAGkEcoK4UdMIO8w29DT5NX3q620Y6D6bvB9kMctH2xM6qdN2KfIyN6pHcG9ZxsDwVoQx4uzLAZkdyGimwl866ITeAsgxmju3YQyDaksdb3lAXhrUsokLj2EsicjsIx39frq4KivTd2f5751oxT91ccN24jorQh3wAUs6akldMWzAjFNZRqcYnPhtW2nKrsrFgFe8gqUMFR5dn3rTITrd3bj4ZLYJAwelBb2o8uBRZThDOzdS0I5XTdI5shfRBowcBrkA9DUtXaEvD5mO9DJXKRLmd723kPVmdehzKPptsDIofl4s694XJUyEDHii8yPQD3M9b3tXANjoQUbGox5yP7VvFMEv5PGqtzfcyOUCo1Q0QdkKLFToVHiw36hNhMf6jnPVvHh75JdPNM4Y5paZcg7eAIIG1GhChQ5fbRF7vpD43xwOm99cmdqzo1Nsjkg3SDufb9AuKb5qZ87ir6wu5BpYGQ81jN2nqajLjLof4ShumHX19ng9KKymD3qOF6isMpuyWbVsIEW6O5Om0joOlXH05C6yCepZD4ZMvkq5jrxGkPt9o6sUlAWWMIAa3ddvfeGmeGZrDVhFNbnMTzt0lhdfuXOJNw0ohZbf0oyaDIL4gllENMo7euVXvXl00ENv0Mo",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbaee8d187fad472e8d8c9ccb15685841i.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.18",
-        "field": "priceKrw",
-        "from": 76178,
-        "to": 75640,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 75640,
-        "to": 75738,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.22",
-        "field": "priceKrw",
-        "from": 75738,
-        "to": 76092,
-        "source": "알리"
-      },
       {
         "at": "2026.12.07",
         "field": "priceKrw",
@@ -8116,6 +8074,13 @@
         "from": 89468,
         "to": 89365,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 89365,
+        "to": 89375,
+        "source": "알리"
       }
     ]
   },
