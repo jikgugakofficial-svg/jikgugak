@@ -40,7 +40,7 @@
       "source": "쿠팡"
     },
     "ali-baseus-bowie-mp1:domesticKrw": {
-      "at": "2026-12-26T01:47:49.521Z",
+      "at": "2026-12-27T23:16:40.350Z",
       "slug": "ali-baseus-bowie-mp1",
       "field": "domesticKrw",
       "recorded": 135900,
@@ -50,7 +50,7 @@
       "source": "쿠팡"
     },
     "amazon-sennheiser-momentum-4:domesticKrw": {
-      "at": "2026-12-26T09:05:45.859Z",
+      "at": "2026-12-27T23:17:04.356Z",
       "slug": "amazon-sennheiser-momentum-4",
       "field": "domesticKrw",
       "recorded": 300000,
@@ -80,5 +80,5 @@
       "source": "쿠팡"
     }
   },
-  "updatedAt": "2026-12-27T19:11:13.920Z"
+  "updatedAt": "2026-12-27T23:17:39.492Z"
 }

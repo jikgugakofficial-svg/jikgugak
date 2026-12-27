@@ -27,26 +27,27 @@
     },
     "ali-qcy-h3-anc-headphones": {
       "itemId": "1005012204345276",
-      "at": "2026-12-23T18:15:24.829Z",
-      "recordedKrw": 43506,
+      "at": "2026-12-27T23:17:36.305Z",
+      "recordedKrw": 43412,
       "found": true,
-      "apiPrice": 43412,
+      "apiPrice": 48321,
       "result": "applied"
     },
     "ali-xiaomi-smart-band-10-pro": {
       "itemId": "1005006405553471",
-      "at": "2026-12-23T18:15:25.854Z",
-      "recordedKrw": 102168,
+      "at": "2026-12-27T23:17:38.389Z",
+      "recordedKrw": 102051,
       "found": true,
-      "apiPrice": 102168,
-      "result": "same"
+      "apiPrice": 113277,
+      "result": "applied"
     },
     "ali-qcy-melobuds-n70": {
       "itemId": "1005009801120235",
-      "at": "2026-12-23T23:32:31.862Z",
-      "recordedKrw": 74806,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-27T23:17:39.098Z",
+      "recordedKrw": 74721,
+      "found": true,
+      "apiPrice": 74729,
+      "result": "applied"
     },
     "ali-edifier-m90-speaker": {
       "itemId": "1005011600003372",
@@ -398,5 +399,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-27T19:11:13.920Z"
+  "updatedAt": "2026-12-27T23:17:39.491Z"
 }
