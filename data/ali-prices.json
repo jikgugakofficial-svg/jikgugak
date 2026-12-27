@@ -312,25 +312,26 @@
     },
     "ali-fnirsi-dso-tc3": {
       "itemId": "1005005292253988",
-      "at": "2026-12-22T17:16:28.804Z",
-      "recordedKrw": 63567,
-      "found": false,
-      "note": "not_found"
+      "at": "2026-12-27T00:05:33.214Z",
+      "recordedKrw": 65989,
+      "found": true,
+      "apiPrice": 65996,
+      "result": "applied"
     },
     "ali-fnirsi-dso152": {
       "itemId": "1005008545098725",
-      "at": "2026-12-22T17:16:29.088Z",
-      "recordedKrw": 30544,
+      "at": "2026-12-27T00:05:36.012Z",
+      "recordedKrw": 33642,
       "found": true,
-      "apiPrice": 30531,
+      "apiPrice": 33645,
       "result": "applied"
     },
     "ali-ulanzi-ua20": {
       "itemId": "1005007519615764",
-      "at": "2026-12-22T22:29:57.812Z",
-      "recordedKrw": 58489,
+      "at": "2026-12-27T00:05:36.400Z",
+      "recordedKrw": 60887,
       "found": true,
-      "apiPrice": 58162,
+      "apiPrice": 60894,
       "result": "applied"
     },
     "ali-nitecore-ap01": {
@@ -396,5 +397,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-26T20:29:38.926Z"
+  "updatedAt": "2026-12-27T00:05:37.075Z"
 }

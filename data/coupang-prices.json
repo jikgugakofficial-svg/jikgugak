@@ -31,7 +31,7 @@
     "ali-ugreen-7in1-usbc-hub": {
       "productId": "6908511046",
       "keyword": "유그린 7in1 USB-C 허브",
-      "at": "2026-12-25T06:59:57.946Z",
+      "at": "2026-12-27T00:05:17.121Z",
       "recordedKrw": 59900,
       "found": true,
       "apiPrice": 59900,
@@ -42,7 +42,7 @@
     "ali-aula-f75-keyboard": {
       "productId": "8721422294",
       "keyword": "AULA F75 무선 기계식 키보드",
-      "at": "2026-12-25T07:00:01.986Z",
+      "at": "2026-12-27T00:05:21.402Z",
       "recordedKrw": 53900,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -50,7 +50,7 @@
     "ali-qcy-t13-earbuds": {
       "productId": "6572373138",
       "keyword": "QCY T13 무선 블루투스 이어폰",
-      "at": "2026-12-25T07:00:05.942Z",
+      "at": "2026-12-27T00:05:25.309Z",
       "recordedKrw": 21660,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -58,7 +58,7 @@
     "amazon-lego-10309-succulents": {
       "productId": "6498210958",
       "keyword": "레고 보태니컬 다육식물 10309",
-      "at": "2026-12-25T07:00:09.973Z",
+      "at": "2026-12-27T00:05:29.514Z",
       "recordedKrw": 64500,
       "found": true,
       "apiPrice": 64500,
@@ -517,7 +517,7 @@
     "amazon-sony-wf-1000xm5": {
       "productId": "8051760807",
       "keyword": "소니 WF-1000XM5 노이즈캔슬링 이어폰",
-      "at": "2026-12-24T23:48:31.555Z",
+      "at": "2026-12-27T00:04:33.077Z",
       "recordedKrw": 232940,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -525,7 +525,7 @@
     "amazon-logitech-g-pro-x-superlight-2": {
       "productId": "9606305559",
       "keyword": "로지텍 G PRO X 슈퍼라이트 2 무선 마우스",
-      "at": "2026-12-25T06:59:45.935Z",
+      "at": "2026-12-27T00:05:05.080Z",
       "recordedKrw": 140330,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -533,18 +533,18 @@
     "ali-moondrop-space-travel-2": {
       "productId": "9764598863",
       "keyword": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
-      "at": "2026-12-25T06:59:50.025Z",
+      "at": "2026-12-27T00:05:09.193Z",
       "recordedKrw": 62210,
       "found": false,
-      "note": "검색 상위 5개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "ali-redragon-k617-fizz": {
       "productId": "7795587320",
       "keyword": "레드드래곤 K617 피즈 60% 기계식 키보드",
-      "at": "2026-12-25T06:59:53.949Z",
+      "at": "2026-12-27T00:05:13.046Z",
       "recordedKrw": 70000,
       "found": false,
-      "note": "검색 상위 4개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 1개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     },
     "amazon-sony-wh-1000xm5": {
       "productId": "8879659697",
@@ -696,7 +696,7 @@
     "amazon-razer-huntsman-v3-pro-tkl": {
       "productId": "9689633221",
       "keyword": "레이저 헌츠맨 V3 프로 TKL 게이밍 키보드",
-      "at": "2026-12-25T06:59:17.969Z",
+      "at": "2026-12-27T00:04:37.138Z",
       "recordedKrw": 329000,
       "found": true,
       "apiPrice": 329000,
@@ -707,7 +707,7 @@
     "amazon-shure-mv7-plus-white": {
       "productId": "9720309396",
       "keyword": "슈어 MV7+ 팟캐스트 마이크",
-      "at": "2026-12-25T06:59:21.912Z",
+      "at": "2026-12-27T00:04:41.102Z",
       "recordedKrw": 495000,
       "found": false,
       "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
@@ -715,7 +715,7 @@
     "ali-sonoff-snzb-02d": {
       "productId": "8807347296",
       "keyword": "소노프 SNZB-02D 지그비 온습도 센서",
-      "at": "2026-12-25T06:59:25.930Z",
+      "at": "2026-12-27T00:04:45.109Z",
       "recordedKrw": 27900,
       "found": true,
       "apiPrice": 27900,
@@ -726,18 +726,18 @@
     "ali-kz-zs10-pro-x": {
       "productId": "8054846488",
       "keyword": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
-      "at": "2026-12-25T06:59:33.903Z",
-      "recordedKrw": 54900,
+      "at": "2026-12-27T00:04:53.056Z",
+      "recordedKrw": 51760,
       "found": true,
       "apiPrice": 51760,
       "isRocket": false,
-      "diff": -3140,
-      "result": "applied"
+      "diff": 0,
+      "result": "same"
     },
     "ali-trn-vx-pro-plus": {
       "productId": "8379294884",
       "keyword": "TRN VX Pro+ 8BA+1DD 하이브리드 유선 이어폰",
-      "at": "2026-12-25T06:59:37.927Z",
+      "at": "2026-12-27T00:04:57.119Z",
       "recordedKrw": 94800,
       "found": true,
       "apiPrice": 94800,
@@ -748,10 +748,13 @@
     "ali-qcy-crossky-c30s": {
       "productId": "8906816172",
       "keyword": "QCY 크로스키 C30S 오픈형 클립 이어폰",
-      "at": "2026-12-25T06:59:41.904Z",
+      "at": "2026-12-27T00:05:01.099Z",
       "recordedKrw": 65800,
-      "found": false,
-      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "found": true,
+      "apiPrice": 60100,
+      "isRocket": false,
+      "diff": -5700,
+      "result": "applied"
     },
     "amazon-beats-pill-2024-matte-black": {
       "productId": "9570716552",
@@ -1022,11 +1025,11 @@
     "ali-fnirsi-lpm-10a": {
       "productId": "9320461612",
       "keyword": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기",
-      "at": "2026-12-25T06:59:29.878Z",
+      "at": "2026-12-27T00:04:49.103Z",
       "recordedKrw": 86950,
       "found": false,
-      "note": "검색 상위 2개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
+      "note": "검색 상위 10개에 같은 상품 번호가 없어요. coupangKeyword 를 더 정확하게"
     }
   },
-  "updatedAt": "2026-12-26T20:29:35.714Z"
+  "updatedAt": "2026-12-27T00:05:33.212Z"
 }
