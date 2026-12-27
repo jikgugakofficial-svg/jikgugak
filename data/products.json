@@ -858,11 +858,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.12.25 쿠팡 자동",
+    "checkedAt": "2026.12.27 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 68340,
+    "domesticKrw": 68000,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -940,6 +940,13 @@
         "field": "domesticKrw",
         "from": 68540,
         "to": 68340,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "domesticKrw",
+        "from": 68340,
+        "to": 68000,
         "source": "쿠팡"
       }
     ]
@@ -6139,14 +6146,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-baseus-bowie-mh1",
     "domesticUrl": "https://link.coupang.com/a/iAjCVp61Zs",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4mvv0PPC9csy2RCzz21U3D6FIN60SceCatXdrTmeX6oiETm5cG5mYlGFSHDFjnHvWL6lbgKtj9EdKq7C84MIpgBPdB900HZShecjt9E7TlAhW8osaQ6FJtQlQRrBgaWiOg6dbftEJfF5sqdbC2H1ILhpsl08yAVxJZIKhSdhC6t8AVvepaJJsnS74gDuj69vZUcVUWVWWWGOBiLAD4J6QUdyPRTxVgmcRprFvr0os4UzWJpyCp5n77np9M8jn7aKIkuPS42G5odcB2Y9J2smIrameDdMrGB4zXuBInLDk1pVmYfDCnXQ0E23SjPmjIWr0u31ZwBXIYYfANuouDadMHE7XSMsG035YAs9niF6WesMUHlZ2o2yYY4fuoSAZJnj8OrJ35M9GSllW6G67rfLgg3iZXe6tjIsWkbQNqZcjXluhAbguTdOPWUsVj2iE4sNe3SNJ67PoBnkPcrcxlsL3WLnEqEXm2lND5IxRmV8ZghtgTTFzTXtC5eEnagH9NQXEM9TlHeXJ9NnlDVss8MlzEjxAYChw2bZze23K61gz6USlRYlaNBP6ZGoFqOHaHuW1mx8ya4WKXNob4NY2T5CThFEFuZjJEO69EV23OhTKPGoDOQuH9imkPdTCe23HWfugp1BLDdIzlKApyYWpf4MppqTaMRBKryMCXZe85HySLwvjxurhyICUvZulpiGY1Kg8YzPggso0A4Dq",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7d5801e4fc534bc2925f058a9f035971g.jpg",
     "name": "베이스어스 보위 MH1 노이즈캔슬링 헤드폰 (LDAC)",
     "category": "audio",
-    "priceKrw": 96062,
+    "priceKrw": 102096,
     "domesticKrw": 195500,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9257308613",
@@ -6171,34 +6178,6 @@
       "checkedAt": "2026.11.11"
     },
     "priceLog": [
-      {
-        "at": "2026.11.12",
-        "field": "priceKrw",
-        "from": 86445,
-        "to": 86074,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.13",
-        "field": "priceKrw",
-        "from": 86074,
-        "to": 85850,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.15",
-        "field": "priceKrw",
-        "from": 85850,
-        "to": 86036,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.17",
-        "field": "priceKrw",
-        "from": 86036,
-        "to": 86462,
-        "source": "알리"
-      },
       {
         "at": "2026.11.17",
         "field": "priceKrw",
@@ -6261,6 +6240,13 @@
         "from": 101903,
         "to": 96062,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 96062,
+        "to": 102096,
+        "source": "알리"
       }
     ]
   },
@@ -6629,14 +6615,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "slug": "ali-baseus-bowie-mc2-air",
     "domesticUrl": "https://link.coupang.com/a/iBYTJ0WdY4",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cmw60uOJpAqeUVXDbUeL1qHvdQeWl41L7J9jgxvoVM1R9UKRrh8QGFfHBBqdQtmWnpeCj02R0JNpBCr6mKkuXcVeuBmi1rMXY9U5GAcz8p08Y6tvms82Cp3rHA4q0Vx8lnVkZxGZwPX4iJ7W10HgPTHacHe1T4qgHwWblWy2ThjzG5we4U5aiTuHGQVUWxQb851chv3mHlQL6AP3H8cXYZozm6moOB8oW4AhYbkjbDV2Nj9AiBeaQLHahtIvOJNcCPp9THhjE0GUAKatsELtE00p4kCCRi73cJbHeOvT6HusBsZdK8ArShAvvIb99V4W2knlVNf4B6TNLfsnI5PwdDD3E8D9PcevmKVwOAOauwBUfl6BVkaZbuAvIULL456jZAusoeT0U5m6SCjXfhXK9Y358giPjm65fOoo6ZXvxlOuqSvCbyiDtKfExVWiNFfGU4ooK89yOL2ijSfDZ3cJOjjeBmPU4GihTz3357D0VYLV9xMP580h6FDEt9waUSfwEx7szJWLGepq4kmqjwnIoqwxKKPjRIfR0xtGVdV5tNQXXEffjmSKl9H7b5o1jbUlQFtM3o04vpSpu5yEnwddKaZYkpwCJcISk9DkXdARAvsSgsWWDnqqpmKyCOsRFtMJC2Q5LvNC5J2pCeev0I74qlJjkx0tB1tDj5ny3OEMdW9RrhSbA7IdfGafvkyW8vPHxdXLXHUEebxIQ8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb361503483724ba6af2f43c65fc618ccy.png",
     "name": "베이스어스 보위 MC2 에어 오픈형 이어클립 이어폰",
     "category": "audio",
-    "priceKrw": 41492,
+    "priceKrw": 46056,
     "domesticKrw": 68900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9685144131",
@@ -6661,27 +6647,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.22",
-        "field": "priceKrw",
-        "from": 37582,
-        "to": 37758,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.27",
-        "field": "priceKrw",
-        "from": 37758,
-        "to": 37884,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.05",
-        "field": "priceKrw",
-        "from": 37884,
-        "to": 40914,
-        "source": "알리"
-      },
       {
         "at": "2026.12.12",
         "field": "priceKrw",
@@ -6744,6 +6709,13 @@
         "from": 41539,
         "to": 41492,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 41492,
+        "to": 46056,
+        "source": "알리"
       }
     ]
   },
@@ -10214,13 +10186,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.27 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35682,
+    "priceKrw": 35687,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10246,13 +10218,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C40VK5WPZZYQxZGshAwR316frualU2ddDhAvjX7szeQ74WJhAk0jrkW3P3E59uURgbM7QLeQM5mu0W512R7im96H4cCi8lLj80ZK98z5yoVg9k3PqakdmUCYZ9B4BBMxQbZGr5XqPDinMGV0us7BTWgIMZRfYME5pFhU7yxipERLtvEX4iFlOSAmM3TtQfO8quUgKeYxLt3386JjqTNTZtghR663CZj3vxYS3dlHfTlLTPA39HcQ89r33ctpeP82BuEi7EVlmGKoSdxYnPISgcO1gOZhPdPuIqYyQzi7yLyVL7uT8MIcZBXx4KwpRsHidu4W7baJHTLAqlNXVwboHW5ObBRbDb7czporpQlO1pC1A8n1QSEuP3d4v8FPgMatOfmQLkNZS6wwf1TkprLz9ar000NnAdx1R5a7WzM0N6jbUKDZUEYRWljaJwKyCJYpgEPquov4OnzoBcyaaojXctt5JRKH32w0zFSAqnkBeNLXl3CFyN4V4RVOpEheT5FEW8DSffKp2O1gvhhUodCqCF5vFt36TJoZzF5GU8z9u63GY6VFLnLk2FsVY8gIn5FyqyzHpFmMCg3RKY0rWMCeebc79qxz37qdHZgN6e1phf9hSYgC7b0lIpp2BFggJnPXx1vkNri2qqQ8jOQTDdWL6fXb0GBl9O6dQn8EpMBIc4Ce0AkPkiQaAcNWZZQtMibVH4c10LlQ8SbpOo",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S37ceabd46b28429380f7687bee823493F.png",
     "priceLog": [
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 26896,
-        "to": 31078,
-        "source": "알리 제휴 API(매니저 오전)"
-      },
       {
         "at": "2026.12.12",
         "field": "priceKrw",
@@ -10315,6 +10280,13 @@
         "from": 35724,
         "to": 35682,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.27",
+        "field": "priceKrw",
+        "from": 35682,
+        "to": 35687,
+        "source": "알리"
       }
     ]
   },
