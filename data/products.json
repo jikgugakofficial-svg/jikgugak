@@ -4870,11 +4870,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 화면 매니저 오전(같음)",
+    "checkedAt": "2026.12.28 쿠팡 자동",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
-    "domesticKrw": 169000,
+    "domesticKrw": 164000,
     "domesticSource": "쿠팡 판매자(엑스나인), 화이트 스모크, 할인가, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0D8BZDPXB",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8350898413",
@@ -4933,6 +4933,13 @@
         "from": 169000,
         "to": 164000,
         "source": "쿠팡 화면(쿠폰 65,000원 할인, 매니저 저녁)"
+      },
+      {
+        "at": "2026.12.28",
+        "field": "domesticKrw",
+        "from": 169000,
+        "to": 164000,
+        "source": "쿠팡"
       }
     ]
   },
@@ -8225,14 +8232,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.28 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9555459833",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005260044338.html",
     "slug": "ali-sonoff-minir4",
     "domesticUrl": "https://link.coupang.com/a/iKe18gOkTs",
     "name": "소노프 MINIR4 와이파이 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 13613,
+    "priceKrw": 13615,
     "domesticKrw": 21870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8257,34 +8264,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmRhmDbtR7oO7Xwk1VN4s6tCtUkgVcjQ6AAlBPgoCe7oAtzJf4o8LwUdlbq2JRaZppBgvZFxHoSkAdTL6sTYmg5AjNuW2EXiTiTvPtZd5Y6zpa91E0F3X4eWhOjMhEo3nJMi8YgHq6fsRmmjiyEcmVb4L62xzlDWLUGsFvnpK4cTpPVOfM2z3Nlz6GhUJXQKtNvFoiX63nV1ErIBTvIriBWaJgW11pnNvM0jhr5zJKvphv8rL0TLgE1feibn1eQUHVscdPk2u6s3In4yof3hSyvPpfYTqv0yprtHrK44JY6F071jb9b5qk4hJc9c8llBgrrb2eWRZASICpy18gBecMk72ufLHWmyxPsrQ5mvNgf2hoR2qCdVV8WiVp4bAhlNLwLJQpAKPUzGpRg3CBPMetGrftSrOc2cdiZ0ag8nzJnLNIo1vd3wnyacquHK96ddOsoeGG9LY556i0iuYhwPobxkd1g9KcC4Tp9htmRP5KhvGBaDQQ4WET1RNjuwthKbTKuAZZ13TTX2hq9JLUaXse1c1Fvna9rxwdUNSCFJfyg4XXLz5CYZ7KWMBvUjBglIYZW5S9Mn2iGmlLgTUaUkJ7JgGn2AdhuATdBPYJycgeqQmsoD3FNDpeEUu2Vd2fzfDRNVFJXG2vD3X6O3hH0xh5Dy5bf9oKobd6Q8ubMo8tyDU6ThJECt29ksmNoIURhkw08EhyXYThKTN3",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S345b8c85e50f4f52b97ccb3be2bea0842.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 11330,
-        "to": 11344,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 11344,
-        "to": 11398,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 11398,
-        "to": 11409,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
-      {
-        "at": "2026.11.27",
-        "field": "priceKrw",
-        "from": 11409,
-        "to": 11378,
-        "source": "알리"
-      },
       {
         "at": "2026.12.07",
         "field": "priceKrw",
@@ -8347,6 +8326,13 @@
         "from": 13629,
         "to": 13613,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.28",
+        "field": "priceKrw",
+        "from": 13613,
+        "to": 13615,
+        "source": "알리"
       }
     ]
   },
