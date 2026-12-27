@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T01:21:28.778Z",
+ "at": "2026-12-27T00:56:38.580Z",
  "site": "https://www.jikgugak.com/",
  "index": {
   "checked": 128,
@@ -8,7 +8,8 @@
   "states": {
    "제출되고 색인이 생성되었습니다.": 1,
    "크롤링됨 - 현재 색인이 생성되지 않음": 77,
-   "Google에는 아직 알려지지 않은 URL입니다.": 50
+   "발견됨 - 현재 색인이 생성되지 않음": 35,
+   "Google에는 아직 알려지지 않은 URL입니다.": 15
   },
   "pages": [
    {
@@ -50,7 +51,7 @@
    {
     "path": "/domestic",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -164,7 +165,7 @@
    {
     "path": "/p/ali-edifier-evobuds",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -182,25 +183,25 @@
    {
     "path": "/p/ali-edifier-x3-pro",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-fnirsi-dso-tc3",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-fnirsi-dso152",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-fnirsi-lpm-10a",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -212,19 +213,19 @@
    {
     "path": "/p/ali-haylou-mori-pro",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-haylou-s40-anc",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-huion-inspiroy-2-m-h951p",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -248,7 +249,7 @@
    {
     "path": "/p/ali-magene-s3plus",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -266,13 +267,13 @@
    {
     "path": "/p/ali-nitecore-ap01",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-nitecore-edc37",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -332,13 +333,13 @@
    {
     "path": "/p/ali-sonoff-snzb-02d",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-sonoff-zbminir2",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -350,13 +351,13 @@
    {
     "path": "/p/ali-soundpeats-clip1",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-soundpeats-pop-clip2",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -368,7 +369,7 @@
    {
     "path": "/p/ali-trn-vx-pro-plus",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -392,25 +393,25 @@
    {
     "path": "/p/ali-ugreen-nexode-air-65w",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-ugreen-nexode-mini-100w-12000",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-ugreen-usbc-hdmi-capture-passthrough",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-ulanzi-ua20",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -422,13 +423,13 @@
    {
     "path": "/p/ali-xppen-deco-mini7-v2",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-xppen-star-g640",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -446,7 +447,7 @@
    {
     "path": "/p/amazon-apple-pencil-pro",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -488,13 +489,13 @@
    {
     "path": "/p/amazon-bose-qc-headphones",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/amazon-bose-qc-ultra-earbuds-2",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -542,7 +543,7 @@
    {
     "path": "/p/amazon-lego-10328-bouquet-of-roses",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -566,7 +567,7 @@
    {
     "path": "/p/amazon-marshall-emberton-3",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -674,7 +675,7 @@
    {
     "path": "/p/iherb-doctors-best-ala-600-180",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -692,13 +693,13 @@
    {
     "path": "/p/iherb-jarrow-fem-dophilus-5b-60",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
     "path": "/p/iherb-jarrow-ultra-boneup-240",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -710,7 +711,7 @@
    {
     "path": "/p/iherb-now-magnesium-caps-400-180",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -728,7 +729,7 @@
    {
     "path": "/p/iherb-now-sunflower-lecithin-powder-454g",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -746,7 +747,7 @@
    {
     "path": "/p/iherb-now-zinc-50-250",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -764,7 +765,7 @@
    {
     "path": "/p/iherb-sr-omega3-triple-180",
     "indexed": false,
-    "state": "Google에는 아직 알려지지 않은 URL입니다.",
+    "state": "발견됨 - 현재 색인이 생성되지 않음",
     "lastCrawl": ""
    },
    {
@@ -782,71 +783,71 @@
   ]
  },
  "search": {
-  "through": "2026-12-24",
+  "through": "2026-12-25",
   "weeks": [
    {
-    "from": "2026-10-30",
-    "to": "2026-11-05",
-    "clicks": 11,
+    "from": "2026-10-31",
+    "to": "2026-11-06",
+    "clicks": 10,
     "impressions": 126
    },
    {
-    "from": "2026-11-06",
-    "to": "2026-11-12",
-    "clicks": 4,
-    "impressions": 105
+    "from": "2026-11-07",
+    "to": "2026-11-13",
+    "clicks": 5,
+    "impressions": 109
    },
    {
-    "from": "2026-11-13",
-    "to": "2026-11-19",
-    "clicks": 2,
-    "impressions": 96
+    "from": "2026-11-14",
+    "to": "2026-11-20",
+    "clicks": 1,
+    "impressions": 88
    },
    {
-    "from": "2026-11-20",
-    "to": "2026-11-26",
-    "clicks": 0,
-    "impressions": 10
-   },
-   {
-    "from": "2026-11-27",
-    "to": "2026-12-03",
+    "from": "2026-11-21",
+    "to": "2026-11-27",
     "clicks": 0,
     "impressions": 3
    },
    {
-    "from": "2026-12-04",
-    "to": "2026-12-10",
+    "from": "2026-11-28",
+    "to": "2026-12-04",
     "clicks": 0,
     "impressions": 3
    },
    {
-    "from": "2026-12-11",
-    "to": "2026-12-17",
+    "from": "2026-12-05",
+    "to": "2026-12-11",
+    "clicks": 0,
+    "impressions": 3
+   },
+   {
+    "from": "2026-12-12",
+    "to": "2026-12-18",
     "clicks": 0,
     "impressions": 6
    },
    {
-    "from": "2026-12-18",
-    "to": "2026-12-24",
+    "from": "2026-12-19",
+    "to": "2026-12-25",
     "clicks": 0,
-    "impressions": 7
+    "impressions": 8
    }
   ],
   "queries28": [
    {
     "key": "직구",
     "clicks": 0,
-    "impressions": 9,
-    "position": 88
+    "impressions": 10,
+    "position": 87.7
    }
   ],
   "pages28": [
    {
     "key": "https://www.jikgugak.com/",
     "clicks": 0,
-    "impressions": 19,
-    "position": 57.2
+    "impressions": 20,
+    "position": 58.6
    },
    {
     "key": "https://www.jikgugak.com/p/iherb-cgn-lactobif-30-60",
@@ -896,6 +897,14 @@
    "unknown": 0,
    "checked": 128,
    "impressions7": 7,
+   "clicks7": 0
+  },
+  {
+   "day": "2026-12-27",
+   "indexed": 1,
+   "unknown": 0,
+   "checked": 128,
+   "impressions7": 8,
    "clicks7": 0
   }
  ]
