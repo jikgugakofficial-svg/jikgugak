@@ -74,11 +74,10 @@
     },
     "ali-baseus-inspire-xh1": {
       "itemId": "1005009462893635",
-      "at": "2026-12-23T23:32:33.945Z",
-      "recordedKrw": 187823,
-      "found": true,
-      "apiPrice": 207254,
-      "result": "applied"
+      "at": "2026-12-28T03:20:43.866Z",
+      "recordedKrw": 207254,
+      "found": false,
+      "note": "not_found"
     },
     "ali-moondrop-space-travel-2": {
       "itemId": "1005009402878815",
@@ -167,19 +166,18 @@
     },
     "ali-sonoff-snzb-02d": {
       "itemId": "1005005287154188",
-      "at": "2026-12-23T23:32:34.456Z",
-      "recordedKrw": 15123,
-      "found": true,
-      "apiPrice": 15088,
-      "result": "applied"
+      "at": "2026-12-28T03:20:45.703Z",
+      "recordedKrw": 15088,
+      "found": false,
+      "note": "not_found"
     },
     "ali-kz-zs10-pro-x": {
       "itemId": "1005006677926866",
-      "at": "2026-12-24T03:44:08.211Z",
-      "recordedKrw": 32852,
+      "at": "2026-12-28T03:20:45.998Z",
+      "recordedKrw": 32887,
       "found": true,
-      "apiPrice": 32887,
-      "result": "applied"
+      "apiPrice": 39429,
+      "result": "held"
     },
     "ali-trn-vx-pro-plus": {
       "itemId": "1005007347440400",
@@ -399,5 +397,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-27T23:17:39.491Z"
+  "updatedAt": "2026-12-28T03:20:46.383Z"
 }

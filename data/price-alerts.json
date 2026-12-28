@@ -78,7 +78,17 @@
       "change": "18%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
+    },
+    "ali-kz-zs10-pro-x:priceKrw": {
+      "at": "2026-12-28T03:20:46.383Z",
+      "slug": "ali-kz-zs10-pro-x",
+      "field": "priceKrw",
+      "recorded": 32887,
+      "api": 39429,
+      "change": "20%",
+      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
+      "source": "알리"
     }
   },
-  "updatedAt": "2026-12-27T23:17:39.492Z"
+  "updatedAt": "2026-12-28T03:20:46.383Z"
 }

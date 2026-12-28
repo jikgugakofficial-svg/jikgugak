@@ -5698,15 +5698,15 @@
       "model": "AeroClip",
       "cat": "audio",
       "why": "뽐뿌 알리뽐뿌 '[알리할인] 앤커 사운드코어 에어로 클립' 글(글 날짜 확인 못 함, 가격 생략)",
-      "at": "2026-12-23T02:56:17.735Z",
+      "at": "2026-12-28T03:19:11.982Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013218231757",
           "title": "Soundcore AeroClip 2 오픈형 클립형 이어버드, 장링허 추천, MFi 인증, Thus AI 칩, LDAC 고해상도 오디오, 무선",
-          "price": 321800,
-          "orders": 9,
+          "price": 322400,
+          "orders": 8,
           "rating": "20.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbbff1d54e2bd481bb278cb811ab938b6o.jpg",
           "url": "https://ko.aliexpress.com/item/1005013218231757.html"
@@ -5714,11 +5714,20 @@
         {
           "id": "1005013750624957",
           "title": "Anker Soundcore AeroClip 2 D1105 오픈형 클립형 블루투스 이어버드 Bluetooth 6.0 LDAC Hi-Res 32시간 재생 IP57 AI 선명한 통화",
-          "price": 308400,
+          "price": 309000,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se6df428aa0ff4a38928a4eeb40a77850h.jpg",
           "url": "https://ko.aliexpress.com/item/1005013750624957.html"
+        },
+        {
+          "id": "1005013847839121",
+          "title": "Soundcore A3388 Aeroclip - 클립형 스포츠 블루투스 이어버드(긴 배터리 수명)",
+          "price": 199400,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S68c568bd1112479589515324e8d79a9b1.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013847839121.html"
         }
       ],
       "coupang": []
@@ -5729,9 +5738,9 @@
       "model": "SonoFlow Pro",
       "cat": "audio",
       "why": "루리웹 옥션 원모어 소노플로우 프로 72,900원(국내 핫딜), 퀘이사존 HQ51 출시 뉴스. 등록 후보 SonoFlow(무印)와 다른 모델",
-      "at": "2026-12-23T02:56:22.115Z",
+      "at": "2026-12-28T03:19:15.906Z",
       "status": "none",
-      "coupangTop": 10,
+      "coupangTop": 9,
       "ali": [],
       "coupang": []
     },
@@ -5741,11 +5750,28 @@
       "model": "LP40",
       "cat": "audio",
       "why": "클리앙 알리 레노버 TWS LP40 10,785원(22.06.21). LP40 Pro·LP40s와 구분 필요, 오래된 근거 [근거 약함]",
-      "at": "2026-12-23T02:56:25.719Z",
-      "status": "none",
+      "at": "2026-12-28T03:19:19.961Z",
+      "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9407437611",
+          "name": "Lenovo LP40 이어폰 TWS 무선 Bluetooth 5.0 이어 버드베이스 터치 컨트롤 스테레오 소음 감소 긴 대기 원",
+          "price": 27900,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/jjL2MyDytZS3atnRjsGXSQSRdrSK9We2VJW54-Ph2CZMqZpIzQCRoT3tzuHIUZfH75JchaD8rv88PjHcrDtOjnUcYjJla9aWgiqwsIL6zQg2osl5Rbk9HU0HpU5C0NpXd5QPeYK0LKpZuEGNFi7lVgQLOb_AwOq7ovc893v42AlthPewm8RqL9XhjCqbmUeTs9rsZpgBZTN_vQImvOmdCCddpQqftauLmA_EwIcflWRi9p-D62yCB6KoPxEjD4Y4Nb0cQHiQ3BrTPxH-uHe10F0VIL_P4Wuxtky1J3n6006POZWpnrCA404XXrNC9zvC9WJChomS9Vy87Ozv2FxVtKQ4ASUKizk9fQFZJ-tJq-0EZU73HQKgA03-_TTAKIkYojUU5kQhQhR7593-au3_s0uwizr71eRt85W2-CLxs_TWfmH9OsUrcBtzs3vBRGMtoQlWoJHGa_i-EOsSj2taUfQDNHnN_TsBcQqMfUPNjoIqJLkS3vv79uKrts96s5qQsdn8BDXq5EmDb4xQzywZI1FThIOmpYa3PGfol6nmQA==",
+          "url": "https://www.coupang.com/vp/products/9407437611"
+        },
+        {
+          "id": "7208502189",
+          "name": "새로운 오리지널 레노버 LP40 TWS 무선 이어폰 블루투스 5.0 듀얼 스테레오 소음 감소베이스 터치 컨트롤 긴 대기 230mAH",
+          "price": 43700,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/T8bS3M2kkZesdYHmT6PRxaKjn8wpj6aC-Zbypen4cDBG87DIcD85QKooCXHUwjrwGL6VHyMHktp2vxyVTAdny080iICB8KyLUd4zEYZ_eBGuuM2n2E3gDQnLhtND69Dwl6Y9-sO5jzVTlM3fNzAx6q87JH5v0-UBu7kdPU2kVrr5CdN0FAhZy0IMOPovcSRN7njE6olr3sBjClnvVR_NmTeHvYboDrNbD_7LtF0SWseQYJ1PI_EbSNQmL-zqChzfzSQje_meoJujjXZNDO2ccFV8Rj8czi-9wzDAPGfA0RmXX6vB4BIjTfCZSC--cfJVEEIu9PHty0bSHlP3oOjO-h2wlrdD7OLpHFchmzjZj2JVzTj0Qwwkn-qnxKheE5Reoef7bIlGAyKn0hOUzTIf9AOOCLbSiO1h1OAhG7CM_miQJlT6NDHkI4uWGu8focQ0nE85Fm1deugelMO4p6sBeXbyRBCsY6I8Zz2IVroykpvUEWfUe4oiLURTZ2MjpDWJa-XjHcE2FDVuw8yUuhY0HcKWMKKAxf47J8knkiS3JnMp",
+          "url": "https://www.coupang.com/vp/products/7208502189"
+        }
+      ]
     },
     "Baseus Bowie H1i": {
       "q": "Baseus Bowie H1i",
@@ -5753,14 +5779,14 @@
       "model": "Bowie H1i",
       "cat": "audio",
       "why": "클리앙 3기기 리뷰에 베이서스 보위 H1i 알리 약 $29 구매(23.10.09)",
-      "at": "2026-12-23T02:56:30.225Z",
+      "at": "2026-12-28T03:19:24.139Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013509910401",
           "title": "BASEUS(BOWIE H1I)용 보관 세트: 외부 질감을 유지하고, 일상적인 피부 접촉으로 인해 발생할 수 있는 손상 가능성을 줄여줍니다.",
-          "price": 25100,
+          "price": 25150,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc6458f2628f54ebb9c2abf2bd51e0577j.jpg",
@@ -5773,7 +5799,7 @@
           "name": "베이스어스 Bowie H1i 무선 블루투스 이어폰 헤드셋",
           "price": 37200,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/cP66KXjTtTXQ6C0tcHoqEixPI38T67L4Zz38IZmcRZ24lstdW0WQpIhh24wuXh_gNcctHv3tDay1VGckQ3pRGRvImvAPy7nh6BKkQVh5HLEsFzRxkuo12Kwr0mxzD-sMXewlvQpxZkZc-AI_eiaug-XgTRXYwY3JaTmO3jB00tz2CtnnKitiP2GjlhHsBjKMReVPvrWBMYmrlSDkse6sD_9lMMuzPatAG8jsIzPJnvexwDwbC99hF4-1Sc0M4n5Q-4tx6KTKYQp1fjT7dtdOI_RM79YiBKRReNpQgKybRvXPnK2qyNRZyZ_efosR3FYfb9zaRGyfd-NIp3bRvU-xj6DkhaBSfdBIbzRdSnyn4x-4Dnlf9ImcptyBn9DX3QlqmpmcMfaBS4WC7LHT5OXqar8yQG8HraMW9Jjfww8McPPhXhS5y0P2PI_ZO9mN05S0PyPHRECdyL8uEumJ_6pkVtLtyqhnR5nZjx7XP222T8-qVfNL8mrPoadHQHgvI8a1Cln1YhLF4y-QBU7vzaoPFa_hWUd5xJk2pIIWi8W8iohzVg==",
+          "image": "https://ads-partners.coupang.com/image1/1MpD5H-BBiwdHB6a1EbXAOjqgtIbeAJmJPyKQG89-qErrx-kRhiVLkwnJB1Z4ee-eO0qOiIHnzdSw-LCeK8lU5jzLYTuMhjX1rmnhBMR67FzFGa7YdMzTkiOGrycTMmrC1frl6FVWqJpCm8QyXDhb6KvAtUlbK10-VSt1IBbDRbmHAPDrrhMwd9fL9CdlJpy1xV_DcdUBVxCwdBtKBEfqIlj6CaSKupEFN8UvC81aW0Q844VMN7-gAQunYmqQMvrUsMrTSDRFL3hx4utkmpTve3OvwG22h-LPu9I9QWC-Fl4kkIxB5Qx7Fizuk6lFyaEMna1b7PEZKQdjK5hQGzLy9K6UvKq3tRu8as1hyqXqDb7OPRtSsgj0j3D3Uvq2HSJaghS46lIXbEKKf2Hk8MuDPz4mkjvzyTAjEsTSTp7Q01X1Fbb3IOxUJHzhHUH6YIhUFtUVlaCWengJTMjjZ6JMQjlnW_2NqNZXqywEstaoFo0YFhuSLiyVboxo68ocettj-36tkZsqSFxxyuzJK5De-pAj23aA3wYkeEgKjh2qR6dkWA=",
           "url": "https://www.coupang.com/vp/products/7802230564"
         },
         {
@@ -5781,18 +5807,18 @@
           "name": "베이스어스 Bowie H1i 무선 블루투스 이어폰 헤드셋",
           "price": 54000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/run2bPnyvpemCoZkrp5t-99CRLda2-lYeYYw6yd02_0h5mJmrDOc0s6D0h5jk5t0A-qXhBaY5FJM4jlMPC4LAW41-rox6yAbDoBGrX69hLKta778j6kQ4gsm3z2GI5rmAOmYHtcxmYbC_dAUQwBAR-hS5UlNDubGeIRVYRWcANA_bhBjzpw7hms2Fxo2cM6m2bzhjwm-XXK9pBg3wLQ8qTxzyHvkDKwDRrk93l8YNWr1fYkflUsdHLgBo7TnO-Dx09LlVHZSE3Tk6lT2D1XzcRLZM5L2q8vdJmsURDqVE1iXiJRNsv6xk8MKdtDQCkeMQT0gK10f51T8pRxXbkx2ychr7JVVwuKIZUO04eqU03mqvg0JtHewSCpLFwUYGL1ZWzFSQLDik7P_3PQMZQfGwDyu_NV1witHnBabWsikgePY7yKibbO8xGXiT6KJ4muW-hgPRrw6inqyEgefLcIG-YF1n7g9aO2mUvVROLOOgU_MWyml8p-xu8mEHDoMlFRW6K930T4jKE9AxGNVjQ6GwapnbTkGgQTwO2QOWQ2RncMw13li",
+          "image": "https://ads-partners.coupang.com/image1/C4d3JoJ0Rdy2DZ0XC0W_czf-s9TbXmKw6VQ2fCoHu08yUi-A5_VtX2g97WrnKAMF2JxaLd-ivxYX551iiNX0qwevsQBI7QjknU9par2yOuh-aKmIltzoD34zmMX0deeU6zjbjowkS9IKLk5GJheyioPxD6P4lxTx6SwplnbC7x0neULZQ79-GWIrKcsDvM8Vr5V2cMeBJUWUTUCb1cO--t44aZiMU8FPGCK3zHlVaEVqdiamZXWmrUXG4VoAKQpFJBdqd3R5gKTNVbsm9b9TGeRgfGKz4v9dtqw31oOfmOpMgP2aNYFTiOeg_Xt88_5ZmpQoJYFj_2zaPQdMhpoGH6rNp1MvnlAhpC2bGuqYzO8OW-pgQsRcwFsOz3Ccuivf4EwkhnHvsQkNj9zmzRqJzFMUekIxDMFbBMieVoDTfKObVKLVY05pf2b4r6u6MdSzdSRUxKR5ZrLHyx7Z4LsIzADu0f7EEyj_wMF4eN6wNa6wiec7jWrVh5WnNfjSdhFw0jm2TVWGd5HtEeTVVCvYFO2ijPNZML0rGC4t1lOtSpR91A==",
           "url": "https://www.coupang.com/vp/products/7778546722"
         }
       ],
       "best": {
         "aliId": "1005013509910401",
         "coupangId": "7802230564",
-        "aliTotal": 25100,
+        "aliTotal": 25150,
         "coupangPrice": 37200,
         "verdict": "good",
-        "diff": 12100,
-        "pct": 33
+        "diff": 12050,
+        "pct": 32
       }
     },
     "Haylou Iron N1": {
@@ -5801,7 +5827,7 @@
       "model": "Iron N1",
       "cat": "it",
       "why": "아카라이브 핫딜 채널 HAYLOU IRON N1 스마트워치 알리 핫딜(글 날짜 확인 못 함, 가격 생략)",
-      "at": "2026-12-23T02:56:34.118Z",
+      "at": "2026-12-28T03:19:28.081Z",
       "status": "no_ali",
       "coupangTop": 1,
       "ali": [],
@@ -5809,9 +5835,9 @@
         {
           "id": "8983810345",
           "name": "Haylou IRON N1 MIL [ 2.13 스마트 워치 완전 방수 미군 규격 아웃도어 스포츠용",
-          "price": 137030,
+          "price": 164140,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/KSrD56uvvMH3LDn3KeveSeD7-UJSkCr4kd09d8rNVFw6XUjL2BifY190YpBeas-G8yZpPlboVJDjUeV96_2371o2CBqtIwWYZtJvWqX6BS3SMgjBQXUoz2IPz7hJGYWl2X3oSWgPSSOTKZ77w9-Zt6r5wL1flUJBzOOxBgUHw_JZRpNafNM7mgxLeoW9FXIHoI7cgxOTBGAbOxbPE-ATmiVqoPl7FpuU0M0VzRtygbsQNwU6WSI8LfurCAqXZ4J6AyvRetStCP7Cr4Emo5sAAyefsWXdqYVDCH1yO2fpATYSWKxS64mYGH8gsm15IZkqR1ToHHXKWo3cYnIuULw4uA2GyicP7OjfKg2RlytTI3viqAMsZnozHmasqkWZH7OupoOPe_BN3rfh-PucF0kqm-arrGTHGNEpg1oaQ0zi2A6pGy1n88VhIx31xhpOmybPac_3NLytfHgr2e77rP0dpJFki8jOrkyesx5_6y2YMA06pLyqFNW-SNMXcv_MuNntk3XXvNlObmcTKy3_WphZrTeugiKzjpmpQgj7R_r5H-Q=",
+          "image": "https://ads-partners.coupang.com/image1/SIMHQrooHYTvy-o9SAzJzHZZQhlACPOseTLnZC5tmPqnrw1iA1iGYek-tQJOKbI3lJw0RVNimo6hvF6jlf7PDtufzyBzoB1SbHrlgFoQvs-AA4EaXvuoKWMDJf7-Q48R9zdYrOIHMIAsud7lsi-8I-ecWDSYwqH61nO4PXK1LjK67AnLHmV5jRvuGXICHmsUfF8shESspXfc2ano024aFSVhnYa09OVtUywSfYQPbztq_eqS_XoT8QmD7yPRiTnfhQYBa3m_KqIpYhawNdXdqwo8WX1DEz_KA62owyvvimYJNrL92jAmujfyASlFnHp4ISOD9aeh1or_Y83Ki2KD-m31wcwLFtoVl71hjuBVuNmS1dbZTO4PR2hE91HqtdNJ4nQOKNFV1YNI5OnXbNSIqxbt6ET555EUMu80VuIJbDvnqblDph1hfpq85WtSXfzQq0z9RbxdqhBxLkpfeedquzOdWZF3ye26PDdwObn9QgvOKBsPeOIuhoFPrzQmAiE5i_FZi1-8P5lOmorO4XAgvoRAxt3djG9P-f4MtM50-K9B",
           "url": "https://www.coupang.com/vp/products/8983810345"
         }
       ]
@@ -5822,56 +5848,64 @@
       "model": "AM8",
       "cat": "audio",
       "why": "뽐뿌 알리뽐뿌 FIFINE K688·AM8·K669 마이크 특가 글(글 날짜 확인 못 함, 가격 생략). AM8T·RGB 색 버전 구분",
-      "at": "2026-12-23T10:55:11.805Z",
+      "at": "2026-12-28T03:19:32.039Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006033905180",
           "title": "터치 음소거 버튼, 헤드폰 잭, I/O 컨트롤, PC PS5/4 믹서, 게임용 마이크 Ampligame AM8이 포함된 FIFINE USB/XLR 다이나믹 마이크",
-          "price": 62700,
-          "orders": 1405,
-          "rating": "96.5%",
+          "price": 55450,
+          "orders": 1411,
+          "rating": "96.4%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6559e050d22e41059a8732bbc2bf3c90B.jpg",
           "url": "https://ko.aliexpress.com/item/1005006033905180.html"
         },
         {
           "id": "1005004828097942",
           "title": "FIFINE USB/XLR 동적 마이크, 터치 무음 버튼, 헤드폰 잭, I/O 제어, PC PS5/4 믹서, 게임 MIC Ampligame AM8",
-          "price": 64110,
-          "orders": 620,
-          "rating": "96.3%",
+          "price": 65567,
+          "orders": 613,
+          "rating": "96.1%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sef56889beea9414cbd1f139ba49e8bf4S.jpg",
           "url": "https://ko.aliexpress.com/item/1005004828097942.html"
         },
         {
           "id": "1005006459978710",
           "title": "FIFINE USB XLR 다이나믹 마이크, RGB 컨트롤, 헤드폰 잭, 음소거, PC 게임 녹음 스트리밍 AmpliGame-AM8 마이크",
-          "price": 77900,
-          "orders": 391,
-          "rating": "97.5%",
+          "price": 79500,
+          "orders": 390,
+          "rating": "97.7%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se3317d7ea3be4ac68666ab3bd8aa3803N.jpg",
           "url": "https://ko.aliexpress.com/item/1005006459978710.html"
         }
       ],
       "coupang": [
         {
+          "id": "7511694951",
+          "name": "FIFINE USB XLR 다이나믹 마이크 터치 음소거 단추 헤드폰 잭 IO 컨트롤 PC PS54 믹서용 게임용 마이크 앰플리게임 AM8",
+          "price": 70330,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/G1e_sdjimVDrBnAFGxFUal85Le2NYSvXsGbh_NNZGxAQhktsE7H_kBYsj0twjW0V4KD05ERGHphwLcZwgKJ2cXqJe9CWhPuj4yn1yzqbYhuXpi7JyCWtflzuOkRSZO54k2RG401QJwsOH2tOxRhamEW3rPsrZljakcRErFNJqgxRwAOTgG7OD8e2LWYSC3w4JJocOT5rh5_q7d_UDB2Y_TqTpGLtUCYwgr0xwn8WM55UGAXechnSE9Yir1NeNLsbSi0hV1ZFAqN5nQIRQsM4eQ_p1UFTcgy01nY0ea5BppwVpzm0v7wjWTaC1xl3OLWuEfum0ZepjuI0kFOnNkXv5Dr09nOOo1sMX36cJ4eWbZCyaw6NQJRBGvEH_jPC63N4HOLGDmlYc8tEYn736R4ox-jAhIGWQQA0-c_CKXLkUF3tMk7U0IaNSDQkoKdKqvC-GEi6co-htvHgqyiXFSazL4CRHQG_accLhum2mNrBqlQ5HX6aygR4NF1nvVTPGaa_agf_sGeCRxtsPQRTBTxnATiu1Nj-YPJOulJMmsmGJclOBRMq",
+          "url": "https://www.coupang.com/vp/products/7511694951"
+        },
+        {
           "id": "7914563459",
           "name": "FIFINE AM8 USB·XLR 다이나믹 마이크 터치 음소거 RGB 게이밍 스트리밍용",
           "price": 78100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/M8n9VUNheoN_-VkbM-KX_qADGgzsWGwKhVx1kUdrKA-7dwW_Yw0bC5L9pQaVg_e8mo2_SSKuk0_cqgr5GRIeeXB6bp8VFQiiXKnGSL5UffMS-FF3FGNh42w5Ax1Q8KRrgDF-T4XJfOOBg-VaNqbmtPiWS0UeiwVUmAfYMe9ePFMooMFGup1qipT_eAMu2zbp37BmPEnDvrR2Jy6phMMR_h7QRcCIWwYQ8iru3BODdfhb4ej0H88OPaFdAJP9gw6NeIjgJJNF8j-Ik8xo-EbWOK4O7WD_Onc54KmAn7p-1CXgdPLiBoX6E_6nC4UjNRmZkzsordSZqa1WbRXQZXx_kE4Sq_Gv5eqQtFOTHZ-xF1bjDu5ymT2vzNZruJPskb2zv_2jqknfgUXneKFLbzoDJ6TIz4jLEmHRxBVDGyF4dlvmA0FRmsInUb1Tk4c_AQ_mbneBvynzxHrzu_I2OkuzBo-Elh1Av5CLsd4xP7NEdmZoUJ2pAGxGIJFn8kejo28s4pCvNu43gEmSCqqTfiu0Nmha6OaLg23hsQqELj61hy2fKw==",
+          "image": "https://ads-partners.coupang.com/image1/URTiq05WZEM72JKIUXPFaNzAAe7ZV_vucztHiryv1GI6M9exldmirK3e8_7zafpHsnNXCehmIg2I6uDz93r02ARCfymvvmqk4I47YfHDj0Jfeal9EThPJsc6Y8j69xfA1X2EFxWNJj1ueMmtxWWQd3GNCTe-EucWkUJPahXBepvGsgZGlt85DY45OaYnO-YUKVxBa11XYYTjKPrVuS0X6nt-oGsPLrql4mq8nHhCyaJbtiun9S2CD-BVPsNtggFblFnycrRNLw0h_LgN10ZX4aZIrFDJYq3HGxaFf9GFucOKjzP-KPOanZ7GUrsKyQ7op9W4zXXj4H2j2d3xRTABPsiX1cAJiiEs_x9vQnB2dKbJNjyI_tpGuyH3LSDICUtWblHklG6aT8kv7ckkW_WdBgS7DFVhZWLpEO20JybUli7ycpDBS8OVUEJ7dKz3yeSr5HRGVBkonBx4n_AR2hcVSCmm_CNiAL9kMcTNWSK-F-A4_d491kSjf0FsXJuDSESUKfiIH0frW5WP9PTC-CjXZN5NQ_fq6R8zmQhHb1A5KryZIdM=",
           "url": "https://www.coupang.com/vp/products/7914563459"
         }
       ],
       "best": {
         "aliId": "1005006033905180",
-        "coupangId": "7914563459",
-        "aliTotal": 62700,
-        "coupangPrice": 78100,
-        "verdict": "meh",
-        "diff": 15400,
-        "pct": 20
+        "coupangId": "7511694951",
+        "aliTotal": 55450,
+        "coupangPrice": 70330,
+        "verdict": "good",
+        "diff": 14880,
+        "pct": 21
       }
     },
     "Fifine K669": {
@@ -5880,7 +5914,7 @@
       "model": "K669",
       "cat": "audio",
       "why": "뽐뿌 알리뽐뿌 FIFINE 마이크 특가 글 2건에 K669 반복 등장(글 날짜 확인 못 함, 가격 생략). K669B·K669 Pro와 구분",
-      "at": "2026-12-23T10:55:16.682Z",
+      "at": "2026-12-28T03:19:35.996Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -5890,7 +5924,7 @@
           "name": "FIFINE new K669 PC USB 콘덴서 마이크 K669B 화상회의 온라인수업 게임 유튜브 촬영",
           "price": 64900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/lntb-0QhHzSy5VGylr3byc9_BXryyCqfsOWTEylXxb-LQYi3BbwURNcod7ZpnDY7rgi9tcRD31BX99atfAIn7uY_srlmyxuBpGbDQegrMedWocqht5SYcer3_w3V7-1FgGpJwxWx5DZ3MSKoaeJVTy-JJ5a-QC35yBwPAAWglagnIt8f_E4eAXXcs3LUqxDJ0LgPP1vcmpG2G0zhXpK1kVxtJa24qzdYC8HktJyc4RAdLS_sHP3_oHvC2hs_yqOIv7zcrY8UEyRbzZHXn17Ds5bvHGN7mlsPXfNDlkJRyDBquQkRfmLsAop025Pvvw5_v74lH5SIYzWJPh1R2qCMPC4EJpGsYnS36om84QLRckGAEcd-nXFwemo4fHETCcvcqkXy1G6REEbZmRPGk0-nXQBwhvy5IlEq1MTzWh_TM6ezaTzNo_EzSqeqFUnnN-doHGCfKUwbjvG6kpKHPHgp52M8WQ3uidfr2mNGd5Kz7gJW53HhvaG4el_oQXARwipiQGI-suY_cY-BL1rmjUjCLoIt_ghlUKD_9B1OBlMC",
+          "image": "https://ads-partners.coupang.com/image1/eYBDCm2OpxW8-1Jweeu4NUS3828FFDz3cv8VMsYF_L99m31yUpbyhE47HrfIdoMFBF_W6J6plO-kcKj6lAd_cNsXAmph_orXuGG8gi2A-QRq98W_1Z_lD5P1l_WAA5b6bffXy1Kz7_Xfdjb7NGjOjxOhAsrAMsgn5Glej_wkmWlAEc9_xLXVSR4cprlXEB1hi4dBPYNZ2f3gsp6XoeLcXatcRTXMfaOLmTh4k09_-KO41D7zDjMUE-fvED9lkKiZwh-ehYJsX0E8kJlIhvnMh5obp5KBiSKpJ_OAp4jIz5xQjQBYYXUmxb12IGdrKUUMv5Fu2tta93Oc-cH5bWNGEcochwXCiCQ--MOZHdyphtBXZbT419nvu0rCoQ0cQlw5hrKnqwPfAT_HtYtQ3U7ZFu5PPrEBi8TIWlStuoySw4j9kOalSSJWb4lo2K0IwXExgDcRNtDEAAor_V3VXqHxR8SJO4J_eSREMTK2YyXt1DG-ZBZM4DdXwRkGWTeBMom_mTAClgTVN2DHN2MvA9lutGGPGB6LGMyPjcxgKLVKRw==",
           "url": "https://www.coupang.com/vp/products/196959340"
         }
       ]
@@ -5901,45 +5935,45 @@
       "model": "K688",
       "cat": "audio",
       "why": "뽐뿌 알리뽐뿌 FIFINE 마이크 특가 글 2건에 K688 다이나믹 마이크(글 날짜 확인 못 함, 가격 생략)",
-      "at": "2026-12-23T10:55:20.288Z",
+      "at": "2026-12-28T03:19:39.895Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005007635109339",
+          "id": "1005012736755524",
           "title": "실시간 모니터링 기능이 있는 FIFINE 녹음 XLR 다이나믹 마이크, PC용 게인 노브/터치 음소거 기능이 있는 USB 스트리밍 마이크, Mixer-K688",
-          "price": 52700,
-          "orders": 11409,
+          "price": 74500,
+          "orders": 1368,
           "rating": "98.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5e25ee02fe78484d8571da8a3333d554S.jpg",
-          "url": "https://ko.aliexpress.com/item/1005007635109339.html"
-        },
-        {
-          "id": "1005006007773971",
-          "title": "FIFINE USB XLR 다이나믹 마이크, 쇼크 마운트, 터치 음소거, 헤드폰 잭, 볼륨 컨트롤, PC 또는 사운드 카드 녹음용-K688",
-          "price": 45135,
-          "orders": 9490,
-          "rating": "96.7%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S77f8156595d04ea98253dad288d8f01fg.jpg",
-          "url": "https://ko.aliexpress.com/item/1005006007773971.html"
+          "url": "https://ko.aliexpress.com/item/1005012736755524.html"
         },
         {
           "id": "1005006756024756",
           "title": "실시간 모니터링 기능이 있는 FIFINE 녹음 XLR 다이나믹 마이크, PC용 게인 노브/터치 음소거 기능이 있는 USB 스트리밍 마이크, Mixer-K688",
-          "price": 66477,
-          "orders": 1171,
-          "rating": "96.7%",
+          "price": 66721,
+          "orders": 1215,
+          "rating": "96.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5e25ee02fe78484d8571da8a3333d554S.jpg",
           "url": "https://ko.aliexpress.com/item/1005006756024756.html"
+        },
+        {
+          "id": "1005006647167007",
+          "title": "실시간 모니터링 기능이 있는 FIFINE 녹음 XLR 다이나믹 마이크, PC용 게인 노브/터치 음소거 기능이 있는 USB 스트리밍 마이크, Mixer-K688",
+          "price": 87400,
+          "orders": 554,
+          "rating": "97.6%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S669ff1afeb114dfebe3407f57830a483j.jpg",
+          "url": "https://ko.aliexpress.com/item/1005006647167007.html"
         }
       ],
       "coupang": [
         {
           "id": "7952498374",
-          "name": "바이올린마이크 FIFINE USB XLR 다이나믹 마이크, 쇼크 마운트, 터치 음소거, 헤드폰 잭, 볼륨 컨트롤, PC 또는 사운드 카드 녹음용-K688",
-          "price": 62590,
+          "name": "FIFINE K688 USB XLR 다이나믹마이크 쇼크 마운트 터치 음소거 헤드폰잭 볼륨 컨트롤 PC 또는 사운드 카드 녹음용",
+          "price": 62120,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/ht42SfASaxvyQjshhk9f8kSkg0rCPTD7_vA0Bf6G_0lr5N5GHTTK_1LmIyf7xHhW6-D7xysKuj8us58Z0vhadrZdeZpVRh2ybKbAbGs-GDs6zppCgekrycIkTTrffnvKvXnLKBNjBQV93B-zBhEqeX4vZgaaZiMOvJtQzIyuysQooRo1lAHjm5fLUTmGRFXLhduz4TKTq7PZsRvOa7MIVahMRouZVbdF2Y0WpAIT_4seMA_3kFiQ0b2rg8_7LVPnfXji8uE2bSm2XdWbhqtmuAK4-7-cDrftKwIsIkf-wn75jPOVods7AW1DcTOGvIAm9t4zaWoSv7JBtk3NKeaolHdeFmnua5S2zZGb_ndVV2g4mxKj-6wL3vFPNoBxKdN65cOfgNOF6XsV0jfmOamZqzecE0Y0UDvoRv5Cbwi_6bFQ-CJK0mllDP5gxWd-3hk2iVQPjA3j8yq770mwdTrOfG2BpDSVylNB8tsiS1Ls_xORbRU8Fv2XxZvnj7YaalsY3vvbLPpFlZNXAInGrNO5_NZJyiW4UpZm-zASWoclwE_VaVm6",
+          "image": "https://ads-partners.coupang.com/image1/mcDnJdzSYpICqaXJmeWCnpQNzsh4GGT5pFeOKmuTmqUmOoYsk_6n9RRIa9xECi7B5Y6VZtcacBVDgWIB5vMUUlw6tdp417sCn3tcCuOH2L0vNic3Y6pkakDDT7jV0P0LPlBonegWieN-E4KCRjxHF1pVX0YIF6gjTJZXtHUehnie5pO6KSiFDRBdhkn_9iwrVbVmv9dKtpwWFH0nhav_oOGPAwHfXM1dfa02cHWwdTN9DN6ozjSRjIrqeuw-3TFaR6odyWUNamKcSmGLxHO1af0isv8ZjQS45NazqGqCl_ViYCtK51dUXENq1QClZXVGfeDwjRttkBVGocTypSQCeTcW15gWYNxbA7n2WSr2as8PZR1sfmwHaaS2PM_PWpwfVGJpnFrr-BornKtOAw65zx7PWA-IksW33JIJCokd7ivK_rbaBbdr2H4BPAka39EPD9oLKbXHkr-o6trZ5m1l8rzLb6CwJ8rIoHhj2qzDuLBFHSx5TlXCm-9y4c-FW9m0EsihpuebliqDZlE_KAdA-F_HeUm94_-J_hOqrJhsx-t6AY8=",
           "url": "https://www.coupang.com/vp/products/7952498374"
         },
         {
@@ -5947,18 +5981,26 @@
           "name": "FIFINE USBXLR XLR Skype Discord AmpliTank K688 팟캐스트 마이크 다이나믹 마이크 카디오이드 패턴 단일",
           "price": 63400,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Fukq3QBoHxR91Il2Fte6bkkI1jvdJPhl7HCo-FtgSZcB6dHTnKuAZ_4epPAAWQaHLRx2zV6Lqt03GH8OH268nApYeBKnBncVmxLAJWIRlqr5CnRfEFO00Qz6D0VAJExTCvDzAT5lurIfPQ-u2kIiU-muDKdmBS4IodDmL3_Exs4MLIe2CCICyrgNOx1wMzR61_v8RJuDcvpb_RA2gohko18aCMQqwkb4NMJVmwll6ko03uPmIAGecnn2GDPlu-3q-tMmgZGfkqJiaZbIKt9aAd-765-gl52sQeVwzUyAuWS6gtW2dADDVuwpqkurnJYrCKYuh5TcyH87l-H_yUwP5Rlna6n1MrHqYq1FHOvo4i5I649locYPU_GkjtH9CPdp3RFQLBqBlNdLcJXf_uPQU5B3w7qukTwGtSyCOIQeTiKtBQC9-UVv7cCxYglkI3DGMRd93-YtwUkvSxuFkavOr9sCsBLXEwXf-HN-oR8YObBRWnci5lCRgAFk59bfHcg1jTz7xMFFPTPim4kQHHW5l_2EMXsKZ-UPSaYZ94Yfa3imy60=",
+          "image": "https://ads-partners.coupang.com/image1/JiwuaIB7w5xOCvAdJuaYjjVnEWfs8HkoWlSSevTa1zYwMn15UzFWh4YkccLT984dcDIcPadWlet078b4gouG79EfUkPdZaDR0K1wUQIrF5lDdRlY9b-D8yXEysdMXudVxGhScusT6roWx03chkVD5Gx3_nH8c1k9mwO4mnF8JPycll-3_56PuUxc8YGqo-WrKwFNGsqolRPlQLPBBgDFBtbQ19_XwqB19YXGZy26PFA3v0hATOxMUutAfvrkHpVnGEWppkB4mt2vTaUYmbT16AugMWpt9GsgOm-REODW9rPyknOCZaTLlgcDUgsCzgQy8_mFTfJF0jmd8gcLZZc6ge8RM4lxb9GQLQFt6Rl4d7q_SKrlK8aIBahf9ouLg8IG_PKB3GbX2Md_B1WWUxVy81sl7sok1NlhpdtA8F2wqHAe0FpYf7GfTnAT-8cE4GEaK3kHecGxTqXG6Fd04SKMskaBsDSquf6zFLQ5ZFOHvEauQNnSbobM6m9y36X5hixFIqWr5Izx99U6sBsDoY_RksHg451isZ6G7xL-TzMQCC2DywSP",
+          "url": "https://www.coupang.com/vp/products/7952498374"
+        },
+        {
+          "id": "7952498374",
+          "name": "FIFINE K688 다이나믹 마이크 암이 충격 위한 모니터 음량조정 블랙",
+          "price": 68600,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/1oIO-gkLvjz1lgQl1guFJ1SdYmDMuNBeDJHiJr7ogBlRU4kpRl0ZnKLfelWVAl8x0VXNcbWaS6piaR5gJ84ZzWaBB4n7fZ18Q-EObuTy5w0UnkeqR-aZfo92n6Nyo_W6oB74hpjDzfehHZw_3RgoOIAZ4I05pS83gzXckOYc3zoGjjQdv7BhYuWg3E3o3_HSHhvSdEuM1O8_BZNjgWjuEHz-vE4y9w4iJLTgUa_suT_NVHTvXm5pxWtYlWSajhdrjV5f6uVZA6JbKst6mMHuKFAceXxd5arKUo3O8EdBNJa_9Ot0FByuHTsApffiXZ8RNn5OS7M8wJpx9BmK_XN94Ts0D2xgWq2xNpc_tYmQWYP3oomuq44SjWgoYgVf1BNTb_nlOwMi_ClL6uW-I8-u2-87mm5AUT8rkqGuxYRLQp698QrlxPO-FWHLStEAuZYwhOuJjEBi_By2eABp1IC-zoFs9QcPLrSoLaCOdEWES7-32V3PaRhdy_3lDrtieLOsLrW8xzEyQucT2CvLxHYwZZk0LUTmcJRsZ7TGXcWn7yp9PH5V",
           "url": "https://www.coupang.com/vp/products/7952498374"
         }
       ],
       "best": {
-        "aliId": "1005007635109339",
+        "aliId": "1005012736755524",
         "coupangId": "7952498374",
-        "aliTotal": 52700,
-        "coupangPrice": 62590,
-        "verdict": "meh",
-        "diff": 9890,
-        "pct": 16
+        "aliTotal": 74500,
+        "coupangPrice": 62120,
+        "verdict": "bad",
+        "diff": -12380,
+        "pct": -20
       }
     },
     "UGREEN Nexode 160W GaN": {
@@ -7055,5 +7097,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-27T23:16:36.642Z"
+  "updatedAt": "2026-12-28T03:19:43.881Z"
 }
