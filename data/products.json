@@ -7563,12 +7563,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 자동",
+    "checkedAt": "2026.12.28 알리 자동",
     "slug": "ali-trn-vx-pro-plus",
     "domesticUrl": "https://link.coupang.com/a/iIA5c7AhmC",
     "name": "TRN VX Pro+ 8BA+1DD 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 46312,
+    "priceKrw": 46363,
     "domesticKrw": 94800,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8379294884",
@@ -7595,13 +7595,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cne436PtYBWz7qihgBioJfgpWOeGK3LP0iTn8mxCy6bR2TvzzuGWM7q2HC2Nu7PCHoGR1hbZNRhpk7GNiln3G5fyaZJzUHxS5DwJWg8t5LIjhJFaNuWdKXdOUyssmVVmoq2CR4lnDbq5198ACcO46TRXxB2bazcs17LvgkJbleH4hSH9mY2oEhs9Z15MBQo0hTS6Oj1kIyOmOUXNn8isBzokXyvWfc3YibRkr6EZqyUSQzalRB4E3nhARTAJtV0HjcktZtg543KnScMXf23nETTwyDr5QVAq9EKLRHaskKk501Ie15voIxOL1oJjxTioU15HOrXmxkmS0MSXPzh5f3E86IhDt677goA1dAqKj5z9Abw8pNJL35Iks7OVmpNG9WtV7z26H3aC4F4TLnUN0dMQUAbNxloqN7G96KHYRz9P4heUwUyAPnvkPOqolcg19wKe8kSELPtRz4gPowVUPsBwPVl2EQYsydA50NLL6ZpETfHyyqVHYWn3bC70kqnbnmtZ3aQAFPsgnghfMhFYj9K9g7s8BY31PGwLsZLdCL7ak1hkE1yspLmUwYfeNJDwG5jXCu0tcsJXeaQBR7IyteU0EqQV4zWpKcIgeRgX63vrLzMvUPGty00yl8XpjibQgwGSnclUY2478OTB18o8kIL6HSrHPPTa8yqT7O0tDVBpBUCzezAKQU73VWVYuUPc1zL6cc5plttew4",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S84bc544faae04a55897cbeb284bc6f6at.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.28",
-        "field": "priceKrw",
-        "from": 46689,
-        "to": 46563,
-        "source": "알리"
-      },
       {
         "at": "2026.12.06",
         "field": "priceKrw",
@@ -7664,6 +7657,13 @@
         "from": 46365,
         "to": 46312,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.28",
+        "field": "priceKrw",
+        "from": 46312,
+        "to": 46363,
+        "source": "알리"
       }
     ]
   },
@@ -7675,12 +7675,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 쿠팡 자동",
+    "checkedAt": "2026.12.28 알리 자동",
     "slug": "ali-qcy-crossky-c30s",
     "domesticUrl": "https://link.coupang.com/a/iIA5dcg3wa",
     "name": "QCY 크로스키 C30S 오픈형 클립 이어폰",
     "category": "audio",
-    "priceKrw": 39418,
+    "priceKrw": 42040,
     "domesticKrw": 60100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8906816172",
@@ -7707,13 +7707,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C40nmX0mJrVoajQnFSIbmEds8wMxhXApBDhBaBPYzIfnWvrcA1A9afSYsL9oY758Za3bBYDdoxgfPyZle5SmgjlI6GOagRT16hLs1O755S9PNrjGvhwjabdPnXqTQP9335Iy3sU8Oto8TgEETNF5gBz85THWBBtgfixEZrDkozYOzEZzkX3jwIWyEVymPXw8RhuHa4mbzwUIoFfFr3CbePHCxnCyuIUvF58vU7v8BNNqghFS6oTOYqJ6KS2vfl9Zn1vu8yS8XZkDBep7pkCHfb0qasEziKLs8GxXXvMjfEzv0JpH2gqMKJsOimc5bV4UEmqKvPO7MVI2YpFkiDEDCJOUeCu3szDIgUgcsNasp8xdP0K2etc9yhSLZDsbJdHdXw8vR1AGdmOMPSodXLJxISfYMSvswlcJrzHVcFCp36Y8nMCwMaYrMd3xxA2VQRX5XaHtZ5s8YeZLpM4q47jEOoGhCWT00FDpQsrszAOdMC8S8W4ZXFVXnpGsWfFYOzAXwxqUSXZXIO0gyoUgo0x5JhRkMKziXZ19MKpYESdm8BB5ew8FtfVwZZJKQW7aM8lr7sXWFVZH6jqKaunWLMqQDonn8jhxhq7SAvsYqSW1nyo7dMhLUMtDcUe6KpsCShwSnabuvyGBjxnXhQd1CLzqlZufdrsVYeee5ubwdkf5uXdYiEyVv1mvX5V1VaVq3ZgGx8nl1loNb7ns8D",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S68bfc88c9db94ebe83f876ae56909af3A.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 41989,
-        "to": 41707,
-        "source": "알리"
-      },
       {
         "at": "2026.11.23",
         "field": "priceKrw",
@@ -7776,6 +7769,13 @@
         "from": 65800,
         "to": 60100,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.28",
+        "field": "priceKrw",
+        "from": 39418,
+        "to": 42040,
+        "source": "알리"
       }
     ]
   },
@@ -8700,13 +8700,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 저녁",
+    "checkedAt": "2026.12.28 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9780240425",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007443357573.html",
     "slug": "ali-ugreen-nexode-mini-100w-12000",
     "name": "유그린 넥소드 미니 100W 보조배터리 12000mAh",
     "category": "it",
-    "priceKrw": 96240,
+    "priceKrw": 96347,
     "domesticKrw": 111900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8734,13 +8734,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4sog3Q1uDyMKULdB6H5ZYfp1MNknIRvtRLbygo3GJ5Ip6UjsAzSerxgag3lxKO7UsHyE5AkoCELqQqEPhiY7Q2OU3BezE4qFm6LNYWKn1WmWrJ5fEq9lg9mSSBjfsFDs787Nj2ayklFS0iZTErbhc2O6JhlgKDudi6dA91qFdmkdTxVtuA3ruJzMSynCtlTdDGX792L3EiLkxAqk3vOLQzjYg0QLSdMG0n4btBoLvZDD1NVIkpEFfbmSqH8VqmOJyqjIjo1opPsYQEbV85i0Rt0j3RqiAyj3pwTC3izD2uLPf5wOJX9rFcjJ1BwzAR8DxtJ2oPY1pmq8iloi5KmqptJNAIHUIiA8yd8WngjT1gnvIn51lTemS1ith9P2PirYo8a1nHEkgC0w6y779xrRfwAKJtgFiYnIM1prZCkv461pusxGhKSzeqkBHqiKEihSMTbmJBLmbVEk8fmissO7HUTzbG2FRugpnxvaWIkogXm3ZltNIZrBAugOHkShqI64mjdj5qJZ9qsOd7JA8aZV30CWP9dlZ7aGYrCnFRRV5Y9mcjIBM3MQvjjn3r0B8oQQZKEsoTPzuO1zf5Uw5slSQOrbbpgiPQY9YsmYuYKh0zxKAuo5DNxeawEHBJAG9nzxBnQyql4NYIui5dX2GZio0ARqkt6lxZeM5X1FMEk2otRMGyZSbTeYOq9HoH1eKqq2aawTkLtsWtPWM",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc7e305417c2b45d0ae4b53fc33743569t.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.23",
-        "field": "priceKrw",
-        "from": 75197,
-        "to": 75719,
-        "source": "알리"
-      },
       {
         "at": "2026.11.28",
         "field": "priceKrw",
@@ -8803,6 +8796,13 @@
         "from": 77078,
         "to": 96240,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2026.12.28",
+        "field": "priceKrw",
+        "from": 96240,
+        "to": 96347,
+        "source": "알리"
       }
     ]
   },
