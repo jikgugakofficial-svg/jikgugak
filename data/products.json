@@ -858,11 +858,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9BNa5A",
     "sample": false,
-    "checkedAt": "2026.12.27 쿠팡 자동",
+    "checkedAt": "2026.12.29 쿠팡 자동",
     "slug": "amazon-lego-10280-flower-bouquet",
     "name": "레고 보태니컬 플라워 부케 10280",
     "category": "toy",
-    "domesticKrw": 68000,
+    "domesticKrw": 71340,
     "domesticSource": "쿠팡, 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B08HW1L75J",
     "risks": [
@@ -947,6 +947,13 @@
         "field": "domesticKrw",
         "from": 68340,
         "to": 68000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "domesticKrw",
+        "from": 68000,
+        "to": 71340,
         "source": "쿠팡"
       }
     ]
@@ -1453,12 +1460,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 쿠팡 자동",
+    "checkedAt": "2026.12.29 쿠팡 자동",
     "slug": "amazon-sennheiser-hd600",
     "name": "젠하이저 HD 600 오픈형 헤드폰",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(10.22 확인)",
-    "domesticKrw": 325300,
+    "domesticKrw": 314800,
     "domesticSource": "쿠팡 일반판매가, 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynCantMWq",
     "buyUrl": "https://www.amazon.com/dp/B00004SY4H",
@@ -1483,13 +1490,6 @@
       "checkedAt": "2026.11.02"
     },
     "priceLog": [
-      {
-        "at": "2026.11.14",
-        "field": "domesticKrw",
-        "from": 313970,
-        "to": 349000,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "domesticKrw",
@@ -1551,6 +1551,13 @@
         "field": "domesticKrw",
         "from": 314000,
         "to": 325300,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "domesticKrw",
+        "from": 325300,
+        "to": 314800,
         "source": "쿠팡"
       }
     ]
@@ -7028,12 +7035,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 쿠팡 자동",
+    "checkedAt": "2026.12.29 알리 자동",
     "slug": "ali-kz-zsn-pro-2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD7XW8W",
     "name": "KZ ZSN Pro 2 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 21711,
+    "priceKrw": 21710,
     "domesticKrw": 28500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8502968328",
@@ -7061,13 +7068,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dAoFgA2noAoGy6x2X4FfWfxZvKufh99pJcFD3AWRk48tCjbOcRbgLfEYqCDzcTnf3EOvoN60Wjrg2E2wYmXp1SoXv5t7GY5KkiDDZ97OZcKWRxs6cmNIKbU0qzXsvT0G00z5zxWKuT6OSCqDANNKPYiIejghKElRb2nkNQwZKaNUVN28CfHxIlxAVma5GpjV1Vlze4Vlt6dmFRM3WNcy3C56RiRFiD3cecyQX4pBRdjOCGHffT9GjeQvMCrXN5tWQ6w39YVxDRbsvqkhnVkWL9LgIs1bDBTljryrsNKYQOdOEZjXeH3cqGh14ZAFhAUHAm6awZfRlJjojtRpzO3FiWkgx2CKHF0mYIkGZFOPqPaEvwcjYczZwyHLTOB5NMSrs6wAL3wcnovqICCnFtiN0mokNeVce3840R8kv5ekef6S2OBFv1KELF8aVVIEbnnUIWcrSXwpsxnRpfutkPmyvCvSu7AWh7pZ2hUDYUNHnwhMezNQQha9Jcnm5J6GtIoOEOcwo4cqP7Q1qFQZQ4BiNePuKeZGS5yv3i9hrhPOHIZg69XoP7MZEs7yv4VAHjwDqVaybqtIjgBVOTbHKydLD2D04jTQM4cgYE1vvrw0T8Cy64u9LMaHBRIADpbPqJVVkb7b6m9OPFI89isSvfmlcq9dOrynS4LBCwvyTibCLmU1rtgLM3Qt2MxVbg9eH8uxyIl3txLvC2uM",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3610354feb7b4edd972e176f6bbfb3dct.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 18009,
-        "to": 18225,
-        "source": "알리"
-      },
       {
         "at": "2026.12.07",
         "field": "priceKrw",
@@ -7130,6 +7130,13 @@
         "from": 28560,
         "to": 28500,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "priceKrw",
+        "from": 21711,
+        "to": 21710,
+        "source": "알리"
       }
     ]
   },
@@ -8387,13 +8394,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.25 알리 자동",
+    "checkedAt": "2026.12.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9319489567",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007783265126.html",
     "slug": "ali-sonoff-zbminir2",
     "name": "소노프 ZBMINIR2 지그비 스마트 스위치 모듈",
     "category": "it",
-    "priceKrw": 13600,
+    "priceKrw": 13574,
     "domesticKrw": 29100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8421,13 +8428,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoUtxY0NK1OISUj3Azos9uqkHu6ahDe5DRFka7wOqLukbB2vf5bc2XzT6KVkLPJTrWOTYV44rTCS2l4HBGCsXQe23bpsPcs9JImt11sah4mRiEr1A3aNE7QVlpnA4DAEuqn7dYZ82NpPhIaVBWsZBexR0AdZbuDZ3DcKaJBuQbZd2X457CBdECNIR3ufcmwxiz631mZ77uoHEC3lx8HuV3eVYtL0uzmo9ql6YSyywpGaIo6rzPCz7KfgfzGDgFYslO5ShaRHEcnVc96GcyprbZlMrdVACIQmNindoLvjLO9egGwLd29guf1LoOmwJgqfv86kzorcvkWmaJEiCqiD5CndJ2h60PQQZOWVwVIgy6ABzfcN8ShvmuPaHOBTvym5sHhOHCJryM1VtkXhWzaGW8VCX96QC1PAgANRH9bXsf0deAmQbqwBTY4eqerHA5twHqi3ZDPf6J0RyH6AVLJ0Nx32h69ZbNwQ9kaxErLg76601E5l48xgVmsQ4c9G71IQWzcnqPdFvIzY8ZKkWOedWw0Zf6CItcoOAJMV4sjctxcSSGNmisgJ2FQeaesZsg2krC6wzB8wWxiozdYQMzkqgm4Vo9mZkXilLOy8DaQbHKIc0y1TLfqhZyrB6CzuYo9ZHQBYVAXI42Dj3hBPpZ1yXw8DdQHNPleGZf48DJSAQXmaGK8uWY6NSP6ls3Yiulv86mklrziG7CxxY1",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7db5098500284affa29cec54eaf1ae1do.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 10140,
-        "to": 10211,
-        "source": "알리"
-      },
       {
         "at": "2026.11.29",
         "field": "priceKrw",
@@ -8489,6 +8489,13 @@
         "field": "priceKrw",
         "from": 13646,
         "to": 13600,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "priceKrw",
+        "from": 13600,
+        "to": 13574,
         "source": "알리"
       }
     ]
@@ -8793,13 +8800,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.25 알리 자동",
+    "checkedAt": "2026.12.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9543665355",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005008524813010.html",
     "slug": "ali-edifier-x3-pro",
     "name": "에디파이어 X3 Pro 노이즈캔슬링 무선 이어폰",
     "category": "audio",
-    "priceKrw": 32988,
+    "priceKrw": 32926,
     "domesticKrw": 43900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8825,13 +8832,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4LnCBpxs5ROQ5z9lAnan603YbajV0TeTtSJTTIqdrcIbdT0dhUy9zH53OZSzFtVexB2cvcDXzQdyLIQIwnKhvGQuPYAYTp1Jvtj4rlYAiXvicEso21NhVuRNaJqK775SHvlZ5VxvHNtjnQG6bsnMMYEWtwv64X0BIlGTVk6V4fRdUzGykPwNff8y6i2jGT5QJUGDr1YTfy5creQ8DvU4A6j2oOKqVtEfGDbBugiTAqQjOBb2y2spI8lGdJX8XLceaZAzJOQjmt8bR8JFnpScqi9Z7x9yDc2vsEVCEm17XD5nWsXMP8WPfqR2bXyNgGkTjoeLz5Gq6ZG12fdpWGLzTx8sju7fMNkR5oTEpOkjnC6nGxuO3OEvQzufuo9KM2NkFTGkUMCLsxhFgqhkglyzSlyxO030jLGDZXPAaLqUD9ZDOGIjRsFlXnqQEcUERFPoLcFrR8sCakyc1sbbON4K8523fEOCqprsxD4MQluJ6ovJg8Tj8fX2CVKXpJIROYWtXxnXM0bZClbMaoaBQd3CGAv3ol4ZPVT7vsKGV03AibKNUYYrkwF2i0tDnQ2x4BnQFqAMhv5H2GiSz9PwODPhaqHVN2tfpHIow9E3fdrhPRb0j9MYTuekleRI70WsPPbigqxcCmuLz2PjS9oRBMke3MM83n5hLs1ATy2BSjpwSVpAqyxAex71ZpSh0fDd4B1sergpNrKWJuG2c",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd7ce0631c4b04d72945adb78754802caA.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 32475,
-        "to": 32529,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -8893,6 +8893,13 @@
         "field": "priceKrw",
         "from": 33025,
         "to": 32988,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "priceKrw",
+        "from": 32988,
+        "to": 32926,
         "source": "알리"
       }
     ]
