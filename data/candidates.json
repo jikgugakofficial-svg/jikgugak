@@ -47,16 +47,16 @@
       "model": "G Pro X Superlight 2",
       "cat": "it",
       "why": "퀘이사존 알리 직구 핫딜 반복(2025.12·2026.03 약 9.9만 원대), 국내 정발가 16.7만 원대(2026.06 핫딜 글)라 차이 큼",
-      "at": "2026-12-24T03:42:48.172Z",
+      "at": "2026-12-29T13:58:26.671Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005006918193827",
           "title": "Logitech G PRO X SUPERLIGHT 2 무선 게이밍 마우스, 프로그래밍 가능한 버튼 5개, 44k DPI 센서, 8kHz 반복을 갖춘 60g 프로급 마우스",
-          "price": 141378,
-          "orders": 462,
-          "rating": "99.0%",
+          "price": 141372,
+          "orders": 460,
+          "rating": "98.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S89924b6525a54516965e14ab00b79783P.jpg",
           "url": "https://ko.aliexpress.com/item/1005006918193827.html"
         },
@@ -64,7 +64,7 @@
           "id": "1005006686564952",
           "title": "Logitech G PRO X Superlight 2 마우스 사이드 키 마이크로 스위치 메인 보드 회로 기판 케이블 용 기존 새 마우스 유연한 케이블",
           "price": 9430,
-          "orders": 44,
+          "orders": 43,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3a0d75e766784a76b8766dfbbef7a69dp.jpg",
           "url": "https://ko.aliexpress.com/item/1005006686564952.html"
@@ -73,7 +73,7 @@
           "id": "1005008587312345",
           "title": "Logitech G Pro X Superlight 2 및 2 DEX 마우스 버튼 수리 액세서리 마이크로 스위치 어셈블리 소형 플레이트 수리에 적합한 1Pcs",
           "price": 8430,
-          "orders": 35,
+          "orders": 38,
           "rating": "95.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S69b1c368d9d14fe6affdd97fec484647u.jpg",
           "url": "https://ko.aliexpress.com/item/1005008587312345.html"
@@ -87,7 +87,7 @@
       "model": "Nexode 65W",
       "cat": "it",
       "why": "퀘이사존 2026.05 알리 핫딜 조회 1.4만·댓글 23(2025.07에도 같은 계열 글), 포트·디자인 변형 있음",
-      "at": "2026-12-24T03:42:52.094Z",
+      "at": "2026-12-29T13:58:31.051Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -99,7 +99,7 @@
       "model": "MeloBuds N70",
       "cat": "audio",
       "why": "클리앙 P31i 글 댓글에서 QCY 대표 비교 모델로 언급(성능은 QCY 우세 평)",
-      "at": "2026-12-24T03:43:00.124Z",
+      "at": "2026-12-29T13:58:38.981Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -111,10 +111,20 @@
       "model": "M90",
       "cat": "audio",
       "why": "퀘이사존 2026.06 알리 공구 21종에 포함($91.94), 바이앰프 2.0 스피커",
-      "at": "2026-12-24T03:42:56.481Z",
-      "status": "none",
+      "at": "2026-12-29T13:58:35.022Z",
+      "status": "no_coupang",
       "coupangTop": 10,
-      "ali": [],
+      "ali": [
+        {
+          "id": "1005011600003372",
+          "title": "에디파이어 Edifier M90 바이앰프 2.0 스피커 컴팩트 디자인 블루투스 V6.0 LDAC 하이 레졸루션 오디오 무선 스피커 (리모컨 포함) 100W RMS",
+          "price": 193676,
+          "orders": 3943,
+          "rating": "98.4%",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sde4c458cda2049de80f1e965e5dcc502Q.png",
+          "url": "https://ko.aliexpress.com/item/1005011600003372.html"
+        }
+      ],
       "coupang": []
     },
     "Soundcore Liberty 4 Pro": {
@@ -123,7 +133,7 @@
       "model": "Liberty 4 Pro",
       "cat": "audio",
       "why": "퀘이사존 2024.11 알리 $67 핫딜(정발 대기 의견 다수), 구형이라 후순위",
-      "at": "2026-12-24T03:43:04.158Z",
+      "at": "2026-12-29T13:58:42.992Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -131,9 +141,9 @@
         {
           "id": "9820046976",
           "name": "Anker Soundcore Liberty 4 Pro(Bluetooth 5.3) 3.5  A.C.A.A 4.0  & [캐널형 완전 무선",
-          "price": 171210,
+          "price": 170830,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/Y0eCVs61y4toc7qXY4-e-H9BzAYSDX5Oe83D5mPSnh-B4fTPZbrh35CrmgFjBZxShwxzjrqBlqVYv7QAwltcxyKGsJEhnYshremhXanJqqLTPXYcUn3Cz29RBNm9JPo1_mw0qpPT9TJjo6pmdPdBu4nmNJoP8TZ6qAYmHJ5oG5pJJ7UMKWx9bJUZd6hmx4bTUMV8ftyILyL7bHmpm7G5rpEY1bCXhPFiAe3QjjG27WtY1P2hB3pvbGXwnpZgsEKCXubSR7IyDECLqnsxbFG3_cN_VeEwdW3DjcKDZNIQM4sxm-RpBrjVuQ43QEtco4ou9l2GsKwkWs7vk3_2GvdBSa16VS-e9anxPg0TkujSNHQ3KV_LLn5DZ8aPIVJqAqIEz9eVXv7fX-5ewSCq_9Xq1Y6sNBpdyew22ooO1I3ssR74A3oqerxoZ27wAaVQbx3_1tRhZfyiXaxV98rYMX5XPLX1eqRv2B22cGlqOrnUIuMSoe4eOY10-yCllM5hEtOmuzQAs4sQPhTH6e8gJfQyDoQ4Fr8Vlzb78qRx8ek8js-810k=",
+          "image": "https://ads-partners.coupang.com/image1/l33QbFNbLaFyderZl3UBzg84WFQvmXM5vkX5RR0tzJBzKhsEURjQ_-o-pt8kyFxSv2EV4tb0lDgMw50eQEnIzlQg-011ueCwz-tWv35UMjjv0uFOOiJKLAv4kxFHBNPEt113pCEqvHgT6g6rIVWuHry-s6SxSw6J_y-sJqa0xEy3C5PvzabWiCt7hLE9QOI7a5blz89mnI6qLCXaIhzhsqHVuR6wall1CyAMrvQv-1l5UzKM1zj0AXeYa_-vfSrqMloi0GEzs0E8qvQ5ZaH06f91me2V28Fb0lmbRIB7XbMIsM5ieI5GxGYLr1-Oo8J5nntApUkc5eBuzHM1Dt7OEtleZdKZXD9fmRiQFUK9GT53Ttsy8P8H6GvFSTaP3Uk6h6fPKI5UAZjYoBJod-8l96MCiE3sDTEwyRDxQREb_kpz38Jo7bC8THypqzLlnGqMQWIijTmrn6xaD6QOF4H_BgYJCzBAPqkgnX5Rs2VYajwQtQTjTYxNrVXfFm6MXAVyFp_sCu-k0Y3u7OKK4_ySWGh3OaxymbaL_OuH_D-5aLAvBas=",
           "url": "https://www.coupang.com/vp/products/9820046976"
         }
       ]
@@ -144,15 +154,15 @@
       "model": "G304X",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 G304X 32,602원(무료배송, 종료·알리 쿠폰+코인딜). 같은 계열 G304는 1.2만 원짜리 가품 주의 글도 있어 공식 스토어만 볼 것. 국내 정발가는 이번에 확인 못 함",
-      "at": "2026-12-24T11:57:13.578Z",
+      "at": "2026-12-29T13:58:47.150Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012756914868",
           "title": "로지텍 G304X 무선 게이밍 마우스 57g 경량 듀얼 모드 6개 프로그래밍 가능 버튼 FPS 발로란트 LOL PC 게임용 긴 배터리 수명",
-          "price": 43725,
-          "orders": 524,
+          "price": 43745,
+          "orders": 526,
           "rating": "96.8%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2d14073c4095414ca39dd0d5ddb4778fX.jpg",
           "url": "https://ko.aliexpress.com/item/1005012756914868.html"
@@ -160,8 +170,8 @@
         {
           "id": "1005011940293074",
           "title": "로지텍 G304X 라이트스피드 게이밍 마우스, 듀얼 모드, HERO25K 센서, 25600 DPI, 6개의 프로그래밍 가능한 버튼, PC 및 노트북용.",
-          "price": 49200,
-          "orders": 271,
+          "price": 49300,
+          "orders": 266,
           "rating": "98.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71ec278cc5f747798e37ddca46a870f3L.jpg",
           "url": "https://ko.aliexpress.com/item/1005011940293074.html"
@@ -169,8 +179,8 @@
         {
           "id": "1005013162091208",
           "title": "로지텍 G304X 라이트스피드 게이밍 마우스, 듀얼 모드, HERO25K 센서, 25600 DPI, 6개의 프로그래밍 가능한 버튼, PC 및 노트북용.",
-          "price": 44019,
-          "orders": 173,
+          "price": 44041,
+          "orders": 174,
           "rating": "99.1%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S71ec278cc5f747798e37ddca46a870f3L.jpg",
           "url": "https://ko.aliexpress.com/item/1005013162091208.html"
@@ -184,7 +194,7 @@
       "model": "W830NB",
       "cat": "audio",
       "why": "같은 브랜드 W820NB Plus가 퀘이사존 알리 $34.54~38.05 핫딜(2025~26, 댓글 활발)로 반복, W830NB는 상위(하이브리드 ANC) 모델이라 정발가와 차이 클 수 있음. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-24T11:57:17.552Z",
+      "at": "2026-12-29T13:58:51.007Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -196,7 +206,7 @@
       "model": "W800BT Plus",
       "cat": "audio",
       "why": "에디파이어 입문 온이어 헤드폰 라인(W820NB Plus와 같은 가격대 비교 대상). 국내 정발가·알리 공식 판매 여부는 후보 발굴 결과로 확인. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-24T11:57:21.608Z",
+      "at": "2026-12-29T13:58:55.058Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -206,7 +216,7 @@
           "name": "자격을 갖춘 이어 패드 Edifier W800BT Plus HEA 용 헤드 빔 용 소프트 쿠션 슬리브",
           "price": 8040,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/rIbhp6oFToNWiCNVrFMcR8pkq9Q2YYuuSHwJe_CeDGTt9-PyvKrGXr3li7cPsL4XeMHztv3lMKjtcIISYJTMWZSlVvIfOh7ifMz--hdf3Kea607yCTWAIkbfT74nX5gDpbP-d4GBeD3ROPoVarlfKdXYA6FzOZ9g7RO_MN3flyOOrqKONSB9jHKH-UOuQ95hgoNh5VcIZhdf4iwmHJHtjrdTyTDbPHbxlnGd6rB1MR-mOv3GteOl0XeMEjiFnCzJPBTNMjPbWzXskzudeRwg3DWvNLqs2VECNhbk4XEdqwWSaEfQ0IGaOyUWeoh0on_4UyUdH4v1h0PMFkYUlnRkmpQzwa-aamU1GkwJ3gleX_Va4d6YDd_eO35LFy_WwpFUG-B_NjaMvZwq3qFV9rBxVchwHR_-FZ1qhsCJsV3R845uiAw2Ki1MSC_AG_ssKxFEyp6b8JNITH8loJ5-SHbBKh5iG46hS4OFhmOiAJs_lxgtqjOChKtrMNyg2MMVMJiMUcAsWnfRBbGXtO5W3n4-WWufiie2THOxQ7zfXe65OujRr9g=",
+          "image": "https://ads-partners.coupang.com/image1/f5XUOVcGLto37JPif0a7mfkORZiQpJS0YsdloRIjystCGZE8kwqtpIAGxanumGB1C7yXcLFKONrYpVP9EsVCyP3Ws3ltt_QL0_KN0p2FCniSZW_JeqQrevJfTFFao9Ja4smziNajLKpWj242T3jhWP5M6XVaLbxqimIxptXZoYRHMlQgHO1TyRFWyt3mUvSuE73Jw6xoSK4c6MXdLdyVJ5h6GxbZPXqOTtRh_ZN8GQvs1fMljQYw3lbTY_4b0XyMgykZrA5LBKp-8WDUSw2BZfNaRaIb7v4Of69v7Ax9DLF0wZRORXu-X487PPBAJmvV0EXNJRyEw3UiRa0v1UGXDOGzzrBEvZxdMu6JZoLvqVbhF4_selwson7kh8Ovs_FSLBlufEwqTYDGPV1VNmqPw_HxkxZprXyUaL0nZpHpsP-k7hBE3OTm14AhwKpzI3V7IqqqNXW3e7Fxm-3G2TblKBFDS4OkYujEbSwPdnJIaSiCkX8KSXTTNxlrH-gwju9gEAWTPm30gNxfc7BRozPMiLcvw0LTvcKa74Ou6hUITBp0",
           "url": "https://www.coupang.com/vp/products/6516851050"
         },
         {
@@ -214,7 +224,7 @@
           "name": "자격을 갖춘 이어 패드 Edifier W800BT Plus HEA 용 헤드 빔 용 소프트 쿠션 슬리브",
           "price": 8420,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/EHdE9baVHRooJ3W9EAaImq_47Z92beTBvM0zBrxfxWLNQusVHPWFI9lkqLqasVfVZuHd4fOh5uDIPCsMJmwiyzPrxp5CljMrV7ETTTKBwk_h5XGiW_T3QEVNHa0ivwhSa2brSEviHP4NosPWhCLIHhxh8Z0ly5O08QxebOfyF7tiu1BvDmPp5Ab7-yRH1azYEy-ejqG7h3akMCbac3ZZ_h96bWCLROQ1KT8WVqe0bdqLvht8kypNaJlGPOpCSbZW9V4wplEbC5Lr7sB3rnK1aZo1x88geKq2lF1BMf-KQ19KOakQOLTlQ98X4IjJIX9WRm4OvznKyvfsIWnwNGGe1rDbHj2VSPXjActJAOrGg7LuCVLGkUMipVqtMRl3oLllLGtmDzsFXgflVSyz56aQ25IoDsPSLAn6FQaRwaNUlUNojlsSmZfBnQ6zOD7Csunf9prQO0Y81XXGyGNcdcpZiP58qJz-D5GQEKi-kCxhJnvMPjuShlsmmPGVSdrkyE97J5oLZ9Z8NmF3BVYBbGqa3Tj9FTOnqcCHSHpYyX2oWJ4RJA==",
+          "image": "https://ads-partners.coupang.com/image1/f-HwafdCXGipJqQFf7_sKWd0sMSzyPnX9kK4t9joM0YlG_kDdG7C51cP03ejX6CsgzQ3sWwdemPFh6r1OJ3Hy4lfoRTglj5W_SwKVlm_ruXTXbZ3w9oa7BCb_Wr12yXZNTOYX9kUUvUmSggc_O_Xd18tEsh3656sig5tQA2C24klcR0TtPG-d4OTuv9xvtYSEpz57mn3Ucvy03A5t1iFxeoBYKuzaP8cPqI_qD-d44hEDFOkvQP8Fv1Wejh7n4pYn6iAGeYYS0EgixTMTJ5U6d6fT8v0UPBfL__q5aIfrR3MhDJvGrHLHbmm7Vuq4HeoiMslWIGvI3oF5M-vhxroq6VkSOgUDHKvC0eJuU21tYqQ6_XMS6kXZYWwFk6LZbhBrBa6dnzNIPDsNaHE7wqCeEnyADfT4gcQKLubXII2mn1CAGLxxg8VVNJjU0bqlwNi_dZ74Bb9Pp9dtPUD2tvD-1veCtstpoBjOrFYdtkLagZKGKfr2fxL6SO7VLCDrCiG7W5lR1Ml97-dLlpPg1ZJYemp0J4G0KP3qX7KjXEASQ==",
           "url": "https://www.coupang.com/vp/products/6516851050"
         }
       ]
@@ -7080,5 +7090,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-29T04:57:40.897Z"
+  "updatedAt": "2026-12-29T13:58:59.045Z"
 }

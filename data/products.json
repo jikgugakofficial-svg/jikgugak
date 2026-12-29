@@ -1748,12 +1748,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 쿠팡 자동",
+    "checkedAt": "2026.12.29 쿠팡 자동",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 56400,
+    "domesticKrw": 57850,
     "domesticSource": "쿠팡 일반할인가(와우 47,600), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
@@ -1839,6 +1839,13 @@
         "field": "domesticKrw",
         "from": 53430,
         "to": 56400,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "domesticKrw",
+        "from": 56400,
+        "to": 57850,
         "source": "쿠팡"
       }
     ],
@@ -9025,13 +9032,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.25 알리 자동",
+    "checkedAt": "2026.12.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9552899870",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012825291018.html",
     "slug": "ali-soundpeats-pop-clip2",
     "name": "사운드피츠 POP Clip2 이어클립 무선 이어폰",
     "category": "audio",
-    "priceKrw": 68740,
+    "priceKrw": 68611,
     "domesticKrw": 82900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9119,6 +9126,13 @@
         "from": 68818,
         "to": 68740,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "priceKrw",
+        "from": 68740,
+        "to": 68611,
+        "source": "알리"
       }
     ]
   },
@@ -9130,13 +9144,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.29 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9709885359",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012286582196.html",
     "slug": "ali-sharge-icemag-3",
     "name": "샤지 ICEMAG 3 맥세이프 보조배터리 10000mAh (Qi2.2 25W)",
     "category": "it",
-    "priceKrw": 105843,
+    "priceKrw": 106067,
     "domesticKrw": 153500,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9225,6 +9239,13 @@
         "from": 106072,
         "to": 105843,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.29",
+        "field": "priceKrw",
+        "from": 105843,
+        "to": 106067,
+        "source": "알리"
       }
     ]
   },
