@@ -5055,11 +5055,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYhYh77",
     "sample": false,
-    "checkedAt": "2026.12.26 쿠팡 자동",
+    "checkedAt": "2026.12.30 쿠팡 자동",
     "slug": "amazon-lego-10328-bouquet-of-roses",
     "name": "레고 보태니컬 장미 꽃다발 10328",
     "category": "toy",
-    "domesticKrw": 69900,
+    "domesticKrw": 75800,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0CGY4X222",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7792209105",
@@ -5084,13 +5084,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/B2EkeAR_gz5tkXYNB05zuKfZf1I6LZs_lqxn9Jzd5RKGuWK3R1-vz-FIlOF-_vUQNOzmYbk76vvlZjRZGq9nG247iqWCQLVaZ042GfmadckBS4d8w0odhS18Hro9EcH3iJNvUzNDRRdtHsPeQSW77D5sgzwOh5tA8o0o4gMjx_cKcnJOmUAjEzRcE6OzFym2znTCBRVxr0ge7btz17iJO9ER709wJLc86vLHO9RBEUXi-uOOgJnf2u5XkXBbvKtunNlxAjYmv0T-bpyTH6_sHCiMpA6e0YI9yueCDOHBNAX6zA4tj7sy38ecZFtbyPXBeA00S5pEF9FeTpdzDf5Jp3IdxOSxPUC5jbtCFmB_mK1cDv9iDXeJgZU7-JQcItVVW9uSed_uDPwPHoVx7mdpWVcNolJxRlAftPlGQQu0Ge0pe3p548LVsP_PQG0oSGMMNPkBCrw_t1ebjJLZ0GPKYGMyuUTZ6AJTvWOhSSSUx4v_NzuyaINDFdBwR2p0_AmYVxMawvbVd_K5gT932Czsj8MdMAnWvhBd8Bw6HFx7OHsHrbc_OiH3Pfh8y-POYdHLLwdcKouXl-LA5vln",
     "priceLog": [
-      {
-        "at": "2026.11.29",
-        "field": "domesticKrw",
-        "from": 58850,
-        "to": 61140,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.04",
         "field": "domesticKrw",
@@ -5152,6 +5145,13 @@
         "field": "domesticKrw",
         "from": 67400,
         "to": 69900,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.30",
+        "field": "domesticKrw",
+        "from": 69900,
+        "to": 75800,
         "source": "쿠팡"
       }
     ]
@@ -10239,13 +10239,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 API 매니저 오전",
+    "checkedAt": "2026.12.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 55052,
+    "priceKrw": 54887,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10326,6 +10326,13 @@
         "from": 46779,
         "to": 55052,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2026.12.30",
+        "field": "priceKrw",
+        "from": 55052,
+        "to": 54887,
+        "source": "알리"
       }
     ]
   },
@@ -10337,13 +10344,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9608371758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007398627941.html",
     "slug": "ali-haylou-mori-pro",
     "name": "하이루 모리 프로 ANC 무선 이어폰",
     "category": "audio",
-    "priceKrw": 27676,
+    "priceKrw": 29385,
     "domesticKrw": 63190,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10432,6 +10439,13 @@
         "from": 27735,
         "to": 27676,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.30",
+        "field": "priceKrw",
+        "from": 27676,
+        "to": 29385,
+        "source": "알리"
       }
     ]
   },
@@ -10443,13 +10457,13 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.30 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
     "name": "후이온 인스피로이 2 M H951P 펜 태블릿",
     "category": "it",
-    "priceKrw": 95550,
+    "priceKrw": 95362,
     "domesticKrw": 110010,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10516,6 +10530,13 @@
         "field": "priceKrw",
         "from": 95649,
         "to": 95550,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.30",
+        "field": "priceKrw",
+        "from": 95550,
+        "to": 95362,
         "source": "알리"
       }
     ]
