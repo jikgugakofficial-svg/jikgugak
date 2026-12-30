@@ -917,7 +917,7 @@
       "model": "AilyBuds Pro+",
       "cat": "audio",
       "why": "다모앙·밈코 사용 후기 글 존재(AilyBuds Pro 계열), QCY 상위 인기 라인",
-      "at": "2026-12-25T06:58:58.224Z",
+      "at": "2026-12-30T18:03:09.777Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -929,39 +929,21 @@
       "model": "Balance 2",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글 국내가 35~36만 원, 고가라 국내외 가격 차 클 수 있음",
-      "at": "2026-12-25T06:59:01.928Z",
-      "status": "new",
+      "at": "2026-12-30T18:03:14.372Z",
+      "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005011755388235",
           "title": "Amazfit 글로벌 버전 Balance 2 스마트워치 47mm 최대 21일 배터리 수명 170개 이상의 멀티 스포츠 운동 모드",
-          "price": 419800,
-          "orders": 371,
+          "price": 420400,
+          "orders": 366,
           "rating": "95.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S86252e35f9394ce8ba9819f646b7f34ed.png",
           "url": "https://ko.aliexpress.com/item/1005011755388235.html"
         }
       ],
-      "coupang": [
-        {
-          "id": "8868960053",
-          "name": "어메이즈핏 스마트워치 Balance 2",
-          "price": 359000,
-          "rocket": true,
-          "image": "https://ads-partners.coupang.com/image1/1kBY1oCAi1XlOnSk1mDuAL-IRUXTBYnePjuT_nwZkiJEFrGqX2BaKiMCooG2DSY7QP80K7dNcsRw2CqebBcHoDYJkcnLsKkOm7qcsFZ2K0a1OICf0CrZAkxfJWXmMKx0uKB7IBCK0ohPl76FrMX8Xkwq79IUm3W-Ggk11J-X9KFpEPuwId_N8W7byMea9r0WD9Nv3-pkzVR9XOoLWhXnTRTzUdMdbAkNyh2_bk37lk3ikssLcf8I7C-Nc8Kc_GwXTfWvGRKbeV4nW5OqPjDRcQTKUl1rHgqsEMIbyaH9xpDTqhxBhuddXtwwVbHH-92to6-yHw0iT0_ppBLolLlIe87ddUzGUPsLNyW0XF4DhpC2U3mJOnqbRjgRTlEvPrVmotVSJJwTxE-8qHDLwJ_Kcg-a41xaHxpTCDSuS52TVI_IFbAimhZ0kVB44VhoIzHd2lfW3t5rUQAWUMC31xa4dABLz3DQI9osOnd7p6pB4OsgLwhRkTpSghEVq6drw9LUOq6tFQace_jWaNaVWG5SJAuHGF6Hy62Kuqu2cPfPC0V2zQ==",
-          "url": "https://www.coupang.com/vp/products/8868960053"
-        }
-      ],
-      "best": {
-        "aliId": "1005011755388235",
-        "coupangId": "8868960053",
-        "aliTotal": 461780,
-        "coupangPrice": 359000,
-        "verdict": "bad",
-        "diff": -102780,
-        "pct": -29
-      }
+      "coupang": []
     },
     "Xiaomi Smart Air Purifier 4 Lite": {
       "q": "Xiaomi Smart Air Purifier 4 Lite",
@@ -969,7 +951,7 @@
       "model": "Air Purifier 4 Lite",
       "cat": "home",
       "why": "퀘이사존 알리 핫딜 $60대(2024.07), 샤오미 생활가전 알리 대표 품목",
-      "at": "2026-12-25T06:59:05.880Z",
+      "at": "2026-12-30T18:03:17.512Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -981,7 +963,7 @@
       "model": "Watch 5 Lite",
       "cat": "it",
       "why": "퀘이사존 Bip 6 글 댓글에서 7만 원 미만 대안으로 추천, GPS·통화·AOD 지원",
-      "at": "2026-12-25T06:59:10.041Z",
+      "at": "2026-12-30T18:03:21.722Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -993,21 +975,47 @@
       "model": "G502 X Lightspeed",
       "cat": "it",
       "why": "퀘이사존 2024.06 알리 $41대 핫딜(MX Master 3S와 함께), 국내 정발 유통",
-      "at": "2026-12-25T06:59:13.969Z",
-      "status": "no_coupang",
+      "at": "2026-12-30T18:03:25.556Z",
+      "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005012719958063",
           "title": "로지텍 G502 X LIGHTSPEED 무선 게이밍 마우스, HERO 25K, 25600 DPI, 13개 프로그래밍 가능 버튼, e스포츠 버전",
-          "price": 97679,
+          "price": 98028,
           "orders": 73,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb47d1056df264304b939487a99ab7faeM.jpg",
           "url": "https://ko.aliexpress.com/item/1005012719958063.html"
         }
       ],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "6796851507",
+          "name": "로지텍 G502 X LIGHTSPEED 무선 게이밍 마우스 910-006184",
+          "price": 119000,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/6O5ELclrmMpkZkeQ6LgZQgwNRtgNB6aFpvsh40Pkcu_vgjwAMRsK4zc2Yxu8OtLEtRohDKgvzYw75EAhdltMaP83Zs5I2Tj3SWPn6tEAeKfKAKV1YBStDFnj_hBUsTA91VQ58GHezfHXcVYevZo60BgITwv0jrNdvxvHH5_o0khni-ok1qB41kVaZWj-6TBofgpQwQZ_ZHBTufI8Lh7x_qcw2HCjJhOzJ3UEas-ANUhlfwFuzsgdFF4H0-wg2lCRkYX3sxe5ssehzvK-2MLRLzkivG_XmEQSauRqlTg40Db-klCpIm3btp1f-ZhKVdB4_AQZAI3-nT0xI4gfSJaNnOogf99gbsWrof3NuKFATFolL8daMszz05yLaPrxxzw0fOXJyQK8iJQPGNFUVw66jCOdKbAkKhduC5dKV8M258tpGlG4AashRW7W0ODzrsBsqwxrYTl4tSpDW24_L0X87eKw_tPm14MkzAWLPfBo_R0HEgITPLVGpGeMRcAsLcE2hOdJemiOLgNmZJQhIsJJ0YosfGfaUSuAhjEaLVcKlC25txiFxOV4_AE=",
+          "url": "https://www.coupang.com/vp/products/6796851507"
+        },
+        {
+          "id": "6796851507",
+          "name": "로지텍 G502 X LIGHTSPEED 무선 게이밍 마우스 MR0089",
+          "price": 120680,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/hcgSfAoMTCAMnAHOhabhOZlrOgJ35mNH3mp_j65TKuIqJkv_rpHBjdChjSX7-13xA5iAd0teLDoM6vox1Slb8RhHbXrn7suufqN47cgVymj3qeo8HGrZXRiqX9_nr3GAZEJHTUCVfS3K8b2RmRUYPZ58V3nzQkva-F8C2Rga9XtlgRO8VC3kd9_jZGKaA_-PIVkR8fTP4bG7hTtc5OM-2hZjpnKbWc3une0kDRux8R693gnaRP7_UBQYk5fj8gz30dG0e9wqAgS9eGjlTLzRlJCIPYVZDhFvGKhsi7pghxRZgVjKf-DbHJGJDWXvlcZ9gBp6Tijae5hxws3J_MtSzwy0lPsbdH9zr2mLSL0meL4W_8FlRa-Gp3j0VlvsHluInG9axu6sMt3S99XUcjD5MDiFR6lfRSgSZvTMQF6oiCqX5LhmwypUDUv9UnDlj4JjMbwm5nqQWeVdJo1oaBB1QBFjoOj1r2wF-G9S4tHFG9EpgMYwK1PxNx607f3Nf-NCgpk4xTv5MZs4mllnS8TnDz6q2aNfkTst4PBbqtfMY45y",
+          "url": "https://www.coupang.com/vp/products/6796851507"
+        }
+      ],
+      "best": {
+        "aliId": "1005012719958063",
+        "coupangId": "6796851507",
+        "aliTotal": 98028,
+        "coupangPrice": 119000,
+        "verdict": "meh",
+        "diff": 20972,
+        "pct": 18
+      }
     },
     "Redmi Watch 6": {
       "q": "Redmi Watch 6",
@@ -1015,7 +1023,7 @@
       "model": "Watch 6",
       "cat": "it",
       "why": "샤오미코리아 2026.07 출시 보도(13만 9,800원), 신제품이라 국내외 가격 차 확인 가치",
-      "at": "2026-12-25T15:12:31.415Z",
+      "at": "2026-12-30T18:03:29.994Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -1027,7 +1035,7 @@
       "model": "Air Purifier 4 Pro",
       "cat": "home",
       "why": "퀘이사존 알리 핫딜 약 20.5만 원(2024.08), 네이버 해외직구 판매처와 가격 차 논의",
-      "at": "2026-12-25T15:12:35.066Z",
+      "at": "2026-12-30T18:03:33.588Z",
       "status": "none",
       "coupangTop": 8,
       "ali": [],
@@ -1039,15 +1047,15 @@
       "model": "Cloud Up 2",
       "cat": "home",
       "why": "네이처하이크는 퀘이사존 알리 캠핑 핫딜 단골 브랜드, 클라우드업 2는 한국 백패킹 대표 텐트(웹 근거 약함, 20D·210T 두 종류 주의)",
-      "at": "2026-12-25T15:12:39.200Z",
+      "at": "2026-12-30T18:03:37.541Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005002517471977",
           "title": "네이처하이크 텐트 천막 및 쉼터 그늘막텐트 Cloud Up 텐트 천막 1인용텐트 2인용텐트 백패킹텐트 3인 백패킹 텐트 경량텐트 초경량텐트 초경량 텐트 방수천막 캐노피텐트 야외 천막 놀이텐트 Naturehike tent 1p tent camping tent ultralight tent backpacking tent Cloud Up 2 tent",
-          "price": 104201,
-          "orders": 45,
+          "price": 104371,
+          "orders": 46,
           "rating": "95.6%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2bdd096ee7514828929d50fc9acdaeed1.jpg",
           "url": "https://ko.aliexpress.com/item/1005002517471977.html"
@@ -1055,7 +1063,7 @@
         {
           "id": "1005008348023915",
           "title": "Naturehike Cloud Up UL 텐트 초경량 1-2인용 2겹 15D 방수 더블 Y형 자립식 캠핑·하이킹·백패킹 텐트",
-          "price": 186200,
+          "price": 186400,
           "orders": 2,
           "rating": "0.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S95ebc6468c814b6484d50e038b53e043G.jpg",
@@ -1064,8 +1072,8 @@
         {
           "id": "1005013302713735",
           "title": "Naturehike 2026 신형 Cloud Up 텐트 2인용 Explorer Edition 하이킹·백패킹용 초경량 15D 나일론 방수 텐트",
-          "price": 222800,
-          "orders": 0,
+          "price": 227800,
+          "orders": 1,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S51ade16b7da14082b5a0da540b0744d7O.jpg",
           "url": "https://ko.aliexpress.com/item/1005013302713735.html"
@@ -7118,5 +7126,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-30T09:54:10.664Z"
+  "updatedAt": "2026-12-30T18:03:41.585Z"
 }

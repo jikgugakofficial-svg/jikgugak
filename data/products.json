@@ -5446,11 +5446,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 자동",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 41243,
+    "priceKrw": 41310,
     "domesticKrw": 62210,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -5477,13 +5477,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.12.09",
-        "field": "priceKrw",
-        "from": 31785,
-        "to": 34572,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -5545,6 +5538,13 @@
         "field": "priceKrw",
         "from": 41238,
         "to": 41243,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 41243,
+        "to": 41310,
         "source": "알리"
       }
     ]
@@ -9400,13 +9400,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8866737205?itemId=26219208616",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010375163129.html",
     "slug": "ali-nitecore-edc37",
     "name": "나이트코어 EDC37 8000루멘 EDC 손전등",
     "category": "home",
-    "priceKrw": 123315,
+    "priceKrw": 123517,
     "domesticKrw": 134030,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님, 해외 배송, EDC37 1개 옵션)",
     "risks": [
@@ -9494,6 +9494,13 @@
         "field": "priceKrw",
         "from": 123302,
         "to": 123315,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 123315,
+        "to": 123517,
         "source": "알리"
       }
     ]
@@ -10887,13 +10894,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9320461612",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010280762138.html",
     "slug": "ali-fnirsi-lpm-10a",
     "name": "FNIRSI LPM-10A 스마트 랜선 케이블 탐지기(RJ45·RJ11)",
     "category": "it",
-    "priceKrw": 61941,
+    "priceKrw": 68860,
     "domesticKrw": 86950,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10921,13 +10928,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C23nh6DDRwT0UQKGXYvfc9aBnbeiuHKTyZwN0NQBe9082MbfrMWUbnrO09Zy468zsnDNOWN0hRWJ0WZ7cFOq1ziF24KgxAs3fY3OEdJvTFhbj2hW7pzdXElelcHwgjRg1ttxHJWrqwINJm0Y00UuDsz5WTFgMrmaP9ilohOX1bcLiWYCQfvdwklDvzbG7Ex8JyQ6GxFm4RXKEhFtXuMh2z7854LrCfOIA0DNSkbtdOHghJrnGVG0klceSmB9b3fE32frhBLJJ98r25e8jdjDA5fYPJFOBBrBRcxivZ5rwrk4OOio1hxYilYbRfV7k5sq4lAJfQW6rlXqECCe9mvTW6ssyCYomkHX8JTebo2VFpadG1oabZ8wrIR4sQx6pzQSF54TQQowQlNtWXCtcBdxuzYiYtrn3tXe28tDzpHHwdLkgpfwovfqModv7khZLcKm73KOhVVIRofti06SZsaNYBa5xEvigao6PQDz44JM9E0fsQxSd3cQbCCj4kYDbGsHYJAcFGXTWozwbFnUd9YZIMFMYzO0MMFbYiC2Zue5MgTqRFuFu6yz0vZ9R8ylxcjdP0vBhMdcK1WgvDzJmIS6CiuUJWXspPlzSQjPNQbi6NEGvJy2lM7YLMcFjWSSlc9LsGapqIq7CCcUbNMSuW3aFz7jEZQiqiEJ8caV5wqAgrswYjpxxiOCiwNA63oDBhKwfxcnZv9g9nch04",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6f4496d6cffd453aa1601afeb05890baY.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.01",
-        "field": "priceKrw",
-        "from": 55831,
-        "to": 55241,
-        "source": "알리"
-      },
       {
         "at": "2026.12.09",
         "field": "priceKrw",
@@ -10989,6 +10989,13 @@
         "field": "priceKrw",
         "from": 61935,
         "to": 61941,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 61941,
+        "to": 68860,
         "source": "알리"
       }
     ]
