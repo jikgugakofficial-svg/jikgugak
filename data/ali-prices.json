@@ -371,26 +371,25 @@
     },
     "ali-xppen-deco-mini7-v2": {
       "itemId": "1005005297758401",
-      "at": "2026-12-25T20:54:11.837Z",
-      "recordedKrw": 38364,
-      "found": true,
-      "apiPrice": 38368,
-      "result": "applied"
-    },
-    "ali-haylou-s40-anc": {
-      "itemId": "1005009390995992",
-      "at": "2026-12-25T20:54:12.725Z",
-      "recordedKrw": 55207,
+      "at": "2026-12-30T09:55:10.811Z",
+      "recordedKrw": 38368,
       "found": false,
       "note": "not_found"
     },
+    "ali-haylou-s40-anc": {
+      "itemId": "1005009390995992",
+      "at": "2026-12-30T09:55:12.944Z",
+      "recordedKrw": 55207,
+      "found": true,
+      "apiPrice": 61379,
+      "result": "applied"
+    },
     "ali-xppen-star-g640": {
       "itemId": "32871479347",
-      "at": "2026-12-26T01:47:49.522Z",
-      "recordedKrw": 34885,
-      "found": true,
-      "apiPrice": 34889,
-      "result": "applied"
+      "at": "2026-12-30T09:55:13.703Z",
+      "recordedKrw": 34889,
+      "found": false,
+      "note": "not_found"
     },
     "ali-fnirsi-lpm-10a": {
       "itemId": "1005010280762138",
@@ -401,5 +400,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2026-12-30T02:16:19.019Z"
+  "updatedAt": "2026-12-30T09:55:14.020Z"
 }
