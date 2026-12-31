@@ -3426,11 +3426,11 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2026.12.31 아이허브 화면 매니저 오전(같음)",
+    "checkedAt": "2026.12.31 아이허브 화면·쿠팡 API 매니저 저녁",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
     "priceKrw": 29926,
-    "domesticKrw": 36060,
+    "domesticKrw": 33870,
     "domesticSource": "쿠팡 로켓직구 1개 상품가(배송비 제외)",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
@@ -3439,7 +3439,7 @@
     ],
     "summary": [
       "옵티멈뉴트리션 미분화 크레아틴 캡슐 100정(1정당 1.25g, 2정 2.5g)끼리 비교했어요. 국내는 쿠팡 로켓직구예요.",
-      "하나만 사면 배송비 ₩6,000을 더한 값이 쿠팡과 거의 같아요. 아이허브가 {diff} 싼 정도예요.",
+      "하나만 사면 배송비 ₩6,000이 붙어 아이허브가 쿠팡보다 {diff}({pct}) 비싸요.",
       "다른 영양제와 ₩40,000 이상 담아 배송비가 없어지면 아이허브가 더 싸질 수 있어요. 두 곳 가격이 자주 바뀌니 살 때 같이 보세요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/65105319?itemId=18840511862&vendorItemId=3531655111",
@@ -3544,6 +3544,13 @@
         "from": 33870,
         "to": 36060,
         "source": "쿠팡 API(같은 상품 번호, 화면 차단, 매니저 오전)"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 36060,
+        "to": 33870,
+        "source": "쿠팡 API(같은 옵션·판매자 번호, 매니저 저녁)"
       }
     ]
   },
@@ -3788,10 +3795,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 API 매니저 저녁",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
-    "priceKrw": 128001,
+    "priceKrw": 128548,
     "domesticKrw": 125900,
     "domesticSource": "쿠팡, 앤커코리아 정식 판매, 로켓 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoyL4rsYxgLtV6Ru80gIl84olqj7MqbXORZdtnSCkc1fvhaVYL3WQPOuK6RPBRJpPloZT443BW2P7SVnVyA1hxaTVY0akq9NtinwUFXLh0OfyFvczv4skIoGQyS9ovGW0CLUbRBkiX1Ox100yzPvTwKTLniRvZ87HjEEp3RVOQ3iEldkPHIsJCmqyZKbuEk08kvs131sTMH6aMViXej9ASVt8Fsn7YH65HHIWrjqngwCAdQHj9TLqgHrSskXMYKvHIUmWkZ8EuQkTmUyhrCMVRokKlTg0PEdhtQuyrlpRIwdxCwsDkLp1PFNbXOGPDFl6zE07wTOVfOrgioJKEVmYFIFS4QcFRvcRuIoaAAW4AgXm8okwh7KOOt5g9zPHSXrRSQd9Z6NxRsk7qRRh6K1hOVFoa9fJ39aPlgMstrQIK7tq6xOFbe1lYrjYRbVwjJVQFiHGYlOVmnef9kVdwPiKTAiltxBUTOW7HtysWwBclftGpd1ilJlkjJXIxqslFiTivUAbzP7gwHE5kvjG3JhsIDMZeSO1LcgbPphODoBerRWTd15Lg3Tj7zkmChDZSyKJ03pXFSmsWVD4F2QosZrcpliSlB8eUlDAvdRvqUatPK0uNWpgfXOc7QFIGpaAqaLCJa4Nyd74NK2XnJCgj6br2gV1ocMTtVwvS9aR0CEz5gqdYPQClgv0YYjUyYXHMD1m2Vrr2IljPdxjZ",
@@ -3886,6 +3893,13 @@
         "from": 127633,
         "to": 128001,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 128001,
+        "to": 128548,
+        "source": "알리 API(매니저 저녁)"
       }
     ]
   },
@@ -4745,12 +4759,12 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 화면 매니저 오전(같음)",
+    "checkedAt": "2026.12.31 쿠팡 API 매니저 저녁",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
-    "domesticKrw": 279000,
-    "domesticSource": "쿠팡 판매자(디에스샵), 화이트스모크, 무료배송",
+    "domesticKrw": 269000,
+    "domesticSource": "쿠팡 같은 상품 최저 옵션(색은 결제 전 확인)",
     "buyUrl": "https://www.amazon.com/dp/B0CCZ26B5V",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7579231557",
     "risks": [
@@ -4809,6 +4823,13 @@
         "from": 279000,
         "to": 269000,
         "source": "쿠팡 화면(매니저 오전)"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 279000,
+        "to": 269000,
+        "source": "쿠팡 API(매니저 저녁)"
       }
     ]
   },
@@ -4822,7 +4843,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2026.12.28 쿠팡 자동",
+    "checkedAt": "2026.12.31 쿠팡 API 매니저 저녁(같음)",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
@@ -4905,11 +4926,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX1PGlU",
     "sample": false,
-    "checkedAt": "2026.12.23 쿠팡 화면 매니저 오전(같음)",
+    "checkedAt": "2026.12.31 쿠팡 API 매니저 저녁",
     "slug": "amazon-bose-qc-ultra-earbuds-2",
     "name": "보스 QC 울트라 이어버드 2세대",
     "category": "audio",
-    "domesticKrw": 309000,
+    "domesticKrw": 302000,
     "domesticSource": "쿠팡 판매자(디에스샵), 미드나잇바이올렛(블랙 옵션 없음), 무료배송",
     "buyUrl": "https://www.amazon.com/dp/B0F7M3HPBD",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8903883649",
@@ -4968,6 +4989,13 @@
         "from": 299000,
         "to": 309000,
         "source": "쿠팡 화면(매니저 아침)"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 309000,
+        "to": 302000,
+        "source": "쿠팡 API(매니저 저녁)"
       }
     ]
   },
@@ -5747,11 +5775,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqpFIgm",
     "sample": false,
-    "checkedAt": "2026.12.24 쿠팡 자동",
+    "checkedAt": "2026.12.31 쿠팡 API 매니저 저녁",
     "slug": "amazon-sennheiser-momentum-4",
     "name": "젠하이저 모멘텀 4 와이어리스 헤드폰",
     "category": "audio",
-    "domesticKrw": 300000,
+    "domesticKrw": 351800,
     "domesticSource": "쿠팡 로켓배송(블랙, 일반판매가)",
     "buyUrl": "https://www.amazon.com/dp/B0B6GHW1SX",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/7776776856",
@@ -5845,6 +5873,13 @@
         "from": 320000,
         "to": 300000,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 300000,
+        "to": 351800,
+        "source": "쿠팡 API(매니저 저녁)"
       }
     ]
   },
@@ -10173,13 +10208,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 알리 자동",
+    "checkedAt": "2026.12.31 알리 API 매니저 저녁",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35687,
+    "priceKrw": 35745,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10274,6 +10309,13 @@
         "from": 35682,
         "to": 35687,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 35687,
+        "to": 35745,
+        "source": "알리 API(매니저 저녁)"
       }
     ]
   },
@@ -10895,13 +10937,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 API 매니저 저녁",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
     "slug": "ali-xppen-star-g640",
     "name": "XPPen 스타 G640 펜 태블릿",
     "category": "it",
-    "priceKrw": 34889,
+    "priceKrw": 42246,
     "domesticKrw": 44870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10996,6 +11038,13 @@
         "from": 34885,
         "to": 34889,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 34889,
+        "to": 42246,
+        "source": "알리 API(매니저 저녁)"
       }
     ]
   },

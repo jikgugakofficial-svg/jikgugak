@@ -1,36 +1,6 @@
 {
   "note": "자동 가격 반영 중 사람이 볼 것: 판정이 바뀐 상품(요약 문장 확인) · 변화가 커서 반영 안 한 상품(옵션 확인) · 금액을 직접 쓴 문장. 처리하면 지워요.",
   "items": {
-    "amazon-bose-qc-headphones:domesticKrw": {
-      "at": "2026-12-29T21:35:49.468Z",
-      "slug": "amazon-bose-qc-headphones",
-      "field": "domesticKrw",
-      "recorded": 279000,
-      "api": 349000,
-      "change": "25%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
-    "amazon-bose-qc-ultra-earbuds-2:domesticKrw": {
-      "at": "2026-12-29T21:35:57.611Z",
-      "slug": "amazon-bose-qc-ultra-earbuds-2",
-      "field": "domesticKrw",
-      "recorded": 309000,
-      "api": 359000,
-      "change": "16%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
-    "amazon-sennheiser-momentum-4:domesticKrw": {
-      "at": "2026-12-30T02:15:46.940Z",
-      "slug": "amazon-sennheiser-momentum-4",
-      "field": "domesticKrw",
-      "recorded": 300000,
-      "api": 351800,
-      "change": "17%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
     "amazon-bose-qc-ultra-headphones-2:domesticKrw": {
       "at": "2026-12-29T04:58:37.033Z",
       "slug": "amazon-bose-qc-ultra-headphones-2",
@@ -38,16 +8,6 @@
       "recorded": 439000,
       "api": 519000,
       "change": "18%",
-      "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
-      "source": "쿠팡"
-    },
-    "amazon-bose-qc-earbuds:domesticKrw": {
-      "at": "2026-12-29T21:35:53.447Z",
-      "slug": "amazon-bose-qc-earbuds",
-      "field": "domesticKrw",
-      "recorded": 164000,
-      "api": 229000,
-      "change": "40%",
       "reason": "변화가 커서(15% 넘음) 반영 안 함. 옵션·판매자 확인 필요",
       "source": "쿠팡"
     }
