@@ -11,10 +11,13 @@ if (form && out) {
   const $ = (id) => document.getElementById(id);
   const price = $('hc2-price'), ship = $('hc2-ship'), cur = $('hc2-cur'), cat = $('hc2-cat'), dom = $('hc2-dom');
   let origin = 'other';
+  let typed = false;
+  // app.js가 받아 GA4 calculator_complete로 보내요(직접 입력한 뒤에만)
+  const report = (verdict) => { if (typed) document.dispatchEvent(new CustomEvent('jg:calc', { detail: { type: 'home', verdict } })); };
   const line = (cls, text) => { const p = document.createElement('p'); p.className = cls; p.textContent = text; return p; };
   const run = () => {
     price.placeholder = cur.value === 'krw' ? '예: 159000' : '예: 119.99';
-    if (!(Number(price.value) > 0)) { out.replaceChildren(line('hc2-empty', '가격을 넣으면 여기에 최종가가 나와요.')); return; }
+    if (!(Number(price.value) > 0)) { out.replaceChildren(line('hc2-empty', '가격을 넣으면 여기에 최종가가 나와요.')); report('none'); return; }
     const c = cartCost({ items: [{ price: price.value, qty: 1, category: cat.value, dom: dom.value }], currency: cur.value, ship: ship.value, origin, method: 'express', fx: FX, payFx: PAYFX });
     const tax = c.duty + c.vat;
     const rows = [line('', '최종가'), line('hc2-total', `${krw(c.total)}원`),
@@ -26,9 +29,10 @@ if (form && out) {
     }
     rows.push(line('hc2-note', '예상치예요. 실제 세금은 세관 고지를 따라요.'));
     out.replaceChildren(...rows);
+    report(c.verdict);
   };
   form.addEventListener('submit', (e) => e.preventDefault());
-  form.addEventListener('input', run);
+  form.addEventListener('input', () => { typed = true; run(); });
   form.addEventListener('change', run);
   form.querySelectorAll('[data-hc-origin]').forEach((b) => b.addEventListener('click', () => {
     origin = b.dataset.hcOrigin;

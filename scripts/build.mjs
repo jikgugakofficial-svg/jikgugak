@@ -182,7 +182,8 @@ function layout({ title, description, urlPath, body, scripts = [], current = '',
   const desc = description || site.description;
   const nav = NAV.map((n) => `<a href="${n.href}" class="navlink${current === n.href ? ' is-current' : ''}"${current === n.href ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`).join('');
   const bf = events.find((e) => e.id === site.featuredEvent);
-  const ga = site.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4Id)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(site.ga4Id)}');</script>` : '';
+  // GA4로는 utm_* 만 남긴 주소를 보내요. 계산기 입력값(?price=)·검색어(?q=)가 주소·이전 페이지 주소·검색 뒤 바뀐 제목으로 새지 않게 셋 다 고정해요.
+  const ga = site.ga4Id ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4Id)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());(function(){var q=new URLSearchParams(),r=document.referrer;new URLSearchParams(location.search).forEach(function(v,k){if(k.indexOf('utm_')===0)q.append(k,v)});q=q.toString();if(r.indexOf(location.origin+'/')===0)r=r.split(/[?#]/)[0];gtag('config','${esc(site.ga4Id)}',{page_location:location.origin+location.pathname+(q?'?'+q:''),page_referrer:r,page_title:document.title})})();</script>` : '';
   const verify = [
     [].concat(site.googleVerification || []).map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join(''),
     [].concat(site.naverVerification || []).map((v) => `<meta name="naver-site-verification" content="${esc(v)}">`).join(''),
@@ -1264,8 +1265,9 @@ function pagePrivacy() {
 <p>${esc(site.businessName || site.siteName)}(운영자 ${esc(site.operator)}, 이하 '운영자')은 직구각 서비스를 운영하며, 이용자의 개인정보를 소중히 다룹니다.</p>
 <h2>1. 수집하는 정보</h2>
 <p>직구각은 회원가입이 없으며, 이름·주소·개인통관고유부호를 수집하지 않아요. 연락처(이메일)는 이용자가 의견 보내기에서 직접 남긴 경우에만 받아요(아래 6번). 관세 계산기에 입력한 값은 이용자의 브라우저 안에서만 계산돼요.</p>
-<p>서비스 개선을 위해 방문 통계(접속 페이지, 유입 경로, 브라우저 종류, 대략적 국가)를 Vercel Web Analytics로 집계해요. 쿠키를 쓰지 않고, 개인을 알아볼 수 없는 형태로만 모아요.</p>
-<p>구매 링크를 누른 횟수도 유입 경로·쇼핑몰·페이지별 합계로만 세요(직구각 서버, 400일 보관). 누가 눌렀는지는 저장하지 않아요.</p>
+<p>서비스 개선을 위해 방문 통계(접속 페이지, 유입 경로, 브라우저 종류, 대략적 국가)를 Vercel Web Analytics와 Google Analytics(GA4)로 집계해요. Vercel Web Analytics는 쿠키를 쓰지 않고, GA4는 방문을 구분하기 위해 쿠키를 사용해요.</p>
+<p>GA4로는 구매 링크 클릭(쇼핑몰·페이지·유입 경로), 계산기 완료(계산기 종류·판정 결과), 의견 보내기(평점)·앱 추가 버튼 같은 이용 기록도 집계해요. 계산기에 입력한 값과 검색어, 의견 내용과 이메일은 GA4로 보내지 않아요.</p>
+<p>직구각 서버에서도 구매 링크를 누른 횟수를 유입 경로·쇼핑몰·페이지별 합계로만 세요(400일 보관). 이 서버에는 누가 눌렀는지 저장하지 않아요.</p>
 <p>사이트는 Vercel(미국)에서 운영돼요. 보안과 오류 확인을 위해 접속 기록(IP 주소, 접속 시각, 요청한 주소, 브라우저 정보)이 Vercel 서버에 일정 기간 자동으로 남아요.</p>
 <h2>2. 검색 기능</h2>
 <p>검색창에 입력한 검색어는 상품 가격을 찾기 위해 직구각 서버와 알리익스프레스 제휴 API로 전달돼요. 검색어는 이용자를 식별하는 정보와 연결해 저장하지 않으며, 같은 검색의 결과를 빠르게 보여 주기 위해 잠시 보관(캐시)될 수 있어요. 인기 검색어 순위를 만들기 위해 검색어와 검색 횟수만 날짜별로 8일 동안 저장해요. 검색창에 이름·연락처·통관부호 같은 개인정보는 넣지 마세요.</p>

@@ -353,5 +353,14 @@ document.addEventListener('click', (e) => {
     if (!a || !a.href) return;
     let host = ''; try { host = new URL(a.href).hostname; } catch { return; }
     beacon(JSON.stringify({ src, to: storeOf(host), page: location.pathname }));
+    track('affiliate_click', { store: storeOf(host), page_path: location.pathname, source: src }); // 제휴 주소는 보내지 않아요
   }, true);
+  // 계산기 완료(페이지당 1번): 숫자를 치는 도중의 판정을 세지 않게, 입력이 1.5초 멈춘 뒤 마지막 판정만 보내요. 금액은 보내지 않아요.
+  let calcTimer, calcSent = false;
+  document.addEventListener('jg:calc', (e) => {
+    clearTimeout(calcTimer);
+    const { type, verdict } = e.detail;
+    if (calcSent || verdict === 'none') return;
+    calcTimer = setTimeout(() => { calcSent = true; track('calculator_complete', { calculator_type: type, verdict }); }, 1500);
+  });
 })();

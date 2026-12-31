@@ -24,7 +24,8 @@ root.querySelectorAll('.seg').forEach((seg) => {
     render();
   }));
 });
-Object.values(inputs).forEach((i) => i.addEventListener('input', render));
+let typed = false; // 직접 입력한 뒤에만 완료로 세요(공유 링크로 채워진 값은 제외)
+Object.values(inputs).forEach((i) => i.addEventListener('input', () => { typed = true; render(); }));
 
 function setText(sel, t) { const el = root.querySelector(sel); if (el) el.textContent = t; }
 
@@ -99,5 +100,8 @@ function render() {
 
   const q = new URLSearchParams({ ...state, price: inputs.price.value, ship: inputs.ship.value, dom: inputs.dom.value });
   history.replaceState(null, '', '?' + q.toString() + location.hash);
+
+  // app.js가 받아 GA4 calculator_complete로 보내요(상품가가 비어 있으면 완료가 아니에요)
+  if (typed) document.dispatchEvent(new CustomEvent('jg:calc', { detail: { type: 'main', verdict: price > 0 ? j.verdict : 'none' } }));
 }
 render();
