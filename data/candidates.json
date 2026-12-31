@@ -1087,17 +1087,25 @@
       "model": "T-Rex 3",
       "cat": "it",
       "why": "퀘이사존 지마켓 세일 글에서 26.5만~49만 원 언급, 고가라 가격 차 클 수 있음",
-      "at": "2026-12-25T15:12:43.095Z",
+      "at": "2026-12-31T00:02:20.974Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
       "coupang": [
         {
+          "id": "8616924474",
+          "name": "어메이즈핏 스마트워치 T-REX 3",
+          "price": 299000,
+          "rocket": true,
+          "image": "https://ads-partners.coupang.com/image1/exnHzkHRJnJRV4e7ey0cULyQxnhgohldGlIbjv8QMG2Bi0U3sThXhtJMtmZkED4LUOgykrHGRgLLtDsPPYprxE9N-4pb1gkOgsuJh5r8u_dmFWyOISxrhEDjZEqFK1b0c2fUXzUgUgzCsvL_i0gYWWZ3jOP-V3riFiTcn6U7OJvKZ65djYMqxEhj0nh8GvLrdJ43QoGFzx0eMkioAnL-M6H_oYxeo3kI1ahpOPCAVnTX0fKdV3HqhokLg-P9J3DdZ8obXTFt2BIkjSL2j7lOjE4I0F3Be27MCG1xQCoNf0H2IJfTRdRKLyqWrb9R-LoparA38DqFS6Ts5AGBIYtRRKSslpxteolQ3nI1fGY4xG5cwZqQNk4eqTjnL2VWh4I_lXUynDeaLJVNFL4LJR2j2KmM5J0z0kBZrDfkaaC3AaNKCIsXYVBPy_gVPwLC-H9hEGWYS_lQvD5VgXzEOHZyxAhenbn54nENsOYbV0hDrdWWtOaW3SXBNyQeONyyKhCQgEkl5qbzV1pvTDAz-e7L-CrETrAoGENUGHeA9N3dJd_B_g==",
+          "url": "https://www.coupang.com/vp/products/8616924474"
+        },
+        {
           "id": "9048327427",
           "name": "Amazfit T-Rex 3 스마트 워치 48mm",
           "price": 452800,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/23O1afCJBeHHAV0h29zh5Z3mjX-Yl9z8kX8VZRka3FwlJ-AplakvtmduITS2hMaVMyKOHhWhEfQmjcpck7G3axPXHDCGkpXezxrlS4AoxiI6CYzSr_l880a8Qnv56X4uttwW7EGYRT9q5BfalDQ0LnTz4BViXpSKoGf2B0voW_zI3rNxBvrlcixZ5qFz_RVVOtBSXwQK6alJyAR6pPvQ0xgBL9Tycx8tmoUVY_NWxb5NkZvt8qyxxJ5HosUD9eiSVT8hU1WCHymlbQ7IAgzEPLcSAoGj0pvGplhQpImb2J82lcMVjwNByDT7FlfMW9kXJXs74vJEEDYm9bTTn8Vhh_pTn6v74kR4C0KQX2euTrNQSJFnFiJkVM1K8Mf7HEx9EXdSQXxCwlSxFLd1DSMNadCfLXxraZNEWPkypK07oYZkJxVojrJykZ5hVoU10ijPa1d4UH_aHbSd7i1bV9YsTetCKWw4uyZiiDXdoQ7xjUgs2jvQe4BqN3yOtl3k_tAyUtiHneFOGG-R7ef-u6UZLrD3QgFUGdnTS9UJyls0MQbn374=",
+          "image": "https://ads-partners.coupang.com/image1/DK9WokeJKMURJfAfDIDuDlb1bulYoQLKb0qvbpLyDBtnDB7KfRxIfWyPg_W1DqGwG98BOEuBsAn075c0zn09bIOJLPkIY3svx-p5RkaVTJh_90Yp8l2BqktpeTTcWxbowHOIlQDEdGxNvYpWetz9iWnTIONIZt1L1a1LNE4UQ8wUo2dsvSpzry2tH5_roQX3qAZtU_3cwFfPlMkpL7JEUjGy4vORuuJTlNzZPudgkgyy-E9QStb9EYMqJQ7PZX761gDkHRdBBOR2zf8aKIjgYmlpAz_Ujuh0AhgjecmGOdM5pOz6gyyIwYFtublCk9OicooOt5A3IfbJ0ogpS3XFtKqwtGRy7vPIHcyTZaYkBZ0wkoDVLWcgsM_mh_8OmOAt3pVkhSFcwjn1i6baQsmotNchDDYhNwE8Y-89keLDCrHwKfsT9nZS27g7pySoGJu3XEJfgeHkhlaqtDv0tmJN1tXsyDK8-LPBOHk4c516YaTE2SiJ91U9QnFWIs4pOgH76JRXtr3OO1LtjDS0Hfswj-Xyq5XJ2K26z_XHykwKx07ZUtc=",
           "url": "https://www.coupang.com/vp/products/9048327427"
         }
       ]
@@ -1108,7 +1116,7 @@
       "model": "27650mAh",
       "cat": "it",
       "why": "퀘이사존 2024.08 알리 $81 vs 국내 정발 12만 원대 비교 글(구형이라 재고 확인 필요)",
-      "at": "2026-12-25T15:12:47.118Z",
+      "at": "2026-12-31T00:02:24.891Z",
       "status": "no_ali",
       "coupangTop": 10,
       "ali": [],
@@ -1116,9 +1124,9 @@
         {
           "id": "8351903779",
           "name": "Anker Prime 27650mAh 보조베터리(250W) 3포트 보조베터리 스마트 앱 제",
-          "price": 237100,
+          "price": 378600,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/_1Gqn-RKTBhCs2fY_zk_inLm78tSkDgsp9K7vJ1y9PmNE5jY2uThrHupXWWs0l_qUlGXq6HDr7sce54k-bFWsJ4LSBCtpuB9zJZK8eSAMoVyq_VluJl2SS-vBtjHxzoCkkXj7iK_IsLvc9362Yc__hfjiBLJ4ee1ka6OQX1wRb6bSIlzte1ZPKeOhGExHQv14R4rp4SxW0oDbQ4wpdpmNKlMCKj_pGqkBucGFtjOULjEVe7QfviOtWVRmfu28pkeZmjnumzIA3rJrmLy9f-FLBJssek_fULlY6K9b7cV7kSk4Km9T6caCZ0wZzfIGsJODOJXdDPSC6ytBzMu6FcOy_TBLb0WEgBHbeTqer3gDHetYQOu1VSRXQAMIuIX14IvSZPBhzBpzLG1IabCxRq0Vz6_255aQo_NbqgdOSd9UJmOUy5-iUwaeBU7JhKi67m3uDmsT4pItu9DVIMmH-mfNL752E3g7bceJUMoQj4ZCwQcTlei9s1m3oTVDPTHC6hiYuMVShAT2-5PMz4D6BOcgnfTFsrxrafm0bcUPJPcA3_cgga-vGpRUQcqXImt3k9XrJNpTiaAxU_o_3fceKs01SEqhWcmSvqExgO17A==",
+          "image": "https://ads-partners.coupang.com/image1/ny8WsQuU7iLpZm6Pnw5K7GJ1TVn1XABOQ_O-VV_h1TvTtGCFGJN2t03KSuyblDi0divUuPgXph_aFq-yhirufMOwtXjZ66kMcY44XAFwTSZj8O1e5LqNTywQMHxfoUsh1vHwqq3nO-jW4jNpUHoNmzJhSS2jmPEegU0VXY0DznEagMdO10n3r3XaOI0duIB2Q52bVafFsrA8U05j1ahbcaWZfv0_GEcAsJXTzpfOQZgUPJBl9bPwjyGiPtUPLS7K6W2Iw5Gw82oirt9x8jJn1N0ZM1ho22v--h-0ctJmV9wKFRkFH0Bnf_mgrxWfGPel36NY_v6-DdIAmG_wn7CFaXRmLYfJUWc5XTjAzbiT8ix1B8FrnxWear9QEmHLcx2CjxD3mGzmDtpZPC4xBwSw5-8MMSd34vduYV5Co3ymjc3FGVI8rKnXRKN-jnYYiR-4DXRzNt7K2FoFJB0nc_Te1h8XfffI9SOYFS47uf0BtepENlrJGiPA8JqpQKpjcAqqGtdO_Z6gFJcqE7-tdCHc7-1fKbc9maM3bpuZHsKNcBHB064=",
           "url": "https://www.coupang.com/vp/products/8351903779"
         }
       ]
@@ -1129,7 +1137,7 @@
       "model": "Air Purifier 4",
       "cat": "home",
       "why": "샤오미 코리아 공식 몰 정발 품목, 알리 글로벌 스토어에도 판매(4 Lite·4 Pro와 구분 필요)",
-      "at": "2026-12-25T15:12:51.323Z",
+      "at": "2026-12-31T00:02:29.020Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -1141,9 +1149,9 @@
       "model": "CM400",
       "cat": "it",
       "why": "10Gbps NVMe SSD 케이스 대표 모델로 해외 유통 다수 확인(한국 커뮤니티 근거는 약함)",
-      "at": "2026-12-25T15:12:55.136Z",
+      "at": "2026-12-31T00:02:33.012Z",
       "status": "no_ali",
-      "coupangTop": 1,
+      "coupangTop": 6,
       "ali": [],
       "coupang": [
         {
@@ -1151,7 +1159,7 @@
           "name": "Greenlink M.2 NVMe/SATA 이중 프로토콜 하드 드라이브 인클로저 Type-C 케이블, UGREEN CM400(10902)",
           "price": 27230,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/EmJypLZ_iZ5PiPBLElsqqf8V7ivWeCTtlXADxZyOdsAxTc_KTVJDo756HbMz58Jbq4EP7wHfBTduZ4F48GZquPWILGvVZ4om-LiTlFepzypygdjU4piAbY5PRSIxRzKpFesJ-gEy3Zzlm4GQb5_7wuVowY0SIa3ElDDUVCAFToevuXrega5jDCcLzl9iFBCUwR--fHkqFGiBgfnK6LX71mDnpfDYJhKRrJomSznJaHJ8CJxC9xAjMApCGVwANA96WfKVo2gyzfkjTOvz_XP-LBBHMSRw234lC7kEu33XrPX1hUyWr-aMVtMomCWhNkuo83sPmcGYAwGMys-8emuSnRQz1xiTqUlt8hiWo6mIXUCGWk-ifVvM5hCYpfr1561P8VPUp_TWW60HAbE86UT8ub0MQJkFL-kZEhnhIcd7qShN2PrUf5lM1hlO7AzvK4aTh0kJ_VmbEzjPL0y4nxivXlggvUo0PqiF124OvqfHrpS30LJ50bMUqcHqwsfNebHFJu6pszJpu1P02PSAZdaYoszhxv7F_QYuFJMFycQmbKM=",
+          "image": "https://ads-partners.coupang.com/image1/H7HZeq7YAAr_TzUhH7txbUqBPAC72fFd6iiMYp6X41MOUgz2O0iropHg6ElKLMC-DWyu1nwV0icclPO0yX1M8ZKyQN8K58ctoIwQ30jBChPXaA-L9gFLQPhM-j-ptlBS7nhK2fz0GEiIJ3xEqB790dv-paKQzDeJ98vw1j4eMyf3cBc5swztCWgCJrslpnUWt0mtBnrqKH_-hi90hmC7ozDU5VYX-78L71IoYCcKcfiKPeb_gb-9bXzRsCmx7ISrfoaMa9VjJAsUeSRVM2GXmc8OkocAqYfhmmTROMbgVJEbFit4__l3caHBxtuvm2gSV3tsRc2lXvVwEwe0Qlgbo8sMsXchjLz3hDinLoUfBySvBVJKIVRmyQbCgiIYyLl2S_GzeGM4ps8zfiPbTSQed6dUWn9H1nCabu-Cf1a9qVSMFDcuNvxLGNpcgPvldd49B3y-nqBwZt1OjqkiYva9rgg2LeHpI2U6M733yYhQl2Hv9-iqt_KvNzOk3CrWqnC1p7J_C94ThCDhQJETpSMecXTPRXu7KWGSpGyHNvO8Ekqdi0ss",
           "url": "https://www.coupang.com/vp/products/8297861884"
         }
       ]
@@ -1162,21 +1170,39 @@
       "model": "Sleep A30",
       "cat": "audio",
       "why": "수면용 ANC 이어버드 신제품, 국내 정발가가 높은 편이라 알리 공식 스토어와 차이 확인 가치. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-25T15:12:59.092Z",
-      "status": "no_coupang",
+      "at": "2026-12-31T00:02:36.919Z",
+      "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013785246535",
           "title": "신제품 정품 Soundcore Sleep A30 수면용 이어버드 소음 차단 소형 디자인 측면 수면자용 40시간 재생 시간 수면용 이어폰",
-          "price": 235800,
+          "price": 236800,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb6ae2fbeab3c40f3a0e45cea2cffaa10T.jpg",
           "url": "https://ko.aliexpress.com/item/1005013785246535.html"
         }
       ],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9886033719",
+          "name": "Anker Soundcore Sleep A30(무선 이어폰 Bluetooth 5.3)",
+          "price": 217570,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/m-MAovuwL3bKb5pUm79K6ZmorwGsp-uPaWuzRP2hYPbDmPDNoo_qlNmPGV55Tw6iZAdUO12D1unxCKU7F4Dn43EmNCwT7K3d5I2_HUGg2glWFXvswGjl1UQgkYbraN2x-_DNzf1PQFWSKYNw0CyiOn0-0J6cj4rkcoUUigP_9qaHQzlEO9AeUMPXAoFgNyBuhc4AyT1I_y5o3-YjzTYX9VkqJomS59I41JygtFPnuxCaw1LAOaMk5HJrph_M3bjKGH48D-KUOmVaMKUB-WwS3b-WeMi7EqLSkKpYPRLhMgncQfzoGHfthnxhf6jYP7s6XvJT9ht9RyO4T-SilnusQhGuDw6fcYXOcN2amghuZFL73nDmvuSJQDeuYc6ifi5DXJturuKOwhd7QqEHcUXYG38peHkng6xHU07J5HTa_L-TlkO0gOAUf3xe0_SDhKN7kihOUSl6mqIdI02j7QL6pRl87mWQ0HtgjewjlAEbTCcIHXHUSGeU5_m8Bp52iH17kc6866QQn94e91ZhEtEILzYJU7BU_fZy5yEJcYcSl7rItpl2qQ==",
+          "url": "https://www.coupang.com/vp/products/9886033719"
+        }
+      ],
+      "best": {
+        "aliId": "1005013785246535",
+        "coupangId": "9886033719",
+        "aliTotal": 281318,
+        "coupangPrice": 217570,
+        "verdict": "bad",
+        "diff": -63748,
+        "pct": -29
+      }
     },
     "Amazfit Cheetah Pro": {
       "q": "Amazfit Cheetah Pro",
@@ -1184,18 +1210,27 @@
       "model": "Cheetah Pro",
       "cat": "it",
       "why": "어메이즈핏 러닝 워치 상위 모델, 국내 정발(amazfit.kr) 정가가 높고 알리 공식 스토어 판매. 같은 브랜드 Active 2는 국내 공식몰 쿠폰가 13.9만 원(2025.04 글)이라 쿠팡 실제가 확인 필요",
-      "at": "2026-12-25T20:52:37.328Z",
+      "at": "2026-12-31T00:02:40.989Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013297913877",
           "title": "정품 Amazfit Cheetah 2 Pro 스마트워치, 나만의 루트를 만들어 보세요.",
-          "price": 881600,
+          "price": 883000,
           "orders": 0,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf17c8641810f4065bb6530dfe26eb797P.jpg",
           "url": "https://ko.aliexpress.com/item/1005013297913877.html"
+        },
+        {
+          "id": "1005013893728764",
+          "title": "Amazfit T-Rex 3Pro(48mm) Balance2 GTR 4 Cheetah Pro Stratos 3용 프리미엄 합성 가죽 22mm 비즈니스 시계줄",
+          "price": 7120,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S217210365659403f87cfb336ac71fa83k.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013893728764.html"
         }
       ],
       "coupang": []
@@ -1206,7 +1241,7 @@
       "model": "Active Edge",
       "cat": "it",
       "why": "어메이즈핏 Active 라인(2025 신작), 국내 정발·알리 공식 스토어 모두 판매. Active 2와 이름이 비슷해 등급 구분 주의. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-25T20:52:41.696Z",
+      "at": "2026-12-31T00:02:45.089Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
@@ -1222,7 +1257,7 @@
         {
           "id": "1005013591231732",
           "title": "아마즈핏 액티브 엣지(Amazfit Active Edge)용 실리콘 시계줄 및 도구 세트, 모델명: A2212.",
-          "price": 4240,
+          "price": 4260,
           "orders": 8,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9d02cdcce32c4d039f79d97d356fbdf5O.jpg",
@@ -1237,7 +1272,7 @@
       "model": "T-Rex Ultra",
       "cat": "it",
       "why": "어메이즈핏 고가 아웃도어 워치, 고가라 국내외 차이가 클 수 있음(T-Rex 3와 별개 모델). [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-25T20:52:45.591Z",
+      "at": "2026-12-31T00:02:49.016Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -7126,5 +7161,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-30T18:03:41.585Z"
+  "updatedAt": "2026-12-31T00:02:53.058Z"
 }

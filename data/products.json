@@ -225,12 +225,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.27 쿠팡 자동",
+    "checkedAt": "2026.12.31 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 11755,
-    "domesticKrw": 15180,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,680 + 배송비 ₩2,500",
+    "domesticKrw": 13530,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 11,030 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -253,13 +253,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.12.11",
-        "field": "domesticKrw",
-        "from": 13800,
-        "to": 13930,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -321,6 +314,13 @@
         "field": "domesticKrw",
         "from": 13530,
         "to": 15180,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 15180,
+        "to": 13530,
         "source": "쿠팡"
       }
     ]
@@ -5214,11 +5214,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.12.29 쿠팡 자동",
+    "checkedAt": "2026.12.31 쿠팡 자동",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
-    "domesticKrw": 314540,
+    "domesticKrw": 304000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0FQFB8FMG",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9024163013",
@@ -5243,13 +5243,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/O5qPAj06sTUqYd8DOy3u_FqfHtfn8MTvVgrkS1rz9UmtV_EXT9MxMN-7MCEjkgWDySqXS4Oru-LVK5JBlergj0lS8wmfrnJBt81L3fy6zJC-Y0HTSwVa9mAv1ks3RNgoWMATVhWx3z_JOvHiSag6pE6pAZE4JhvQAm3pX7aK3rjcnv7EmJ4dbIr2Jqw8ySfGMUpKYdYp0fUCNYnKpYdeJfF49wQc3nX1FRdg6qV-_4ineGOZyYuU3opOQ3V1PfhwlGf5vyKu74LhFhmVyfZ6jKwut8pmLnkueWnvfgKQZRsTXKSoNUgpUYzjiI2GlQ4zuTvSE_s-TkiNWYSVbiZUI-9PqbgptaEhCqPG0vAXM7ebsw6n5ub6RvoJKNDKB7DDUHrJo6LtcynxJ20cKrZIHuijo9b3oFQ2__QRANZ_0R8uHdKoxjQb7g3rhuXCjxqptYKezr0vJnrxnyJEkLNNYZ6bnucWThZr2sSpIHfcDgxJWk9F-ZmhDI0zre6-e8vXZhgBuqk-fyn9pHu2HP7t-1va",
     "priceLog": [
-      {
-        "at": "2026.11.11",
-        "field": "domesticKrw",
-        "from": 299900,
-        "to": 308000,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.16",
         "field": "domesticKrw",
@@ -5311,6 +5304,13 @@
         "field": "domesticKrw",
         "from": 315180,
         "to": 314540,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 314540,
+        "to": 304000,
         "source": "쿠팡"
       }
     ]
@@ -7416,13 +7416,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.25 쿠팡 자동",
+    "checkedAt": "2026.12.31 쿠팡 자동",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
     "priceKrw": 32887,
-    "domesticKrw": 51760,
+    "domesticKrw": 46680,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
     "risks": [
@@ -7448,13 +7448,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3IOfDxfy5k0cZweSr0E9Id3bYJ1909INSOJ6QLMb2CstkJTKk8GmE2bPSe2fy65BD1GDbQlPgMKwozaMyC6icFvRx6dxlu7yjjtywnyueENyenIu0CUYVODp6gBIqvo4E7zAk1GrGDRGasCHyLx0laZyyekNJ4IN4XMHxn1laj9bGvGs7p04H6WpueRpJwip7XvkWAVOeF4jEfhV1AdtgG9yrQddidjhGL0kLpfcmcwtk6I3rEwr2ddbRsTc9VmDDBrkYMuYiXbBW10IPLrY7ZWMpfggKQi7FJUxRTELqCwO073yreZptwn3OSBTgJ7tJ5IzlrJzK9e3Wl9RadO25oZqeirbfRtr0IMJPS6fscibLVx2JNsktqJLX7rLCTGUPsAF4qjMsjrYWuVO14hMsv23C4MtVFdMaN0tYajBxpKoHxAy9HBDq21FXMjSKY70Az00TocBLXpbLpyUDE1KxrasWAaBo65lAYqvDXwXPOQMYOXBev3e0Y828FIRfNi3SoOnMQpKcpnC5ABjJmoOszSAwFrHym3jLfWaHqkM5aQmTcQJeIjIdgYWc6Wqh9X94k7zUxmjKgnVBW89lN2CRCD7uadCQJuL55iL76Hak9E6Lv32EwABHEUZ7yDsNq4hUj0ZYgNI5EanSdevIre7BSfOPWlUeFCnYu5ByPlKPKzt4WHPfax8fQtMPFvBVhSSLORKntOxZyFX",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6e8656e73a56489ba617fe7f21e22804l.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.06",
-        "field": "priceKrw",
-        "from": 30047,
-        "to": 32576,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -7516,6 +7509,13 @@
         "field": "domesticKrw",
         "from": 54900,
         "to": 51760,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "domesticKrw",
+        "from": 51760,
+        "to": 46680,
         "source": "쿠팡"
       }
     ]
@@ -9639,13 +9639,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9816361107",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004995165695.html",
     "slug": "ali-magene-s3plus",
     "name": "마진 S3+ 자전거 속도·케이던스 센서(1개)",
     "category": "it",
-    "priceKrw": 19284,
+    "priceKrw": 18292,
     "domesticKrw": 46200,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9732,6 +9732,13 @@
         "field": "priceKrw",
         "from": 19228,
         "to": 19284,
+        "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 19284,
+        "to": 18292,
         "source": "알리"
       }
     ]
