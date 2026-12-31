@@ -10117,13 +10117,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 알리 자동",
+    "checkedAt": "2027.01.01 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8499922883",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005007519615764.html",
     "slug": "ali-ulanzi-ua20",
     "name": "울란지 UA20 20W 에어 튜브 라이트",
     "category": "it",
-    "priceKrw": 60894,
+    "priceKrw": 61467,
     "domesticKrw": 90100,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10210,6 +10210,13 @@
         "field": "priceKrw",
         "from": 60887,
         "to": 60894,
+        "source": "알리"
+      },
+      {
+        "at": "2027.01.01",
+        "field": "priceKrw",
+        "from": 60894,
+        "to": 61467,
         "source": "알리"
       }
     ]
