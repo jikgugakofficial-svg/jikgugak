@@ -1979,11 +1979,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2026.12.28 알리 자동",
+    "checkedAt": "2027.01.01 쿠팡 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
     "priceKrw": 113277,
-    "domesticKrw": 99600,
+    "domesticKrw": 91800,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
     "risks": [
@@ -2008,13 +2008,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 111919,
-        "to": 112904,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.16",
         "field": "priceKrw",
@@ -2077,6 +2070,13 @@
         "from": 102051,
         "to": 113277,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.01",
+        "field": "domesticKrw",
+        "from": 99600,
+        "to": 91800,
+        "source": "쿠팡"
       }
     ]
   },
@@ -6504,14 +6504,14 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 알리 자동",
+    "checkedAt": "2027.01.01 알리 자동",
     "slug": "ali-ugreen-nexode-air-65w",
     "domesticUrl": "https://link.coupang.com/a/iBYTJWEq9k",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmyH9YFbcdrf7wjUSwbCj003MaHic22LKqNgmHQyfHpkAyTjzAOBpVFIPerq3SIEmLXaLdVhi0KffVdKJvOT9rXGrF13sg7bkeeZdXFvQenLAVLuEFjAwYEqSufUFEYWM1Ailj7x8eW8o2PDOzdB3WSnDx3dHCy1cM5a6nPlvV99eZOjpmewHDo8UZh7c6u6LpYROnc2NhKUeuOMHA8yr4BuYplbMUAvTcWaxxEDzxavmsTFpX6iXDlvbXxftfxZhjhzaeOrww9iB06I4Z2ZGqCw3HZ5UHp8JRviOZE3MelcU6Fid7PzgtN6j3izhfQRhfN16nbiGKjPD3iNX1pFX1UyTOC2wVTt7TqjW2LebZ2DDais0XWLH3wOpPSolOWnhYNA4Ayh8FqMC1bvceVzup9WDcYyf69KPT2Utyqj7SE8pcafVQ4nIgP3lUYZm0QqU0lJy6XhmpUdM3IKak6KAPVfxitzqWf8cNsjtOhruqGl46TTTwtwuYVHjZAD8DcrFPQfOZz5G8UY9kExKhIgU9qfXoBhc20Jp78QpjRgRQZGh52G8zNJYXZRtZlA9hLy9KkubgSvQB9NHW5avtpg6YzJQgwNXLr5J6yb5WRxSE0JWRm16V6FSyxiBgtsV3tj8NMs9FGmxWu8x51sRQYEMi0bR5QCb48Fk68RNG5JWDLKfakUXXp0ybNPp1F3VRIeH8K4X8YKWzgzC8",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa1381f441eea416d9504e0d6a600c793q.jpg",
     "name": "유그린 넥소드 에어 65W GaN 초소형 충전기",
     "category": "it",
-    "priceKrw": 42618,
+    "priceKrw": 42557,
     "domesticKrw": 53900,
     "domesticSource": "쿠팡 판매자 상품(해외 판매자)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9780240448",
@@ -6536,13 +6536,6 @@
       "checkedAt": "2026.11.12"
     },
     "priceLog": [
-      {
-        "at": "2026.11.26",
-        "field": "priceKrw",
-        "from": 33257,
-        "to": 33045,
-        "source": "알리"
-      },
       {
         "at": "2026.12.04",
         "field": "priceKrw",
@@ -6604,6 +6597,13 @@
         "field": "priceKrw",
         "from": 42613,
         "to": 42618,
+        "source": "알리"
+      },
+      {
+        "at": "2027.01.01",
+        "field": "priceKrw",
+        "from": 42618,
+        "to": 42557,
         "source": "알리"
       }
     ]
@@ -9892,13 +9892,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.27 알리 자동",
+    "checkedAt": "2027.01.01 알리 자동",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9835304316",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005292253988.html",
     "slug": "ali-fnirsi-dso-tc3",
     "name": "FNIRSI DSO-TC3 휴대용 오실로스코프·부품 테스터(3in1)",
     "category": "it",
-    "priceKrw": 65996,
+    "priceKrw": 65903,
     "domesticKrw": 93400,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9925,13 +9925,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C2290FbQn3IcMxMkgTBoiGh1ockhIXcabmL6vCnRUhGiPEzbPAb0yPxbJ2rpxytKphRL6nu6ccJVcaEEbV9Zw1ZQ2pQBBS4l9g4D5SZMOHOate6tGJgPWRuM7RWpXjwYSH3LkSst975nPzLVZaFtQxA8pKlwALjDGFFlvuQPzF30h7dKaGL4dG9U7goNEczLJr6CtEp5lbIBcxyKNs4vJKiPZ2X4onQQ9KZA8IQSRvAMuPgDDbZTbFLZF2jRo1fZcz2QoYLKnTQchbVAuFmUgNIOjvCuLOQWzBCgklLf0MWIigow4D6SBgUNQWOOdMjzyhZGuwSbrf34zBM7a5s2zydsTnw0aJkw5CU2vpkeknU6J1PofYimXi9puQiR4WMIT5dyXK8n6SE44pFYZERKn8qoDQMacQym0PQhXwmXFnM2aADVoASwIFVhfx0WfXprcBHb5gnJfEQtS4fgzhDeW5r7eTdcf1RzHt8KclVueh8F8VxyD7vMijlgPOB64sU34yO50GjYQp98Lewv99pHWP7AbHQxcvtyO9Y0WwlO4FigXJwCLfnBXjyQ8vaVylSy7y3o52NagpppeGFH3VKLrKploKyCwllCi6h1qDx9g2uu06rT9RudJiMZwww7imVM5Y1e1DmsLR1HjUvkQWcSLyRfrSq5bYCdMwYQ3Eysj5f0Pa4PDkFZXBGcozsY5eZelIOt4MGJNurCNw",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9816845128a414983f927dce04457c4M.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 47805,
-        "to": 62468,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.12",
         "field": "priceKrw",
@@ -9993,6 +9986,13 @@
         "field": "priceKrw",
         "from": 65989,
         "to": 65996,
+        "source": "알리"
+      },
+      {
+        "at": "2027.01.01",
+        "field": "priceKrw",
+        "from": 65996,
+        "to": 65903,
         "source": "알리"
       }
     ]
