@@ -357,7 +357,7 @@
     "id": "iherb-yearend-2026",
     "name": "아이허브 연말 감사제",
     "date": "2026-12-24",
-    "end": "2026-12-31",
+    "end": "2026-12-30",
     "stores": "아이허브",
     "scope": "overseas",
     "status": "confirmed",
@@ -367,7 +367,7 @@
     ],
     "major": false,
     "source": "https://kr.iherb.com/info/sales-and-offers",
-    "checkNote": "12/24 매니저가 브라우저로 확인: 아이허브 '할인·특가·프로모션' 페이지에 '아이허브 연말 감사제. 최대 30% 할인. 할인코드: NYPRE30', '행사 종료: 한국 12월 31일 01:59'. 시작일 표시는 없음."
+    "checkNote": "12/24 매니저가 브라우저로 확인: 아이허브 '할인·특가·프로모션' 페이지에 '아이허브 연말 감사제. 최대 30% 할인. 할인코드: NYPRE30', '행사 종료: 한국 12월 31일 01:59'. 시작일 표시는 없음. 12/31 매니저: 01:59에 끝나 할인 페이지에서도 사라짐 → 오늘 종일 '진행 중'으로 보이지 않게 end를 12/30으로 적음(실제 끝은 31일 01:59)."
   },
   {
     "id": "ali-1212-2026",
@@ -399,7 +399,44 @@
     "major": false,
     "fixedDate": true,
     "source": "https://www.thegoodguys.com.au/boxing-day-sale",
-    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄. 12/24 확인: The Good Guys 공식 페이지 제목 'Boxing Day Sale 2026'과 'Boxing Day Sale is here!' 표기 그대로(본문 앞부분에 날짜·종료 문구 없음), 12/26 유지, confirmed 유지."
+    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄. 12/24 확인: The Good Guys 공식 페이지 제목 'Boxing Day Sale 2026'과 'Boxing Day Sale is here!' 표기 그대로(본문 앞부분에 날짜·종료 문구 없음), 12/26 유지, confirmed 유지. 12/31 확인: The Good Guys 페이지 본문에 종료일·종료 문구 없음(시작·종료 날짜 표기 없이 제목만 확인). 종료일 근거가 없어 end는 비워 두고 12/26 기준 그대로 유지."
+  },
+  {
+    "id": "rakuten-wonderful-2027-01",
+    "name": "라쿠텐 새해 첫 세일·복주머니",
+    "date": "2027-01-01",
+    "end": "2027-01-01",
+    "stores": "라쿠텐 (일본)",
+    "scope": "overseas",
+    "status": "confirmed",
+    "note": "일본 라쿠텐이 1월 1일(금) 0시부터 새해 첫 세일과 복주머니(후쿠부쿠로) 행사를 열어요. 1일 하루는 참여 신청(엔트리)을 하면 포인트를 더 줘요. 상품과 가격은 바뀔 수 있다고 안내하고, 일본발은 $150 기준이에요.",
+    "cats": [
+      "general"
+    ],
+    "major": false,
+    "source": "https://event.rakuten.co.jp/newyear/campaign/wonderful/",
+    "checkNote": "12/31 매니저 확인: 라쿠텐 공식 페이지에 '2027年の初売り・福袋特集は2027年1月1日(金)0時から開催いたします', 원더풀데이 1/1 00:00~23:59, 엔트리 필요. 상품·가격·포인트는 미확정 안내가 있지만 날짜는 공식 → confirmed. 특집 끝나는 날은 못 찾아 포인트 행사 날(1/1)만 적음. 1월 お買い物マラソン 일정은 발표 전."
+  },
+  {
+    "id": "amazon-jp-hatsuuri-2027",
+    "name": "아마존 재팬 새해 첫 세일",
+    "date": "2027-01-03",
+    "end": "2027-01-07",
+    "stores": "아마존 재팬 (amazon.co.jp)",
+    "scope": "overseas",
+    "status": "confirmed",
+    "note": "아마존 재팬이 1월 3일(일) 9시~7일(목) 23시 59분에 여는 새해 세일이에요. 복주머니(후쿠부쿠로)도 같은 때 팔아요. 한국 배송은 상품마다 다르니 결제 전에 확인하세요. 일본발은 $150 기준이에요.",
+    "cats": [
+      "general"
+    ],
+    "major": false,
+    "source": "https://resemom.jp/release/prtimes/20261227/244712.html",
+    "sources": [
+      "https://resemom.jp/release/prtimes/20261227/244712.html",
+      "https://www.watch.impress.co.jp/docs/news/2168136.html",
+      "https://www.phileweb.com/news/hobby/202612/27/8846.html"
+    ],
+    "checkNote": "12/31 확인: 아마존 재팬 보도자료(PR TIMES 배포, 2026.12.27 발행) \"Amazon 初売り 2027年1月3日(日)9時から1月7日(木)23時59分まで 5日間\". Impress Watch·PHILE WEB 기사도 같은 날짜. 가격은 기록하지 않음. 12/31 매니저가 보도자료 화면에서 날짜 확인."
   },
   {
     "id": "ali-anniversary-2027",
