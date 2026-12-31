@@ -7,7 +7,7 @@
 
 ## 대표님이 하실 일
 - N20 과세환율 12주 올리기(오늘 글): https://claude.ai/artifact/XCj8mJAYChPZGMjM9qZQiv
-- N19 한도 1달러 올리기(12/29에 나갔어야 할 밀린 글): https://claude.ai/artifact/JjfN41rkK3AJ7fEpM3nExs
+- (오늘 아님, 1/5 화요일) N19 한도 1달러 올리기. 총괄이 오늘은 N20만 올리기로 정했어요. 키트는 그대로 쓰면 돼요: https://claude.ai/artifact/JjfN41rkK3AJ7fEpM3nExs
 - 1월 방향 정하기(12/28 몫, 결정 기록이 없어요): 판결문 `content/_plans/2026-12-28-court-january.md`. 이미 정하셨으면 내용만 알려 주세요.
 - N17 박싱데이 블로그를 올리셨으면 글 주소, 블로그 통계의 주간 조회 화면 1장 보내기.
 - 인스타 프로필 웹사이트 주소를 홈 `https://www.jikgugak.com/?utm_source=instagram`으로 바꾸기. 어제 저녁 집계에도 아직 계산기 주소예요.
