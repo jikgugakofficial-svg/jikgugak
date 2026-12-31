@@ -582,10 +582,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9njDsi",
     "sample": false,
-    "checkedAt": "2026.12.11 쿠팡 화면 매니저 오전",
+    "checkedAt": "2026.12.31 알리 API 매니저 오전",
     "slug": "ali-aula-f75-keyboard",
     "name": "AULA F75 무선 기계식 키보드 (씨솔트블루·회목축)",
-    "priceKrw": 53100,
+    "priceKrw": 60400,
     "domesticKrw": 53900,
     "domesticSource": "쿠팡 같은 색상·축, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c4P9xsVT",
@@ -596,7 +596,7 @@
     ],
     "summary": [
       "같은 씨솔트블루·회목축 구성끼리 비교했어요.",
-      "알리가 {diff} 싸지만 {pct}라 직구각 기준(20%)엔 한참 못 미쳐요. {beKrw} 이하로 떨어지면 직구각이에요.",
+      "알리 일반가(알리 제휴 API 기준)가 올라 지금은 쿠팡이 {diff}({pct}) 더 싸요. 알리가 {beKrw} 이하로 떨어지면 직구각이에요.",
       "쿠팡 로켓직구에 더 싼 F75도 있지만 축(크레센축 등)이 달라서 비교하지 않았어요. 같은 색·같은 축끼리만 비교해요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8721422294",
@@ -624,6 +624,13 @@
         "from": 59900,
         "to": 53900,
         "source": "쿠팡"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 53100,
+        "to": 60400,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7375,12 +7382,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.24 알리 자동",
+    "checkedAt": "2026.12.31 알리 API 매니저 오전",
     "slug": "ali-sonoff-snzb-02d",
     "domesticUrl": "https://link.coupang.com/a/iIA5cW37Ku",
     "name": "소노프 SNZB-02D 지그비 온습도 센서 (LCD, 1개)",
     "category": "it",
-    "priceKrw": 15088,
+    "priceKrw": 15097,
     "domesticKrw": 27900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8807347296",
@@ -7476,6 +7483,13 @@
         "from": 15123,
         "to": 15088,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 15088,
+        "to": 15097,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -10711,13 +10725,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.26 알리 자동",
+    "checkedAt": "2026.12.31 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9830289295",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005297758401.html",
     "slug": "ali-xppen-deco-mini7-v2",
     "name": "XPPen 데코 미니7 V2 펜 태블릿(유선)",
     "category": "it",
-    "priceKrw": 38368,
+    "priceKrw": 54368,
     "domesticKrw": 52430,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10812,8 +10826,16 @@
         "from": 38364,
         "to": 38368,
         "source": "알리"
+      },
+      {
+        "at": "2026.12.31",
+        "field": "priceKrw",
+        "from": 38368,
+        "to": 54368,
+        "source": "알리 API(매니저 오전)"
       }
-    ]
+    ],
+    "hidden": "2026-12-31 숨김: 쿠팡 공식 API에서 같은 상품 번호 9830289295가 131,200원으로 나옴(기록 52,430원, 옵션 번호 기록이 없어 같은 옵션인지 모름, 쿠팡 화면은 403). 알리도 38,368 → 54,368원으로 오름(상품 조회·검색 모두 5만 4~5천 원대). 유선 데코 미니7 V2의 국내 가격을 다시 맞출 때까지 숨김"
   },
   {
     "store": "aliexpress",
