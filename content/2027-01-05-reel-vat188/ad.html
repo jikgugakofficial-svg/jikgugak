@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>직구각 릴스: 관세 8%면 세금도 8%일까 · 밤 무대</title>
+<style>
+  @font-face{font-family:D;src:url("../../tools/tvc/fonts/Freesentation-9Black.ttf")}
+  @font-face{font-family:P;src:url("../../tools/cards/fonts/PretendardVariable.ttf");font-weight:100 900}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0A1024;font-family:P;color:#fff}
+  #stage{position:absolute;inset:0;overflow:hidden}
+  .abs{position:absolute}
+  #bg{inset:0;background:radial-gradient(900px 760px at 50% 36%,#2B418A 0%,#162352 42%,#0A1024 78%)}
+  #glow{left:140px;top:1020px;width:800px;height:520px;border-radius:50%;background:radial-gradient(closest-side,rgba(210,58,16,.34),rgba(210,58,16,0));filter:blur(10px)}
+  #grid{inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1.6px,transparent 1.8px);background-size:54px 54px;-webkit-mask-image:radial-gradient(760px 900px at 50% 42%,#000 20%,transparent 80%)}
+  #vig{inset:0;background:radial-gradient(1100px 1500px at 50% 45%,transparent 55%,rgba(4,7,18,.78) 100%)}
+  .chip{display:flex;align-items:center;gap:12px;height:56px;padding:0 22px;border-radius:28px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);font-weight:700;font-size:28px;letter-spacing:-.3px;white-space:nowrap;box-sizing:border-box}
+  #logo{font-family:D;font-size:32px}
+  .mark{position:relative;display:block;flex:none}
+  .mark i{position:absolute;display:block}
+  .seg{height:8px;border-radius:4px;background:rgba(255,255,255,.14);overflow:hidden}
+  .seg i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FFB08A,#FF7A45);border-radius:4px}
+  #card{left:90px;top:410px;width:900px;height:770px;border-radius:44px;background:linear-gradient(180deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1.5px solid rgba(255,255,255,.2);box-shadow:0 50px 90px rgba(2,5,16,.62),inset 0 1.5px 0 rgba(255,255,255,.3);transform-origin:50% 60%;box-sizing:border-box}
+  .lay{left:0;top:0;width:900px;height:770px}
+  .lbl{font-size:26px;font-weight:700;color:#9FB0DE;letter-spacing:3px;white-space:nowrap}
+  #photo{left:44px;top:40px;width:136px;height:136px;border-radius:30px;background:#fff;overflow:hidden;box-shadow:0 14px 30px rgba(2,5,16,.5)}
+  #photo img{position:absolute;left:8px;top:8px;width:120px;height:120px;object-fit:contain}
+  #pname{left:206px;top:50px;font-size:50px;font-weight:800;letter-spacing:-1.5px;white-space:nowrap}
+  #psub{left:208px;top:124px}
+  .bar{bottom:110px;width:136px;border-radius:22px 22px 8px 8px;overflow:hidden}
+  .bar b{position:absolute;left:0;top:14px;width:100%;text-align:center;font-family:D;font-size:33px;font-weight:400;white-space:nowrap}
+  .bnm{top:672px;width:176px;text-align:center;font-size:32px;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
+  #base{left:44px;top:660px;width:366px;height:3px;border-radius:2px;background:rgba(255,255,255,.28)}
+  #line{left:44px;height:0;border-top:3px dashed #FFB08A}
+  #linel{left:44px;font-size:22px;font-weight:700;color:#FFB08A;white-space:nowrap;letter-spacing:.5px}
+  #gap{width:0;border-left:4px solid #FF8A5C}
+  #gapa{width:18px;height:18px;border-left:4px solid #FF8A5C;border-top:4px solid #FF8A5C;transform:rotate(45deg);box-sizing:border-box}
+  #ghost{width:136px;height:46px;border-radius:14px;border:3px dashed #FFB08A;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-family:D;font-size:28px;color:#FFB08A;background:rgba(255,122,69,.12)}
+  .row{left:446px;width:410px;height:86px;border-radius:24px;display:flex;align-items:center;padding:0 22px;box-sizing:border-box;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.1)}
+  .row .nm{font-size:32px;font-weight:800;letter-spacing:-.5px;flex:1;white-space:nowrap}
+  .row .vl{position:relative;width:170px;height:54px;border-radius:27px;background:rgba(255,255,255,.09);font-family:D;font-size:32px;overflow:hidden;flex:none}
+  .row .vl b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:400;white-space:nowrap}
+  #sel{border-radius:28px;border:3px solid #FF7A45;box-shadow:0 0 34px rgba(255,122,69,.55),inset 0 0 22px rgba(255,122,69,.18);box-sizing:border-box}
+  #pill{left:446px;top:662px;height:54px;font-size:27px}
+  #stamp{left:462px;top:258px;width:380px;height:132px;border-radius:24px;border:7px solid #FF7A45;color:#FF7A45;font-family:D;font-size:84px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 44px rgba(255,122,69,.5),inset 0 0 26px rgba(255,122,69,.22);background:rgba(20,10,8,.62);text-shadow:0 0 22px rgba(255,122,69,.7);box-sizing:border-box}
+  #ring{left:500px;top:170px;width:300px;height:300px;border-radius:50%;border:4px solid #FF7A45}
+  .lrow{left:44px;width:812px;height:96px;border-radius:26px;display:flex;align-items:center;padding:0 26px;box-sizing:border-box;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.1)}
+  .lrow .k{font-size:34px;font-weight:700;color:#C9D4F5;flex:1;white-space:nowrap}
+  .lrow .v{font-size:40px;font-weight:800;letter-spacing:-.5px;margin-right:22px;white-space:nowrap}
+  .lrow .ck{width:52px;height:52px;border-radius:50%;background:#FF7A45;display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(255,122,69,.7);flex:none}
+  .lrow .ck i{display:block;width:22px;height:12px;border-left:6px solid #fff;border-bottom:6px solid #fff;transform:rotate(-45deg) translate(2px,-3px)}
+  .btn{left:44px;width:812px;height:116px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:800;letter-spacing:-1px;box-sizing:border-box;white-space:nowrap}
+  #b1{background:linear-gradient(180deg,#F0582B,#D23A10);box-shadow:0 18px 40px rgba(210,58,16,.5),inset 0 2px 0 rgba(255,255,255,.3)}
+  #b2{background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.38);color:#E4EAFB}
+  .mini{height:58px;font-size:29px}
+  #inp{left:44px;top:268px;width:812px;height:118px;border-radius:30px;background:rgba(255,255,255,.94);box-shadow:0 18px 44px rgba(2,5,16,.5),inset 0 -3px 0 rgba(10,16,36,.12);box-sizing:border-box}
+  #ph{left:34px;top:0;height:118px;display:flex;align-items:center;font-size:34px;font-weight:600;color:#8A93AD;letter-spacing:-.8px;white-space:nowrap}
+  #pasted{left:26px;top:25px;height:68px;border-radius:20px;padding:0 24px;display:flex;align-items:center;gap:14px;background:#162352;color:#fff;font-size:34px;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
+  #pasted u{display:block;width:26px;height:14px;border:5px solid #FFB08A;border-radius:10px;box-sizing:border-box}
+  #cur{top:28px;width:4px;height:62px;border-radius:2px;background:#D23A10}
+  #go{left:44px;top:420px;width:812px;height:116px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:800;letter-spacing:-1px;background:linear-gradient(180deg,#F0582B,#D23A10);box-shadow:0 18px 40px rgba(210,58,16,.5),inset 0 2px 0 rgba(255,255,255,.3)}
+  #slot{left:250px;top:580px;width:400px;height:124px;border-radius:24px;border:5px dashed #FF8A5C;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-family:D;font-size:64px;color:#FF8A5C}
+  #endg{left:0;top:0;width:1080px;height:1920px}
+  #ename{left:0;top:800px;width:1080px;text-align:center;font-family:D;font-size:170px;line-height:1;letter-spacing:-2px;text-shadow:0 10px 40px rgba(0,0,0,.5)}
+  .cap{left:0;width:1080px;text-align:center;font-weight:800;letter-spacing:-1.5px;white-space:nowrap;text-shadow:0 6px 26px rgba(0,0,0,.65)}
+  .cap span{display:inline-block;margin:0 9px}
+  .cap.l1{top:1232px;font-size:70px;color:#fff}
+  .cap.l2{top:1326px;font-size:78px;color:#FF8A5C;font-family:D;letter-spacing:-.5px}
+
+  .ttl{left:46px;font-size:48px;font-weight:800;letter-spacing:-1.5px;white-space:nowrap}
+  #inp{top:300px} #go{top:456px}
+  .cand{left:44px;width:812px;height:132px;border-radius:28px;background:rgba(255,255,255,.055);border:1.5px solid rgba(255,255,255,.12);box-sizing:border-box}
+  .cand i{position:absolute;display:block;border-radius:10px;background:rgba(255,255,255,.2)}
+  .cand .put{position:absolute;right:24px;top:32px;width:224px;height:68px;border-radius:34px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;letter-spacing:-.8px;border:2px solid rgba(255,255,255,.38);box-sizing:border-box;color:#E4EAFB}
+  .bar{width:150px}
+  .bnm{font-size:29px;width:190px}
+  #base{width:384px}
+  .row .ck{width:44px;height:44px;border-radius:50%;background:#FF7A45;display:flex;align-items:center;justify-content:center;flex:none}
+  .row .ck i{display:block;width:18px;height:10px;border-left:5px solid #fff;border-bottom:5px solid #fff;transform:rotate(-45deg) translate(2px,-3px)}
+  .row .nm{font-size:34px}
+  #ghost{width:150px;height:44px;font-size:25px}
+  #pill{top:420px}
+  #stamp{left:450px;top:510px;width:402px;height:142px}
+  #ring{left:501px;top:431px}
+  #both{left:44px;top:520px;width:812px;height:120px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:800;letter-spacing:-1px;border:3px solid rgba(255,255,255,.2);box-sizing:border-box}
+  .lrow .k{font-size:44px;font-weight:800;color:#fff}
+  .hd{left:46px;top:44px;font-size:44px;font-weight:800;letter-spacing:-1.2px;white-space:nowrap}
+  #big{left:0;top:150px;width:900px;text-align:center;font-family:D;font-size:300px;line-height:1;color:#FF8A5C;text-shadow:0 0 60px rgba(255,122,69,.55)}
+  #biglb{left:0;top:96px;width:900px;text-align:center;font-size:38px;font-weight:800;color:#C9D4F5}
+  #ask{left:200px;top:520px;width:500px;height:150px;border-radius:30px;border:5px dashed #FF8A5C;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-family:D;font-size:66px;color:#FFB08A}
+  .blk{left:170px;width:230px;box-sizing:border-box}
+  #k100{background:linear-gradient(180deg,#A9BBF5,#5B78D6);border-radius:0 0 10px 10px}
+  #kship{background:linear-gradient(180deg,#C7D3FA,#A9BBF5);border-radius:16px 16px 0 0}
+  #kduty{background:#FF8A5C;box-shadow:0 0 26px rgba(255,122,69,.6)}
+  #kvat{background:linear-gradient(180deg,#F0582B,#D23A10);box-shadow:0 0 30px rgba(255,90,40,.7);border-radius:10px 10px 0 0}
+  .kin{left:170px;width:230px;text-align:center;font-size:32px;font-weight:800;white-space:nowrap}
+  #floor{left:130px;top:712px;width:310px;height:3px;border-radius:2px;background:rgba(255,255,255,.28)}
+  .tagr{left:486px;width:370px;height:92px;border-radius:26px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;box-sizing:border-box;background:rgba(255,255,255,.055);border:1.5px solid rgba(255,255,255,.16);font-size:35px;font-weight:800;letter-spacing:-.8px;white-space:nowrap}
+  .tagr b{font-family:D;font-weight:400;font-size:46px;color:#FFB08A}
+  #wire{left:0;top:0;width:900px;height:770px}
+  #brk{left:128px;width:26px;border:4px solid #FFB08A;border-right:0;border-radius:12px 0 0 12px;box-sizing:border-box}
+  #brkt{left:28px;width:92px;text-align:right;font-family:D;font-size:46px;color:#FFB08A}
+  #sum{left:486px;top:44px;width:370px;height:140px;border-radius:26px;border:7px solid #FF7A45;color:#FF7A45;font-family:D;font-size:92px;display:flex;align-items:center;justify-content:center;background:rgba(20,10,8,.62);box-shadow:0 0 44px rgba(255,122,69,.5),inset 0 0 26px rgba(255,122,69,.22);text-shadow:0 0 22px rgba(255,122,69,.7);box-sizing:border-box}
+  #sring{left:541px;top:-16px;width:260px;height:260px;border-radius:50%;border:4px solid #FF7A45}
+  .sg{top:150px;height:120px;box-sizing:border-box;border-radius:14px}
+  .pr{left:44px;width:812px;height:104px;border-radius:26px;display:flex;align-items:center;padding:0 28px;box-sizing:border-box;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.14);font-size:38px;font-weight:800;letter-spacing:-.8px;white-space:nowrap}
+  .pr u{display:block;width:30px;height:30px;border-radius:9px;margin-right:22px;flex:none}
+  .pr b{margin-left:auto;font-family:D;font-weight:400;font-size:54px;color:#FFB08A}
+  .rt{left:44px;width:812px;height:150px;border-radius:28px;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.12);box-sizing:border-box}
+  .rt .a{position:absolute;left:28px;top:20px;font-size:34px;font-weight:800;color:#C9D4F5}
+  .rt .t{position:absolute;left:28px;top:84px;width:530px;height:38px;border-radius:19px;background:rgba(255,255,255,.08);overflow:hidden}
+  .rt .t i{display:block;height:100%;width:0;border-radius:19px;background:linear-gradient(90deg,#7C96EA,#A9BBF5)}
+  .rt .v{position:absolute;right:28px;top:48px;font-family:D;font-size:58px;color:#fff}
+  .rt.on{border-color:rgba(255,122,69,.7)} .rt.on .t i{background:linear-gradient(90deg,#FF8A5C,#D23A10)} .rt.on .v{color:#FF8A5C}
+  .pil{width:230px;border-radius:18px 18px 0 0;background:linear-gradient(180deg,#A9BBF5,#5B78D6);box-sizing:border-box}
+  #lim{left:44px;top:330px;height:0;border-top:5px dashed #FFB08A}
+  #liml{left:44px;top:276px;font-size:34px;font-weight:800;color:#FFB08A}
+  #tx1{width:230px;height:70px;border-radius:18px;background:linear-gradient(180deg,#F0582B,#D23A10);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:800;box-sizing:border-box;box-shadow:0 0 34px rgba(255,90,40,.6)}
+  #tx0{height:76px;border-radius:38px;font-size:38px;font-weight:800}
+  .foot{left:44px;top:700px;font-size:27px;font-weight:700;color:#9FB0DE;white-space:nowrap}
+  #sumlb{left:170px;top:92px;width:290px;text-align:right;font-size:42px;font-weight:800;letter-spacing:-1px;white-space:nowrap}
+</style></head>
+<body>
+<div id="stage">
+  <div id="bg" class="abs"></div><div id="grid" class="abs"></div><div id="glow" class="abs"></div>
+  <div id="cam" class="abs" style="inset:0;transform-origin:50% 42%">
+    <div id="logo" class="abs chip" style="left:70px;top:262px"><span class="mark" id="m0"></span>직구각</div>
+    <div id="tag" class="abs chip" style="right:70px;top:262px;color:#C9D4F5">면세 한도를 넘었을 때</div>
+    <div id="segs" class="abs" style="left:70px;top:346px;width:940px;display:flex;gap:14px"><div class="seg" style="flex:1"><i></i></div><div class="seg" style="flex:1"><i></i></div><div class="seg" style="flex:1"><i></i></div></div>
+    <div id="card" class="abs">
+      <div id="LQ" class="abs lay">
+        <div id="biglb" class="abs">관세율</div>
+        <div id="big" class="abs">8%</div>
+        <div id="ask" class="abs">세금 합계 ?</div>
+      </div>
+      <div id="LK" class="abs lay">
+        <svg id="wire" class="abs" viewBox="0 0 900 770" fill="none" stroke="#FFB08A" stroke-width="3"><path id="w0"/><path id="w1"/><path id="w2"/></svg>
+        <div id="floor" class="abs"></div>
+        <div id="k100" class="abs blk"></div><div id="kship" class="abs blk"></div><div id="kduty" class="abs blk"></div><div id="kvat" class="abs blk"></div>
+        <div id="kin1" class="abs kin">물건값</div><div id="kin2" class="abs kin" style="color:#162352;font-size:28px">배송비</div>
+        <div id="brk" class="abs"></div><div id="brkt" class="abs">108</div>
+        <div id="g0" class="abs tagr" style="top:520px">물건값+배송비<b>100</b></div>
+        <div id="g1" class="abs tagr" style="top:372px">관세 8%<b>8</b></div>
+        <div id="g2" class="abs tagr" style="top:224px">부가세 10%<b>10.8</b></div>
+        <div id="sumlb" class="abs">세금 합계</div><div id="sring" class="abs"></div><div id="sum" class="abs">18.8%</div>
+      </div>
+      <div id="LS" class="abs lay">
+        <div class="abs hd">세금 18.8을 풀어 보면</div>
+        <div id="s0" class="abs sg" style="left:44px;width:345px;background:#FF8A5C"></div>
+        <div id="s1" class="abs sg" style="left:393px;width:424px;background:linear-gradient(180deg,#8FA6F2,#5B78D6)"></div>
+        <div id="s2" class="abs sg" style="left:821px;width:35px;background:#fff"></div>
+        <div id="p0" class="abs pr" style="top:318px"><u style="background:#FF8A5C"></u>관세<b>8</b></div>
+        <div id="p1" class="abs pr" style="top:440px"><u style="background:#7C96EA"></u>물건값+배송비의 10%<b>10</b></div>
+        <div id="p2" class="abs pr" style="top:562px"><u style="background:#fff"></u>관세 8의 10%<b>0.8</b></div>
+      </div>
+      <div id="LR" class="abs lay">
+        <div class="abs hd">관세율이 다르면</div>
+        <div id="t0" class="abs rt" style="top:138px"><div class="a">관세율 0%</div><div class="t"><i></i></div><div class="v">10%</div></div>
+        <div id="t1" class="abs rt on" style="top:318px"><div class="a">관세율 8%</div><div class="t"><i></i></div><div class="v">18.8%</div></div>
+        <div id="t2" class="abs rt" style="top:498px"><div class="a">관세율 13%</div><div class="t"><i></i></div><div class="v">24.3%</div></div>
+        <div class="abs foot">세금 합계, 물건값+배송비 대비 · 예시 세율</div>
+      </div>
+      <div id="LM" class="abs lay">
+        <div class="abs hd">세금이 붙는 건</div>
+        <div id="h0" class="abs pil" style="left:130px"></div><div id="h1" class="abs pil" style="left:540px"></div>
+        <div id="lim" class="abs"></div><div id="liml" class="abs">면세 한도</div>
+        <div id="tx1" class="abs" style="left:540px">+ 세금</div>
+        <div id="tx0" class="abs chip" style="left:130px;width:230px;justify-content:center;top:236px">세금 0</div>
+        <div id="mfloor" class="abs" style="left:44px;top:690px;width:812px;height:3px;background:rgba(255,255,255,.28)"></div>
+        <div class="abs foot">막대 높이는 예시</div>
+      </div>
+    </div>
+    <div id="endg" class="abs">
+      <span class="mark abs" id="m1" style="left:420px;top:500px"></span>
+      <div id="ename" class="abs">직구각</div>
+      <div class="abs chip" id="e1" style="left:398px;top:1010px;height:72px;font-size:36px;padding:0 34px;background:rgba(255,122,69,.16);border-color:rgba(255,122,69,.7);color:#FFB08A">프로필 링크에서</div>
+      <div class="abs chip" id="e2" style="left:0;top:1112px;height:56px;font-size:28px;color:#C9D4F5">가입 없이 무료</div>
+    </div>
+    <div class="abs cap l1" id="c1"></div><div class="abs cap l2" id="c2"></div>
+  </div>
+  <div id="vig" class="abs"></div>
+</div>
+<script src="timeline.js"></script>
+<script>
+// 12/31 매니저: "관세 8%면 세금도 8%일까?"(storyboard.md). 상품·가격 0개, 블록 높이는 숫자 비율(1 = 3.8px).
+// 박자·곡·효과음 박은 12/15·12/22 판과 같아요(tools/tvc/intro_ad.py CUTS). window.seek(t) 순수 함수.
+document.fonts.load('900 100px D'); document.fonts.load('800 40px P');
+const TL = window.TL, B = TL.beat;
+window.DURATION = TL.dur;
+const $ = (id) => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ex = (x) => { x = cl(x); return x >= 1 ? 1 : 1 - Math.pow(2, -10 * x); };
+const bk = (x, s = 1.9) => { x = cl(x); return 1 + (s + 1) * Math.pow(x - 1, 3) + s * Math.pow(x - 1, 2); };
+const eio = (x) => { x = cl(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const pr = (t, beat, d = 0.42) => cl((t - beat * B) / d);      // beat(박)부터 d초 동안 0→1
+const lerp = (a, b, p) => a + (b - a) * p;
+const won = (n) => Math.round(n).toLocaleString('en-US');
+const mixc = (a, b, p) => { const h = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); const A = h(a), Bc = h(b); return `rgb(${A.map((v, i) => Math.round(lerp(v, Bc[i], p))).join(',')})`; };
+// ㄱ 로고(522 격자: 가로 막대 · 세로 막대 · 안쪽 사각형)
+const mark = (el, size, bar, sq) => { const k = size / 522; el.style.width = el.style.height = size + 'px';
+  el.innerHTML = `<i style="left:${20 * k}px;top:${20 * k}px;width:${482 * k}px;height:${77 * k}px;border-radius:${38 * k}px;background:${bar}"></i><i style="left:${425 * k}px;top:${20 * k}px;width:${77 * k}px;height:${482 * k}px;border-radius:${38 * k}px;background:${bar}"></i><i style="left:${58 * k}px;top:${290 * k}px;width:${192 * k}px;height:${192 * k}px;border-radius:${40 * k}px;background:${sq}"></i>`; };
+mark($('m0'), 34, '#FF7A45', '#fff'); mark($('m1'), 240, '#FF7A45', '#fff');
+// 자막: [시작 박, 끝 박, 첫 줄 [낱말, 박]…, 둘째 줄 [낱말, 박]…]
+const CAPS = TL.caps;
+const capEls = CAPS.map(([s, e, a, b]) => [a, b].map((ws, li) => ws.map(([w]) => { const sp = document.createElement('span'); sp.textContent = w; $(li ? 'c2' : 'c1').appendChild(sp); return sp; })));
+const show = (id, o) => { const e = $(id); e.style.opacity = o; e.style.visibility = o <= 0.001 ? 'hidden' : 'visible'; return e; };
+// 막대 높이 예시: 국내 최저가를 1로 볼 때 직구 최종가 0.60(직구각) → 0.92(애매) → 1.12(국내가 나음)
+const HB = 410, BASE = 660;
+const STEPS = [[8, 0.07], [9, 0.08], [14, 0.32], [16, 0.20]];
+const white = (el, w, o) => { el.style.borderColor = w; el.style.color = w; el.style.boxShadow = `0 0 44px ${o},inset 0 0 26px ${o}`; el.style.textShadow = `0 0 22px ${o}`; };
+window.seek = (t0) => {
+  const t = t0 + 0.02, b = t / B;
+  $('cam').style.transform = `scale(${1 + 0.035 * t / TL.dur})`;
+  const hot = ex(pr(t, 12, 0.35)) * (1 - ex(pr(t, 13.8, 0.35)));        // '직구각' 도장이 있는 동안만 주황
+  const endp = pr(t, 28, 0.45);
+  $('glow').style.opacity = 0.5 + 0.5 * Math.max(hot, ex(pr(t, 26, 0.3)));
+  [['logo', 0.05], ['tag', 0.13]].forEach(([id, s]) => { const p = ex(cl((t - s) / 0.42)); $(id).style.opacity = p * (1 - ex(endp)); $(id).style.transform = `translateY(${(1 - p) * -24}px)`; });
+  const segT = [[0, 4], [4, 18], [18, 28]];
+  [...$('segs').children].forEach((s, i) => { s.style.opacity = ex(cl((t - 0.2 - i * 0.06) / 0.42)) * (1 - ex(endp)); s.firstChild.style.width = cl((b - segT[i][0]) / (segT[i][1] - segT[i][0])) * 100 + '%'; });
+  // 카드: 올라와 멈춤 → 도장마다 한 번 눌림 → 끝에 로고로 줄어듦
+  const pc = cl((t - 0.05) / 0.45), ce = eio(endp);
+  let bump = 0; [8, 10.6, 12, 26].forEach((q) => { const h = cl((t - q * B - 0.12) / 0.35); if (h > 0 && h < 1) bump += Math.sin(h * Math.PI) * 9 * (1 - h); });
+  $('card').style.opacity = cl(pc * 3) * (1 - cl(endp * 1.6));
+  $('card').style.transform = `translateY(${(1 - bk(pc, 1.4)) * 150 + bump - ce * 130}px) scale(${lerp(0.94, 1, ex(pc)) * lerp(1, 0.3, ce)})`;
+  $('card').style.borderColor = `rgba(255,${Math.round(lerp(255, 150, hot))},${Math.round(lerp(255, 110, hot))},${lerp(0.2, 0.5, hot)})`;
+  // ---------- 0~4박: 8% 큰 숫자 → 빈칸 ----------
+  const qOut = ex(pr(t, 3.8, 0.22));
+  show('LQ', 1 - qOut).style.transform = `translateY(${-34 * qOut}px)`;
+  { const p = pr(t, 0.25, 0.34); $('big').style.opacity = cl(p * 4); $('big').style.transform = `scale(${p > 0 ? lerp(1.9, 1, bk(p, 1.6)) : 1.9})`; $('biglb').style.opacity = ex(pr(t, 0.4, 0.3));
+    const q = pr(t, 1, 0.34), w = pr(t, 3, 0.4); $('ask').style.opacity = cl(q * 3); $('ask').style.transform = `translateY(${(1 - bk(q, 1.8)) * 60}px) rotate(${3 * Math.sin(w * Math.PI * 3) * (1 - w)}deg)`; }
+  // ---------- 4~14박: 100 → +8 → +10.8 (막대 높이는 숫자 비율 그대로, 1 = 3.8px) ----------
+  const U = 3.8, FL = 712, W100 = 84, SH = 16;
+  const kOut = ex(pr(t, 13.8, 0.22));
+  show('LK', cl(pr(t, 4, 0.2) * 3) * (1 - kOut)).style.transform = `translateY(${-34 * kOut}px)`;
+  const drop = (id, at, bottom, h, from = 170) => { const f = cl((t - (at - 0.7) * B) / (0.7 * B)), e = show(id, cl(f * 4)), sq = pr(t, at, 0.22), y = bottom - h - (1 - f * f) * from; e.style.top = y + 'px'; e.style.height = h + 'px'; e.style.transformOrigin = '50% 100%'; e.style.transform = `scale(${1 + 0.05 * Math.sin(Math.PI * sq)},${1 - 0.16 * Math.sin(Math.PI * sq)})`; return y; };
+  { const g = ex(pr(t, 4.05, 0.36)), h = W100 * U * g, e = $('k100'); e.style.top = FL - h + 'px'; e.style.height = h + 'px'; $('kin1').style.top = FL - W100 * U / 2 - 20 + 'px'; $('kin1').style.opacity = ex(pr(t, 4.3, 0.25)); }
+  const top100 = FL - 100 * U, top108 = FL - 108 * U, top118 = FL - 118.8 * U;
+  { const y = drop('kship', 5, FL - W100 * U, SH * U); const e = show('kin2', cl((t - 4.4 * B) / 0.1)); e.style.top = y + 11 + 'px'; }
+  drop('kduty', 8, top100, 8 * U - 3); drop('kvat', 10.6, top108, 10.8 * U - 3, 120);
+  show('floor', ex(pr(t, 4, 0.3)));
+  [['g0', 5.2], ['g1', 8], ['g2', 10.6]].forEach(([id, s], i) => { const p = pr(t, s, 0.34), e = $(id); e.style.opacity = cl(p * 3); e.style.transform = `translateX(${(1 - bk(p, 1.6)) * 60}px)`;
+    const y0 = [FL - 50 * U, top100 - 4 * U, top108 - 5.4 * U][i], y1 = [566, 418, 270][i], w = $('w' + i); w.setAttribute('d', `M406 ${y0} H440 L470 ${y1} H484`); w.style.opacity = 0.75 * ex(pr(t, s + 0.15, 0.25)); });
+  { const p = ex(pr(t, 9.5, 0.3)), e = show('brk', p); e.style.top = top108 + 'px'; e.style.height = 108 * U * p + 'px'; const z = show('brkt', p); z.style.top = (top108 + FL) / 2 - 30 + 'px'; z.style.transform = `scale(${bk(pr(t, 9.6, 0.3), 2.4)})`; }
+  { const st = pr(t, 12, 0.28); show('sum', cl(st * 4)).style.transform = `rotate(-4deg) scale(${lerp(2.1, 1, bk(st, 2.4))})`; $('sumlb').style.opacity = ex(pr(t, 11.8, 0.25)); const rg = pr(t, 12, 0.7); show('sring', rg > 0 && rg < 1 ? (1 - rg) * 0.9 : 0).style.transform = `scale(${0.5 + 1.7 * ex(rg)})`; }
+  // ---------- 14~18박: 18.8 = 8 + 10 + 0.8 ----------
+  const sOut = ex(pr(t, 17.8, 0.22));
+  show('LS', cl(pr(t, 14, 0.2) * 3) * (1 - sOut)).style.transform = `translateY(${-34 * sOut}px)`;
+  [15, 15.5, 16].forEach((q, i) => { const p = pr(t, q, 0.3), e = $('s' + i), r = $('p' + i); e.style.opacity = cl(p * 4); e.style.transform = `translateY(${(1 - bk(p, 1.8)) * -80}px) scale(${i === 2 && p > 0 ? 1 + 0.25 * Math.sin(Math.PI * pr(t, 16, 0.5)) : 1})`;
+    const inn = cl((t - 14.05 * B - i * 0.08) / 0.34); r.style.opacity = cl(inn * 2.5) * lerp(0.4, 1, ex(p)); r.style.transform = `translateX(${(1 - bk(inn, 1.2)) * 70}px)`; const v = r.querySelector('b'); v.style.opacity = cl(p * 4); v.style.display = 'block'; v.style.transform = `scale(${p > 0 ? bk(p, 2.6) : 0})`;
+    r.style.borderColor = `rgba(255,${Math.round(lerp(255, 122, ex(p)))},${Math.round(lerp(255, 69, ex(p)))},${lerp(0.14, i === 2 ? 0.95 : 0.45, ex(p))})`; });
+  // ---------- 18~23박: 관세율이 다르면 ----------
+  const rOut = ex(pr(t, 22.85, 0.22));
+  show('LR', cl(pr(t, 18, 0.2) * 3) * (1 - rOut)).style.transform = `translateY(${-34 * rOut}px)`;
+  [[18.3, 10], [19, 18.8], [20, 24.3]].forEach(([q, v], i) => { const e = $('t' + i), inn = cl((t - 18.05 * B - i * 0.08) / 0.36), p = pr(t, q, 0.45); e.style.opacity = cl(inn * 2.5); e.style.transform = `translateX(${(1 - bk(inn, 1.2)) * 80}px)`;
+    e.querySelector('i').style.width = v / 24.3 * 100 * ex(p) + '%'; const n = e.querySelector('.v'); n.style.opacity = cl(p * 4); n.style.transform = `scale(${p > 0 ? bk(p, 2.2) : 0})`; });
+  // ---------- 23~28박: 한도 안 / 한도 넘음 ----------
+  $('tag').textContent = b < 23 ? '면세 한도를 넘었을 때' : '일반 물품 기준';
+  show('LM', cl(pr(t, 23, 0.2) * 3));
+  const lw = ex(pr(t, 23.1, 0.35)); $('lim').style.width = 812 * lw + 'px'; $('liml').style.opacity = lw;
+  const h0 = 250 * ex(pr(t, 23.3, 0.4)), h1 = 250 * ex(pr(t, 23.3, 0.4)) + 150 * bk(pr(t, 24.5, 0.34), 1.3);
+  $('h0').style.height = h0 + 'px'; $('h0').style.top = 690 - h0 + 'px'; $('h1').style.height = h1 + 'px'; $('h1').style.top = 690 - h1 + 'px';
+  drop('tx1', 26, 690 - h1 + 2, 70, 130);
+  { const p = pr(t, 26.2, 0.34), e = $('tx0'); e.style.opacity = cl(p * 3); e.style.top = '350px'; e.style.transform = `scale(${p > 0 ? bk(p, 2.2) : 0})`; }
+  // ---------- 28박~: 끝 카드 ----------
+  show('endg', endp > 0 ? 1 : 0);
+  const m = pr(t, 28.3, 0.45); $('m1').style.opacity = cl(m * 3); $('m1').style.transform = `scale(${m > 0 ? lerp(0.5, 1, bk(m, 2.2)) : 0})`;
+  const en = pr(t, 28.8, 0.42); $('ename').style.opacity = cl(en * 2.5); $('ename').style.transform = `translateY(${(1 - bk(en, 1.4)) * 50}px)`;
+  [['e1', 29.4], ['e2', 29.9]].forEach(([id, s]) => { const p = pr(t, s, 0.4), e = $(id); e.style.opacity = cl(p * 2.5); e.style.transform = `translateY(${(1 - bk(p, 2)) * 34}px)`; e.style.left = (1080 - e.offsetWidth) / 2 + 'px'; });
+  // 자막: 낱말이 박에 맞춰 아래에서 찍히고, 묶음이 끝날 때 0.2초로 위로 빠짐
+  CAPS.forEach(([s, e, a, bw], gi) => { const on = b >= s - 0.02 && b < e + 0.02, o = cl((t - e * B + 0.2) / 0.2);
+    [a, bw].forEach((ws, li) => ws.forEach(([w, wb], wi) => { const sp = capEls[gi][li][wi]; sp.style.display = on ? 'inline-block' : 'none'; if (!on) return;
+      const p = pr(t, wb, 0.3); sp.style.opacity = cl(p * 3) * (1 - o); sp.style.transform = `translateY(${(1 - bk(p, 2.2)) * 44 - o * 30}px)`; })); });
+};
+window.seek(0);
+</script>
+</body></html>
