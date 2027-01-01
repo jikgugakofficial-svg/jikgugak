@@ -25,10 +25,10 @@
     },
     "ali-qcy-h3-anc-headphones": {
       "itemId": "1005012204345276",
-      "at": "2026-12-27T23:17:36.305Z",
-      "recordedKrw": 43412,
+      "at": "2027-01-01T20:31:49.978Z",
+      "recordedKrw": 48321,
       "found": true,
-      "apiPrice": 48321,
+      "apiPrice": 43495,
       "result": "applied"
     },
     "ali-xiaomi-smart-band-10-pro": {
@@ -109,10 +109,11 @@
     },
     "ali-fosi-q4": {
       "itemId": "1005007950469791",
-      "at": "2026-12-27T19:11:13.608Z",
-      "recordedKrw": 61934,
-      "found": false,
-      "note": "not_found"
+      "at": "2027-01-01T20:31:49.027Z",
+      "recordedKrw": 61972,
+      "found": true,
+      "apiPrice": 54054,
+      "result": "applied"
     },
     "ali-ugreen-nexode-air-65w": {
       "itemId": "1005012274502051",
@@ -218,11 +219,10 @@
     },
     "ali-sonoff-minir4": {
       "itemId": "1005005260044338",
-      "at": "2026-12-27T19:11:13.082Z",
-      "recordedKrw": 13613,
-      "found": true,
-      "apiPrice": 13615,
-      "result": "applied"
+      "at": "2027-01-01T20:31:47.493Z",
+      "recordedKrw": 13615,
+      "found": false,
+      "note": "not_found"
     },
     "ali-redragon-k530-pro": {
       "itemId": "1005004887739101",
@@ -395,5 +395,5 @@
       "result": "applied"
     }
   },
-  "updatedAt": "2027-01-01T11:52:58.437Z"
+  "updatedAt": "2027-01-01T20:31:50.410Z"
 }
