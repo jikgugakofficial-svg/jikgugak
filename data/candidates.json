@@ -2385,16 +2385,16 @@
       "model": "Go 4",
       "cat": "audio",
       "why": "JBL 초소형 스피커, 가격대가 낮아 1만 원 조건이 걸림. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T15:54:37.927Z",
+      "at": "2027-01-01T03:15:15.289Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013880180189",
           "title": "정품 JBL GO 4 휴대용 무선 블루투스 방수 야외 베이스 파티 스피커 JBL GO4",
-          "price": 45400,
-          "orders": 2,
-          "rating": "",
+          "price": 44500,
+          "orders": 8,
+          "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb8d3171effca4daf952feb204d7fe8b5b.jpg",
           "url": "https://ko.aliexpress.com/item/1005013880180189.html"
         }
@@ -2407,17 +2407,17 @@
       "model": "737 120W",
       "cat": "it",
       "why": "앤커 120W 3포트 GaNPrime 충전기, 국내 정발가 대비 알리 앤커 공식 스토어 가격 차이 확인. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T15:54:41.928Z",
+      "at": "2027-01-01T03:15:19.440Z",
       "status": "no_ali",
-      "coupangTop": 6,
+      "coupangTop": 1,
       "ali": [],
       "coupang": [
         {
           "id": "9793298438",
           "name": "Anker 737 Charger (GaNPrime 120W) 블랙",
-          "price": 116540,
+          "price": 116310,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/i5KWhRzJUm9k6wdfi8SyfnCZ9dbJVfzlfP8EGCV4_h979RhtsZl1UcRNdfCTCE2eZB9C7rElu0r_qGc9lWqEf7HbTlk56b-Ae1V6nWAwWoqutIIfP374HXhk7qEK7Lp5BG6qqnKOPdWJsV1S7uAygrnXpuUCWHnF_hnmuc1zQQujw0C5XUHjMwpvdMnhw2CvSJU1_quE_yqa-3naD_9ONt5TND8NKQjSJXCRyFqLA__ngqBpqlfJGi7mzbaz4S3b4pmIQCwFF3o3ud2nZrJazZ-4ZHnLdJuZDJRXR86YWYWYPLhvXCV-2JbkjZmDAsDd88sTCL8VbgIMZuS5AoyAXmNzBvN-4WMlX40vW9fkoBZNTc_a857dT111sIz1xmfeIMwitH0bpYlNV_pL-asoQCXqRaQTSsMXv-7iuF-tg2M0UZ1B2Pch935iYB_u7176PSpy4ncheeGdYT9D-H3CphODgyipAUqfvIL2NgsO5Xx6Ffguo0XNsjlNqdo5Xci2BBunPgpX-iwxLN2uPmx0gzfe2BkSUhY5ToyT4yTqAX3mrg==",
+          "image": "https://ads-partners.coupang.com/image1/FZZuYBVAZ_BSh8b6FZb2zLdW1ChXyMC_ORJfK97LuUqEcUOuGcGLpZ0OjCa3UawM9ab22uUzg2iiQBZ0qYIUMwPgsKL5lpiIJQZYd_J09xAeRDPQBv1FK3T8NSnhN437XnExYhIVbd7rWx40joCpWiiZ-jQSFc7juP-UCFTDaA8ZyisJ1SXDDFk0Rq3Tne0STRmTh8Am1peZX6RbyInfdj-mk3zsWcyPP8chFlT_UU25t-asdoFejU_oYOfW1VkTCuhfLca6t0nNlc7Jy4lT1Jvr_7RXzLmWMekC00EWxCpg1dIPg2Ku0fzLahVYvNVBwJIIfXH2syWqQHFUHdB-aGMZHbSbpKO5EDqOFswsOFz_ZeyDASonfjGhZf5JgowsgfDPIExUSdW2WyQcUr4lDPZJcrBeCQbPXUuNAQCNCPLaeLys2JAcUJdNZcGQ_Fittvgo_he9Z4SDfAOgvxx2Swqof5tnTLEUPQiQbJdVU0UIdng3AK3MjYrj7tTG_bEM4qs5LRor5jTWu12eXm6swbwYVTz4IvkOI2WYybKRDQ==",
           "url": "https://www.coupang.com/vp/products/9793298438"
         }
       ]
@@ -2428,9 +2428,9 @@
       "model": "553",
       "cat": "it",
       "why": "앤커 파워익스팬드 8-in-1 허브(등록한 유그린 7in1 허브와 비교 가능), 국내 정발·알리 공식 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T15:54:45.939Z",
+      "at": "2027-01-01T03:15:23.185Z",
       "status": "none",
-      "coupangTop": 6,
+      "coupangTop": 1,
       "ali": [],
       "coupang": []
     },
@@ -2440,39 +2440,28 @@
       "model": "Nano 10000mAh",
       "cat": "it",
       "why": "앤커 케이블 내장 보조배터리, 5000mAh 판은 퀘이사존 알리 $8.75 핫딜. 10000mAh 용량판 정발·알리 비교. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T15:54:49.931Z",
-      "status": "new",
-      "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005013194815863",
-          "title": "Anker Nano 파워 뱅크 10000mAh 휴대용 충전기 (내장 USB-C 케이블, PD 30W 최대 출력, 고속 충전 배터리 팩)",
-          "price": 204000,
-          "orders": 0,
-          "rating": "",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S205c77c17a5840f0988671f168c8d9280.jpg",
-          "url": "https://ko.aliexpress.com/item/1005013194815863.html"
-        }
-      ],
+      "at": "2027-01-01T03:15:27.217Z",
+      "status": "no_ali",
+      "coupangTop": 8,
+      "ali": [],
       "coupang": [
+        {
+          "id": "9030014149",
+          "name": "Anker Nano Power Bank (30W, Built-In USB-C Cable) 10000mAh 30W LED USB-C (모바일 출력 대용량",
+          "price": 80060,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/hKXx_1iz9LPX0OvEhEqYMNCwUmheiKAvgPJrpeF8DSTSwyU5po03viaMh0zNpNx9bQpJg94_Nh44TCD89b4Kq7ETOvy0h4krZupE99vunWvUjl4PY84aPOy2YD8cVm7_ZZmRsJmnEs_NvMTj1rilAAH6KBF1C7vJ-7t_JFbJNjzGQBSUR56AB0mkI_5bTwky7yQcuuv3ehqUCeXbomX3ELHq3I9lU1A5WFmYIxWE6r48WBydz9QFu367rGkUtK0d4gIEMId1RLkTDSwDcWj4EOgG6E0CltYviPxOneKjXIoWZbDeSkSoFacbID7dt0HDZDt6k2idEJ-pFnEjIOXV1DSuPe89rNRpApNp1ppfZi86FNm6squ4xN1KekEtGwxBZfGtsdUBdPgL9HVYQICFaYQY2U0cXUzoV3aot6p3DytQHyZqj3Erqugt6h2-nm7CRjxrbBS5f9jYVi2HrVgXlMKFGx9U-1yWYn7rtnGfCdAr6tFKBHwPRigkHvub4KhNE60TSEohtmpWS2qsaSFVkoo1Nrpzjh9k9Dr1Z74r5YQ=",
+          "url": "https://www.coupang.com/vp/products/9030014149"
+        },
         {
           "id": "7995828837",
           "name": "Anker Nano Power Bank (30W, Built-In USB-C Cable) 10000mAh 30W LED USB-C (모바일 출력 대용량",
           "price": 85510,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/ZmBTcP3XJr1KU9iLZoqaFAZsSpV2ge7qsKHiM9s66vXd-uO2uzyfKVHtapTu0hhah-PBDnvGhBnhoLo1OZxeVBupFo8LQYb3rM4XnAfZm7TpHgEDFUndNX7kgGUB_7oQLNtOAAIQD-NKEmThraUP67AbPn6kORATr-zGu4jEGO64Zo76E4Uz3iu1EEf2Q9oCs-b_5nEN_8FZQwZ9BIOEWL59w_XCcOYfx771tsLS8TQasjdJI7cwlIpRqXR3Antx9rlKBNEV-b_JNE6m_n6XjjUDZOgdSqr2HVvgkYZ1l3YABEMIRGQ3nFHD3zvmR4KXBQAgZOUIYRAVY9ZQT_LMnMmcOdoBvdrgNZU1kRDTj_5iUHQcdXMW0oFXAmDcQkVy7O_P01OylpgKftTadSXXxi9oaLuzkTbAItvXtO5We1hmt7hX_07Zv7wbII6gyxUfxGuDPXFlIBGFnhmpJTNvq5GL8LMJMI88_uHxnUzZ9PQlWykLmDViSbCelU6G6W60B8svjR78JMTVbismgo2HmRVaCZQtdvjZXSHRJvzERhrZHgo=",
+          "image": "https://ads-partners.coupang.com/image1/aEAy-j0S7sUz9CHyaCDcUmo2djIQhH1OS8Mgx_LSJAk9uDHVViSKj2fctIoGF6jSfDxHMwBfGVQkExS-zzqW_v63_YMsgBeV0oXCm6EGIh47gRxcL-7MKw6hzRn9LrBkPbWVy5_5tWdnic3YPypU3HUeKoMAdcdyZqwU4vvwoVrfuW_a5MIgDTdtUTgDZWbD8Gd79Cd8wGwt_EEgWP2OhjFxp_S1y47SeNzieEobDJXzmThsroViOcqgDzLoWGv4Q9fm9gtTzQeRJeesSZgL8nLwv7t2VnDJ3XO53KvCC83GyjyNIpawAyhemQ-8zW2jLKWsBPcoKXU8AYydh2s5wI8GDwMSbWOblVGn5hcMXtN-I_pSy5Z3Bd0efu_BowVbeUdIwGZKEIA7dtNoGi67_GYwUz0dRhZF2WovTxlp_5M0D7KfW2uPrhfQFS8uRD8vmQgUxB18GP55rPnqPgtSPXr39mg_0ibbXnhyEtyBk-MzFbUnEdMSgLDUCexOEoZ7089TUzJTB48IyIZ5nuuSQJgzemvIZywohxd_vdalJ-Q=",
           "url": "https://www.coupang.com/vp/products/7995828837"
         }
-      ],
-      "best": {
-        "aliId": "1005013194815863",
-        "coupangId": "7995828837",
-        "aliTotal": 224400,
-        "coupangPrice": 85510,
-        "verdict": "bad",
-        "diff": -138890,
-        "pct": -162
-      }
+      ]
     },
     "Baseus 3-in-1 MagSafe Wireless Charger 35W": {
       "q": "Baseus 3-in-1 MagSafe Wireless Charger 35W",
@@ -2480,9 +2469,9 @@
       "model": "MagSafe 35W",
       "cat": "it",
       "why": "퀘이사존 알리 핫딜 베이스어스 3IN1 맥세이프 무선충전기 Qi2.2 35W 54,186원(알리 스토어 쿠폰, 종료). 국내 정발가 확인 전. 거치대(stand)로 표기되면 본품 필터에 걸릴 수 있음",
-      "at": "2026-12-26T15:54:53.974Z",
+      "at": "2027-01-01T03:15:31.227Z",
       "status": "none",
-      "coupangTop": 5,
+      "coupangTop": 10,
       "ali": [],
       "coupang": []
     },
@@ -2492,9 +2481,9 @@
       "model": "XP1",
       "cat": "audio",
       "why": "베이스어스 ANC 오픈형 이어폰, 알리 베이스어스 공식 스토어 판매. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T20:28:03.684Z",
+      "at": "2027-01-01T03:15:35.199Z",
       "status": "none",
-      "coupangTop": 6,
+      "coupangTop": 1,
       "ali": [],
       "coupang": []
     },
@@ -2504,9 +2493,9 @@
       "model": "10000mAh 30W",
       "cat": "it",
       "why": "퀘이사존 2026.06 알리 공구 \"Yugreen 30W 마그네틱 보조배터리\" $38.41. 국내 유그린 정발가 확인 전",
-      "at": "2026-12-26T20:28:07.609Z",
+      "at": "2027-01-01T03:15:39.235Z",
       "status": "none",
-      "coupangTop": 7,
+      "coupangTop": 3,
       "ali": [],
       "coupang": []
     },
@@ -2516,17 +2505,25 @@
       "model": "25000mAh 145W",
       "cat": "it",
       "why": "유그린 대용량 고출력 보조배터리, 퀘이사존 알리 충전기·보조배터리 공구 단골 브랜드. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-26T20:28:11.657Z",
+      "at": "2027-01-01T03:15:43.236Z",
       "status": "no_ali",
-      "coupangTop": 10,
+      "coupangTop": 6,
       "ali": [],
       "coupang": [
+        {
+          "id": "9269144269",
+          "name": "UGREEN 145W 보조베터리 25000mAh 대용량 LED 디지털 디스플레이 고속 충전 기존",
+          "price": 71000,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/ylwbtYcxNZ2aaNnbyhvjlSFl46WOGdYhX61ooLFD45Mz5OD9MbM-oi4QSYk1e4inyNXTnPCvRjiMT6AkVX90xR8m0-5ef2cxlOEApRr30DswBmq8mB0oKOkLz9HCf6BsXoEqSk0S7A_SEwJJ0ikGGtKQtSVPq1A5gbCKE76AqtzatoN5GNLP01nQxZJiYh1kqMw2QjJXcL398BhPw9LJG8WJpdx9IZMYSDR6HX2UOu-uoDhK1gR8PbZ1VjLaWE3l6pvSjMH2F_80eXMkEdTxWwlYL8H1L_oeDjDdcgIljw_e0dHMffzJzg2kJWDwDpDBJ6AFH7gm6ZHsiR81pteGU6uFJs0c_U-8rnmTEEFfUJ_GaVXJOcOO0v5wAoKOoL603-0yRggRyCSxIMG4wA_XV66eqV1JToFPss67w3BKyXaUsp_cFxtMAtXizIlYgLhMKifI-Kif7rcgMU5R9cEKdGi_ua9Nan5VVoK-tg2ajhyat3AhsF04L-unFyz_GTxdg9LgpbHUBffHv6vya-M8Ja2FZXJychwK9XYclKo2zQ==",
+          "url": "https://www.coupang.com/vp/products/9269144269"
+        },
         {
           "id": "8885907206",
           "name": "유그린 145W 25000mAh PD PPS 잔량표시 고속충전 보조배터리 U-90597",
           "price": 124000,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/0CfU0QF2cnhQDYVT0JB7GWZoiF5_JxqjAsy1GhTE_le7AwuWb2BYLopxTp__H8zmbLyanpiNcQqByINm2YQ5udrw617-C2vQmf5SdJgYtirECokkfvdSsgTQV9Q_-w-JmoWTcmOx6D1Pe7dz4IcjZfcGkdWoJYCO9XuKKoonrN3oQN-jc22ogsQkaJgcFA6dRWaycIJuYECb-IeEUbNE-KT2NG1p3Fc0YyPkXzGbJmxF75ov9Y0VsqM-JTZaMGiouGGgJGL-vXFv0olNl8qa2Opbk8pRhWtHYG-oQVfX5DbvhqFT3yq0oXEQX1qJio3FvL6-9PIcQGEvYswooWGiqU6wo7eYl_r31xmsOBZFONO5kSl8ww7wDJkj6047t9wPPIbTt72AHotd6O3AAUP2AEOs9gf6zX3efL_5SJCD2aHxkxQCw6aRABKpHaBRPV0vKAG4U3P5anQ9Dvtg29LwKnKQFHa9vfHarE3qTq1I4bJnAjBwmzO8L8oLrB8LBCLOHu8oXUr9UthzRaDWClNJ6dHk0HJCi1uu1eEZyAy8n1dIHZg=",
+          "image": "https://ads-partners.coupang.com/image1/YKplrcm_QDJ2SdaMYDAbyeOOieXBAB3ZWD0X8hkjZ2A_W2bKvkR7HFPTRemRNi8avtav8EEs4tyfoAhSqlPjHMp1A7ENYtdEpQ6UYXx7TXCtHhGqmZqUI8nj5bN69S8AES73nNvtyg09huMHoQxTYC4vroqki9elBiKSowss5gI7EsM793bwN-xcQnsXCf2oGl3xtmU62mqbzohKizD_nT8HHiPukLVplmV0A4QbQfD47vEoRJrPeLr68tXKFYJ3F0_H5KR5EUBRnFneGFhiE8L5graBSmIIOls0K24Bz2CCi0JdFt6ljnT54AtTt06c14-4QK6MBlRxmyRhqruK1oW-4eM6bURVRAqyEZZV1AYVKYgSg3NByERxBJL2KmbU2c1bJQmay92ZZ2H7b0dhF4YURQ2A86i98jiNDfq4QSuP0vDBBRc2vm24GHuLNF1IwuwaBMiNjJ-IhWgaeTRHw_Rq3l6mzpqEql49cr1ECnI3LwyYtFD6d5dK_nr_NNoCN1gG1wQp4V8WJWAIHGYMZidLGPqY6zJq_tiJ93fX0sIA",
           "url": "https://www.coupang.com/vp/products/8885907206"
         }
       ]
@@ -7188,5 +7185,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2026-12-31T22:14:29.376Z"
+  "updatedAt": "2027-01-01T03:15:47.256Z"
 }
