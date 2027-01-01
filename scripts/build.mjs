@@ -152,8 +152,11 @@ function evaluate(p) {
 const DEALS = fs.existsSync('data/deals.json') ? JSON.parse(fs.readFileSync('data/deals.json', 'utf8')).pages || [] : [];
 const items = products.filter((p) => !p.hidden).map(normalize).map((p) => ({ ...p, ev: evaluate(p), storeName: (STORES[p.store] || { name: p.store }).name }));
 // 방문자가 좋은 거래부터 보게: 직구각(아끼는 금액 큰 순) → 애매 → 현재가 확인(아마존) → 국내가 나음
+// 같은 판정 안에서는 제휴 승인 전 쇼핑몰(settings.json affiliatePending, 지금은 아이허브)을 뒤로(2027-01-01). 승인되면 목록에서 빼면 원래 순서로 돌아와요.
+// 링크 칸 유무로는 못 가려요: 아이허브 상품도 buyUrl(일반 주소)과 domesticUrl(쿠팡 제휴)이 모두 있어요.
 const V_ORDER = { good: 0, meh: 1, check: 2, bad: 3 };
-const ordered = [...items].sort((a, b) => (V_ORDER[a.ev.verdict] ?? 9) - (V_ORDER[b.ev.verdict] ?? 9) || ((b.ev.diff || 0) - (a.ev.diff || 0)));
+const noAffiliate = (p) => Number((site.affiliatePending || []).includes(p.store));
+const ordered = [...items].sort((a, b) => (V_ORDER[a.ev.verdict] ?? 9) - (V_ORDER[b.ev.verdict] ?? 9) || noAffiliate(a) - noAffiliate(b) || ((b.ev.diff || 0) - (a.ev.diff || 0)));
 
 const VERDICT = {
   good: { label: '직구각', cls: 'v-good', icon: icon.check },
@@ -379,7 +382,8 @@ function pageHome() {
   const bf = events.find((e) => e.id === site.featuredEvent) || events[0];
   const upcomingAll = upcoming;
   const majors = upcomingMajor;
-  const ticker = items.slice(0, 6).map((p) => {
+  // 앞쪽 12개 안에서만 제휴 승인 전 쇼핑몰을 뒤로 보내고 6개를 보여 줘요(나머지 순서는 그대로)
+  const ticker = items.slice(0, 12).sort((a, b) => noAffiliate(a) - noAffiliate(b)).slice(0, 6).map((p) => {
     const v = VERDICT[p.ev.verdict];
     const t = p.ev.kind === 'break' ? `${p.storeName}가 $${p.ev.breakeven} 이하면 직구각` : p.ev.kind === 'priced' ? `${v.label} ${p.ev.pct}` : v.label;
     return `<a href="/p/${esc(p.slug)}" class="tick">${esc(p.name)} <b class="${v.cls}-text">${esc(t)}</b></a>`;
@@ -1252,7 +1256,8 @@ function pageDisclosure() {
 <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 <p lang="en">As an Amazon Associate I earn from qualifying purchases.</p>
 <h2>판정 기준</h2>
-<p>수수료와 관계없이 같은 기준으로 판정해요. 해외 최종 체감가(상품가 + 국제 배송비 + 예상 관세·부가세)가 국내 최저가보다 <b>20% 이상, 그리고 ₩${krw(RULE.minSaveKrw)} 이상</b> 싸면 '직구각', 조금이라도 싸면 '애매', 아니면 '국내가 나음'이에요. 국내가 나을 때는 국내 쇼핑몰 링크를 안내해요.</p>
+<p>수수료와 관계없이 같은 기준으로 판정해요. 해외 최종 체감가(상품가 + 국제 배송비 + 예상 관세·부가세)가 국내 최저가보다 <b>20% 이상, 그리고 ₩${krw(RULE.minSaveKrw)} 이상</b> 싸면 '직구각', 조금이라도 싸면 '애매', 아니면 '국내가 나음'이에요. 국내가 나을 때는 국내 쇼핑몰 링크를 안내해요.</p>${(site.affiliatePending || []).length ? `
+<p>다만 보여 드리는 순서에는 제휴 여부가 영향을 줘요. 홈 상품 목록은 같은 판정 안에서 제휴가 있는 쇼핑몰 상품을 먼저 보여 드리고, 홈 '최근 판정' 띠에서도 제휴가 있는 쇼핑몰 상품을 앞에 둬요. 판정 결과는 바뀌지 않아요.</p>` : ''}
 <h2>가격 정보</h2>
 <p>아마존 상품의 현재가는 직구각에 표시하지 않고, 국내 최저가로 계산한 '손익분기 가격'만 보여 드려요. 실제 가격은 쇼핑몰에서 확인해 주세요. 세액은 예상치이며 최종 세액은 세관 고지를 따릅니다.</p>
 </article>`;
@@ -1264,7 +1269,7 @@ function pagePrivacy() {
 <article class="prose">
 <p>${esc(site.businessName || site.siteName)}(운영자 ${esc(site.operator)}, 이하 '운영자')은 직구각 서비스를 운영하며, 이용자의 개인정보를 소중히 다룹니다.</p>
 <h2>1. 수집하는 정보</h2>
-<p>직구각은 회원가입이 없으며, 이름·주소·개인통관고유부호를 수집하지 않아요. 연락처(이메일)는 이용자가 의견 보내기에서 직접 남긴 경우에만 받아요(아래 6번). 관세 계산기에 입력한 값은 이용자의 브라우저 안에서만 계산돼요.</p>
+<p>직구각은 회원가입이 없으며, 이름·주소·개인통관고유부호를 수집하지 않아요. 연락처(이메일)는 이용자가 의견 보내기에서 직접 남긴 경우에만 받아요(아래 5번). 관세 계산기에 입력한 값은 이용자의 브라우저 안에서만 계산돼요.</p>
 <p>서비스 개선을 위해 방문 통계(접속 페이지, 유입 경로, 브라우저 종류, 대략적 국가)를 Vercel Web Analytics와 Google Analytics(GA4)로 집계해요. Vercel Web Analytics는 쿠키를 쓰지 않고, GA4는 방문을 구분하기 위해 쿠키를 사용해요.</p>
 <p>GA4로는 구매 링크 클릭(쇼핑몰·페이지·유입 경로), 계산기 완료(계산기 종류·판정 결과), 의견 보내기(평점)·앱 추가 버튼 같은 이용 기록도 집계해요. 계산기에 입력한 값과 검색어, 의견 내용과 이메일은 GA4로 보내지 않아요.</p>
 <p>직구각 서버에서도 구매 링크를 누른 횟수를 유입 경로·쇼핑몰·페이지별 합계로만 세요(400일 보관). 이 서버에는 누가 눌렀는지 저장하지 않아요.</p>
