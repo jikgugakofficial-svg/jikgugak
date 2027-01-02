@@ -1756,12 +1756,12 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.29 쿠팡 자동",
+    "checkedAt": "2027.01.03 쿠팡 자동",
     "slug": "amazon-aeropress-original",
     "name": "에어로프레스 오리지널 커피메이커",
     "category": "home",
     "shipNote": "US$49 이상 무료 배송(적합 상품)",
-    "domesticKrw": 57850,
+    "domesticKrw": 54170,
     "domesticSource": "쿠팡 일반할인가(와우 47,600), 로켓배송",
     "domesticUrl": "https://link.coupang.com/a/iynD38nTq0",
     "buyUrl": "https://www.amazon.com/dp/B0047BIWSK",
@@ -1786,13 +1786,6 @@
       "checkedAt": "2026.11.02"
     },
     "priceLog": [
-      {
-        "at": "2026.11.04",
-        "field": "domesticKrw",
-        "from": 41230,
-        "to": 39610,
-        "source": "매니저 브라우저 확인"
-      },
       {
         "at": "2026.11.10",
         "field": "domesticKrw",
@@ -1854,6 +1847,13 @@
         "field": "domesticKrw",
         "from": 56400,
         "to": 57850,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2027.01.03",
+        "field": "domesticKrw",
+        "from": 57850,
+        "to": 54170,
         "source": "쿠팡"
       }
     ],
@@ -1980,11 +1980,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2027.01.02 알리 자동",
+    "checkedAt": "2027.01.03 쿠팡 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
     "priceKrw": 113115,
-    "domesticKrw": 91800,
+    "domesticKrw": 99600,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
     "risks": [
@@ -2009,13 +2009,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.17",
-        "field": "domesticKrw",
-        "from": 84600,
-        "to": 89600,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.17",
         "field": "priceKrw",
@@ -2078,6 +2071,13 @@
         "from": 113277,
         "to": 113115,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.03",
+        "field": "domesticKrw",
+        "from": 91800,
+        "to": 99600,
+        "source": "쿠팡"
       }
     ]
   },
