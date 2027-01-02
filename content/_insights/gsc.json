@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T01:56:57.721Z",
+ "at": "2027-01-02T02:02:03.160Z",
  "site": "https://www.jikgugak.com/",
  "index": {
   "checked": 127,
@@ -8,8 +8,7 @@
   "states": {
    "제출되고 색인이 생성되었습니다.": 1,
    "크롤링됨 - 현재 색인이 생성되지 않음": 77,
-   "발견됨 - 현재 색인이 생성되지 않음": 26,
-   "Google에는 아직 알려지지 않은 URL입니다.": 23
+   "Google에는 아직 알려지지 않은 URL입니다.": 49
   },
   "pages": [
    {
@@ -51,7 +50,7 @@
    {
     "path": "/domestic",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -165,7 +164,7 @@
    {
     "path": "/p/ali-edifier-evobuds",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -183,13 +182,13 @@
    {
     "path": "/p/ali-edifier-x3-pro",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-fnirsi-dso-tc3",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -219,13 +218,13 @@
    {
     "path": "/p/ali-haylou-s40-anc",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-huion-inspiroy-2-m-h951p",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -249,7 +248,7 @@
    {
     "path": "/p/ali-magene-s3plus",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -267,13 +266,13 @@
    {
     "path": "/p/ali-nitecore-ap01",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-nitecore-edc37",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -303,7 +302,7 @@
    {
     "path": "/p/ali-ravemen-fr500",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -315,7 +314,7 @@
    {
     "path": "/p/ali-sharge-icemag-3",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -333,13 +332,13 @@
    {
     "path": "/p/ali-sonoff-snzb-02d",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
     "path": "/p/ali-sonoff-zbminir2",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -369,7 +368,7 @@
    {
     "path": "/p/ali-trn-vx-pro-plus",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -393,7 +392,7 @@
    {
     "path": "/p/ali-ugreen-nexode-air-65w",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -411,7 +410,7 @@
    {
     "path": "/p/ali-ulanzi-ua20",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -441,7 +440,7 @@
    {
     "path": "/p/amazon-apple-pencil-pro",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -483,7 +482,7 @@
    {
     "path": "/p/amazon-bose-qc-headphones",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -561,7 +560,7 @@
    {
     "path": "/p/amazon-marshall-emberton-3",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -657,7 +656,7 @@
    {
     "path": "/p/iherb-cgn-organic-spirulina-720",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -687,13 +686,13 @@
    {
     "path": "/p/iherb-jarrow-fem-dophilus-5b-60",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
     "path": "/p/iherb-jarrow-ultra-boneup-240",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -705,7 +704,7 @@
    {
     "path": "/p/iherb-now-magnesium-caps-400-180",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -717,7 +716,7 @@
    {
     "path": "/p/iherb-now-silymarin-300-200",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -741,7 +740,7 @@
    {
     "path": "/p/iherb-now-zinc-50-250",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -759,7 +758,7 @@
    {
     "path": "/p/iherb-sr-omega3-triple-180",
     "indexed": false,
-    "state": "발견됨 - 현재 색인이 생성되지 않음",
+    "state": "Google에는 아직 알려지지 않은 URL입니다.",
     "lastCrawl": ""
    },
    {
@@ -777,53 +776,53 @@
   ]
  },
  "search": {
-  "through": "2026-12-30",
+  "through": "2026-12-31",
   "weeks": [
    {
-    "from": "2026-11-05",
-    "to": "2026-11-11",
-    "clicks": 7,
-    "impressions": 99
+    "from": "2026-11-06",
+    "to": "2026-11-12",
+    "clicks": 4,
+    "impressions": 105
    },
    {
-    "from": "2026-11-12",
-    "to": "2026-11-18",
+    "from": "2026-11-13",
+    "to": "2026-11-19",
     "clicks": 2,
     "impressions": 96
    },
    {
-    "from": "2026-11-19",
-    "to": "2026-11-25",
+    "from": "2026-11-20",
+    "to": "2026-11-26",
     "clicks": 0,
-    "impressions": 25
+    "impressions": 10
    },
    {
-    "from": "2026-11-26",
-    "to": "2026-12-02",
+    "from": "2026-11-27",
+    "to": "2026-12-03",
     "clicks": 0,
-    "impressions": 2
+    "impressions": 3
    },
    {
-    "from": "2026-12-03",
-    "to": "2026-12-09",
+    "from": "2026-12-04",
+    "to": "2026-12-10",
     "clicks": 0,
-    "impressions": 2
+    "impressions": 3
    },
    {
-    "from": "2026-12-10",
-    "to": "2026-12-16",
+    "from": "2026-12-11",
+    "to": "2026-12-17",
+    "clicks": 0,
+    "impressions": 6
+   },
+   {
+    "from": "2026-12-18",
+    "to": "2026-12-24",
     "clicks": 0,
     "impressions": 7
    },
    {
-    "from": "2026-12-17",
-    "to": "2026-12-23",
-    "clicks": 0,
-    "impressions": 7
-   },
-   {
-    "from": "2026-12-24",
-    "to": "2026-12-30",
+    "from": "2026-12-25",
+    "to": "2026-12-31",
     "clicks": 0,
     "impressions": 7
    }
@@ -832,8 +831,8 @@
    {
     "key": "직구",
     "clicks": 0,
-    "impressions": 15,
-    "position": 86.2
+    "impressions": 16,
+    "position": 86.3
    }
   ],
   "pages28": [
@@ -841,7 +840,7 @@
     "key": "https://www.jikgugak.com/",
     "clicks": 0,
     "impressions": 23,
-    "position": 68.8
+    "position": 72.5
    }
   ]
  },
@@ -929,6 +928,14 @@
   },
   {
    "day": "2027-01-01",
+   "indexed": 1,
+   "unknown": 0,
+   "checked": 127,
+   "impressions7": 7,
+   "clicks7": 0
+  },
+  {
+   "day": "2027-01-02",
    "indexed": 1,
    "unknown": 0,
    "checked": 127,
