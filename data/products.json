@@ -472,10 +472,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9hkMSa",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 자동",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-ugreen-7in1-usbc-hub",
     "name": "유그린 7in1 USB-C 허브 (HDMI 4K60·기가 랜·PD 100W)",
-    "priceKrw": 37806,
+    "priceKrw": 36359,
     "domesticKrw": 59900,
     "domesticSource": "쿠팡 CM512, 무료배송 · 내일 도착",
     "buyUrl": "https://s.click.aliexpress.com/e/_c3gfgUZT",
@@ -500,13 +500,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.12.10",
-        "field": "priceKrw",
-        "from": 34945,
-        "to": 34501,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -569,6 +562,13 @@
         "from": 37860,
         "to": 37806,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 37806,
+        "to": 36359,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -644,11 +644,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynB9pSRP2",
     "sample": false,
-    "checkedAt": "2027.01.02 알리 API 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전",
     "slug": "ali-qcy-t13-earbuds",
     "name": "QCY T13 무선 블루투스 이어폰",
     "priceKrw": 28314,
-    "domesticKrw": 21660,
+    "domesticKrw": 22660,
     "domesticSource": "쿠팡 화이트, 무료배송 · 11/3 확인",
     "buyUrl": "https://s.click.aliexpress.com/e/_c421DlQp",
     "risks": [
@@ -672,13 +672,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 24412,
-        "to": 28225,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.11",
         "field": "priceKrw",
@@ -741,6 +734,13 @@
         "from": 28718,
         "to": 28314,
         "source": "알리 제휴 API(매니저 저녁)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "domesticKrw",
+        "from": 21660,
+        "to": 22660,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ]
   },
@@ -1577,13 +1577,13 @@
     "shipUsd": 0,
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2027.01.02 쿠팡 API 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-bose-qc-ultra-headphones-2",
     "name": "보스 QC 울트라 헤드폰 2세대",
     "category": "audio",
     "shipNote": "미국→한국 무료 배송(11.03 확인)",
     "domesticKrw": 409000,
-    "domesticSource": "쿠팡 같은 상품 최저 옵션(색은 결제 전 확인)",
+    "domesticSource": "쿠팡 판매자로켓(엑스나인), 화이트 스모크(블랙 품절), 쿠폰 할인가, 무료배송",
     "domesticUrl": "https://link.coupang.com/a/iynCarFhMy",
     "buyUrl": "https://www.amazon.com/dp/B0FDKR293G",
     "risks": [
@@ -3426,7 +3426,7 @@
     "domesticUrl": "https://link.coupang.com/a/iynD5IA6rk",
     "buyUrl": "https://kr.iherb.com/pr/optimum-nutrition-micronized-creatine-capsules-100-capsules-1-25-g-per-capsule/68619",
     "sample": false,
-    "checkedAt": "2027.01.02 아이허브 화면 매니저 저녁(같음)",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "iherb-on-micronized-creatine-caps-100",
     "name": "옵티멈 뉴트리션 미분화 크레아틴 캡슐 100정",
     "priceKrw": 29926,
@@ -3676,10 +3676,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau662nWai",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-edifier-m90-speaker",
     "name": "에디파이어 M90 블루투스 스피커 (블랙)",
-    "priceKrw": 292696,
+    "priceKrw": 205975,
     "domesticKrw": 219500,
     "domesticSource": "쿠팡, 한국 정발 블랙, 무료배송",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4dqtHwHUNvoNtEzQGMfrvzRbufrwqXTbeQ1kju0nMKIMZ8VlgA1MUzhJpkE9B3OlKxCSdVypmqfxCo7GaDyl9I3dIYqB3VolglpYSMPPSNXh01oNgrs6NmHnK0DxlkvANTtQZvGuzfgrC6BoR4nnsui8CxFa5AjN2nt2Qgnc9mMkYcsst4DVWMdzCkG19uVBmkFpCFp2lD2x6sG4XNWp5lHGLk0tj0Y5nty9X67l65e7r5XMKxhjBxVSalcCG4ofW8oDQdfW4rgb1iyeuGaZZowV1hA0Au93itWziAhFu88XI0UkNj32bIN3PeudS2EYC7T7BDN1YTu3HtHvsbDqG7YSzWw7Ls6QOQZKisnQjGehbB4dZex5Nxu0IIQAGq5TlLFSH5S3EJfApYSUbTyCROZHtB9iFDaW9Fi33INvDupzSCu8tnh73jih1PZS7gjqLlBQeNPlnd0dy3jgSWuWTQbjVOSBUCyBfsqLZ89Q6iHfOpfJIs4JwMUUozlTBU1UKNJp7eVGKMK8nl2nSmq9LpobgyxCy4WotKbEqzWqU5ibQJ3bmrxPEwNYSLDzNHHve3sDBTbFv632Jw7cPSuPcNuSo1JXIgLlxkt3ItA7ZnxLSlCg1kZPXZZdaStc52PmqxZuQtEGeDWx0DhqPrQeliYeNFPLeRFPrA2qb0s6zHShJ2j9iiogzOPvCoWjIPkK5dK24xJYbSJoT",
@@ -3706,20 +3706,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 287529,
-        "to": 288717,
-        "source": "알리 제휴 API(매니저 아침)"
-      },
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 288717,
-        "to": 291260,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.16",
         "field": "priceKrw",
@@ -3782,6 +3768,13 @@
         "from": 291644,
         "to": 292696,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 292696,
+        "to": 205975,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -3795,7 +3788,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau667gDOC",
     "sample": false,
-    "checkedAt": "2027.01.02 쿠팡·알리 API 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "ali-soundcore-liberty-4-pro",
     "name": "앤커 사운드코어 리버티 4 프로 (A3954, 화이트)",
     "priceKrw": 128118,
@@ -3906,10 +3899,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/ib10yPa4XY",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 자동",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-edifier-evobuds-pro",
     "name": "에디파이어 에보버즈 프로 (EvoBuds Pro) 노이즈캔슬링 이어폰",
-    "priceKrw": 68649,
+    "priceKrw": 67289,
     "domesticKrw": 106380,
     "domesticSource": "쿠팡 해외 판매자(같은 상품 번호 실버 옵션, 다른 판매자 16곳 중 최저 Lumos Grove), 국내 정식 판매 없음",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CmHnoM0Mfq08w2m3iBO7fM9h5GvpSFJFDBOwqUjuEiUAWDUCyZLRcRuMJCcqdfoEyDU1S7jtMhfxAtcPRwZgDkltn6k10GZtfMdnIi0kWLog5STOsTMyIDc9B9vA2IXhMTsHOoNXBt4QcoWsiQtWiY9Ndz5FizQZncEQwJYhSkl74K7JhJORPGcSW8s2UexU1EEDNqjHcUvtQvYSS53IGXeQi0dhDEMy3LsPXA2lJlCSANe3QNixn8LRfAp1nu4dieQ5ZC4zzbMTt34LHvZfEYd7veeEH2Hz1wvRySDOsdIW3WBAMIsHZqmPYB3z2Tv307ic9WcalTogbYPXCbS0JTwDmeWLKnd0Is5LTZhj5anawroHI5x7eMG0Tre9oDGp6LfJLsUyYjkbvJ1yxWfDilvscsXXL328RlT6ZbAbjTDVQ98CptihUtQCvRRxgWxzCtiYRQgX7QD7IxSKb7VzwkS37vWeGg85NrPBPzau2HdAfN1NeTPemyGWooaVCBWUYF8jkv4fRKHj4pRC7bfgAPOCBFcpCzqKaOkaDr9d8QiPpqbvZta0jJiuCeyqrRD4MBBB8AlPIRRdq4yTTjSY3z77VZVLqIBs1sxcrGk0L2u87ZckDkU9kqAZPhl2pTMvwf5qj3OfZ8fc26DCwsYXRFGoJ4GNlgYaaAUwdOnsGQD9qTFMTVkkMvnsZxuPDWEaIhOFrlcuEYlBlA",
@@ -3937,13 +3930,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.19",
-        "field": "domesticKrw",
-        "from": 92890,
-        "to": 92210,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.12.21",
         "field": "domesticKrw",
@@ -4006,6 +3992,13 @@
         "from": 68747,
         "to": 68649,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 68649,
+        "to": 67289,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -4110,21 +4103,21 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/icLoGHV3gy",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-baseus-inspire-xh1",
     "name": "베이스어스 인스파이어 XH1 노이즈캔슬링 헤드폰 (Sound by Bose)",
-    "priceKrw": 220380,
+    "priceKrw": 189353,
     "domesticKrw": 316300,
     "domesticSource": "쿠팡 해외 판매자, 코스믹 블랙, 무료배송(국내 정식 판매 없음)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C27y349f6dLxpGxw0ruz6J5gZhLNS4iyjYDmpb5aNOZEzWD8P54TQMFzGcsDGcyHAym9Rwk7L6Z3lmA7sM4hBsWvgt6f3mrBU2JTj9hcpwGwStMNKP8cZ7Af2tGgWGYloaYuu0LjBOznWf7tunuIZwE5eEhfrxG9cBcmKSSZHPw9pAN5AC104xN2Sl7vqDPpLn9OaqAb2ctuz2WjOe15tCnywLcIA6NlutrPLwrDthkNnJ348grTpjjsHq8yBbfHFiZBGIxI6kVSMI4AXGWS0sc3X7SX0EDwFfPPXlm8KpLkdZg4ojJXEonur2j3erkTyYTyBzQwrbG73MsZ52HpF8drVI4ni6PIC9kn6obSk24JQpbBt5Fsf7VV3i2q82Yz5JmMc8MkI1OVH6ZjDR6870m8rqkdAP5bZFmHUwIx0FMgJ4kc27qryAQARZtxDfr3vck38E4lAWZHHHszQwsOQ9ufLtLnezIAdXCSdGODxRxmSbgs3Qu87GLXd1JAYEUKU7SXlEyOAzZgVyYh5NUhKqFcAgt82TCE32yPh1ZMTrSsDWOeg7LiriTpID11nYLQq2KMWDsRH9IMPNCwONZPheyO8Q2PiFwty2m6D5vURCMwCoy7Ui4uOTNeBao2qHN71iXyDu7Tw8vXJhI4lBEcYx2dw1brmmFXvooYMN8bVScrdgIIk6Qz6rwQNQ7M2ZGgB6YWF354d81lfp",
     "risks": [
       "배송 1~2주",
-      "상품가가 면세 한도(150달러)를 넘어 관부가세가 붙어요. 체감가에 넣어 계산했어요",
+      "상품가가 면세 한도(150달러)에 가까워요. 한도를 넘으면 전체에 관세·부가세가 붙으니 결제 전에 금액을 확인하세요",
       "쿠팡에도 국내 정식판이 없어 둘 다 국내 A/S는 어려워요"
     ],
     "summary": [
       "알리 베이스어스 스토어(BASEUS Co.,Ltd.)의 인스파이어 XH1과 쿠팡 같은 모델·같은 코스믹 블랙을 비교했어요.",
-      "알리가 쿠팡보다 {diff}({pct}) 싸지만, 상품가가 면세 한도(150달러)를 넘어 관세·부가세가 붙어요. {beKrw} 이하로 내려가면 직구각이에요.",
+      "알리가 쿠팡보다 {diff}({pct}) 싸요. 지금은 상품가가 면세 한도(150달러) 안이라 세금도 없어요.",
       "쿠팡엔 국내 정식판이 없고 해외 판매자 상품만 있어요."
     ],
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9241501985?itemId=27326988325",
@@ -4140,20 +4133,6 @@
       "checkedAt": "2026.10.28"
     },
     "priceLog": [
-      {
-        "at": "2026.12.06",
-        "field": "domesticKrw",
-        "from": 326800,
-        "to": 326900,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 175539,
-        "to": 196595,
-        "source": "알리 제휴 API(매니저 오전)"
-      },
       {
         "at": "2026.12.13",
         "field": "domesticKrw",
@@ -4215,6 +4194,13 @@
         "field": "priceKrw",
         "from": 207254,
         "to": 220380,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 220380,
+        "to": 189353,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -4767,7 +4753,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXSuzlY",
     "sample": false,
-    "checkedAt": "2027.01.02 쿠팡 API 매니저 저녁(같음)",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-bose-qc-headphones",
     "name": "보스 QC 헤드폰(1세대)",
     "category": "audio",
@@ -4851,7 +4837,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzXXOLTw",
     "sample": false,
-    "checkedAt": "2027.01.02 쿠팡 API 매니저 저녁(같음)",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-bose-qc-earbuds",
     "name": "보스 QC 이어버드(2024)",
     "category": "audio",
@@ -4934,7 +4920,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzX1PGlU",
     "sample": false,
-    "checkedAt": "2027.01.02 쿠팡 API 매니저 저녁(같음)",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-bose-qc-ultra-earbuds-2",
     "name": "보스 QC 울트라 이어버드 2세대",
     "category": "audio",
@@ -5066,7 +5052,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iwLzYcmusu",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-lego-10359-fountain-garden",
     "name": "레고 아이콘 분수 정원 10359",
     "category": "toy",
@@ -5430,11 +5416,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RF3qO4b",
     "sample": false,
-    "checkedAt": "2026.12.16 쿠팡 화면 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전",
     "slug": "amazon-logitech-g-pro-x-superlight-2",
     "name": "로지텍 G PRO X 슈퍼라이트 2 무선 마우스",
     "category": "it",
-    "domesticKrw": 140330,
+    "domesticKrw": 138500,
     "domesticSource": "쿠팡",
     "buyUrl": "https://www.amazon.com/dp/B09NBWL8J5",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9606305559",
@@ -5493,6 +5479,13 @@
         "from": 137030,
         "to": 140330,
         "source": "쿠팡 화면(매니저 저녁)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "domesticKrw",
+        "from": 140330,
+        "to": 138500,
+        "source": "쿠팡 화면(매니저 오전)"
       }
     ]
   },
@@ -5504,11 +5497,11 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 자동",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-moondrop-space-travel-2",
     "name": "무드롭 스페이스 트래블 2 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 41310,
+    "priceKrw": 41184,
     "domesticKrw": 62210,
     "domesticUrl": "https://link.coupang.com/a/iw00qqT0xg",
     "domesticSource": "쿠팡 판매자 상품(병행 수입)",
@@ -5535,13 +5528,6 @@
       "checkedAt": "2026.11.09"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 34572,
-        "to": 40748,
-        "source": "알리 제휴 API(매니저 아침)"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -5604,6 +5590,13 @@
         "from": 41243,
         "to": 41310,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 41310,
+        "to": 41184,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -5783,7 +5776,7 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iyCmqpFIgm",
     "sample": false,
-    "checkedAt": "2026.12.31 쿠팡 API 매니저 저녁",
+    "checkedAt": "2027.01.02 쿠팡 화면 매니저 오전(같음)",
     "slug": "amazon-sennheiser-momentum-4",
     "name": "젠하이저 모멘텀 4 와이어리스 헤드폰",
     "category": "audio",
@@ -6939,13 +6932,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-truthear-zero-blue2",
     "domesticUrl": "https://link.coupang.com/a/iDBoD2z4zA",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4kHHbp3TDqGITuVjyLBOJb2rCkBj0zAzxTSJtOe2Io3RbTVDr9T1HBfvL2hkBfkFc1mvIqYXQitsRzlVwLm46ekub51BmgHVVSaBgpas0b9twRGnz7GkcjNFlYgE8jivOGYCzsIWvSkxJbNwv2F1SrMs0XlYiYToH5c1buUT4QzgvPbcIxUOw1mqpNrUGEIa8DiOkai46Gbe2Aezmkfjo4J7NLijXY6lgZPD449RjvSY5qVTwydVew6F83j4tQtIgAMeW9JeZARslGzUfspa3A3cTMrReO3jMBBRcQrpfII8mnO9KDMbMmz1tDyUfW75Dpi13Vk8RhoSFt0jmg1Co4Uho8o9WWIYGQbe6NDqegtqURf72gSJM5qrGzrXUqiWBu4p21hFAWNlQoJlcDuUSzcnGMYKzwDC7qdyqcjWmXnLF8CompFD7ljYxCTeuHZx1L3hCUbDIfHNnRMyVtD8tpCTxyQgUk2DzYU9YQEQhv1683Ugx5jPWB24R0NZWExDoTpkiMxYoxFy1Rkp9iDWGoEhizGqHVxtbTw169fnVhjUGZJmtQkX51hzz7PwQpPlZ2Ozqw04dBVd1pV37NO8xTOW91OFSXKkGVaY7S6PK1VgOjbXdHgaKSLtCN0Bsw8l3svs84sEoSDszYprI1dPFRUwqeudPrWtmtMDlQrK5ymh8FaPx8YfzyKDK4AfcGDYZfwA1W1cnQWza",
     "name": "트루히어 x 크리나클 제로:블루2 유선 이어폰 (3.5mm)",
     "category": "audio",
-    "priceKrw": 89521,
+    "priceKrw": 85678,
     "domesticKrw": 136900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8704415331",
@@ -6971,34 +6964,6 @@
     },
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0641b0ecadef474892ed1ae398f12e5b1.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 76178,
-        "to": 75640,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.19",
-        "field": "priceKrw",
-        "from": 75640,
-        "to": 75738,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 75738,
-        "to": 76092,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 76092,
-        "to": 76577,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.11.29",
         "field": "priceKrw",
@@ -7060,6 +7025,13 @@
         "field": "priceKrw",
         "from": 89468,
         "to": 89521,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 89521,
+        "to": 85678,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -7369,12 +7341,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-sonoff-snzb-02d",
     "domesticUrl": "https://link.coupang.com/a/iIA5cW37Ku",
     "name": "소노프 SNZB-02D 지그비 온습도 센서 (LCD, 1개)",
     "category": "it",
-    "priceKrw": 15097,
+    "priceKrw": 14405,
     "domesticKrw": 27900,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8807347296",
@@ -7401,20 +7373,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cnp5i9yt8L4h0Bj02mfEXMy7U2M86rpt9iHAh3pVm5RGxWIbtzL1WjATnJVjYYjloI64qqzN1s0Qi5cWmBAegYo5NQq8n30kYnY0uvmFTAQuUFVeVj9kfg3C45CmiZuxVbpJKygXeBh9PuvvXKa4PEXRy2Vclp4ojnMJVgCNxlJNQRjpKJdvqUvqvn5C4NllfSf2LIZe9fpKFdo0mtSD9wKCfI7GIT6rYFAUjmMqq87jiC14fReIBHl7HBxgZVgFDCNmuTIV7jrvqATSlFY4LuRr88ofxSbdfwj3ElnpPLb7yVXzPafujEgnUuLPoBcDLITBLn30gPwPVabKCLXzBW9ESSeQ4BkDobbka9F42v8Nh1ECtP3AGVzJFlRqoWoaTTmoJzjXasri8mWQ79LLGq1ZPUzacO0jElGFNn594OZFaWYIRXU0kdkDy2o2B0yNJy57gIJrMS6Bx9KNRYLwvX5iSp1pbdtKYze6zKQiEkb0n7qUNleCIj29s5TQmTrY4GMGC9abeTJrr3E7dgdREek1zNAOGGZUDRM2L9TXg2OzPVXi0N8aM1l1k8TGH4jNs5BixOs67h2ui31PHU4RYu11UmstjUP43elOtvG3oUol3tZnsFyhuQAFdh1aC62eMB5YQqiea4bNoHLiHqaUjVPe1yxxhqG19lLkU0XaT6RAyLWbno0chz4OBBK0HFZI9iwEXTkcCbM4xL",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S358f9c82fd874adb974ca9f0b8afddc6Y.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.20",
-        "field": "priceKrw",
-        "from": 13422,
-        "to": 13486,
-        "source": "알리"
-      },
-      {
-        "at": "2026.11.24",
-        "field": "priceKrw",
-        "from": 13486,
-        "to": 13571,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.11.28",
         "field": "priceKrw",
@@ -7477,6 +7435,13 @@
         "from": 15088,
         "to": 15097,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 15097,
+        "to": 14405,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -7488,12 +7453,12 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "slug": "ali-kz-zs10-pro-x",
     "domesticUrl": "https://link.coupang.com/a/iIA5c2ZaQm",
     "name": "KZ ZS10 Pro X 하이브리드 유선 이어폰",
     "category": "audio",
-    "priceKrw": 39570,
+    "priceKrw": 37178,
     "domesticKrw": 46680,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8054846488",
@@ -7520,20 +7485,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3IOfDxfy5k0cZweSr0E9Id3bYJ1909INSOJ6QLMb2CstkJTKk8GmE2bPSe2fy65BD1GDbQlPgMKwozaMyC6icFvRx6dxlu7yjjtywnyueENyenIu0CUYVODp6gBIqvo4E7zAk1GrGDRGasCHyLx0laZyyekNJ4IN4XMHxn1laj9bGvGs7p04H6WpueRpJwip7XvkWAVOeF4jEfhV1AdtgG9yrQddidjhGL0kLpfcmcwtk6I3rEwr2ddbRsTc9VmDDBrkYMuYiXbBW10IPLrY7ZWMpfggKQi7FJUxRTELqCwO073yreZptwn3OSBTgJ7tJ5IzlrJzK9e3Wl9RadO25oZqeirbfRtr0IMJPS6fscibLVx2JNsktqJLX7rLCTGUPsAF4qjMsjrYWuVO14hMsv23C4MtVFdMaN0tYajBxpKoHxAy9HBDq21FXMjSKY70Az00TocBLXpbLpyUDE1KxrasWAaBo65lAYqvDXwXPOQMYOXBev3e0Y828FIRfNi3SoOnMQpKcpnC5ABjJmoOszSAwFrHym3jLfWaHqkM5aQmTcQJeIjIdgYWc6Wqh9X94k7zUxmjKgnVBW89lN2CRCD7uadCQJuL55iL76Hak9E6Lv32EwABHEUZ7yDsNq4hUj0ZYgNI5EanSdevIre7BSfOPWlUeFCnYu5ByPlKPKzt4WHPfax8fQtMPFvBVhSSLORKntOxZyFX",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6e8656e73a56489ba617fe7f21e22804l.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 32897,
-        "to": 32778,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.16",
-        "field": "priceKrw",
-        "from": 32778,
-        "to": 30637,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.17",
         "field": "priceKrw",
@@ -7595,6 +7546,13 @@
         "field": "priceKrw",
         "from": 32887,
         "to": 39570,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 39570,
+        "to": 37178,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -8949,13 +8907,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9143978758",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009928084299.html",
     "slug": "ali-edifier-evobuds",
     "name": "에디파이어 에보버즈 (EvoBuds) 세미인이어 노이즈캔슬링 이어폰",
     "category": "audio",
-    "priceKrw": 56187,
+    "priceKrw": 54917,
     "domesticKrw": 96240,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -8982,20 +8940,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C4l6DldqTHa2wITZ7TtUyhCPMlC4C1Vdak6RLjYw8aCfjLrVUtcFUjYzPlr8O1G7dEeVfgQwMLV7rAj0p6TKKNYmxjq4BKyFhspcXmgnNBtXotdxuMYFI2cgNKwaa1EOPQoILWnROK8924JD2IWIWyVZC73bmFkxaFPSX5viXMGcj0tBoNXvVdFha8CzFpbmVyu5pVYkpKeipgSWX56vpLSYKn07KlEyz1hW1Yi2mWod1vT7mBp7yDHTKIGhtP48ig7NWEhrtcYdBNC4JfakY1z4KeIIFFPSKPaC7ZOiA1pbfTMyoUjSlTnvtNvEt2LRLZPTEm8SlO0XsdWpVgkL46TLBpTXai7YgsvE90BkqHWxQVf3zuXGzROC3yrPBydzUNos0m3qHBxfJO53kbx9cjbuvOgR56LlAH99dNhIZu1ICR3IwRXvqedcAvF4zruOKdajkCyMWvbaxl43co1DjkGX3DhVZnUMdkWlRt97CvoLnAHBuBrjICNtvpBSOy9xWNT2uvwWnvCuSuLb0CaCAsyBFycvmNq3OZxjHbbh4aWjKAUIAdQYORN1hcGBxbV0sqTyDiRAWTW32MCNxsGGMcHd7KeVF4unY1psh2S4mHaEzQejRxrlgsipMMjmkJ54Tn2hJw63hHYMdZlvdfA4POP2lCIAmKys5OP7kYL4NI6GyCw4jDGK8MGTptpT5sJb2JjXS38Fra23PE",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf15ab5c956754477a0ff8414c68e2978w.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.29",
-        "field": "priceKrw",
-        "from": 54341,
-        "to": 54194,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 54194,
-        "to": 54223,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.07",
         "field": "priceKrw",
@@ -9057,6 +9001,13 @@
         "field": "priceKrw",
         "from": 56153,
         "to": 56187,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 56187,
+        "to": 54917,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -9465,13 +9416,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 자동",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8866737205?itemId=26219208616",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010375163129.html",
     "slug": "ali-nitecore-edc37",
     "name": "나이트코어 EDC37 8000루멘 EDC 손전등",
     "category": "home",
-    "priceKrw": 123517,
+    "priceKrw": 123140,
     "domesticKrw": 134030,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님, 해외 배송, EDC37 1개 옵션)",
     "risks": [
@@ -9498,13 +9449,6 @@
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S54ec760a539b4065b914d0fa251dfab9k.jpg",
     "domesticUrl": "https://link.coupang.com/a/iXvkKcR4lU",
     "priceLog": [
-      {
-        "at": "2026.12.02",
-        "field": "priceKrw",
-        "from": 124009,
-        "to": 122334,
-        "source": "알리"
-      },
       {
         "at": "2026.12.10",
         "field": "priceKrw",
@@ -9567,6 +9511,13 @@
         "from": 123315,
         "to": 123517,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 123517,
+        "to": 123140,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9578,13 +9529,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9553969101",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009135052399.html",
     "slug": "ali-ravemen-fr500",
     "name": "레이브맨 FR500 자전거 전조등(가민·와후 마운트 호환)",
     "category": "home",
-    "priceKrw": 67665,
+    "priceKrw": 67439,
     "domesticKrw": 96160,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님, 다른 판매자 2곳 중 최저)",
     "risks": [
@@ -9610,34 +9561,6 @@
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sca5aa0ee8fb8488382ae0103da292fc5L.jpg",
     "domesticUrl": "https://link.coupang.com/a/iXvkKiFMse",
     "priceLog": [
-      {
-        "at": "2026.12.02",
-        "field": "priceKrw",
-        "from": 58757,
-        "to": 64458,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.10",
-        "field": "priceKrw",
-        "from": 66465,
-        "to": 66509,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.11",
-        "field": "domesticKrw",
-        "from": 68210,
-        "to": 96630,
-        "source": "쿠팡"
-      },
-      {
-        "at": "2026.12.11",
-        "field": "priceKrw",
-        "from": 66509,
-        "to": 67274,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -9700,6 +9623,13 @@
         "from": 60597,
         "to": 67665,
         "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 67665,
+        "to": 67439,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -9711,13 +9641,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 자동",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9816361107",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005004995165695.html",
     "slug": "ali-magene-s3plus",
     "name": "마진 S3+ 자전거 속도·케이던스 센서(1개)",
     "category": "it",
-    "priceKrw": 18292,
+    "priceKrw": 19013,
     "domesticKrw": 46200,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -9743,13 +9673,6 @@
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7dd98424e36145f2b4c62ebc3e15a197s.jpg",
     "domesticUrl": "https://link.coupang.com/a/iXvkKowtXM",
     "priceLog": [
-      {
-        "at": "2026.12.07",
-        "field": "priceKrw",
-        "from": 17833,
-        "to": 20528,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -9812,6 +9735,13 @@
         "from": 19284,
         "to": 18292,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 18292,
+        "to": 19013,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -10160,13 +10090,13 @@
     "shipNote": "무료 배송(알리 제휴 API 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 저녁",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9705544582",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005012029682239.html",
     "slug": "ali-nitecore-ap01",
     "name": "나이트코어 AP01 초경량 에어 펌프",
     "category": "home",
-    "priceKrw": 35745,
+    "priceKrw": 29934,
     "domesticKrw": 42600,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10192,20 +10122,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3C40VK5WPZZYQxZGshAwR316frualU2ddDhAvjX7szeQ74WJhAk0jrkW3P3E59uURgbM7QLeQM5mu0W512R7im96H4cCi8lLj80ZK98z5yoVg9k3PqakdmUCYZ9B4BBMxQbZGr5XqPDinMGV0us7BTWgIMZRfYME5pFhU7yxipERLtvEX4iFlOSAmM3TtQfO8quUgKeYxLt3386JjqTNTZtghR663CZj3vxYS3dlHfTlLTPA39HcQ89r33ctpeP82BuEi7EVlmGKoSdxYnPISgcO1gOZhPdPuIqYyQzi7yLyVL7uT8MIcZBXx4KwpRsHidu4W7baJHTLAqlNXVwboHW5ObBRbDb7czporpQlO1pC1A8n1QSEuP3d4v8FPgMatOfmQLkNZS6wwf1TkprLz9ar000NnAdx1R5a7WzM0N6jbUKDZUEYRWljaJwKyCJYpgEPquov4OnzoBcyaaojXctt5JRKH32w0zFSAqnkBeNLXl3CFyN4V4RVOpEheT5FEW8DSffKp2O1gvhhUodCqCF5vFt36TJoZzF5GU8z9u63GY6VFLnLk2FsVY8gIn5FyqyzHpFmMCg3RKY0rWMCeebc79qxz37qdHZgN6e1phf9hSYgC7b0lIpp2BFggJnPXx1vkNri2qqQ8jOQTDdWL6fXb0GBl9O6dQn8EpMBIc4Ce0AkPkiQaAcNWZZQtMibVH4c10LlQ8SbpOo",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/S37ceabd46b28429380f7687bee823493F.png",
     "priceLog": [
-      {
-        "at": "2026.12.12",
-        "field": "priceKrw",
-        "from": 31078,
-        "to": 31461,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 31461,
-        "to": 35570,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.17",
         "field": "priceKrw",
@@ -10268,6 +10184,13 @@
         "from": 35687,
         "to": 35745,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 35745,
+        "to": 29934,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -10339,13 +10262,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9340458647",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005010586936330.html",
     "slug": "ali-ugreen-usbc-hdmi-capture-passthrough",
     "name": "유그린 USB-C HDMI 캡처 카드(4K30 패스스루·PD 100W)",
     "category": "it",
-    "priceKrw": 55085,
+    "priceKrw": 47477,
     "domesticKrw": 66970,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10371,13 +10294,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnbuSz30j83PUnoytYFHHDAZsSF3cFgukkFuVg82Od6hUtHicRW14BG5RT5jMbP1JresxcQrz60WtxO86pZbkaEUdYi7zerJyJdIDRRMr03k7wQhG0LPWcaxdl7KKCBN1SFP5b9pgzKGN8WBDjncv0sPWPCwmzu6hbgz0TTcRxXafNlxUmPvC9shp842tdOXe4osOjUvHIN5U9yBQBPViShw25GebvG7t2sscyNPBz30qQvrIMmTtqPY2TIzYktQLV7bFyf4NAIZFhZA6kcbYRmDn3AwIqcpkmyLXJ8eXdrsascrsifvfrCoSfawKKbuKbVZhY9GppPh8PiVoizcRiVSfipjzIW8LMfW5MNyFGvqZGKjPasuZYSsxfiowltNurN1fZQt1vkaF6pJuy1nEGbyPRpc1GyXhtPEdwO07vToplgPc7xYRR8bbCHH0V8NsWLiWzAnYqQvmPpmB9JykWxEtZP2MmkzhMNAEvud9shnBmsmfDlfhDtb9DgzGfdaoUuqxFxtBC03C0ELR7BXRkfSw7YmQeWnsiK6Oxv5DDPs0frSOx28d0tm3hBJZhwxlK2o5kHJksjkyTmqIvjJDpiSFWkAtPpRbL73c1Zpd45uHXHj5bZ1S5cYuDAZhNHpz1kbIMki9mlLwshC6AUo02NGEKa3OYXVYpvszW27hU844wJOv6j1gugAAmB3dCxqW9YL9y23vGE3Ra",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdcf8971cc5a54fc9919f890beb9bd8abZ.jpg",
     "priceLog": [
-      {
-        "at": "2026.12.08",
-        "field": "priceKrw",
-        "from": 41505,
-        "to": 49300,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -10439,6 +10355,13 @@
         "field": "priceKrw",
         "from": 54887,
         "to": 55085,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 55085,
+        "to": 47477,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -10564,13 +10487,13 @@
     "shipNote": "배송비 15,028원(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9210229245",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005005245280093.html",
     "slug": "ali-huion-inspiroy-2-m-h951p",
     "name": "후이온 인스피로이 2 M H951P 펜 태블릿",
     "category": "it",
-    "priceKrw": 95706,
+    "priceKrw": 82904,
     "domesticKrw": 110010,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10582,7 +10505,7 @@
     ],
     "summary": [
       "후이온 인스피로이 2 M H951P 펜 태블릿을 알리 후이온 공식 스토어와 쿠팡 같은 모델로 비교했어요.",
-      "알리 배송비를 더하면 쿠팡과 가격이 거의 같거나 조금 비싸서, 빨리 받는 국내가 나아요.",
+      "알리 배송비를 더해도 쿠팡보다 {diff}({pct}) 싸지만, 차이가 20%가 안 돼서 배송 기간과 A/S까지 같이 보고 고르세요.",
       "알리가 {beKrw} 이하면 직구각이에요."
     ],
     "match": {
@@ -10651,6 +10574,13 @@
         "field": "priceKrw",
         "from": 95362,
         "to": 95706,
+        "source": "알리 API(매니저 오전)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 95706,
+        "to": 82904,
         "source": "알리 API(매니저 오전)"
       }
     ]
@@ -10783,13 +10713,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 오전",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9689297415",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/1005009390995992.html",
     "slug": "ali-haylou-s40-anc",
     "name": "하이루 S40 ANC 무선 헤드폰",
     "category": "audio",
-    "priceKrw": 61379,
+    "priceKrw": 60574,
     "domesticKrw": 83730,
     "domesticSource": "쿠팡 같은 모델 최저(판매자 상품, 로켓 아님)",
     "risks": [
@@ -10817,13 +10747,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CnESSTTCStmHkhbMwE9OgMiTL8j9Tg7jQPXji3ECWbK5DMuQ7h94LHNY53IQYe1lCW5SXFaw6ZskOrLCaK9YsOEm6AETnRgWpzCqHyqsjGbQec9uQlT4ydnq1XeF1bTGzHzVECHXPzurm0XvtgUAGTJNQZ6ybv9QU9VUxK1u483p4FCBcQeGx3tCakUbQoAweilv7hNPJSrWcJ8AQkjToFvx7NcXn1WJYdCJkm6QQC3yf8cfRGTuNRXsaRjM5rACyMr9o0uo9hO6C2W7DiFF5I2YQ0fJddgFoXYTfQO5YCYMqIIWIHICHumqYVqIQqhmFVIQz7Bn9UdTjsXoyE8EY4mwVdBvTVlJe3gmAoj9eexRsoBP2pZKq4SJwNET13Sz4JBc72sztUORNAc5BraspNmfFBOzuHZG0EDkZ7vpOEqY13nNbkmlPpgGpHdAyE8smfeHDfN9ZxOSaIO9GYe7M6FTtFVctSyOMxrQJMNNMFZbgF5Y279js2i5gwD6yj8XbYWBAA1sJl6219UotlKf7NmHHnFv4Xm2VFLKU7JNvlbkCGNacEmAc4L1Mjd6h878RdxcQkgkxBuqZRfO77ZLjU8NejLkJZb14VnMHmUAkJnaGi8FQNIL2sNcoOUl0b8HsrSqUIeGpZCXrMhGFSKl5fMupDLvA3VUv2P5uMdyxMxIokyMe3Gs79tQ6lFzYZwMrMsvLuvJ38rGyC",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ac24bd6438b704077b6469cd9af3041880.jpg",
     "priceLog": [
-      {
-        "at": "2026.11.30",
-        "field": "priceKrw",
-        "from": 55506,
-        "to": 55359,
-        "source": "알리"
-      },
       {
         "at": "2026.12.09",
         "field": "priceKrw",
@@ -10886,6 +10809,13 @@
         "from": 55207,
         "to": 61379,
         "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 61379,
+        "to": 60574,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },
@@ -10897,13 +10827,13 @@
     "shipNote": "무료 배송(11/30 알리 화면 기준, 결제 화면에서 확인)",
     "domesticStore": "쿠팡",
     "sample": false,
-    "checkedAt": "2026.12.31 알리 API 매니저 저녁",
+    "checkedAt": "2027.01.02 알리 API 매니저 오전",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/8579714341",
     "overseasCheckUrl": "https://ko.aliexpress.com/item/32871479347.html",
     "slug": "ali-xppen-star-g640",
     "name": "XPPen 스타 G640 펜 태블릿",
     "category": "it",
-    "priceKrw": 42246,
+    "priceKrw": 42118,
     "domesticKrw": 44870,
     "domesticSource": "쿠팡 판매자 상품(로켓 아님)",
     "risks": [
@@ -10929,20 +10859,6 @@
     "buyUrl": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvmvR57S69fGyn8Tt4pCtmLccxQz3g0h5RxzOjpeUC04rVf5QMFixTkIJCNjoNmwxKlW6lh7W1AqHlImzGoVbzFhkwkSeVgaGlcjPRhc4MnSxskVGNhTuU0GtCLBC4ZHF4E62M5F9lantmhuCQAZf58B5iguOcmh8oet6B43cXY1YHzJ4sW9C7ZsCyn0rzacrAF4vlvK8fEJyhoc6KWyFL3DuVGeFCvZKiQzgODuI5xADyvB1ogQ95c065V7WDzv5ATywxrih1PfyBEAv86MfXc7oqdfd3zTlYqd60ZkBqVmQipsOUuNTXJJXLwpUXyq5MKCgr7grBJ2Ntxr1TmIQNH2gpKO6jJfGYnH5yxhxtg41IcdPKKmtDu7fXGWfM7IQ11be59ztHDPUIgLXNUDJlYvCuTVwpcvmso33qNIK2RfaisHcQiE2RLXjxU3uRdih6nI5l0dRBOhjiUnRcZsHXjrCdytTTU0BXy2lWKYa0zlDYYxqj2oxg5WN7pXkS3neOn7F8Qn1spC61Birg8LedF5OKjtVRWBNu7wied9bl9O27CdaRFxdg1Zek0h8vL3bhoNGrXkz4lRIbXAmtMU4vjnJZ7iNHulYaXZfIgvFE5ldTaRELptf2vBQLdgtnsyfc9HM5e3f8pdU1W9DwqqjWIaouEhZQU2cClpn68sPVheUCzmgNhFL08ZScCjVDtFVYkHc5L6nSkNDcrvxxh5VuWrKr6V3CUPfkSUWkxITkyiJ",
     "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se633a6ac40534b20b79f2dc1dd01d2301.png",
     "priceLog": [
-      {
-        "at": "2026.11.30",
-        "field": "priceKrw",
-        "from": 29365,
-        "to": 29287,
-        "source": "알리"
-      },
-      {
-        "at": "2026.12.09",
-        "field": "priceKrw",
-        "from": 29287,
-        "to": 31138,
-        "source": "알리"
-      },
       {
         "at": "2026.12.15",
         "field": "priceKrw",
@@ -11005,6 +10921,13 @@
         "from": 34889,
         "to": 42246,
         "source": "알리 API(매니저 저녁)"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 42246,
+        "to": 42118,
+        "source": "알리 API(매니저 오전)"
       }
     ]
   },

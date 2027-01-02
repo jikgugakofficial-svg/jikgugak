@@ -399,7 +399,23 @@
     "major": false,
     "fixedDate": true,
     "source": "https://www.thegoodguys.com.au/boxing-day-sale",
-    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄. 12/24 확인: The Good Guys 공식 페이지 제목 'Boxing Day Sale 2026'과 'Boxing Day Sale is here!' 표기 그대로(본문 앞부분에 날짜·종료 문구 없음), 12/26 유지, confirmed 유지. 12/31 확인: The Good Guys 페이지 본문에 종료일·종료 문구 없음(시작·종료 날짜 표기 없이 제목만 확인). 종료일 근거가 없어 end는 비워 두고 12/26 기준 그대로 유지."
+    "checkNote": "12/23 확인: 호주 The Good Guys 공식 페이지(thegoodguys.com.au/boxing-day-sale)에 제목 'Boxing Day Sale 2026'과 'The Good Guys Boxing Day Sale is here!' 표기 확인, 날짜는 페이지 본문에 없어 12/26 유지(12/26 토요일 달력 일치), confirmed 유지. 종료일은 없음. 12/16 확인: 호주 The Good Guys 공식 Boxing Day Sale 페이지가 2026년 12월 26일 복귀를 안내(종료일은 페이지에 없음). 캐나다 Best Buy 공식 페이지는 403이라 못 봄. 12/24 확인: The Good Guys 공식 페이지 제목 'Boxing Day Sale 2026'과 'Boxing Day Sale is here!' 표기 그대로(본문 앞부분에 날짜·종료 문구 없음), 12/26 유지, confirmed 유지. 12/31 확인: The Good Guys 페이지 본문에 종료일·종료 문구 없음(시작·종료 날짜 표기 없이 제목만 확인). 종료일 근거가 없어 end는 비워 두고 12/26 기준 그대로 유지. 1/2 확인: 이 항목은 영국·캐나다·호주 소매점 전체를 묶은 항목이라 종료일이 통일되지 않음(Amazon 호주 12/30, Wayfair 영국 12/23~30, Samsung 호주 1/6, Myer 호주 1/10 등 소매점마다 다름). 한 곳의 종료일을 전체 종료로 쓸 근거가 없어 end 그대로 비움. 2026년 12월 세일이 대부분 끝난 상태라는 점만 참고."
+  },
+  {
+    "id": "iherb-newyear-2027",
+    "name": "아이허브 새해맞이 특별 세일",
+    "date": "2027-01-02",
+    "end": "2027-01-11",
+    "stores": "아이허브",
+    "scope": "overseas",
+    "status": "confirmed",
+    "note": "할인코드 NYTY27로 전 품목 20% 할인(일부 품목 제외), 한국 시간 1월 12일(화) 03시에 끝나요. 다른 할인과 겹쳐 쓸 수 없고, 영양제는 $150 기준이에요. 시작일은 공식 페이지에 없어 확인한 날(1/2)로 적었어요.",
+    "cats": [
+      "health"
+    ],
+    "major": false,
+    "source": "https://kr.iherb.com/info/sales-and-offers",
+    "checkNote": "1/2 매니저가 브라우저로 확인: 아이허브 '할인·특가·프로모션' 페이지 배너 '새해맞이 특별 세일, 전 품목 20% 할인, 할인코드: NYTY27', '행사 종료: 한국 1월 12일 03:00'. 시작일 표시는 없음. 실제 끝은 12일 새벽 3시라 end는 11일로 적음."
   },
   {
     "id": "rakuten-wonderful-2027-01",
@@ -415,7 +431,23 @@
     ],
     "major": false,
     "source": "https://event.rakuten.co.jp/newyear/campaign/wonderful/",
-    "checkNote": "12/31 매니저 확인: 라쿠텐 공식 페이지에 '2027年の初売り・福袋特集は2027年1月1日(金)0時から開催いたします', 원더풀데이 1/1 00:00~23:59, 엔트리 필요. 상품·가격·포인트는 미확정 안내가 있지만 날짜는 공식 → confirmed. 특집 끝나는 날은 못 찾아 포인트 행사 날(1/1)만 적음. 1월 お買い物マラソン 일정은 발표 전."
+    "checkNote": "12/31 매니저 확인: 라쿠텐 공식 페이지에 '2027年の初売り・福袋特集は2027年1月1日(金)0時から開催いたします', 원더풀데이 1/1 00:00~23:59, 엔트리 필요. 상품·가격·포인트는 미확정 안내가 있지만 날짜는 공식 → confirmed. 특집 끝나는 날은 못 찾아 포인트 행사 날(1/1)만 적음. 1월 お買い物マラソン 일정은 발표 전. 1/2 확인: 라쿠텐 1월 お買い物マラソン 공식 페이지(event.rakuten.co.jp/campaign/marathon/, /campaign/)는 404로 못 봤고, 검색에도 2027년 1월 마라톤 기간 없음(2026년 1월 9~16일 회차뿐). 2027년 1월 초 '라쿠텐 초売り' 기사(Impress 2026.12.30)는 1/1~15 기간을 전하나 이 항목(1/1 하루)과 범위가 달라 날짜는 그대로 둠. 일본 안에서만 쓰는 행사 언급은 이 항목에 넣지 않음."
+  },
+  {
+    "id": "gmarket-wolcheot-2027-01",
+    "name": "G마켓 월첫세일 (1월)",
+    "date": "2027-01-01",
+    "end": "2027-01-05",
+    "stores": "G마켓",
+    "scope": "domestic",
+    "status": "reported",
+    "note": "G마켓이 1월 1일(금)~5일(화) 월첫세일을 열어요. 인기 상품 1,500종을 할인해요. 직구 전에 국내 가격을 비교해 볼 때예요.",
+    "cats": [
+      "general"
+    ],
+    "major": false,
+    "source": "https://newspim.com/news/view/20261231000063",
+    "checkNote": "1/2 확인: 뉴스핌 2026.12.31 08:12 기사가 'G마켓이 31일 밝혔다'며 '내년 1월 1일부터 5일까지' 인기 상품 1500종 할인을 전함(회사 발표 보도). 요일은 기사에 없어 2027년 달력으로 계산(1/1 금~1/5 화). 헤럴드 기사(mbiz.heraldcorp.com/article/10984829)도 같은 행사를 다루나 발행일·기간 원문 확인은 못 함. 1월 4~5일 뷰티 체험딜은 별도 행사라 넣지 않음. 1/2 매니저도 기사 화면에서 기간(1월 1일부터 5일까지)과 G마켓 발표임을 확인. G마켓 공식 페이지는 못 봄. 공식 페이지 주소가 없어 규칙대로 reported로 둠."
   },
   {
     "id": "amazon-jp-hatsuuri-2027",
@@ -436,7 +468,7 @@
       "https://www.watch.impress.co.jp/docs/news/2168136.html",
       "https://www.phileweb.com/news/hobby/202612/27/8846.html"
     ],
-    "checkNote": "12/31 확인: 아마존 재팬 보도자료(PR TIMES 배포, 2026.12.27 발행) \"Amazon 初売り 2027年1月3日(日)9時から1月7日(木)23時59分まで 5日間\". Impress Watch·PHILE WEB 기사도 같은 날짜. 가격은 기록하지 않음. 12/31 매니저가 보도자료 화면에서 날짜 확인."
+    "checkNote": "12/31 확인: 아마존 재팬 보도자료(PR TIMES 배포, 2026.12.27 발행) \"Amazon 初売り 2027年1月3日(日)9時から1月7日(木)23時59分まで 5日間\". Impress Watch·PHILE WEB 기사도 같은 날짜. 가격은 기록하지 않음. 12/31 매니저가 보도자료 화면에서 날짜 확인. 1/2 확인: 임프레스 워치 기사(watch.impress.co.jp/docs/news/2168136.html), TV Tokyo PR(tv-tokyo.co.jp/plus/external-pr/entry/362896.html), gori.me 기사 모두 1월 3일 9시~1월 7일 23시 59분으로 날짜 변경 없음 → 그대로(confirmed 유지)."
   },
   {
     "id": "ali-anniversary-2027",
