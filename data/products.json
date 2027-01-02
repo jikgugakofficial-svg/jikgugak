@@ -225,12 +225,12 @@
     "domesticUrl": "https://link.coupang.com/a/iynB9cxII0",
     "buyUrl": "https://kr.iherb.com/pr/now-foods-vitamin-d3-k2-120-capsules/10056",
     "sample": false,
-    "checkedAt": "2026.12.31 아이허브 화면 매니저 오전(같음)",
+    "checkedAt": "2027.01.02 쿠팡 자동",
     "slug": "iherb-now-vitamin-d3-k2-120",
     "name": "나우푸드 비타민 D3 & K2 120캡슐",
     "priceKrw": 11755,
-    "domesticKrw": 13530,
-    "domesticSource": "쿠팡 Coupang Global 1개(120정) 11,030 + 배송비 ₩2,500",
+    "domesticKrw": 14540,
+    "domesticSource": "쿠팡 Coupang Global 1개(120정) 12,040 + 배송비 ₩2,500",
     "risks": [
       "건강기능식품: 미국발도 $150 기준",
       "6병까지 자가사용 인정",
@@ -253,13 +253,6 @@
       "checkedAt": "2026.10.26"
     },
     "priceLog": [
-      {
-        "at": "2026.12.15",
-        "field": "priceKrw",
-        "from": 11680,
-        "to": 9798,
-        "source": "아이허브 화면(매니저 저녁)"
-      },
       {
         "at": "2026.12.16",
         "field": "domesticKrw",
@@ -321,6 +314,13 @@
         "field": "domesticKrw",
         "from": 15180,
         "to": 13530,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "domesticKrw",
+        "from": 13530,
+        "to": 14540,
         "source": "쿠팡"
       }
     ]
@@ -1979,10 +1979,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iynD4kVspU",
     "sample": false,
-    "checkedAt": "2027.01.01 쿠팡 자동",
+    "checkedAt": "2027.01.02 알리 자동",
     "slug": "ali-xiaomi-smart-band-10-pro",
     "name": "샤오미 스마트 밴드 10 프로 (글로벌 버전)",
-    "priceKrw": 113277,
+    "priceKrw": 113115,
     "domesticKrw": 91800,
     "domesticSource": "쿠팡 글레이셔 실버, 로켓배송(일반할인가)",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okvS3MbRdwUhRdllp9a3epejeIib4mTnmHpKwrcmhK0BCwKBUvrCkx8Ap54dU2nSGWdirshATX9f4m2dBi023s9EMzdWTgQdKlUv7L3DTkwLvliouCCFTkReKWVRlgAq1yOUL80KruQG8uHX3zcOkQPuqwfQzA3COf5wfElkSUPRft3GBAWtoxlXqZhOO3GTdcM9s3lwOOzCq3WkR2fIBVZVcByKHvIeJIigO97DWdObFA98Lyc80sBRQETQTVKNrxSVo0tgF4bena5eXIZCwNO7eeDbtlaCge8CDh9uYdrGxw2pZRtaQZbSvETRRg3xtT79hVwIHacg5OLHU28H9cTQe3QgnSUlJOvDjUKTvnLodRWsfPC0XpAHofMKfeHcvGnTRE00u6mI5alDfKltGklgLyhXdFj1CuYctaJVyn4nYA9Ex5iIDSfcTzddQcy74PPvCFOMi5EWO07TXDThTlALfx47zO64p709rrgLfGTQeoSOSv8mjqZBGgERy6oH4OBew4etSKQBvYvdqytEn4qUBfuPLdrQb7iR55uAiElvOcX9vZwiiTtuNK1WBGNkjdH1KbwoRzktSEPXW4vn98gAS0p4mX6b6OyveIt3mcb1zpIzEK2N7EDOsiZZWRwBYFhhE3Y8Anwy6IlDgObxqByHDK3nulpY5Tfn50trXFsb1AOU7uL8Mxzo16yMgfxscTtjpwn4H8b4o",
@@ -2008,13 +2008,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.12.16",
-        "field": "priceKrw",
-        "from": 112904,
-        "to": 114978,
-        "source": "알리 제휴 API(매니저 저녁)"
-      },
       {
         "at": "2026.12.17",
         "field": "domesticKrw",
@@ -2077,6 +2070,13 @@
         "from": 99600,
         "to": 91800,
         "source": "쿠팡"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 113277,
+        "to": 113115,
+        "source": "알리"
       }
     ]
   },
@@ -3571,10 +3571,10 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iau66YgbCe",
     "sample": false,
-    "checkedAt": "2026.12.28 알리 자동",
+    "checkedAt": "2027.01.02 알리 자동",
     "slug": "ali-qcy-melobuds-n70",
     "name": "QCY 멜로버즈 N70 (HT18) 노이즈캔슬링 이어폰",
-    "priceKrw": 74729,
+    "priceKrw": 73071,
     "domesticKrw": 58180,
     "domesticSource": "쿠팡 로켓직구, 미드나이트 블랙",
     "buyUrl": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3Cn3M0mIEYOGmw2TZYQnYSn2Bwn9PEriM7h8ZXNSqc0KHmzoH2Tl1waUMm6FZtUoFyKfpknF8cUC7KUX86k1C8ATybmKpD06eENjAXBJ3ou1eQdz44U1rLXWOuY8uMwEk7lIJ5zaqk4vFOg3JCUDEa0WZ8hsoyfmcSRYA1rIERb9jBjgP5PH45u8pI15qzvUCmeCzcaQG0mxH8OFmHbBj9GsVYdttkaldhALcVMHGpPflAgH4sxnNz3LnkVhcJr6sSOst2TrkYad0JFCZUbVSXflBBpEBivO8mXwHWqFjOMCwVzIF8b5lg0c0kiAho0RAv5bc9N8R74oRhDgtdHvw26eWbAVhYCNUSQT2VmlBk7ZOQhWebaJ4KWRemInxKXtXKBXofzDrsc86rWFb1p5iVemXYbu0AnA6c7VaiOkiOMp3p5B01PSwmdoWcyJSJZtKcm156LIZRzI0WKWxplzl4d36pFWRFlFRBDu8NB5rzeXC87E6WTHqQHnTnYA7LU3L2UC0H3qFJ7gwNvukgrStT8b9tuNYWl4xgdpzH0oF1EfprDtwSvgLlWzIu6qDmcnIq3MQF0SBBd42O1xhM5MaiWIq0k7ZX748cwXVnKT1W4Gm2hIhsr1wCeOsbIsVc7XJxNSSRBOz7RYkGZyKsZeNDOridKcmhN5Rc4Wpppq8a6g1oPARRZffjmW9Aq0SeDL2bH6s2xC0EBrC2g",
@@ -3601,13 +3601,6 @@
       "checkedAt": "2026.10.27"
     },
     "priceLog": [
-      {
-        "at": "2026.11.28",
-        "field": "priceKrw",
-        "from": 72196,
-        "to": 72002,
-        "source": "알리"
-      },
       {
         "at": "2026.12.06",
         "field": "priceKrw",
@@ -3669,6 +3662,13 @@
         "field": "priceKrw",
         "from": 74721,
         "to": 74729,
+        "source": "알리"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "priceKrw",
+        "from": 74729,
+        "to": 73071,
         "source": "알리"
       }
     ]
@@ -5271,11 +5271,11 @@
     "domesticStore": "쿠팡",
     "domesticUrl": "https://link.coupang.com/a/iw0RFRNgJw",
     "sample": false,
-    "checkedAt": "2026.12.31 쿠팡 자동",
+    "checkedAt": "2027.01.02 쿠팡 자동",
     "slug": "amazon-apple-airpods-pro-3",
     "name": "애플 에어팟 프로 3",
     "category": "audio",
-    "domesticKrw": 304000,
+    "domesticKrw": 309000,
     "domesticSource": "쿠팡, 로켓배송",
     "buyUrl": "https://www.amazon.com/dp/B0FQFB8FMG",
     "domesticCheckUrl": "https://www.coupang.com/vp/products/9024163013",
@@ -5300,13 +5300,6 @@
     },
     "image": "https://ads-partners.coupang.com/image1/O5qPAj06sTUqYd8DOy3u_FqfHtfn8MTvVgrkS1rz9UmtV_EXT9MxMN-7MCEjkgWDySqXS4Oru-LVK5JBlergj0lS8wmfrnJBt81L3fy6zJC-Y0HTSwVa9mAv1ks3RNgoWMATVhWx3z_JOvHiSag6pE6pAZE4JhvQAm3pX7aK3rjcnv7EmJ4dbIr2Jqw8ySfGMUpKYdYp0fUCNYnKpYdeJfF49wQc3nX1FRdg6qV-_4ineGOZyYuU3opOQ3V1PfhwlGf5vyKu74LhFhmVyfZ6jKwut8pmLnkueWnvfgKQZRsTXKSoNUgpUYzjiI2GlQ4zuTvSE_s-TkiNWYSVbiZUI-9PqbgptaEhCqPG0vAXM7ebsw6n5ub6RvoJKNDKB7DDUHrJo6LtcynxJ20cKrZIHuijo9b3oFQ2__QRANZ_0R8uHdKoxjQb7g3rhuXCjxqptYKezr0vJnrxnyJEkLNNYZ6bnucWThZr2sSpIHfcDgxJWk9F-ZmhDI0zre6-e8vXZhgBuqk-fyn9pHu2HP7t-1va",
     "priceLog": [
-      {
-        "at": "2026.11.16",
-        "field": "domesticKrw",
-        "from": 308000,
-        "to": 296000,
-        "source": "쿠팡"
-      },
       {
         "at": "2026.11.20",
         "field": "domesticKrw",
@@ -5368,6 +5361,13 @@
         "field": "domesticKrw",
         "from": 314540,
         "to": 304000,
+        "source": "쿠팡"
+      },
+      {
+        "at": "2027.01.02",
+        "field": "domesticKrw",
+        "from": 304000,
+        "to": 309000,
         "source": "쿠팡"
       }
     ]

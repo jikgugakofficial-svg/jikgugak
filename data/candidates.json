@@ -3572,24 +3572,15 @@
       "model": "Centauri Carbon",
       "cat": "it",
       "why": "엘레구 밀폐형 3D 프린터 신작(2025), 알리 공식 스토어 판매. 국내 유통 여부 불확실. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-27T06:35:16.564Z",
+      "at": "2027-01-02T01:41:09.621Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
-          "id": "1005009567595057",
-          "title": "ELEGOO Centauri Carbon 260x271mm 양면 PEI PEO PET PEY 히트베드 스프링 스틸 시트용 빌드 플레이트",
-          "price": 8030,
-          "orders": 268,
-          "rating": "95.3%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se9f8d54681d4420b9c279ae02ca5fe87q.png",
-          "url": "https://ko.aliexpress.com/item/1005009567595057.html"
-        },
-        {
           "id": "1005012453802983",
           "title": "Elegoo CC 2 핫엔드 0.2/0.4/0.6/0.8mm 조립형 압출기 핫엔드 키트 업그레이드 (Elegoo Centauri Carbon 2 핫엔드 / Centauri 노즐용)",
-          "price": 13150,
-          "orders": 136,
+          "price": 11450,
+          "orders": 133,
           "rating": "97.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1c30b970028349b5893e680cc776318eB.jpg",
           "url": "https://ko.aliexpress.com/item/1005012453802983.html"
@@ -3597,8 +3588,8 @@
         {
           "id": "1005012272650920",
           "title": "Elegoo Centauri Carbon 핫엔드 / Centauri 노즐용 Elegoo CC 핫엔드 0.2/0.4/0.6/0.8mm 조립된 익스트루더 핫엔드 키트 업그레이드",
-          "price": 13100,
-          "orders": 77,
+          "price": 11450,
+          "orders": 75,
           "rating": "98.9%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa49861b3eabb404fad4db4063f4d8f93Z.jpg",
           "url": "https://ko.aliexpress.com/item/1005012272650920.html"
@@ -3606,38 +3597,38 @@
       ],
       "coupang": [
         {
-          "id": "9803519525",
-          "name": "Centauri Carbon 고속 노즐용 0.2/0.4/0.6/0.8 사이즈 노즐 Elegoo 2 Hotend 3D 프린터 액세서리용",
-          "price": 14900,
+          "id": "9896381690",
+          "name": "ELEGOO Centauri Carbon 2 빌드 플레이트 콜드 플레이트 매끄러운 질감 표면 CC2 스프링 스틸 시트 Centauri Carbon 2 액세서리",
+          "price": 25100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/UbT_Y1MgSB_Qna6zUaBK-QbJsyiG7kgG6elD7JV7tqcv_MnweAchbgT4-bvjOO4Dd9BfRy5PMJ9y24CFzEOKWEjndQrnXqFfKNQJ8NpEm20QD2pnpmM1lWONDswMWUoaWEy4cm0JPN7P3eWdcan0WUR78hnqT59MBpvlDrgnbm6MKsnQDqjH5L-reMAMdUZ67vXeH2ulxbfpn7ixQaSFlAUHl0vG2iARXK-eL2PdYG0xcb8xAsxIzTbAokkZkXpb7E_u7y70o08wYvh0X829S9DZZ6DRwfRJGzXJaglghsgbz1BuCru-mYrif55TKEqFAmDSxxYl0X1zEAvwRukXXanLNFh2P2GsSe7PLHYm8kC3tRHKYfOWlKmRRM_V6Ou65EjMzYzV8Rp650vTvQ4X8WuX1WPEnCaa4uKiLk7UyZAYPeAuRisy03oo4sm6c78cZRDRu6LFJIUtH5jt0x96zW1SsGEubOe6aURFGdwT6qrwOmMbomOJOTEolvCjEMYwjzdRXGrrbXhudtnIJvs5jwg6feR5LqMQ1G-NYrQtBok=",
-          "url": "https://www.coupang.com/vp/products/9803519525"
+          "image": "https://ads-partners.coupang.com/image1/EinciitOwyM7ESoqEkh9hlVfycrk98iaN7X1hXeFTU2qWfHuATWFpXATcVE2M5d85mlhkdpEC4LdTbHAQyT7WZPEXaazYC1JpTn8ujzJSLWFEzs6_0-HVr9Ojn8fOpABtWTjkPPx_d_vpdleSfxk0yHEWm626JuHZyna_VrM1mT_ueJV7BZknMFnqwBetwcwiwQ5ULslcQRlCbFN232yvd45_OE1Uhf7L8pwD5CdOj4Q5g6nO_VE81z8PKtrPmkY3p83JCVHI6KOapVspNJEqV4meGilrwc8f3OYB0hG2viKCz_HmLj8_-ANNnw2MmjXevyEC1ht-K8q8VKolrKvIKB049lE8j2MpapLXsY7Z-fvbLN8XWQ3kaNmLlZyCpOfvvZoeGw2WMyzJ8g4FkMl1o5zRBMsmp1aArws2Rn98HSxseWJmYvphSrqfkuxNfkCv_r5LEjGa-53M0SPbZJRxLxsVW3rv_tGnr6aCXRwpoaMfXwRCJ2LFUaJpV1Ci1UEfsuPFe5cDqXWW_XIUSb-Y_olmOCKsu_6s8FFAa9j5ZXe",
+          "url": "https://www.coupang.com/vp/products/9896381690"
         },
         {
-          "id": "9803519525",
-          "name": "Centauri Carbon 고속 노즐용 0.2/0.4/0.6/0.8 사이즈 노즐 Elegoo 2 Hotend 3D 프린터 액세서리용",
-          "price": 14900,
+          "id": "9896381690",
+          "name": "ELEGOO Centauri Carbon 2 빌드 플레이트 콜드 플레이트 매끄러운 질감 표면 CC2 스프링 스틸 시트 Centauri Carbon 2 액세서리",
+          "price": 25300,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/w1BiAfr11heiVnYsw7f1uLUDMUyHpbjykn8eMiAL7uITbHKUiR2ymmMbbE-q32gqiYAhvHciSZ8y96okQUvjmSdkctYkbN_OD89SxTz6lXuJLYczsJUOk3M7xZzjqAI_A9v3vW2QwOdN2Mgg1tNeomFlZcMX6lb9oAju0q-x8vp-bUxIjxkT4Dg9BM6-Iyym7ZvF6l0ur10iB40voXpVN6_QKpWNav8ftuoFWe6cSuCzOlwTrG5FeCYTGJ27e-H4spmU30gYnxF9c40yJwR7GV3su96qyF3MPq7wAcuItxU_2fDZ1PS1-6TlezzjRq90Sbq-uyyA6j3fO8rcV6gyauL_kcMbY_veCXbvqQvLixtxbhdTlWWrk7f-GAQ4egxXhecQ0qdG1iy9TjAs7SFS-RCdGQElWniT-vny5zXeQXd5xf4gctjUlTHLMpxI0fn4AT5AethQpsmNYtABSITBObIOSDmlgpwWB823GL1e3wzCj4toglWZm3QRUCuzakt6QTR2Ly3zfS-f2tGadM-s_PoHaVW1ZxUCuseEPRPkORs=",
-          "url": "https://www.coupang.com/vp/products/9803519525"
+          "image": "https://ads-partners.coupang.com/image1/fVgZDBy9Dlk_WwSafX7j5g16S-Vav3sSGUqwPZB279KBazndGA2Z89N-p1PlOeJ3ZSTIjm_aGjyB8VurgxaBSJswrZlsEkbD765RsOVWZKtrqlIQrvw_S1-B59cmbABkWN5OB41V51ZlZR1BT7L_Irh1uFF0BMoxlNk-hfv5BydlmT5x9cN_rTkfWr7MqhrPnKTF31rq-DGUC0cNe2jXZqqob0Os0hA0K7MeA1qfdXw_wqF2LNMG0tk_DrfAGM2DyfZTkEo11n6sSLiy7K17iOOmiI7G1dspWnDlgZA-ll15E-uAmEfVOBAys66PHPJ--lan9_-d82SigrIdQr9gEJLxBePF3VTX94zIRjeKzuKOgMwKVzNrqndL9KPMfBBUZ7nVkbAiyYMSarqpSPTE4SNOnO9PPxZe9VI3uaG9UG5-Wa36UxzTw8LmLVvW8L63EHMxpVyCYdWp_DmJzOoAnDIMYmWH0gKiUjQb9JBJ4Uq95mwmsMmIExKvyCzSXH5aN8QjhXhhzgoeHx-yuXPvUUtZJN6pU2xMI0QBMG-9pA==",
+          "url": "https://www.coupang.com/vp/products/9896381690"
         },
         {
-          "id": "9715686750",
-          "name": "Elegoo Centauri Carbon 업그레이드된 PEI 탄소 섬유 빌드 플레이트 부드럽고 높은 접착력 변형 방지 3D 프",
-          "price": 21500,
+          "id": "9896381690",
+          "name": "ELEGOO Centauri Carbon 2 빌드 플레이트 콜드 플레이트 매끄러운 질감 표면 CC2 스프링 스틸 시트 Centauri Carbon 2 액세서리",
+          "price": 25300,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/vdvMkGmJqI53Eq9FvcKKfmaf8Xenqmy6DgQu9oWYCaHGV_2X4M8Ah2IXjS9RtJ4ug6TVvQHRk-7EGIGIKiBpq_AVcjayZG25TI-LFRiFEMCKpjJ-xwR8pRnAebRcMXOVhQqix5CfBNdQ3lDLOS4DXopi9R6aSjiqwlHi-arZ4MJqjhgPgm-O8z0dO5qMKh6f8usH5vvdGHyHA1rR7SXYDHi8Jag0O4IowYVKjtlF9CvXyTkb_UboUsiCkch0ZtJRm0y4dCJilK9mtE54xzskx4J-vSQlS4q4xNwI7ua3BaVIYkFiLDjI88NbDalGRwaz3ppkk_bhoTIB6XQmxgLUhDbUakbJ3kcN9ol6eFzXUKN_i3dYZ-RA0vA0-CLSW6aOeZiWrxDBxetz1lwcQZ0Vi7XE_cZT1DKkwIlXCKBTbuFlCcs9l6Y_qkoGm9exyqTtob_nwkJ3zt07KbuHDYUtGTzDnERJJLoRxLJG72kT-4YzyxS9nITaZGLdz3f0v5CGaV3U1AKpVwzI4BOVqNybwShQSAy8Bdu5-qAevqTYjvw=",
-          "url": "https://www.coupang.com/vp/products/9715686750"
+          "image": "https://ads-partners.coupang.com/image1/E-NDiA7RJR5kKhrtE2EuMmzl-MfhdKejIbGhIwH-NJFg7DZ07vneRsmNXswbH2UYhoE-32ksm6HjiKrBM0jCXSsJbXMxAEr6F9rShJAb1NXK3SrtoY5hyXilWyzmwTrph7pCKg46R8ySp386G1xQczcT4UYFAQMNvJHd3hj4lLskALoCi7-F2PoHgE5tG2K__FIRwna2N8zoqDPc612GwJuUAPJ4s3VAeMW4eVzFGurmq1uo8vJP8ub_qv75FCi1mWHX3PnZPIPASmhIgHRwTTefx5ZTpg8rpXuyH5EzilpgU4EYdXEvr7cYuXWbLoJmNBbcTYYQi9Lo46laDgbMt5eHR4-oatrUeb10OdoMj6_hXSfb0vzxsiGhPXAXIn7e96TPlYv84U8zbdrkCjO9K6ducpU0ilmSn-behyKUIHF1L8F5M7qsg9Z7eSCVjkbLl923Iv3IGkUr-BeypCbkiOMTqpsgRqf6GphB8YKrFnGiWrXDt1vVJmPd4xwyHBfCLy3-fOTGjmosk2HjRDjkJnVYxl8dF3gR3NFedSjoOA==",
+          "url": "https://www.coupang.com/vp/products/9896381690"
         }
       ],
       "best": {
-        "aliId": "1005009567595057",
-        "coupangId": "9803519525",
-        "aliTotal": 8030,
-        "coupangPrice": 14900,
-        "verdict": "meh",
-        "diff": 6870,
-        "pct": 46
+        "aliId": "1005012453802983",
+        "coupangId": "9896381690",
+        "aliTotal": 11450,
+        "coupangPrice": 25100,
+        "verdict": "good",
+        "diff": 13650,
+        "pct": 54
       }
     },
     "Naturehike Mongar 2": {
@@ -3646,14 +3637,14 @@
       "model": "Mongar 2",
       "cat": "home",
       "why": "네이처하이크 백패킹 2인 텐트 인기 모델(Cloud Up 2와 같은 브랜드), 알리 공식 스토어·국내 유통. 20D/210T 등 소재 버전 구분. [근거 약함: 개별 핫딜 글은 못 찾음, 브랜드·가격대 일반 정보]",
-      "at": "2026-12-27T06:35:21.116Z",
+      "at": "2027-01-02T01:41:13.888Z",
       "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005013488708080",
           "title": "Naturehike Mongar UL 2인용 초경량 3계절 배낭여행 캠핑 텐트 15D 나일론 방수 야외 하이킹 텐트",
-          "price": 198000,
+          "price": 197600,
           "orders": 5,
           "rating": "",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa483933790fa4ccfa468b8e39188a25eZ.jpg",
@@ -3662,20 +3653,20 @@
         {
           "id": "1005008417384920",
           "title": "Naturehike Mongar UL 하이킹 텐트 1 2 인 15D 나일론 초경량 방수 더블 레이어 야외 배낭 여행 캠핑 텐트",
-          "price": 213400,
+          "price": 213200,
           "orders": 5,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sab775c294e784d0294dcca8959d5482a2.jpg",
           "url": "https://ko.aliexpress.com/item/1005008417384920.html"
         },
         {
-          "id": "1005011707305078",
-          "title": "Naturehike Mongar 캠핑 텐트 배낭 여행용 대피소 텐트 방수 휴대용 초경량 야외 캠핑 1 2 3 명",
-          "price": 153200,
-          "orders": 1,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbf36ba8d6884e7495a6b860a7032bd2x.jpg",
-          "url": "https://ko.aliexpress.com/item/1005011707305078.html"
+          "id": "1005013933668025",
+          "title": "Naturehike Mongar 초경량 2인용 방수 PU3000mm 캠핑 텐트 이중층 야외 여행 하이킹 STM2680",
+          "price": 537400,
+          "orders": 0,
+          "rating": "",
+          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8cae416d71194685ad5748cd5a309880H.jpg",
+          "url": "https://ko.aliexpress.com/item/1005013933668025.html"
         }
       ],
       "coupang": [
@@ -3684,7 +3675,7 @@
           "name": "Naturehike Mongar UL 초경량 캠핑 텐트 더블 레이어 휴대용 배낭 하이킹 1-2 인 야외 장비",
           "price": 86900,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/15PYXQPPg5gZgJFO18kG8-8O61Xz5NnFRLtNcT6wnrGXaw2RjXh5usn5rHtbTJoBGUjzTgdDSjAJ5SUlg6oaYW_kJ1kLHoQ1JH9l-ecsYUdVEdo70QJDyZSBwtcm2tzdTwVd_hJQGSTSBRCBJzLaZWQecVZNdwaVHw53a9SWs20lXjSifTZmnBj4Qp9TNlYmRegCzgaWsKCXbg8KmDbQqaMbrixccZiktmAaUA3PJ38nDNY4cY3Txd-JiBFVFbGE3jwEkSYhTU65Qk-x-DuU-ZUcfk5O7FI2xSlv0IE_DZFk1JN_qX_nUDSlfoEOk1nxvYi26hLNeip-b4tEzT_JYTHHEA2NuYdNj_QTq2FYXv8yCh9ka_R_IPSj9akvMOYHFf7aN8wiaengDWqNAm9XJuonO3B4dAVFaHQtdts2WnnxF1kYtEnihbR3XbPnhCvhjWS-0PfxLq62fnX8lVnfk8WtGG3_J0z8eJb6Sbv-YIDtTcDn89vJP1AM0QEiiO1B0GI8p3n7Q4sloIIOd_avQu3b2oCNshQDTPfuZ1YDVMl1UT-r",
+          "image": "https://ads-partners.coupang.com/image1/IWvHun3-qgS9Y7JVIWbWG01eF_kXRq7QdNBgffqtOxTT5Woh4YuXs2wV0XCkCJT6Nobe0d3jqukMLOaFOU2G8rvIUEzlbZY9TCkFehyBZJKOCUaom7BzuvIjlHfa8P81ctXFYaM_M6Hjz6ituwThEp7yX61Q11-RyEvFwbet2UPccjaN9VmQuTZp-Q0oEWkldu61WawLW0plExSrEqsdjnNhPqXtkcsBNlQaTG8XcUTVAhlA2OMbm8vllecCVIt22Fr1l-E-zIMWI5oK22m9Nd8Xjtx-Z_5Re-hh3Z2KSm2L6sRsVouyZMi_pZXMojRMA_XmgSE8wiEo_j2D5SAfFh6GTinC6MgvhRDRgOZfZHvAffUtBFedTtoALmqW1__GF1Zok2P0fUxlRUJKq0ZKkkWM8JUNPIWLWRwUEatrsd49e5NtRVb2IcEYBj6kRVwj6enhOXrmrPXM0LvS9pCSZLeTz82lC8uOWfHMLdK_TmvC5Yiy4OCzNGY1pQ3gbDJGZlv2wPjhESTs_7Pjd-56NscfRIRXE5ZPmuVctHDHTVM=",
           "url": "https://www.coupang.com/vp/products/9210023710"
         },
         {
@@ -3692,26 +3683,18 @@
           "name": "네이처하이크 Mongar UL 하이킹 텐트 1&2인 15D 나일론 초경량 배낭 방수 더블 레이어 야외 캠핑",
           "price": 171100,
           "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/nBpyVwOq-y_VfjzenDo1RdGt88KyRn-DYbZuUaZzhXwx0Qz8ylKZkc8dptiWMATf_PtO4Pe4cFjWtEWWhHXiD2mklJoe4YPWTgMfavUsCjErqQS-hZk0Lu1N73bC3qpzOoJhn66vNhGM4cLsMs4UFNU9JyldeZwBC6atDNev-7n8FqqV6l6HTzwTZmQMd0mOMAcyIqhcdnqJwLlB6iUFOBQfcUwx5_7RGD8JG6GgtArpwMMxg-ZI-URaOK9LlchuKkO1xQo63fF38_k4c8OJ653l8z5QSVHIvplURxHGyGzpoV4J-o2ydR--MkFmQFKFXJGoI-oCdKK7aLS1inr9Om3RMbQ2Tfnsm0kT9OKEZ4nl823P5G5NNwMmKWHUyom8Id8wcFC8REXyU9oQSPBJZdpgkNTeO0pjd7kx7-6qD3xDA2trVHKHBphpTsibc8F4VphigtQma9CobKq35P_YafpLlj-bZX0MUnTGuD1eJ2dPYGt--uMwKeBQwE3iPv90bfjpN7aEu0VaSB9TASl6vlM4k78abcPE5xMj1EcPk8smZg==",
+          "image": "https://ads-partners.coupang.com/image1/oBUE7eiwOSM0bfTqoC6qKinMLkH8pLILLlpzvTaP3h6Q7oMaXOz8_0FpBm0H23wFLq-WygxOztLdWyJVWtlVTCUt69hXmTuJ9jwyfH8k7DNGahQYAkXAmTfMrsKrrNcL9UYjSaBfHpeMApoa8ecOtMXbuPVUXNAdGld4vYQ0VIXTaLBXIZofM9SM8iBwUk0qYcGa6jpxNBHwb5Cbwe5DSXXw1JBuldT_ahFGyfVn1yC4dJYHNHhRGs-Ee5u1ejStQwxRZuIIPrrV-2j1aRrbP_5_NLarShQIvLUytA-EuoCNkKkn8b1djK-7L2tCHYoAc3YTA2l98RIA1QSljbkdVAVvZLz_78dRZ9P77LaXX1DyRnPg5Id7lU05iGubKX93pqWZ61eQurkb7tdaSFufOt-KvtM2aj4pQ_m7vxiNZCEgbslyxVFLs099e1VCWyTXWAZxisL3tchaXCG-nbjWvtw143WejmRFhBmKzMlNhjjfevbjvreub1WctKzwtIrs_LSw7xNbbi8RkQunnvz7Pvau5VPFmlymxsCSuuGFS8MS",
           "url": "https://www.coupang.com/vp/products/8757223544"
-        },
-        {
-          "id": "9841947348",
-          "name": "네이처하이크 Mongar 업그레이드 캠핑 텐트 1/2/3인용 방수 경량 풋프린트 포함",
-          "price": 376300,
-          "rocket": false,
-          "image": "https://ads-partners.coupang.com/image1/tH8NKkmGSgvxZDJWtGnJRHMtKM1KjrctFLmZ-UsaUKYM2PkNOguzXYwY8p3w55v8N1Ond2HWHoS_hiDsoUK3LqTg5qQHLc8_bZsf5OD0sANMmtPhKknbXlo2SUrGh28tLf2NWKJOwFpa1-n1BmNU_qlqcnowGmrpPdjOx2G_HHEwQoZ2-DSZ5hPQms8lojSkhBFGUFeybAYPqF9utgJP0U_PqUYST3UPoWl2uOo7KvRKXVqAxCBLwFe6gMQPaJceBsBZFf_3uMvqsUzYLoIhOSmNnno-qtbWi270sk1DiRuvA9oghF0oCHaIJv9gGSURtAufjbMFf2tmLfv-HTB-cXSYpiJEe0KvGXeClVs2CMDr3QVPj937nYzYkKmxdxzB74B8rGH-b0d7g0-NO5jzepYhsOp-MnujUONtIZH5oTQezEUpDFY5ulj5K3SWAQXHrEtUA9Nc0O4S7aZ5n_Klxr_cK0Q6Mvm2ZbwSljUoLBLnojP9mqh6aYYDG91jO7NqmjjrGHrx4KdctdpiR05vNdhys1-A9m_dXXpGfcrsM4iF4iyR",
-          "url": "https://www.coupang.com/vp/products/9841947348"
         }
       ],
       "best": {
         "aliId": "1005013488708080",
         "coupangId": "9210023710",
-        "aliTotal": 198000,
+        "aliTotal": 197600,
         "coupangPrice": 86900,
         "verdict": "bad",
-        "diff": -111100,
-        "pct": -128
+        "diff": -110700,
+        "pct": -127
       }
     },
     "CGN Ubiquinol 100mg 120c": {
@@ -4663,7 +4646,7 @@
       "model": "MeloBuds Pro",
       "cat": "audio",
       "why": "퀘이사존 알리 핫딜 QCY HT08 멜로버즈 30,776원(무배, 할인코드+코인 적용, 25.07.03). 색(블랙·화이트·골드) 옵션 맞출 것",
-      "at": "2026-12-27T06:35:24.557Z",
+      "at": "2027-01-02T01:41:17.668Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4675,7 +4658,7 @@
       "model": "MeloBuds N60",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 N60 ANC 최종가 약 $18.43(26.04.03), 귀찌·커널형 모음글에도 $23.66(26.02.02)",
-      "at": "2026-12-27T06:35:28.601Z",
+      "at": "2027-01-02T01:41:21.625Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4687,7 +4670,7 @@
       "model": "MeloBuds N50",
       "cat": "audio",
       "why": "루리웹 알리 QCY Melobuds N50 23,919원(쿠폰+코인, 26.04.08)",
-      "at": "2026-12-27T06:35:32.553Z",
+      "at": "2027-01-02T01:41:25.591Z",
       "status": "none",
       "coupangTop": 10,
       "ali": [],
@@ -4699,15 +4682,15 @@
       "model": "Crossky C30",
       "cat": "audio",
       "why": "루리웹 알리 QCY Crossky C30 클립형 24,773원(쿠폰+코인, 26.04.10). C30S와 다른 모델이라 구분 필요",
-      "at": "2026-12-27T13:59:05.340Z",
-      "status": "no_coupang",
+      "at": "2027-01-02T01:41:29.578Z",
+      "status": "new",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005007393960298",
           "title": "큐씨와이 Crossky C30 이어 클립 이어폰, 블루투스 5.4, 무선 오픈 이어 스포츠, TWS 이어버드, 이중 연결 헤드폰",
-          "price": 27696,
-          "orders": 235,
+          "price": 31400,
+          "orders": 231,
           "rating": "96.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S458bb85acb404c379f76f25f138c7f86O.jpg",
           "url": "https://ko.aliexpress.com/item/1005007393960298.html"
@@ -4715,23 +4698,32 @@
         {
           "id": "1005007529297549",
           "title": "QCY Crossky C30 이어클립 무선 이어폰 Bluetooth 5.4 오픈 이어 스포츠 TWS 이어버드 듀얼 연결 헤드폰 클립온 헤드셋",
-          "price": 29017,
-          "orders": 69,
-          "rating": "92.7%",
+          "price": 32100,
+          "orders": 71,
+          "rating": "92.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf2928c7b025e496bb27435fc3dccaf52f.jpg",
           "url": "https://ko.aliexpress.com/item/1005007529297549.html"
-        },
-        {
-          "id": "1005012924194609",
-          "title": "QCY Crossky C30 무선 이어폰 BH24QT33A 블루투스 5.4 오픈 타입 4 마이크 ENC 이어버드 오픈 이어 클립 헤드폰 스포츠용",
-          "price": 28807,
-          "orders": 57,
-          "rating": "100.0%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd0976ec22ab48f28a676b81832573ecL.jpg",
-          "url": "https://ko.aliexpress.com/item/1005012924194609.html"
         }
       ],
-      "coupang": []
+      "coupang": [
+        {
+          "id": "9778828591",
+          "name": "QCY Crossky C30 Bluetooth5.4 IPX5 이어 커프 이어폰 오픈 이어 이어폰 무선 이어폰",
+          "price": 82070,
+          "rocket": false,
+          "image": "https://ads-partners.coupang.com/image1/En2t5PpW_kruiJnLEunzIOTydZutgBppdKLeXG7YSphgFjp_HCOMxhbPc7CoYI1BjRVsAs5OJ1rgUPPzhAoA_i3dE0hYo4gQOZvgRfe6MvZobWo1eC03VKiWCC23SSPKpo71gznpoGGyog0mrMHK3Im7_Ao2B7q34T8rJUv-G69R4MiC2SAhaOQVqzA21KfuxS7z6aHD7WT3GNcsoO0y9RnDPouMYn_WwGv6Ws2F_NGLagd39zXjjLY8Y5ssd1rTlxQZ2CchleZdOZw6j3DHQ1XE6iDRhc8vxwzZyusW3CGHgY-kVqMaFgRDHcnUQmvGaQsZpuXnWbkDrFaqBTNAEe0j7zBZ1ktzYe25Tss8ucgljQNu_ESJyaaOucr3TlE4DjOd-3tKjBHz_Yg28Yc9HF2dJNoZ1KhyfgiFIXVRMGJerN75L7rJwP3GhoOqczwB1T_dmJb5voOoZ4W3Q0Tl6is4BTOgwMwFZ1hExGeVYJKtSTo1J3JggdcEJJx1tZ6ToqrApLG1QFYh34pebtKATp9lo6KAHNYJZfkTzQ8oloA6BJ8b",
+          "url": "https://www.coupang.com/vp/products/9778828591"
+        }
+      ],
+      "best": {
+        "aliId": "1005007393960298",
+        "coupangId": "9778828591",
+        "aliTotal": 31400,
+        "coupangPrice": 82070,
+        "verdict": "good",
+        "diff": 50670,
+        "pct": 62
+      }
     },
     "QCY Crossky C30S": {
       "q": "QCY Crossky C30S",
@@ -4813,20 +4805,10 @@
       "model": "Crossky C50",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 Crossky C50 최종가 약 $17.07(26.04.03)",
-      "at": "2026-12-27T13:59:09.326Z",
-      "status": "no_coupang",
+      "at": "2027-01-02T01:41:33.639Z",
+      "status": "none",
       "coupangTop": 10,
-      "ali": [
-        {
-          "id": "1005009084986255",
-          "title": "QCY Crossky C50 오픈 이어 무선 이어버드 블루투스 6.0 컴포트 클립온 이어폰 4 마이크 AI 클리어 콜 베이스 부스트 헤드폰 35시간 재생 시간 스포츠 러닝용",
-          "price": 36710,
-          "orders": 7606,
-          "rating": "97.3%",
-          "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7f4bffc553a142da9bce7d881fe25af5o.jpg",
-          "url": "https://ko.aliexpress.com/item/1005009084986255.html"
-        }
-      ],
+      "ali": [],
       "coupang": []
     },
     "QCY H3S ANC": {
@@ -4835,15 +4817,15 @@
       "model": "H3S",
       "cat": "audio",
       "why": "루리웹 알리 QCY 코인딜 모음에 H3S ANC 헤드폰 최종가 약 $20.37(26.04.03). 등록된 H3 ANC와 다른 후속 모델",
-      "at": "2026-12-27T13:59:13.437Z",
+      "at": "2027-01-02T01:41:37.816Z",
       "status": "no_coupang",
       "coupangTop": 10,
       "ali": [
         {
           "id": "1005009940780547",
           "title": "QCY H3S -56dB 어댑티브 ANC 오버이어 헤드폰 하이 레졸루션 LDAC 공간 음향 무선 이어폰 블루투스 6.0 듀얼 드라이버 102H 헤드셋",
-          "price": 46496,
-          "orders": 1778,
+          "price": 51000,
+          "orders": 1786,
           "rating": "96.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S678b996dbe464d189975e0acee2c7eacc.jpg",
           "url": "https://ko.aliexpress.com/item/1005009940780547.html"
@@ -4851,8 +4833,8 @@
         {
           "id": "1005010311409980",
           "title": "QCY ANC 무선 헤드폰 H3S 56dB 노이즈 캔슬링 하이 레졸루션 3D 공간 오디오 이어폰 LDAC 블루투스 6.0 오버 이어 헤드셋",
-          "price": 48173,
-          "orders": 61,
+          "price": 52000,
+          "orders": 59,
           "rating": "98.2%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc4e5b4d40ada46599d88d848989dfcc1o.jpg",
           "url": "https://ko.aliexpress.com/item/1005010311409980.html"
@@ -4860,7 +4842,7 @@
         {
           "id": "1005010338993531",
           "title": "QCY H3S 오버이어 헤드폰 무선 블루투스 6.0 하이 레졸루션 LDAC 공간 음향 이어폰 듀얼 드라이버 -56dB 적응형 ANC 헤드셋 102시간",
-          "price": 48173,
+          "price": 52000,
           "orders": 47,
           "rating": "100.0%",
           "image": "https://ae-pic-a1.aliexpress-media.com/kf/S420489ac26f64e7c9d0b4980bd175692k.jpg",
@@ -7208,5 +7190,5 @@
       "review": "11/9 알리 API 25,300~26,700(공식 스토어 아님) → 소액이라 1만 원 차이 나기 어려움"
     }
   },
-  "updatedAt": "2027-01-01T20:30:47.362Z"
+  "updatedAt": "2027-01-02T01:41:41.648Z"
 }
